@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-03b1f9206a460ee6686b",
+  "version_id": "REF-03b1f9206a460ee6686b:v1",
+  "title": "莲花",
+  "canonical_body_sha256": "9231416ab92c7fc85c262c8501ef025e9fc75b07882cb097d65d0ef600fa01f3",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "b38015d01a3db7bf3a870dca114104b1449378bf06235fe51851fc5994562e94",
+    "generated_at": "2026-10-25T09:21:17.819830+00:00",
+    "raw_result_sha256": "0c5aaacad95bf314caf0438200acffda2334396443fbd91c5b55df92c0a2141a",
+    "batch_run": "batch-00033-b38015d01a3d-p0cbqzk7",
+    "original_sources": [
+      {
+        "title": "莲花·原文底本",
+        "url": "https://haitang.app/works/634003",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "碧绿池塘波光摇荡，仿佛连接天河的渡口；木桨轧轧作响，小船驶入白苹丛中。",
+    "这莲花想必是洛神踏波的罗袜所化，所以直到如今，莲蕊里还留着她芳香的尘迹。"
+  ],
+  "annotations": [
+    {
+      "term": "摇滟",
+      "content": "水波摇动、光彩闪烁的样子。"
+    },
+    {
+      "term": "星津",
+      "content": "天河的渡口，这里形容池水仿佛与天空相接。"
+    },
+    {
+      "term": "兰桡",
+      "content": "对精美船桨的美称，也借指小船。"
+    },
+    {
+      "term": "白苹",
+      "content": "一种水生植物。"
+    },
+    {
+      "term": "洛神波上袜",
+      "content": "借洛神凌波而行、罗袜生尘的文学想象，把莲花比作神女的足迹。"
+    },
+    {
+      "term": "香尘",
+      "content": "带着芳香的尘迹，这里以想象说明莲蕊的清香。"
+    }
+  ],
+  "background": "这是一首咏莲七言绝句。诗从绿塘行舟写起，借洛神踏波的意象想象莲花的来历，将现实水景转化为神话般的境界。正文没有交代赏莲地点、同行人物及作年，不能再作具体推定。",
+  "appreciation": "首句“绿塘”与“星津”相接，把近处池水推向遥远天际；次句以“轧轧”的桨声和驶入白苹的小船，补入人间可闻可见的实景。后两句忽然转作猜想，以洛神的波上罗袜解释莲花形态，再以“香尘”解释莲蕊清香。花、袜、足迹在想象中叠合，使莲花兼有神女的轻盈与幽香。“应为”保留猜度语气，增添了空灵而含蓄的美感。"
+}

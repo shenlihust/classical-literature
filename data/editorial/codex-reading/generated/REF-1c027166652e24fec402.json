@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-1c027166652e24fec402",
+  "version_id": "REF-1c027166652e24fec402:v1",
+  "title": "绝句四首（其一）",
+  "canonical_body_sha256": "e055ef56d62e9e27d5b8436e851de79867e8a82b41cdb505af96c87623432bcc",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "b1378b0edfb6345a5542651c10b0c94da35ce0e41f936aea6764fe259043acca",
+    "generated_at": "2026-10-25T09:51:20.321847+00:00",
+    "raw_result_sha256": "f7104afcfef9b8ff2b3603e8602f95b422ac29425edb2eb41be224e26b8e5343",
+    "batch_run": "batch-00057-b1378b0edfb6-fci8gwjn",
+    "original_sources": [
+      {
+        "title": "绝句四首（其一）·原文底本",
+        "url": "https://haitang.app/works/10985",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "屋堂西边长出了竹笋，便另外开一道门；沟堑北边种着一行花椒树，那一面却背向村庄。",
+    "梅子熟了，答应请朱老一同来吃；松树长高了，打算与阮生对着松树谈论一番。"
+  ],
+  "annotations": [
+    {
+      "term": "长笋",
+      "content": "竹笋生长出来；“长”读zhǎng。"
+    },
+    {
+      "term": "别开门",
+      "content": "另开一道门户，写因应庭院竹木而安排居处。"
+    },
+    {
+      "term": "行椒",
+      "content": "成行种植的花椒树；“行”读háng。"
+    },
+    {
+      "term": "许",
+      "content": "答应、约定。"
+    },
+    {
+      "term": "拟",
+      "content": "打算，准备。"
+    }
+  ],
+  "background": "此诗是杜甫《绝句四首》中的第一首，以居所周围的竹笋、椒树、梅子与松树为题材，又写邀人共食、对坐清谈的打算。作品呈现经营庭园与邻里交游相结合的日常生活。仅据所给题目和正文，不能确定具体作年及朱老、阮生的身份。",
+  "appreciation": "前两句以“堂西”“堑北”标明方位，像随步巡视庭园，把竹笋生长、椒树成行与门户朝向联系起来，写出居处的具体格局。后两句从眼前草木转向将来的相聚：“梅熟”引出共食，“松高”引出清谈，植物的生长也成为友情的期待。“许”“拟”语气随意亲切，使四句并列的生活片段自然相连。全诗不着力描摹奇景，而以琐细安排表现对安居生活的珍惜。"
+}

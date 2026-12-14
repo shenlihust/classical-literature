@@ -1,0 +1,70 @@
+{
+  "work_id": "SCH-752faac3fcbf1696dccb",
+  "version_id": "SCH-752faac3fcbf1696dccb:v1",
+  "title": "送友人",
+  "canonical_body_sha256": "5c40e469fa741ad878c270c7ad223316dabd7a88d634fd7d5f5a44cdf08232a1",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "7961b007ce938f6ca0e45f317d80241873c5cfedc516d859a62a9fbdde9fdc62",
+    "generated_at": "2026-10-25T08:47:14.704229+00:00",
+    "raw_result_sha256": "62615fcb9ce9cd68af3cc04949bfb41ca63d6481f76a040727ac3619802ac9b6",
+    "batch_run": "batch-00009-7961b007ce93-_49mx_ns",
+    "original_sources": [
+      {
+        "title": "送友人·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "青山横亘在北面的外城之外，明净的河水环绕着东边的城郭。",
+    "在这里一旦分别，你就像孤零零的蓬草，飘转着踏上万里远行。",
+    "天边浮云好比游子的心意，漂泊无定；缓缓西沉的落日好比老朋友的情意，依恋难舍。",
+    "挥挥手，从此离去；将要分离的马也萧萧长鸣。"
+  ],
+  "annotations": [
+    {
+      "term": "郭",
+      "content": "外城，也泛指城外。"
+    },
+    {
+      "term": "白水",
+      "content": "明亮清澈的水流。"
+    },
+    {
+      "term": "孤蓬",
+      "content": "孤零零、随风飘转的蓬草，比喻独自远行的友人。"
+    },
+    {
+      "term": "征",
+      "content": "远行。"
+    },
+    {
+      "term": "故人",
+      "content": "老朋友。"
+    },
+    {
+      "term": "兹",
+      "content": "此，这里。"
+    },
+    {
+      "term": "班马",
+      "content": "离群、将要分离的马。"
+    },
+    {
+      "term": "萧萧",
+      "content": "形容马的嘶鸣声。"
+    }
+  ],
+  "background": "李白这首《送友人》写城外送别，青山、流水、浮云、落日共同构成临歧惜别的景象。诗中着重表现友人远行的漂泊与送行者的依恋，并未交代友人的姓名、目的地和送别缘由，因此不能补定具体人物与写作时间。",
+  "appreciation": "首联以“横”“绕”安排山水，一静一动，勾画开阔而清朗的送别环境。颔联从共同驻足的“此地”转向友人将去的“万里”，用孤蓬表现远行的无定与孤单。颈联不直说离愁，而以浮云对应游子、落日对应故人，将漂泊与留恋化为可见的景象。尾联以挥手结束人的动作，却让“班马鸣”继续传出难舍之情，诗的声音因此在离去之后仍有余响。"
+}

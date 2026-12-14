@@ -1,0 +1,45 @@
+{
+  "author": "王之涣",
+  "id": "10094",
+  "url": "https://haitang.app/authors/10094",
+  "complete_page": true,
+  "reference_count": 4,
+  "reference_works": [
+    {
+      "title": "登鹳雀楼",
+      "author": "王之涣",
+      "body": "白日依山尽，黄河入海流。\n欲穷千里目，更上一层楼。",
+      "url": "https://haitang.app/works/10351",
+      "author_page": "https://haitang.app/authors/10094?page=1"
+    },
+    {
+      "title": "凉州词二首 · 其一",
+      "author": "王之涣",
+      "body": "黄河远上白云间，一片孤城万仞山。\n羌笛何须怨杨柳，春风不度玉门关。",
+      "url": "https://haitang.app/works/10352",
+      "author_page": "https://haitang.app/authors/10094?page=1"
+    },
+    {
+      "title": "送别",
+      "author": "王之涣",
+      "body": "杨柳东门树，青青夹御河。\n近来攀折苦，应为别离多。",
+      "url": "https://haitang.app/works/75343",
+      "author_page": "https://haitang.app/authors/10094?page=1"
+    },
+    {
+      "title": "宴词",
+      "author": "王之涣",
+      "body": "长堤春水绿悠悠，畎入漳河一道流。\n莫听声声催去棹，桃溪浅处不胜舟。",
+      "url": "https://haitang.app/works/75345",
+      "author_page": "https://haitang.app/authors/10094?page=1"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://haitang.app/authors/10094?page=1",
+      "page": 1,
+      "declared_total": 4,
+      "html_sha256": "1d5390c46774395fffe109c6e7fb8ab9e20eca7e9659bdaff78a8980f9e8deaf"
+    }
+  ]
+}

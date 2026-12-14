@@ -1,0 +1,63 @@
+{
+  "work_id": "SCH-e853deb381d02aaf170b",
+  "version_id": "SCH-e853deb381d02aaf170b:v1",
+  "title": "杨氏之子",
+  "canonical_body_sha256": "f9a2fafbbcfbe1960997155c0530067826dab0a2ea9137f9960b16fa274af301",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "3994682937ca084350e9b13e8155716a9cdd268512fced619f564a7b4b96cd49",
+    "generated_at": "2026-10-25T09:12:14.586367+00:00",
+    "raw_result_sha256": "8a48de68e8330935633fe6682fa231247abea1003e6fc2195d7c834e55dd65f7",
+    "batch_run": "batch-00028-3994682937ca-veyg0xyz",
+    "original_sources": [
+      {
+        "title": "杨氏之子·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "梁国有一户姓杨的人家，家中九岁的儿子非常聪明。",
+    "孔君平去拜访孩子的父亲，父亲不在，便叫孩子出来。",
+    "孩子为孔君平摆上水果，水果中有杨梅。",
+    "孔君平指着杨梅给孩子看，说：“这是你家的果子。”",
+    "孩子随即回答说：“我可没有听说孔雀是您家的鸟。”"
+  ],
+  "annotations": [
+    {
+      "term": "聪惠",
+      "content": "聪明，有智慧；“惠”通“慧”。"
+    },
+    {
+      "term": "诣",
+      "content": "前往拜访。"
+    },
+    {
+      "term": "示",
+      "content": "给人看。"
+    },
+    {
+      "term": "应声",
+      "content": "随着对方话音立即作答。"
+    },
+    {
+      "term": "夫子",
+      "content": "对对方的尊称，这里指孔君平。"
+    },
+    {
+      "term": "家禽",
+      "content": "家中的鸟；此处应拆开理解，不是现代汉语中人工饲养禽类的统称。"
+    }
+  ],
+  "background": "这是一则以简短对话表现人物机敏的轶事。故事发生在杨家接待来客的场景中，孔君平借杨梅的名称调侃孩子，孩子又以孔雀作答。题目与开头突出儿童身份，正文着重展示言语应对；具体发生时间，所给材料没有说明。",
+  "appreciation": "开头“甚聪惠”先作判断，后文则让一次应答自行证明。父亲不在、孩子设果，使长辈与儿童的交谈自然发生。孔君平从“杨梅”的“杨”联想到孩子姓氏，孩子随即以“孔雀”的“孔”回应，完整沿用对方的推理。妙处还在“未闻”二字：既指出姓氏与果鸟归属无关，又避免生硬顶撞。叙事极短，却把反应敏捷与言语分寸一并写出。"
+}

@@ -1,0 +1,60 @@
+{
+  "work_id": "SCH-a6d90ca7ca97171938ce",
+  "version_id": "SCH-a6d90ca7ca97171938ce:v1",
+  "title": "与元九书（选段）",
+  "canonical_body_sha256": "b75403fe9c39e454a29980c1e5fc03c88efafc8282a0925535ae5fb92eb9a0ab",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "75647d0e950a6fa098b290a4ff25658579c2e02ab395a3f4ae771847dab421d9",
+    "generated_at": "2026-10-25T08:56:05.475153+00:00",
+    "raw_result_sha256": "9f1b7a346440b0892537c5b903f748c8de6081b1220ddb12610291a6ca324c2e",
+    "batch_run": "batch-00017-75647d0e950a-6yish54d",
+    "original_sources": [
+      {
+        "title": "与元九书（选段）·原文底本",
+        "url": "https://cdn.zizzs.com/zixunzhan/202310/8576844c-2ccb-47fd-be57-54603ad327c7.pdf",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "能够打动人心的，没有比情感更居于首位的，没有比语言更能作为开端的，没有比声音更能真切触动人的，没有比思想意蕴更能深入人心的。",
+    "诗歌，以情感为根，以语言为苗，以声韵为花，以思想意蕴为果实。"
+  ],
+  "annotations": [
+    {
+      "term": "莫",
+      "content": "没有什么，和后文构成比较，突出各项因素的作用。"
+    },
+    {
+      "term": "切",
+      "content": "真切、迫切，这里形容声音对人心的直接触动。"
+    },
+    {
+      "term": "声",
+      "content": "诗歌的声音形式，包括声调、节奏和韵律。"
+    },
+    {
+      "term": "义",
+      "content": "诗歌表达的思想、道理和意蕴。"
+    },
+    {
+      "term": "华",
+      "content": "花朵；这里把诗歌的声韵比作植物的花。"
+    },
+    {
+      "term": "实",
+      "content": "果实；这里比喻诗歌最终呈现的思想意蕴。"
+    }
+  ],
+  "background": "这两段选自白居易写给元九的书信，内容集中于诗歌怎样打动人心，属于借书信展开的诗学议论。作者把情感、语言、声韵和思想联系起来，并借植物的生长形态说明它们的关系。选段未提供书信的具体写作时间、地点及完整论述背景。",
+  "appreciation": "第一段以四个“莫”构成排比，分别强调情、言、声、义在感动人心中的作用，句式齐整而层次分明。“先”“始”“切”“深”各有侧重，使论述从情感基础逐渐伸向表达与意蕴。第二段将抽象概念化为“根、苗、华、实”的植物形象，既说明情感是诗歌的根基，也将声韵的美与思想的充实联系起来。两段由分项判断转为整体比喻，简短文字中形成了清晰而有生命感的诗歌观。"
+}

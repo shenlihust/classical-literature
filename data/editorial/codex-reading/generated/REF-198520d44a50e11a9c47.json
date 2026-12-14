@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-198520d44a50e11a9c47",
+  "version_id": "REF-198520d44a50e11a9c47:v1",
+  "title": "踏莎行",
+  "canonical_body_sha256": "426ab1202df6df13d2dab9db74121aafc47a9011377dc5ed1bd922ad4ae385ef",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "c0f83b1898bdef06e31927a5ccbed66b0c7065898a29053cd91d521774da0b57",
+    "generated_at": "2026-10-25T09:46:37.286335+00:00",
+    "raw_result_sha256": "f4ba76d5338e2c83465c795e60520d51b48d9c7ab7ef40b736a39aba4f4bfef9",
+    "batch_run": "batch-00054-c0f83b1898bd-aa2qlfga",
+    "original_sources": [
+      {
+        "title": "踏莎行·原文底本",
+        "url": "https://haitang.app/works/10862",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "你身姿像燕子一样轻盈，声音像黄莺一样娇柔，分明又在梦中与你相见了。漫漫长夜里的苦楚，怎么能让那薄情的人知道？春天才刚开始，我便早已染上了相思。",
+    "分别以后寄来的书信，分别时亲手缝制的衣物，都牵动着思念；离人的魂魄悄悄追随着你，越走越远。淮南明月皎洁，清冷的光照遍千山，那魂魄又在幽暗中独自归去，无人照料。"
+  ],
+  "annotations": [
+    {
+      "term": "华胥",
+      "content": "传说中的国度，因黄帝梦游华胥国的故事，这里借指梦境。"
+    },
+    {
+      "term": "争得",
+      "content": "怎能，如何能够。"
+    },
+    {
+      "term": "书辞",
+      "content": "书信中的言辞，这里也指寄来的书信。"
+    },
+    {
+      "term": "针线",
+      "content": "借指女子亲手缝制的衣物，寄托着临别关怀。"
+    },
+    {
+      "term": "离魂",
+      "content": "因相思而仿佛离开身体的魂魄，写思念者精神上追随远人的情状。"
+    },
+    {
+      "term": "冥冥",
+      "content": "幽暗迷蒙的样子。"
+    }
+  ],
+  "background": "这首《踏莎行》围绕离别后的梦见与相思展开，以书信、针线等日常物件联结往日情意，又把想象延伸到淮南月下的千山。词中视角在梦见对方与设想对方追随自己之间转换。仅凭所给正文，不能确定具体作年及所怀之人的身份。",
+  "appreciation": "开篇以燕子的轻盈、黄莺的娇软描摹所思之人，紧接“华胥”点明相见只在梦中，鲜活形象因而更添虚幻。“夜长”与“春初”分别从一夜和一季写相思的绵延。下片由“书辞”“针线”这些可触之物转入“离魂”的想象，让深情获得追随远人的动作。结尾忽然展开“皓月”“千山”的清冷空间，再以“无人管”收束，把相思写成无所依托的孤独。"
+}

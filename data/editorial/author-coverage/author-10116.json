@@ -1,0 +1,24 @@
+{
+  "author": "王湾",
+  "id": "10116",
+  "url": "https://haitang.app/authors/10116",
+  "complete_page": true,
+  "reference_count": 1,
+  "reference_works": [
+    {
+      "title": "次北固山下",
+      "author": "王湾",
+      "body": "客路青山外，行舟绿水前。\n潮平两岸阔，风正一帆悬。\n海日生残夜，江春入旧年。\n乡书何处达？归雁洛阳边。",
+      "url": "https://haitang.app/works/10445",
+      "author_page": "https://haitang.app/authors/10116?page=1"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://haitang.app/authors/10116?page=1",
+      "page": 1,
+      "declared_total": 1,
+      "html_sha256": "5fdbdf49fe553374e019db9820079b0985b7fabbcfcfae7669dc3f63a9271a1b"
+    }
+  ]
+}

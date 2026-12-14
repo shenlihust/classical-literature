@@ -1,0 +1,66 @@
+{
+  "work_id": "SCH-688f50af984f731f8c66",
+  "version_id": "SCH-688f50af984f731f8c66:v1",
+  "title": "醉花阴·薄雾浓云愁永昼",
+  "canonical_body_sha256": "c461bf86515218225a51d0912a89b7cabb1caf85f5855ce53fe9d03c20b657f6",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "ce1e48f59dd09753b578b3da59d146f9a2a8d7d21abf805425a1a2091f24633e",
+    "generated_at": "2026-10-25T08:46:16.468338+00:00",
+    "raw_result_sha256": "328ceafec38b7210ea56209edbc401ad866c7f738d8d31917b9a99bd24aca8e0",
+    "batch_run": "batch-00008-ce1e48f59dd0-i0llkbhb",
+    "original_sources": [
+      {
+        "title": "醉花阴·薄雾浓云愁永昼·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "薄雾笼罩，浓云堆积，漫长的白昼令人愁闷；兽形金属香炉里的瑞脑香正渐渐燃尽。",
+    "又到了重阳佳节，躺在玉枕上，睡在纱帐里，到了半夜，凉意才开始透进来。",
+    "黄昏以后，我在东边的菊篱旁饮酒，幽幽的菊香充满衣袖。",
+    "别说这不会使人伤神，西风卷起帘子，帘内的人竟比菊花还要清瘦。"
+  ],
+  "annotations": [
+    {
+      "term": "永昼",
+      "content": "漫长的白天，含有愁中觉得时间难熬之意。"
+    },
+    {
+      "term": "瑞脑",
+      "content": "一种名贵香料，又称龙脑香。"
+    },
+    {
+      "term": "金兽",
+      "content": "兽形的金属香炉。"
+    },
+    {
+      "term": "纱橱",
+      "content": "纱制的床帐。"
+    },
+    {
+      "term": "东篱",
+      "content": "东边的篱笆，此处指种菊的篱边。"
+    },
+    {
+      "term": "销魂",
+      "content": "形容极度忧愁、伤感，仿佛心神离散。"
+    },
+    {
+      "term": "黄花",
+      "content": "菊花。"
+    }
+  ],
+  "background": "这首词围绕重阳节展开，写独处者从白昼到深夜、从室内到篱边的感受。焚香、卧寝、饮酒赏菊本是日常或节令活动，却都染上愁绪。所给正文没有交代所思之人的身份，也不足以确定具体作年和写作地点。",
+  "appreciation": "“薄雾浓云”先铺出压抑的天色，“愁永昼”随即把外景转为主观感受；香料慢慢燃尽，更显时间迟滞。“又重阳”的“又”字增加节日反复而人仍孤寂的意味，夜凉又把愁绪落实到身体感受。下片移至东篱，暗香看似清雅，却不能排遣心事。末句借西风卷帘，让人物与菊花同时显露，以“瘦”凝聚全词的孤独与憔悴。"
+}

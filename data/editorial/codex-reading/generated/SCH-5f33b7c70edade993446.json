@@ -1,0 +1,60 @@
+{
+  "work_id": "SCH-5f33b7c70edade993446",
+  "version_id": "SCH-5f33b7c70edade993446:v1",
+  "title": "江城子·乙卯正月二十日夜记梦",
+  "canonical_body_sha256": "30922b77eb146fa9ded4ea62e2b86a1669494849cea0bf8225129f3b35643bbb",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "aa8983cc41a66e8bab390e3b5239c707f357aac95a9ec493a5b855425bd4b503",
+    "generated_at": "2026-10-25T08:45:20.181318+00:00",
+    "raw_result_sha256": "9e2a36b5b13d28dc31f91bd9d0a95c3d8557ff73b5068e75349d5d4d2f579626",
+    "batch_run": "batch-00007-aa8983cc41a6-j7llc_ay",
+    "original_sources": [
+      {
+        "title": "江城子·乙卯正月二十日夜记梦·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems_highschool.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "十年来，你我被生死隔开，彼此渺茫无从相通；即使不刻意去想，也自然难以忘怀。",
+    "你的孤坟远在千里之外，我满心的凄凉，没有地方向你诉说。",
+    "即使能够重逢，你大概也认不出我了：我满面尘土，两鬓已经白得像霜。",
+    "昨夜幽深的梦境中，我忽然回到了故乡；小小的窗前，你正在梳妆。",
+    "我们相互望着，说不出话来，只有眼泪一行行不停地流。",
+    "想来年年让我悲痛欲绝的地方，就是明月照耀的夜里，那座长着矮松的坟冈。"
+  ],
+  "annotations": [
+    {
+      "term": "两茫茫",
+      "content": "生者与死者彼此隔绝，音讯与踪影都无从寻觅。"
+    },
+    {
+      "term": "思量",
+      "content": "思念，想念。"
+    },
+    {
+      "term": "小轩窗",
+      "content": "小室的窗前，是梦中梳妆的所在。"
+    },
+    {
+      "term": "相顾",
+      "content": "彼此对望。"
+    },
+    {
+      "term": "短松冈",
+      "content": "长着矮松的山冈，这里指亡者的墓地。"
+    }
+  ],
+  "background": "题目明确这是一首乙卯年正月二十日夜的记梦词。正文由十年的生死隔绝写到梦中还乡、重见梳妆的人，属于悼亡之作。所给材料未直接写出亡者姓名，也不足以确定写作地点；阅读重点在梦境如何承载长期的思念。",
+  "appreciation": "“不思量，自难忘”以近乎日常口语的转折，写出思念已经融入生命，无须刻意唤起。“千里孤坟”拉开空间，“鬓如霜”显出岁月在生者身上的痕迹。下片忽然入梦，却只选“小轩窗，正梳妆”的平常情景，使重逢格外亲切；紧接着“相顾无言”又让千言万语化为泪水。结尾离开室内，落到明月与松冈，梦中的温暖重新归于无法跨越的生死距离。"
+}

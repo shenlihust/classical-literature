@@ -1,0 +1,941 @@
+{
+  "id": "W11",
+  "title": "记承天寺夜游",
+  "author_ids": [
+    "P01"
+  ],
+  "kind": "prose",
+  "form": "记",
+  "tune": null,
+  "status": "draft",
+  "revision": 2,
+  "script": "Hans",
+  "composition_date": null,
+  "version": {
+    "id": "W11-v1",
+    "primary_source_id": "SW11",
+    "supporting_source_ids": [],
+    "display_text": "元丰六年十月十二日夜，解衣欲睡，月色入户，欣然起行。念无与为乐者，遂至承天寺寻张怀民。怀民亦未寝，相与步于中庭。\n庭下如积水空明，水中藻荇交横，盖竹柏影也。\n何夜无月？何处无竹柏？但少闲人如吾两人者耳。",
+    "transform_note": "简体转写，标点和段落按阅读结构整理。采用通行正文至“两人者耳”；不纳入来源依据永乐大典补出的署名“黄州团练副使苏某书”，该附记仅在来源定位中说明。分为记事、写景、抒怀三段。",
+    "review_status": "needs_editor_review"
+  },
+  "segments": [
+    {
+      "id": "W11-v1-title",
+      "version_id": "W11-v1",
+      "parent_id": null,
+      "kind": "title",
+      "ordinal": 0,
+      "text": "记承天寺夜游"
+    },
+    {
+      "id": "W11-v1-p1",
+      "version_id": "W11-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 1,
+      "text": "元丰六年十月十二日夜，解衣欲睡，月色入户，欣然起行。念无与为乐者，遂至承天寺寻张怀民。怀民亦未寝，相与步于中庭。"
+    },
+    {
+      "id": "W11-v1-p1-s1",
+      "version_id": "W11-v1",
+      "parent_id": "W11-v1-p1",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "元丰六年十月十二日夜，解衣欲睡，月色入户，欣然起行。"
+    },
+    {
+      "id": "W11-v1-p1-s2",
+      "version_id": "W11-v1",
+      "parent_id": "W11-v1-p1",
+      "kind": "sentence",
+      "ordinal": 2,
+      "text": "念无与为乐者，遂至承天寺寻张怀民。"
+    },
+    {
+      "id": "W11-v1-p1-s3",
+      "version_id": "W11-v1",
+      "parent_id": "W11-v1-p1",
+      "kind": "sentence",
+      "ordinal": 3,
+      "text": "怀民亦未寝，相与步于中庭。"
+    },
+    {
+      "id": "W11-v1-p2",
+      "version_id": "W11-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 2,
+      "text": "庭下如积水空明，水中藻荇交横，盖竹柏影也。"
+    },
+    {
+      "id": "W11-v1-p2-s1",
+      "version_id": "W11-v1",
+      "parent_id": "W11-v1-p2",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "庭下如积水空明，水中藻荇交横，盖竹柏影也。"
+    },
+    {
+      "id": "W11-v1-p3",
+      "version_id": "W11-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 3,
+      "text": "何夜无月？何处无竹柏？但少闲人如吾两人者耳。"
+    },
+    {
+      "id": "W11-v1-p3-s1",
+      "version_id": "W11-v1",
+      "parent_id": "W11-v1-p3",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "何夜无月？"
+    },
+    {
+      "id": "W11-v1-p3-s2",
+      "version_id": "W11-v1",
+      "parent_id": "W11-v1-p3",
+      "kind": "sentence",
+      "ordinal": 2,
+      "text": "何处无竹柏？"
+    },
+    {
+      "id": "W11-v1-p3-s3",
+      "version_id": "W11-v1",
+      "parent_id": "W11-v1-p3",
+      "kind": "sentence",
+      "ordinal": 3,
+      "text": "但少闲人如吾两人者耳。"
+    }
+  ],
+  "pronunciations": [
+    {
+      "segment_id": "W11-v1-title",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "ai_authored",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "记",
+          "reading": "jì"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "承",
+          "reading": "chéng"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "天",
+          "reading": "tiān"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "寺",
+          "reading": "sì"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "夜",
+          "reading": "yè"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "游",
+          "reading": "yóu"
+        }
+      ]
+    },
+    {
+      "segment_id": "W11-v1-p1-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "元",
+          "reading": "yuán"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "丰",
+          "reading": "fēng"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "六",
+          "reading": "liù"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "年",
+          "reading": "nián"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "十",
+          "reading": "shí"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "月",
+          "reading": "yuè"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "十",
+          "reading": "shí"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "二",
+          "reading": "èr"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "日",
+          "reading": "rì"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "夜",
+          "reading": "yè"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "解",
+          "reading": "jiě"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "衣",
+          "reading": "yī"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "欲",
+          "reading": "yù"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "睡",
+          "reading": "shuì"
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "char": "月",
+          "reading": "yuè"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "char": "色",
+          "reading": "sè"
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "char": "入",
+          "reading": "rù"
+        },
+        {
+          "start": 19,
+          "end": 20,
+          "char": "户",
+          "reading": "hù"
+        },
+        {
+          "start": 21,
+          "end": 22,
+          "char": "欣",
+          "reading": "xīn"
+        },
+        {
+          "start": 22,
+          "end": 23,
+          "char": "然",
+          "reading": "rán"
+        },
+        {
+          "start": 23,
+          "end": 24,
+          "char": "起",
+          "reading": "qǐ"
+        },
+        {
+          "start": 24,
+          "end": 25,
+          "char": "行",
+          "reading": "xíng"
+        }
+      ]
+    },
+    {
+      "segment_id": "W11-v1-p1-s2",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "念",
+          "reading": "niàn"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "无",
+          "reading": "wú"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "与",
+          "reading": "yǔ"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "为",
+          "reading": "wéi"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "乐",
+          "reading": "lè"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "者",
+          "reading": "zhě"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "遂",
+          "reading": "suì"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "至",
+          "reading": "zhì"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "承",
+          "reading": "chéng"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "天",
+          "reading": "tiān"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "寺",
+          "reading": "sì"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "寻",
+          "reading": "xún"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "张",
+          "reading": "zhāng"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "怀",
+          "reading": "huái"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "char": "民",
+          "reading": "mín"
+        }
+      ]
+    },
+    {
+      "segment_id": "W11-v1-p1-s3",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "怀",
+          "reading": "huái"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "民",
+          "reading": "mín"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "亦",
+          "reading": "yì"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "未",
+          "reading": "wèi"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "寝",
+          "reading": "qǐn"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "相",
+          "reading": "xiāng"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "与",
+          "reading": "yǔ"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "步",
+          "reading": "bù"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "于",
+          "reading": "yú"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "中",
+          "reading": "zhōng"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "庭",
+          "reading": "tíng"
+        }
+      ]
+    },
+    {
+      "segment_id": "W11-v1-p2-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "庭",
+          "reading": "tíng"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "下",
+          "reading": "xià"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "如",
+          "reading": "rú"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "积",
+          "reading": "jī"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "水",
+          "reading": "shuǐ"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "空",
+          "reading": "kōng"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "明",
+          "reading": "míng"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "水",
+          "reading": "shuǐ"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "中",
+          "reading": "zhōng"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "藻",
+          "reading": "zǎo"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "荇",
+          "reading": "xìng"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "交",
+          "reading": "jiāo"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "横",
+          "reading": "héng"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "char": "盖",
+          "reading": "gài"
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "char": "竹",
+          "reading": "zhú"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "char": "柏",
+          "reading": "bǎi"
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "char": "影",
+          "reading": "yǐng"
+        },
+        {
+          "start": 19,
+          "end": 20,
+          "char": "也",
+          "reading": "yě"
+        }
+      ]
+    },
+    {
+      "segment_id": "W11-v1-p3-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "何",
+          "reading": "hé"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "夜",
+          "reading": "yè"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "无",
+          "reading": "wú"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "月",
+          "reading": "yuè"
+        }
+      ]
+    },
+    {
+      "segment_id": "W11-v1-p3-s2",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "何",
+          "reading": "hé"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "处",
+          "reading": "chù"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "无",
+          "reading": "wú"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "竹",
+          "reading": "zhú"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "柏",
+          "reading": "bǎi"
+        }
+      ]
+    },
+    {
+      "segment_id": "W11-v1-p3-s3",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "但",
+          "reading": "dàn"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "少",
+          "reading": "shǎo"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "闲",
+          "reading": "xián"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "人",
+          "reading": "rén"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "如",
+          "reading": "rú"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "吾",
+          "reading": "wú"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "两",
+          "reading": "liǎng"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "人",
+          "reading": "rén"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "者",
+          "reading": "zhě"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "耳",
+          "reading": "ěr"
+        }
+      ]
+    }
+  ],
+  "teaching": [
+    {
+      "id": "W11-v1-tr1",
+      "kind": "translation",
+      "content": "元丰六年十月十二日夜，我正脱衣准备睡觉，见月光照进门来，便高兴地起身走动。想到没有可以同享这份乐趣的人，于是到承天寺寻找张怀民。怀民也没有睡，我们一起在庭院中散步。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W11-v1-p1-s1",
+          "start": 0,
+          "end": 26
+        },
+        {
+          "segment_id": "W11-v1-p1-s2",
+          "start": 0,
+          "end": 17
+        },
+        {
+          "segment_id": "W11-v1-p1-s3",
+          "start": 0,
+          "end": 13
+        }
+      ]
+    },
+    {
+      "id": "W11-v1-tr2",
+      "kind": "translation",
+      "content": "庭院里像积满了澄澈的水，水中仿佛有水草交错，原来是竹子和柏树的影子。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W11-v1-p2-s1",
+          "start": 0,
+          "end": 21
+        }
+      ]
+    },
+    {
+      "id": "W11-v1-tr3",
+      "kind": "translation",
+      "content": "哪一夜没有月亮？哪一处没有竹子和柏树？只是少有像我们两个这样有闲情的人罢了。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W11-v1-p3-s1",
+          "start": 0,
+          "end": 5
+        },
+        {
+          "segment_id": "W11-v1-p3-s2",
+          "start": 0,
+          "end": 6
+        },
+        {
+          "segment_id": "W11-v1-p3-s3",
+          "start": 0,
+          "end": 11
+        }
+      ]
+    },
+    {
+      "id": "W11-v1-note1",
+      "kind": "annotation",
+      "term": "念",
+      "content": "想到、考虑。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W11-v1-p1-s2",
+          "start": 0,
+          "end": 1
+        }
+      ]
+    },
+    {
+      "id": "W11-v1-note2",
+      "kind": "annotation",
+      "term": "相与",
+      "content": "一起。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W11-v1-p1-s3",
+          "start": 6,
+          "end": 8
+        }
+      ]
+    },
+    {
+      "id": "W11-v1-note3",
+      "kind": "annotation",
+      "term": "空明",
+      "content": "澄澈明净。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W11-v1-p2-s1",
+          "start": 5,
+          "end": 7
+        }
+      ]
+    },
+    {
+      "id": "W11-v1-note4",
+      "kind": "annotation",
+      "term": "藻荇",
+      "content": "两种水草；荇读xìng。这里比喻竹柏的影子。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W11-v1-p2-s1",
+          "start": 10,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": "W11-v1-note5",
+      "kind": "annotation",
+      "term": "闲人",
+      "content": "有闲情赏景的人，也可读出无事可任的自嘲。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W11-v1-p3-s3",
+          "start": 2,
+          "end": 4
+        }
+      ]
+    },
+    {
+      "id": "W11-v1-guide",
+      "kind": "guide",
+      "content": "文章以一次寻友赏月为线索，把月光写成积水，把竹柏影写成水草，最后转到“闲人”的自我感慨。张怀民作为文中提及人物保留，单凭名字不自动扩展社会关系。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W11-v1-p1",
+          "start": 0,
+          "end": 56
+        },
+        {
+          "segment_id": "W11-v1-p2",
+          "start": 0,
+          "end": 21
+        },
+        {
+          "segment_id": "W11-v1-p3",
+          "start": 0,
+          "end": 22
+        }
+      ]
+    },
+    {
+      "id": "W11-v1-background",
+      "kind": "background",
+      "content": "文中记元丰六年十月十二日夜，即1083年的一次夜游，地点是黄州承天寺。苏轼当时仍处于贬居阶段，张怀民也住在寺中。作者准备入睡，因月色而起，想到无人同乐，便去寻友。理解这一背景，有助于读出闲人一词里既有自在，也有失意后的自嘲。\n\n这是一篇篇幅极短的小品文，不承担完整叙述乌台诗案或黄州生活的任务。背景能帮助理解，却不能把月下散步的全部意味都收缩为政治悲愤；文章也真实保存了朋友相伴与发现美景的欣喜。",
+      "method": "ai_synthesized_from_chinese_references",
+      "status": "draft",
+      "source_ids": [
+        "EW11",
+        "EW11B"
+      ],
+      "anchors": [
+        {
+          "segment_id": "W11-v1-title",
+          "start": 0,
+          "end": 6
+        }
+      ]
+    },
+    {
+      "id": "W11-v1-appreciation",
+      "kind": "appreciation",
+      "content": "开篇几件事接续得很自然：欲睡、见月、起行、念友、相寻。欣然说明月色首先带来快乐，怀民亦未寝则使孤独得到回应。相与步于中庭没有铺陈对话，两个都醒着的人一起散步，默契已经成立。\n\n写景的中心是一个暂时的误认：庭院月色像积水，竹柏影子像水中交错的藻荇。随后盖竹柏影也揭开比喻，读者才重新回到陆地。清澈的水感让光线不再只是亮，而有了透明、流动、可以容纳影子的质地。短短几句，视觉经验被写得十分具体。\n\n结尾两个反问把独特体验推向普遍景物：月亮和竹柏并不稀少，稀少的是此时此刻能够停下并共同感受的人。闲可以指有闲情，也可以联系被闲置的处境；这两层相互牵动，使结尾既轻快又有余味。\n\n读这篇文章，不必替作者选定唯一情绪。失意没有消失，美景和友情也不是假装出来的。正因为两者同时存在，一次普通散步才显出力量：人在无法完全改变处境时，仍能保留感受世界与亲近他人的能力。",
+      "method": "ai_synthesized_from_chinese_references",
+      "status": "draft",
+      "source_ids": [
+        "EW11",
+        "EW11B"
+      ],
+      "anchors": [
+        {
+          "segment_id": "W11-v1-title",
+          "start": 0,
+          "end": 6
+        }
+      ]
+    }
+  ],
+  "proofreading": {
+    "status": "completed",
+    "reviewer_kind": "ai",
+    "reviewed_on": "2026-10-24",
+    "scope": [
+      "固定版本古代原文对照",
+      "全篇逐字拼音语境校读",
+      "逐段译文、注释和导读复核"
+    ],
+    "source_ids": [
+      "SW11"
+    ],
+    "notes": [
+      "采用通行正文至“两人者耳”；不纳入来源依据永乐大典补出的署名“黄州团练副使苏某书”，该附记仅在来源定位中说明。分为记事、写景、抒怀三段。",
+      "注音初稿来自pypinyin 0.55.0，语境覆盖见editorial/pinyin-context-overrides.json；未经过人工终审。"
+    ],
+    "publication_status": "unpublished"
+  }
+}

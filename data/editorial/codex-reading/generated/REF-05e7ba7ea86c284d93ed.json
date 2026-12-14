@@ -1,0 +1,64 @@
+{
+  "work_id": "REF-05e7ba7ea86c284d93ed",
+  "version_id": "REF-05e7ba7ea86c284d93ed:v1",
+  "title": "鹧鸪天·送人",
+  "canonical_body_sha256": "05cd9adb55934f0a9dc7f671f34c75116d50b43ef1a126626b7cc75a08f572c3",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "261a2dfcea3d78338cd842412a7cbe2a5029b2c75177590dfe0eb72c35cd33d0",
+    "generated_at": "2026-10-25T09:24:43.469560+00:00",
+    "raw_result_sha256": "e2ee6f0563b3990707e689561ab594bbcacf3ee8a3984e00e275c326bc2d3ff2",
+    "batch_run": "batch-00036-261a2dfcea3d-dtjvat68",
+    "original_sources": [
+      {
+        "title": "鹧鸪天·送人·原文底本",
+        "url": "https://haitang.app/works/11797",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "送别的《阳关》曲已经唱完，眼泪还没有干。功名姑且看作身外的事，你还是多吃些饭，保重身体。辽阔得仿佛与天相接的流水，送着两岸无尽的树影远去；带雨的云层，遮住了半边山峰。",
+    "古往今来的遗憾有几千种，难道人生的悲欢，只在离别和团聚之间吗？江头的风浪还算不得险恶，人世间另外还有更难走的道路！"
+  ],
+  "annotations": [
+    {
+      "term": "唱彻",
+      "content": "唱完，唱到终了。"
+    },
+    {
+      "term": "阳关",
+      "content": "古代常在送别时演唱的曲子。"
+    },
+    {
+      "term": "馀事",
+      "content": "分外的、次要的事；这里是劝慰友人的说法。"
+    },
+    {
+      "term": "加餐",
+      "content": "多吃些饭，含有保重身体的叮嘱。"
+    },
+    {
+      "term": "浮天",
+      "content": "水面辽阔，仿佛与天空相接。"
+    },
+    {
+      "term": "云埋",
+      "content": "云层遮蔽山峰，像将山掩埋。"
+    },
+    {
+      "term": "行路难",
+      "content": "既指道路难走，也借指处世遭遇艰难险阻。"
+    }
+  ],
+  "background": "这是一首送别词，题目没有说明受送者姓名。正文从唱送别曲、劝人加餐写起，以江水、树木、雨云和山峰展开离筵外的景象，继而转入对世路艰难的感慨。具体送别时间、地点和友人去向，材料不足以确定。",
+  "appreciation": "开头“唱彻”而“泪未干”，把离情写成歌声结束后仍不能停止的悲伤；“且加餐”又将感情落到朴实的叮咛。两句写景以“送”“埋”赋予山水动作，辽远中含着压抑。下片忽用“几千般”扩大感慨范围，再以反问突破单纯离愁。末句由江上风波转向人间险阻，使送别之情承载了更深的世事忧虑，语势也由低回变得沉痛有力。"
+}

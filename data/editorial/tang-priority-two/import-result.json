@@ -1,0 +1,1127 @@
+{
+  "checked_on": "2026-10-28",
+  "target": {
+    "database": "classical_literature",
+    "schema": "public",
+    "server_host": "192.168.148.2/32",
+    "server_port": 5432,
+    "client_endpoint": "127.0.0.1:5433"
+  },
+  "source_id": "curated:tang-priority-two:2026-10-28",
+  "curated_sha256": "5fd178e14d09b8ee199e718e82b33af975093e42d6584dad53cb8f04522f025b",
+  "before": {
+    "person": 219,
+    "author_profile": 217,
+    "work": 3568,
+    "work_version": 3568
+  },
+  "after": {
+    "person": 259,
+    "author_profile": 257,
+    "work": 3630,
+    "work_version": 3630
+  },
+  "result": {
+    "status": "applied",
+    "added_works": 62,
+    "added_authors": 40,
+    "reused_works": 2,
+    "decisions": [
+      {
+        "title": "贼退示官吏",
+        "state": "selected",
+        "work_id": "T2-4ac0d61753fe6b114ce0"
+      },
+      {
+        "title": "寻西山隐者不遇",
+        "state": "selected",
+        "work_id": "T2-b362c1a21a1f2583e360"
+      },
+      {
+        "title": "春泛若耶溪",
+        "state": "selected",
+        "work_id": "T2-995d7ac7e6d4f19dcfc5"
+      },
+      {
+        "title": "石鱼湖上醉歌并序",
+        "state": "selected",
+        "work_id": "T2-8126a9e5582171fbe298"
+      },
+      {
+        "title": "古意",
+        "state": "selected",
+        "work_id": "T2-2b6bee5f5e6380107fb9"
+      },
+      {
+        "title": "送陈章甫",
+        "state": "selected",
+        "work_id": "T2-68e67cff64b90e1bda1c"
+      },
+      {
+        "title": "琴歌",
+        "state": "selected",
+        "work_id": "T2-cd006b47ed4094b18354"
+      },
+      {
+        "title": "听董大弹胡笳兼寄语弄房给事",
+        "state": "selected",
+        "work_id": "T2-b732cb5584136e9f9b6e"
+      },
+      {
+        "title": "听安万善吹觱篥歌",
+        "state": "selected",
+        "work_id": "T2-f29fd290930be4f1d37a"
+      },
+      {
+        "title": "古从军行",
+        "state": "selected",
+        "work_id": "T2-048fbf0696125ae057ab"
+      },
+      {
+        "title": "金缕衣",
+        "state": "selected",
+        "work_id": "T2-2401124132db2ec393bf"
+      },
+      {
+        "title": "独不见",
+        "state": "selected",
+        "work_id": "T2-6952ce0ba67f52c40759"
+      },
+      {
+        "title": "云阳馆与韩绅宿别",
+        "state": "selected",
+        "work_id": "T2-8b156142319f7b685109"
+      },
+      {
+        "title": "喜外弟卢纶见宿",
+        "state": "selected",
+        "work_id": "T2-9a9c795db74e794134e6"
+      },
+      {
+        "title": "贼平后送人北归",
+        "state": "selected",
+        "work_id": "T2-05744a61fe68258ec7bc"
+      },
+      {
+        "title": "题大庾岭北驿",
+        "state": "selected",
+        "work_id": "T2-58d77c376963b9201ae2"
+      },
+      {
+        "title": "春宫怨",
+        "state": "selected",
+        "work_id": "T2-f0b93bc563d2c3b6b4d6"
+      },
+      {
+        "title": "和晋陵路丞早春游望",
+        "state": "selected",
+        "work_id": "T2-506903a520b48114eb61"
+      },
+      {
+        "title": "杂诗·闻道黄龙戍",
+        "state": "selected",
+        "work_id": "T2-c0f495ebb9c0c282104d"
+      },
+      {
+        "title": "章台夜思",
+        "state": "selected",
+        "work_id": "T2-ce4a5a2f957654bbe507"
+      },
+      {
+        "title": "经邹鲁祭孔子而叹之",
+        "state": "selected",
+        "work_id": "T2-183434399c74e760c014"
+      },
+      {
+        "title": "灞上秋居",
+        "state": "selected",
+        "work_id": "T2-8b37c04430f1d7123586"
+      },
+      {
+        "title": "楚江怀古",
+        "state": "selected",
+        "work_id": "T2-5d0e8f5569b672f586a7"
+      },
+      {
+        "title": "除夜有怀",
+        "state": "selected",
+        "work_id": "T2-e994cc055c93f3e45df3"
+      },
+      {
+        "title": "孤雁",
+        "state": "selected",
+        "work_id": "T2-6fe24aa1812180d3f420"
+      },
+      {
+        "title": "书边事",
+        "state": "selected",
+        "work_id": "T2-3576803bdc51e506bffc"
+      },
+      {
+        "title": "没蕃故人",
+        "state": "selected",
+        "work_id": "T2-0e9599252ff1b895fc19"
+      },
+      {
+        "title": "寻陆鸿渐不遇",
+        "state": "selected",
+        "work_id": "T2-173f21e7f77550babb3b"
+      },
+      {
+        "title": "阙题",
+        "state": "selected",
+        "work_id": "T2-6a18e86f8f89d2ae24b2"
+      },
+      {
+        "title": "送僧归日本",
+        "state": "selected",
+        "work_id": "T2-c836dd2f2735a7df7b32"
+      },
+      {
+        "title": "谷口书斋寄杨补阙",
+        "state": "selected",
+        "work_id": "T2-80307c3800a938adfa4d"
+      },
+      {
+        "title": "江乡故人偶集客舍",
+        "state": "selected",
+        "work_id": "T2-1bbb46506bbf83fb2854"
+      },
+      {
+        "title": "送魏万之京",
+        "state": "selected",
+        "work_id": "T2-64b2959e010335b2d3da"
+      },
+      {
+        "title": "春思",
+        "state": "selected",
+        "work_id": "T2-dce8bbdcfd0da01c3ab3"
+      },
+      {
+        "title": "望蓟门",
+        "state": "selected",
+        "work_id": "T2-117b3fb13c0ddb495a86"
+      },
+      {
+        "title": "贫女",
+        "state": "selected",
+        "work_id": "T2-43542db54ca1a6cefd30"
+      },
+      {
+        "title": "九日登望仙台呈刘明府",
+        "state": "selected",
+        "work_id": "T2-4295fdb12fd2412859c0"
+      },
+      {
+        "title": "赠阙下裴舍人",
+        "state": "selected",
+        "work_id": "T2-ea7d239380575ca15fe7"
+      },
+      {
+        "title": "宫词·十二楼中尽晓妆",
+        "state": "selected",
+        "work_id": "T2-f35274406e2964aca718"
+      },
+      {
+        "title": "哥舒歌",
+        "state": "reused",
+        "work_id": "P1-0c5f8fe7808fedd38a16"
+      },
+      {
+        "title": "听筝",
+        "state": "selected",
+        "work_id": "T2-846dc335107293d8ba35"
+      },
+      {
+        "title": "渡汉江",
+        "state": "selected",
+        "work_id": "T2-a7bb1966bc9ad00ab23f"
+      },
+      {
+        "title": "春怨·打起黄莺儿",
+        "state": "selected",
+        "work_id": "T2-f916858d7537f667e27f"
+      },
+      {
+        "title": "终南望余雪",
+        "state": "selected",
+        "work_id": "T2-8b7e5fe21d71eb304297"
+      },
+      {
+        "title": "何满子",
+        "state": "selected",
+        "work_id": "T2-e8f09b6a15b75ccff4a1"
+      },
+      {
+        "title": "送崔九",
+        "state": "selected",
+        "work_id": "T2-f9f369705b7b993b5b23"
+      },
+      {
+        "title": "玉台体",
+        "state": "selected",
+        "work_id": "T2-ad842771ba3c81724022"
+      },
+      {
+        "title": "宫中词",
+        "state": "selected",
+        "work_id": "T2-5b3ed7008b68660dc9c4"
+      },
+      {
+        "title": "近试上张水部",
+        "state": "selected",
+        "work_id": "T2-50b588adb12d7b435e18"
+      },
+      {
+        "title": "征人怨",
+        "state": "selected",
+        "work_id": "T2-f0cd707e92e78ee1d38d"
+      },
+      {
+        "title": "金陵图",
+        "state": "selected",
+        "work_id": "T2-55da69e935ebae0c4208"
+      },
+      {
+        "title": "桃花谿",
+        "state": "selected",
+        "work_id": "T2-330e89e24fa11bc15b48"
+      },
+      {
+        "title": "寄人",
+        "state": "selected",
+        "work_id": "T2-1889816e9cfd6d19e856"
+      },
+      {
+        "title": "题金陵渡",
+        "state": "selected",
+        "work_id": "T2-bdbd19dcca988cc3c695"
+      },
+      {
+        "title": "赠内人",
+        "state": "selected",
+        "work_id": "T2-7326d37380db61659fff"
+      },
+      {
+        "title": "集灵台之一",
+        "state": "selected",
+        "work_id": "T2-9ceb9f8d5756fda787dd"
+      },
+      {
+        "title": "集灵台之二",
+        "state": "selected",
+        "work_id": "T2-1db39fa4b4c7ffb9d9c8"
+      },
+      {
+        "title": "陇西行",
+        "state": "selected",
+        "work_id": "T2-144e014491deb04218d5"
+      },
+      {
+        "title": "杂诗·尽寒食雨草萋萋",
+        "state": "reused",
+        "work_id": "P1-8499a11440bc77f29647"
+      },
+      {
+        "title": "月夜",
+        "state": "selected",
+        "work_id": "T2-d2ab2f76529ebec53fe2"
+      },
+      {
+        "title": "春怨·纱窗日落渐黄昏",
+        "state": "selected",
+        "work_id": "T2-43b23d9c3f5efc0b30c7"
+      },
+      {
+        "title": "马嵬坡",
+        "state": "selected",
+        "work_id": "T2-86b80a07d84326f48e3b"
+      },
+      {
+        "title": "已凉",
+        "state": "selected",
+        "work_id": "T2-9aea47fddc8bfcc87fe6"
+      },
+      {
+        "title": "宫词·玉楼天半起笙歌",
+        "state": "selected",
+        "work_id": "T2-097e4d387cb9592cb774"
+      }
+    ],
+    "existing_rows_preserved": true
+  },
+  "per_author": [
+    {
+      "author": "元结",
+      "person_id": "priority-person:d200f8b6e0c2c297a58fcf20",
+      "new_works": 2
+    },
+    {
+      "author": "丘为",
+      "person_id": "priority-person:187e84009c7cb94c79b68344",
+      "new_works": 1
+    },
+    {
+      "author": "綦毋潜",
+      "person_id": "priority-person:df29976be0af8d53e897a9da",
+      "new_works": 1
+    },
+    {
+      "author": "李颀",
+      "person_id": "priority-person:6ed01832c213f4b95090d77b",
+      "new_works": 7
+    },
+    {
+      "author": "杜秋娘",
+      "person_id": "priority-person:6f6c2c2f55afeb356829d410",
+      "new_works": 1
+    },
+    {
+      "author": "沈佺期",
+      "person_id": "priority-person:ed8616eb753a513a4472002d",
+      "new_works": 2
+    },
+    {
+      "author": "司空曙",
+      "person_id": "priority-person:8c4458fa84ceea5762ba7f32",
+      "new_works": 3
+    },
+    {
+      "author": "宋之问",
+      "person_id": "priority-person:06311453a80243547ee038ba",
+      "new_works": 1
+    },
+    {
+      "author": "杜荀鹤",
+      "person_id": "priority-person:c52e9cd6ef4fd11f826134af",
+      "new_works": 1
+    },
+    {
+      "author": "杜审言",
+      "person_id": "priority-person:226f97dcc1588c354c596900",
+      "new_works": 1
+    },
+    {
+      "author": "韦庄",
+      "person_id": "priority-person:d0d251c2f0a7ef0819e8b83a",
+      "new_works": 2
+    },
+    {
+      "author": "李隆基",
+      "person_id": "priority-person:3b20ba7cbd6468780993b374",
+      "new_works": 1
+    },
+    {
+      "author": "马戴",
+      "person_id": "priority-person:c748d938646c1f63d862d4ff",
+      "new_works": 2
+    },
+    {
+      "author": "崔涂",
+      "person_id": "priority-person:5a571b503a3c49c730395002",
+      "new_works": 2
+    },
+    {
+      "author": "张乔",
+      "person_id": "priority-person:655352951396ddf4150d1e7b",
+      "new_works": 1
+    },
+    {
+      "author": "张籍",
+      "person_id": "priority-person:8c2fa2e1c61d17cc4b310637",
+      "new_works": 1
+    },
+    {
+      "author": "皎然",
+      "person_id": "priority-person:66c39256c73a7a25c8c9d36d",
+      "new_works": 1
+    },
+    {
+      "author": "刘眘虚",
+      "person_id": "priority-person:cc5e9afb15fb9dee907c31a0",
+      "new_works": 1
+    },
+    {
+      "author": "钱起",
+      "person_id": "priority-person:d5d34bba55b1350fcaea011c",
+      "new_works": 3
+    },
+    {
+      "author": "戴叔伦",
+      "person_id": "priority-person:45a89a0cb100028e36eb611e",
+      "new_works": 1
+    },
+    {
+      "author": "皇甫冉",
+      "person_id": "priority-person:f9e1a9728999d552c4f66c41",
+      "new_works": 1
+    },
+    {
+      "author": "祖咏",
+      "person_id": "priority-person:afa1a012868f8dbb56762c88",
+      "new_works": 2
+    },
+    {
+      "author": "秦韬玉",
+      "person_id": "priority-person:ae45c09877df3d2df0793d3d",
+      "new_works": 1
+    },
+    {
+      "author": "崔曙",
+      "person_id": "priority-person:8ceb454771be376a38fc30bc",
+      "new_works": 1
+    },
+    {
+      "author": "薛逢",
+      "person_id": "priority-person:5260ac2160f1633c18feba71",
+      "new_works": 1
+    },
+    {
+      "author": "李端",
+      "person_id": "priority-person:bfd6c6689dbe9ab9a1c391fa",
+      "new_works": 1
+    },
+    {
+      "author": "李频",
+      "person_id": "priority-person:fcbf3565df4c8433aa0c6abe",
+      "new_works": 1
+    },
+    {
+      "author": "金昌绪",
+      "person_id": "priority-person:ab7108ceadc39c9d36f6e491",
+      "new_works": 1
+    },
+    {
+      "author": "张祜",
+      "person_id": "priority-person:f1e25d45aeef3d55e1955193",
+      "new_works": 5
+    },
+    {
+      "author": "裴迪",
+      "person_id": "priority-person:b831a29b86d62a15519ec010",
+      "new_works": 1
+    },
+    {
+      "author": "权德舆",
+      "person_id": "priority-person:3c159cccf6fb48ab62e72334",
+      "new_works": 1
+    },
+    {
+      "author": "朱庆余",
+      "person_id": "priority-person:bb472ca55b79edf33131f40d",
+      "new_works": 2
+    },
+    {
+      "author": "柳中庸",
+      "person_id": "priority-person:fb810e24bf87692a7416e091",
+      "new_works": 1
+    },
+    {
+      "author": "张旭",
+      "person_id": "priority-person:4437efd2e4974d9ea370e2cb",
+      "new_works": 1
+    },
+    {
+      "author": "张泌",
+      "person_id": "priority-person:5a74bd3ee17f83c949ca5565",
+      "new_works": 1
+    },
+    {
+      "author": "陈陶",
+      "person_id": "priority-person:8c6bbf30168b376d8444a31a",
+      "new_works": 1
+    },
+    {
+      "author": "刘方平",
+      "person_id": "priority-person:f190f5215a6844418e88e12d",
+      "new_works": 2
+    },
+    {
+      "author": "郑畋",
+      "person_id": "priority-person:d4cd9c807b5496a4b7c48c67",
+      "new_works": 1
+    },
+    {
+      "author": "韩偓",
+      "person_id": "priority-person:d85f5e738083002292ef3fac",
+      "new_works": 1
+    },
+    {
+      "author": "顾况",
+      "person_id": "priority-person:138f5088e12b6ba23c9896a6",
+      "new_works": 1
+    }
+  ],
+  "readback": [
+    {
+      "work_id": "T2-4ac0d61753fe6b114ce0",
+      "title": "贼退示官吏",
+      "author": "元结",
+      "body_sha256": "476bdb245b53dd4ee4858588f730d92df96dc673f9a1282340e436d3b3cb9b63",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-b362c1a21a1f2583e360",
+      "title": "寻西山隐者不遇",
+      "author": "丘为",
+      "body_sha256": "1e4367317bdd19ca5ea3648e5905ceb0c298cf9be85519acb36f69bf46c1fb99",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-995d7ac7e6d4f19dcfc5",
+      "title": "春泛若耶溪",
+      "author": "綦毋潜",
+      "body_sha256": "2e3774d2034016b8734724cc8545b94ae6bdb25ead623a9566e2fafdeff40e91",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-8126a9e5582171fbe298",
+      "title": "石鱼湖上醉歌并序",
+      "author": "元结",
+      "body_sha256": "801816890b4d101a5b86ba2b38fa086a7bd6f31867dea738158fbb1338db7d72",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-2b6bee5f5e6380107fb9",
+      "title": "古意",
+      "author": "李颀",
+      "body_sha256": "f1d51699daa7433e03672d1671d3c4de6140fc8b46e443cdfe077b1646b87d51",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-68e67cff64b90e1bda1c",
+      "title": "送陈章甫",
+      "author": "李颀",
+      "body_sha256": "d2a637757a94d90e44daf875b3194fd7abcc9f8222a13eecefc27d54c23d7a16",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-cd006b47ed4094b18354",
+      "title": "琴歌",
+      "author": "李颀",
+      "body_sha256": "fd219c757d9525192c9492157623d6ef0ffd6c23810290bc383ff50401488892",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-b732cb5584136e9f9b6e",
+      "title": "听董大弹胡笳兼寄语弄房给事",
+      "author": "李颀",
+      "body_sha256": "bfc4c44c80ebbcf77562b7905b25e299fc52d0012817d72d2e73ccf0e932aad2",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-f29fd290930be4f1d37a",
+      "title": "听安万善吹觱篥歌",
+      "author": "李颀",
+      "body_sha256": "52251ef6b36bde82320698a291c9e35e431c3d224d8659d667e94e76637c5eb1",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-048fbf0696125ae057ab",
+      "title": "古从军行",
+      "author": "李颀",
+      "body_sha256": "2c49c2f438e07552fe8d55b93a723491e33e27094be9d6a9cb1adc266aa9e7bd",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-2401124132db2ec393bf",
+      "title": "金缕衣",
+      "author": "杜秋娘",
+      "body_sha256": "c21f3b39d3f15d923b3981d735d3d87ca228430f90a9157ad62c744da0ad1ee7",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-6952ce0ba67f52c40759",
+      "title": "独不见",
+      "author": "沈佺期",
+      "body_sha256": "119e5c54f6a67123a618f82bba57a8316ed6f4bdc1cb048b110ba2d348a887a0",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-8b156142319f7b685109",
+      "title": "云阳馆与韩绅宿别",
+      "author": "司空曙",
+      "body_sha256": "9435977462c7c59071121765e69e8325beb0e35ba18d5386cfd6d9289755e4d0",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-9a9c795db74e794134e6",
+      "title": "喜外弟卢纶见宿",
+      "author": "司空曙",
+      "body_sha256": "d44c7688fa134b95a9537e6b21f2c4bc53ec3b3f2d0bfc2a6abde5d9db28a2f3",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-05744a61fe68258ec7bc",
+      "title": "贼平后送人北归",
+      "author": "司空曙",
+      "body_sha256": "1ac39226575b3a2c40500f340db2f339a43fec08f4f955832b1d75409a84b9c4",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-58d77c376963b9201ae2",
+      "title": "题大庾岭北驿",
+      "author": "宋之问",
+      "body_sha256": "71e7bf8868d985ae1fcf94bed499792e28a49f01a34b923dffd76a760359fb61",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-f0b93bc563d2c3b6b4d6",
+      "title": "春宫怨",
+      "author": "杜荀鹤",
+      "body_sha256": "a8dae24d2d104a5a8a16001f88153399d16e8739efd561cb59427239a6151f1e",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-506903a520b48114eb61",
+      "title": "和晋陵路丞早春游望",
+      "author": "杜审言",
+      "body_sha256": "d0a0f4ccb01d43d317abf0ef06bbb5ebee27ca136580a1bed61b9881e90d8c7e",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-c0f495ebb9c0c282104d",
+      "title": "杂诗·闻道黄龙戍",
+      "author": "沈佺期",
+      "body_sha256": "c0ba5e4419ef25052a650084f827daadf326eb2915d777ba7cc5b7c3d2894c4e",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-ce4a5a2f957654bbe507",
+      "title": "章台夜思",
+      "author": "韦庄",
+      "body_sha256": "49fc0145ed803ee31d6c7d09d64e3287cd8bfc1d5035500ca0bb27a869051705",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-183434399c74e760c014",
+      "title": "经邹鲁祭孔子而叹之",
+      "author": "李隆基",
+      "body_sha256": "3e9a0a9b7bd9f9fc86ef600e3f89163eaf910967c9eee174c822edd72d9e7afb",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-8b37c04430f1d7123586",
+      "title": "灞上秋居",
+      "author": "马戴",
+      "body_sha256": "5d35c677ae0f7bc0185c2ab16cbfcd2fa4bcbd4ef0e2df4a31cdb0bb6f700c7e",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-5d0e8f5569b672f586a7",
+      "title": "楚江怀古",
+      "author": "马戴",
+      "body_sha256": "e611b445c8e8b0109d71565454df29a481e735ab2bd6ed9b8dfa1f1f043d7d0b",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-e994cc055c93f3e45df3",
+      "title": "除夜有怀",
+      "author": "崔涂",
+      "body_sha256": "306d46e745fbb20ab22cd529633e520ea83ce92fdb03478f483a39959551c4f6",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-6fe24aa1812180d3f420",
+      "title": "孤雁",
+      "author": "崔涂",
+      "body_sha256": "22d0b83e4b0c92b0ab1e7f75d6f0b8330bef544ccfae7f7f1ce3dcf93e0562ed",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-3576803bdc51e506bffc",
+      "title": "书边事",
+      "author": "张乔",
+      "body_sha256": "004582433bda7db217f15b3a56067e207e3602003ad729acbcd4ffe270fc80a1",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-0e9599252ff1b895fc19",
+      "title": "没蕃故人",
+      "author": "张籍",
+      "body_sha256": "39685abf832bb61f484b5451d9a2d941094bf3cd4a12a07aebe5ff58be5ce481",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-173f21e7f77550babb3b",
+      "title": "寻陆鸿渐不遇",
+      "author": "皎然",
+      "body_sha256": "8e58e06f883e7f868eb064af7ffc3cae8a3050f9225ffe37f317cb571893296e",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-6a18e86f8f89d2ae24b2",
+      "title": "阙题",
+      "author": "刘眘虚",
+      "body_sha256": "36fbdfb904b2acf2ee02800d4539a74cecc3b0b6afdea7cfe0da9a8a6f298359",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-c836dd2f2735a7df7b32",
+      "title": "送僧归日本",
+      "author": "钱起",
+      "body_sha256": "9c8219955eb0c2897b9faf619293e1a93492eee49cc24d1b60dcec00d67e68cf",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-80307c3800a938adfa4d",
+      "title": "谷口书斋寄杨补阙",
+      "author": "钱起",
+      "body_sha256": "d67bc11b3b3e2188795dbf67a657c43fcd47e56f78e1fb4085102f07c5cba2b1",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-1bbb46506bbf83fb2854",
+      "title": "江乡故人偶集客舍",
+      "author": "戴叔伦",
+      "body_sha256": "5db967c9ec1e8dc0679471bdc99f63b5c8e0b8525b6187f1f68ff57c2d77259b",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-64b2959e010335b2d3da",
+      "title": "送魏万之京",
+      "author": "李颀",
+      "body_sha256": "8449dc4d4ee870363a4d1e6d55f69a0b04b764aa3cd55c023cb21eb7d3cdb39d",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-dce8bbdcfd0da01c3ab3",
+      "title": "春思",
+      "author": "皇甫冉",
+      "body_sha256": "c2e12aee3dc33f23a427c5b226fc737116ccc3993c088b54ce09f41c63f88b45",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-117b3fb13c0ddb495a86",
+      "title": "望蓟门",
+      "author": "祖咏",
+      "body_sha256": "2880f03d964f0eeca29239897cbab1886e8f2416658ff5475ef3bd684855b4bb",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-43542db54ca1a6cefd30",
+      "title": "贫女",
+      "author": "秦韬玉",
+      "body_sha256": "60da6cbf0b12082f479245e5f610e83b413328e30c8f5108cc834b5a48345aa6",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-4295fdb12fd2412859c0",
+      "title": "九日登望仙台呈刘明府",
+      "author": "崔曙",
+      "body_sha256": "6f7d8cc2b6a017da39caf67c8cdb72146f1c4626dab666a0df885a149636fb66",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-ea7d239380575ca15fe7",
+      "title": "赠阙下裴舍人",
+      "author": "钱起",
+      "body_sha256": "0cfb75506ffcc2ea4cb25fcbbcde58d0079eb1111dba4db6a5fa9cce16f2e0f7",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-f35274406e2964aca718",
+      "title": "宫词·十二楼中尽晓妆",
+      "author": "薛逢",
+      "body_sha256": "2702b3a98fe69ffe583920bfee6a2b5f26fd8e5097442c7ed92950ae76d3cbdd",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-846dc335107293d8ba35",
+      "title": "听筝",
+      "author": "李端",
+      "body_sha256": "cc51e7ac14286277f22105f8dd34581f12db4b2b74aa26d2a57888d44bc411e3",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-a7bb1966bc9ad00ab23f",
+      "title": "渡汉江",
+      "author": "李频",
+      "body_sha256": "1f354a3a01d33ada72ce8c5672943fe6aceb1a27c9279ce5aa18fa562864e0f6",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-f916858d7537f667e27f",
+      "title": "春怨·打起黄莺儿",
+      "author": "金昌绪",
+      "body_sha256": "f9e91eca2ed04f2762ca58048b5af6f946cf242b5ffaba0f843a42add6306499",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-8b7e5fe21d71eb304297",
+      "title": "终南望余雪",
+      "author": "祖咏",
+      "body_sha256": "84919ab3beb4fdb9bed4453f844806115c8b4df5cc6a9d8bf8a4923d6f9d72e9",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-e8f09b6a15b75ccff4a1",
+      "title": "何满子",
+      "author": "张祜",
+      "body_sha256": "313c74846d93918ed03908fedc3accb73076c6439cef5abd7e430a21241a065d",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-f9f369705b7b993b5b23",
+      "title": "送崔九",
+      "author": "裴迪",
+      "body_sha256": "305eef5464cf4b1759f15b9741bfec65696c0040587f8b35ce35501f37f45b34",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-ad842771ba3c81724022",
+      "title": "玉台体",
+      "author": "权德舆",
+      "body_sha256": "07cea606b386ef880ec1572701b971788ced5d483593604e2469f59ac1fe41ba",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-5b3ed7008b68660dc9c4",
+      "title": "宫中词",
+      "author": "朱庆余",
+      "body_sha256": "a796601b3df6234f7c097f0a5ba95b73758f911850f0c7fca32be80709db274f",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-50b588adb12d7b435e18",
+      "title": "近试上张水部",
+      "author": "朱庆余",
+      "body_sha256": "2601a27ab6022a6d02a652b2258c14854483183464aff2a8b193bce89f1b8fb8",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-f0cd707e92e78ee1d38d",
+      "title": "征人怨",
+      "author": "柳中庸",
+      "body_sha256": "58138ea1bd26f1067e1bf7adba5c2b92846cfdb83c0efe02cab3799ed25f158e",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-55da69e935ebae0c4208",
+      "title": "金陵图",
+      "author": "韦庄",
+      "body_sha256": "970b8bdc88f252e81fd779e3b8f55686ed1e699ad64d58e1c0d816812967ef59",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-330e89e24fa11bc15b48",
+      "title": "桃花谿",
+      "author": "张旭",
+      "body_sha256": "32f7ade215e9fdfd7cdbf2bda670e941b581f513ebe9395c9328599fae0d269b",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-1889816e9cfd6d19e856",
+      "title": "寄人",
+      "author": "张泌",
+      "body_sha256": "e9f4dbeb484625b5e0e0dc8e6b8cd0003cc7affb6cfccfcc90bf4f7d05cbece4",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-bdbd19dcca988cc3c695",
+      "title": "题金陵渡",
+      "author": "张祜",
+      "body_sha256": "7bd21b049f9d993bced173ecd781036c50af502ceb71109da87ef26b74c1b603",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-7326d37380db61659fff",
+      "title": "赠内人",
+      "author": "张祜",
+      "body_sha256": "97aee81d2d9500476f20ba44881856f74cfb6128ea738a73daa1e80d4ea85015",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-9ceb9f8d5756fda787dd",
+      "title": "集灵台之一",
+      "author": "张祜",
+      "body_sha256": "55ebe18e74c53d9e6e01ea5fabcdfe5495c91e73208a1d37cd49814de62f68ff",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-1db39fa4b4c7ffb9d9c8",
+      "title": "集灵台之二",
+      "author": "张祜",
+      "body_sha256": "20a5ed917d334d2de952e1ee2ef7624c8a26fb00bef965b8a6d8c8b5d2ecd43a",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-144e014491deb04218d5",
+      "title": "陇西行",
+      "author": "陈陶",
+      "body_sha256": "02b81c28b2790524d23a285b81527523d5f67b69dbd525b8b3c3421c1d0d698c",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-d2ab2f76529ebec53fe2",
+      "title": "月夜",
+      "author": "刘方平",
+      "body_sha256": "278ca86a3deb8713296ed6f9966e09c979bad8782a2edaff984a21edd0ea9203",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-43b23d9c3f5efc0b30c7",
+      "title": "春怨·纱窗日落渐黄昏",
+      "author": "刘方平",
+      "body_sha256": "831663028a64fb3218291d5757f83d386e89c384b0c49e07432ee1feac451d12",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-86b80a07d84326f48e3b",
+      "title": "马嵬坡",
+      "author": "郑畋",
+      "body_sha256": "7c164eaf0bdc4e5e22c3ef530b373e6f3aaca85db4a283bda5faeea7e947f0d8",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-9aea47fddc8bfcc87fe6",
+      "title": "已凉",
+      "author": "韩偓",
+      "body_sha256": "c7215f9e21fa58f32abbe95dd37e84a2b275de5dfa227a023af1415dc0db7e55",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "T2-097e4d387cb9592cb774",
+      "title": "宫词·玉楼天半起笙歌",
+      "author": "顾况",
+      "body_sha256": "299979dc943329c5582a169dc466f8f1f6968ee590afa19ad5f1ae6a21f66b5c",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    }
+  ],
+  "existing_rows_preserved": true,
+  "old_package_fingerprints_preserved": true,
+  "published_works": 0,
+  "idempotence": {
+    "status": "reused",
+    "canonical_rows_changed": 0
+  },
+  "verification": {
+    "focused_tests": "3 passed",
+    "full_tests": "77 passed",
+    "ruff": "All checks passed"
+  }
+}

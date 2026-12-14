@@ -1,0 +1,51 @@
+{
+  "work_id": "REF-0587150f8a930c59145d",
+  "version_id": "REF-0587150f8a930c59145d:v1",
+  "title": "双调·得胜令·四月一日",
+  "canonical_body_sha256": "16cf855b379caba542a81b61e0eae2e5312919c9e04728d4142607725fdcc4bc",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "261a2dfcea3d78338cd842412a7cbe2a5029b2c75177590dfe0eb72c35cd33d0",
+    "generated_at": "2026-10-25T09:24:43.465168+00:00",
+    "raw_result_sha256": "0fad57dca2365d9164f7c802845d78b1d5ef91396a6f19bfdbb1585a6e43ab80",
+    "batch_run": "batch-00036-261a2dfcea3d-dtjvat68",
+    "original_sources": [
+      {
+        "title": "双调·得胜令·四月一日·原文底本",
+        "url": "https://haitang.app/works/636505",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "万物眼看就要焦干枯死，一场雨却使它们充分得到滋润。天地重新恢复了生机，翻涌的风云展开壮阔的景象。农夫啊，欢舞得仿佛要把绿色蓑衣都舞破；连同我，也欢喜得不知如何是好。"
+  ],
+  "annotations": [
+    {
+      "term": "沾濡",
+      "content": "受到雨水浸润。"
+    },
+    {
+      "term": "生意",
+      "content": "生长的活力，生机。"
+    },
+    {
+      "term": "和余",
+      "content": "连同我；“余”是作者自称。"
+    },
+    {
+      "term": "无是处",
+      "content": "不知怎样才好，形容欢喜到了极点。"
+    }
+  ],
+  "background": "这是一首写喜雨的元代散曲，题目标明四月一日。正文呈现久旱将伤万物、及时雨忽然降临的转折，并将农夫与作者的欢乐连在一起。作品的具体写作年份、地点以及是否对应某次特定旱灾，仅凭所给材料不能确定。",
+  "appreciation": "开头“欲焦枯”与“足沾濡”紧接，极短篇幅中便形成旱情与甘雨的强烈转折。“天地回生意”把一场雨写成整个世界的复苏，“风云起壮图”又将视野推向开阔天空。结尾从天地落到农夫，“舞破蓑衣绿”以夸张动作写出庄稼人的狂喜；“和余”让作者也加入其中，收在口语化的“无是处”上，显得热烈而真切。"
+}

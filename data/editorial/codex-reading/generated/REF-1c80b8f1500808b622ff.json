@@ -1,0 +1,59 @@
+{
+  "work_id": "REF-1c80b8f1500808b622ff",
+  "version_id": "REF-1c80b8f1500808b622ff:v1",
+  "title": "渔父",
+  "canonical_body_sha256": "3babe2766d2aa6829e31c1bdd5d7597e8738f2769758bffe901d7d9503534736",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "b1378b0edfb6345a5542651c10b0c94da35ce0e41f936aea6764fe259043acca",
+    "generated_at": "2026-10-25T09:51:20.327443+00:00",
+    "raw_result_sha256": "c37d25e2a8b37f21ef8dba582a8ccfb3425029820452c6203ee9ffa974ba695b",
+    "batch_run": "batch-00057-b1378b0edfb6-fci8gwjn",
+    "original_sources": [
+      {
+        "title": "渔父·原文底本",
+        "url": "https://haitang.app/works/10127",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "在春风里划着一支桨，驾着一叶小舟，手持一根细丝钓线和一枚轻巧的鱼钩。花开满水中小洲，酒斟满酒杯，在万顷水波之间享受自由自在的生活。"
+  ],
+  "annotations": [
+    {
+      "term": "棹",
+      "content": "船桨；读zhào。"
+    },
+    {
+      "term": "纶",
+      "content": "钓鱼用的丝线；读lún。"
+    },
+    {
+      "term": "茧缕",
+      "content": "由蚕茧抽出的细丝，这里形容纤细的钓线。"
+    },
+    {
+      "term": "渚",
+      "content": "水中的小洲或水边的小块陆地。"
+    },
+    {
+      "term": "瓯",
+      "content": "小杯，这里指酒杯。"
+    },
+    {
+      "term": "万顷",
+      "content": "形容水面极其辽阔。"
+    }
+  ],
+  "background": "此词借渔父的口吻和生活器物，写春日泛舟垂钓、赏花饮酒的自在境界。全篇没有叙述捕鱼的辛劳，而着重表现小舟与广阔水面的关系，带有理想化的隐逸色彩。仅凭所给题目与正文，不能确定具体作年、写作地点或是否另有题画缘起。",
+  "appreciation": "前两句连用四个“一”，把船桨、小舟、钓线和鱼钩逐一摆出，器物少而轻，显出生活所需的简约。“一叶舟”“一轻钩”又与结尾“万顷波”构成大小对照，使渔父仿佛独自拥有整片天地。“花满渚，酒满瓯”连续用“满”，从景色与饮兴两面写出充足的快乐。全词由具体器具到周围春景，最后落到“自由”，情感逐步展开，闲适并非空泛议论，而由可见可感的生活画面自然生出。"
+}

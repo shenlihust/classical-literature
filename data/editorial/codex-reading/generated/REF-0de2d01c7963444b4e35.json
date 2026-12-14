@@ -1,0 +1,64 @@
+{
+  "work_id": "REF-0de2d01c7963444b4e35",
+  "version_id": "REF-0de2d01c7963444b4e35:v1",
+  "title": "南乡子·重九，涵辉楼呈徐君猷",
+  "canonical_body_sha256": "09b6856a5c61dd69dbafd953651f58cd79e0b6ea11c8d5b73c19856981d04f9c",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "6d003161dcfc3d6b243d8c1fee632a939b31f485784d3f0af0ddfecde5060f77",
+    "generated_at": "2026-10-25T09:34:47.917289+00:00",
+    "raw_result_sha256": "be003d5c10e716a0a96f8c8c5a786eed040fa38d03d0672b7bc414fb84694fcd",
+    "batch_run": "batch-00044-6d003161dcfc-1xelar69",
+    "original_sources": [
+      {
+        "title": "南乡子·重九，涵辉楼呈徐君猷·原文底本",
+        "url": "https://haitang.app/works/11622",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "霜降时节，水位回落，水面浅碧，细波如鱼鳞，远处的沙洲露了出来。酒意渐渐消退，风势虽轻柔，吹来仍飕飕有声；头上的破帽倒像多情似的，依恋着我的头，不肯被吹走。",
+    "这样的佳节该怎样酬答？只管举起清酒，送走这个秋天。万事到头来都是一场梦，罢了，罢了，等到明日菊花过了时，连蝴蝶也要为它发愁。"
+  ],
+  "annotations": [
+    {
+      "term": "水痕收",
+      "content": "水位下降，原先浸水的岸线逐渐显露。"
+    },
+    {
+      "term": "鳞鳞",
+      "content": "细波排列如鱼鳞的样子。"
+    },
+    {
+      "term": "破帽",
+      "content": "用重阳登高时帽子被风吹落的典故，词中反写帽子恋头不去。"
+    },
+    {
+      "term": "若为",
+      "content": "怎样，如何。"
+    },
+    {
+      "term": "断送",
+      "content": "这里指送走、消遣过去。"
+    },
+    {
+      "term": "休休",
+      "content": "算了，罢了，带有自我宽解的语气。"
+    },
+    {
+      "term": "明日黄花",
+      "content": "重阳过后的菊花，借指好景将逝、事物失去时宜。"
+    }
+  ],
+  "background": "题目交代本词写重九登涵辉楼，并呈给徐君猷。正文围绕登高所见、饮酒与节序感怀展开，既有水退洲露的秋景，也有破帽恋头的诙谐。材料未说明此次唱酬的具体年月与人物交往细节，因此背景以题目和词中可见情境为限。",
+  "appreciation": "上片以“水痕收”写季节变化，“浅碧鳞鳞”又使秋景保持清润明亮。酒力与风力相接，由身体感受引出“破帽多情”的玩笑，把登高的萧瑟暂时化为自嘲。下片问如何酬答佳节，答案只是举杯送秋；“万事”一句骤然扩大视野，显出旷达背后的无奈。“休休”既劝止感伤，也未能完全止住，结尾让蝴蝶替过时的菊花发愁，以轻巧设想承接好景难留的深意。"
+}

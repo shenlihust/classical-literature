@@ -1,0 +1,56 @@
+{
+  "work_id": "SCH-3f2dae6107ade1fca0a8",
+  "version_id": "SCH-3f2dae6107ade1fca0a8:v1",
+  "title": "临江仙·滚滚长江东逝水",
+  "canonical_body_sha256": "7276aee19449d3de55eafd0a383fa41bcb2c60c5e11b2bcf6e0fc179c0e81278",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "bf3713e5859b863d55226e357efd80b01e58fdbe5215b57a874b05e7eb7f3413",
+    "generated_at": "2026-10-25T08:39:49.783392+00:00",
+    "raw_result_sha256": "8da2a2b81e2e1ff00ad1296323fe2f58979a0a22d7ba1445124774704a68d70a",
+    "batch_run": "batch-00003-bf3713e5859b-o_tx0qni",
+    "original_sources": [
+      {
+        "title": "临江仙·滚滚长江东逝水·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "长江滚滚向东流去，奔涌的浪花仿佛把历代英雄都淘洗得无影无踪。",
+    "是对是错，是成功还是失败，转眼之间都归于空寂。",
+    "青山依然在那里，夕阳却不知已经多少次映红了天空。",
+    "白发的渔夫和樵夫相聚在江边沙洲，早已看惯了秋月春风的更替。",
+    "带着一壶浊酒，欢喜地彼此相逢。",
+    "古往今来的多少事情，都放在谈笑之间说起了。"
+  ],
+  "annotations": [
+    {
+      "term": "淘尽",
+      "content": "淘洗净尽，这里借江浪比喻时间冲刷英雄人物的功业与身影。"
+    },
+    {
+      "term": "渔樵",
+      "content": "渔夫和樵夫，词中是远离功名争逐、阅历丰富的人物形象。"
+    },
+    {
+      "term": "江渚",
+      "content": "江中的小洲或江边陆地。"
+    },
+    {
+      "term": "浊酒",
+      "content": "未充分过滤、略显浑浊的酒，写相逢饮酒的朴素情境。"
+    }
+  ],
+  "background": "这首词以长江流水起兴，把英雄兴亡置于悠长的时间之中，又转写江边渔樵相逢饮酒的场景。题中“临江仙”为词牌。正文呈现的是对历史成败的回望，未交代一次具体宴集或亲历事件，不能仅凭这些词句确定写作年月与地点。",
+  "appreciation": "“滚滚”写出江流不可阻挡的力量，“淘尽英雄”随即将眼前水势转为历史感慨。“是非成败”被压缩到“转头”之间，而青山、夕阳仍循环出现，人的短暂与自然的延续由此相映。下片将视点落到“白发渔樵”，一个“惯”字写出饱经岁月后的平静。“喜相逢”使苍凉中生出温度，末句以笑谈承接千古纷争，表现看透成败后的旷达，也保留了回望往事的深沉意味。"
+}

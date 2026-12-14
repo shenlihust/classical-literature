@@ -1,0 +1,66 @@
+{
+  "work_id": "SCH-c63209361c323a68e6ea",
+  "version_id": "SCH-c63209361c323a68e6ea:v1",
+  "title": "客至",
+  "canonical_body_sha256": "383c53f09bfebaa09f40204723e916ce1f32ddf29d2721e8052f77e8e555b36e",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "9d9ed9a530d256c7bec6332b2d63ecd72f95deec735a493b96bd0bb260962ce1",
+    "generated_at": "2026-10-25T09:03:27.181740+00:00",
+    "raw_result_sha256": "4666bd2601d18ed92a110a830d615f72c177ec8f7a726662d6a7bef3904d3e7d",
+    "batch_run": "batch-00023-9d9ed9a530d2-bq552xyf",
+    "original_sources": [
+      {
+        "title": "客至·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems_highschool.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "屋南屋北都环绕着春水，平日只见成群的鸥鸟天天飞来。",
+    "长满花草的小路，从前不曾为了迎客而打扫；这扇简陋的柴门，今天才特意为你打开。",
+    "住处离集市远，盘中的饭菜凑不出几样；家境贫寒，酒杯里也只有自家酿的陈酒。",
+    "你可愿意同邻家的老人一起对饮？我这就隔着篱笆招呼他过来，一同喝尽杯中剩下的酒。"
+  ],
+  "annotations": [
+    {
+      "term": "但见",
+      "content": "只看见，写平时来往者少，常与鸥鸟相伴。"
+    },
+    {
+      "term": "缘客",
+      "content": "因为有客人来，为了迎接客人。"
+    },
+    {
+      "term": "蓬门",
+      "content": "用蓬草等搭成的简陋门户，这里指自家的柴门。"
+    },
+    {
+      "term": "盘飧",
+      "content": "盘中用来待客的饭菜。"
+    },
+    {
+      "term": "兼味",
+      "content": "多种菜肴。"
+    },
+    {
+      "term": "旧醅",
+      "content": "陈放的自酿酒。“醅”指尚未滤去酒糟的酒。"
+    },
+    {
+      "term": "肯",
+      "content": "可愿意，主人向客人征询同邻翁共饮的意愿。"
+    }
+  ],
+  "background": "这首七言律诗围绕客人来访展开，场景是春水环绕、邻舍相近的一处简朴居所。诗中主人开门迎客，备饭置酒，又邀邻翁同饮，呈现日常交往中的亲切情意。仅据所给正文，不能确定来客姓名及具体作年。",
+  "appreciation": "首联写春水与群鸥，环境清幽，“但见”又透露平日少有人来，为客至的喜悦蓄势。颔联以“不曾”对“今始”，把花径、柴门都写成迎接友人的动作，突出这次相见的珍重。颈联坦陈菜少酒薄，“市远”“家贫”带着家常口吻，使待客之情更显真切。结尾忽然隔篱呼邻翁，场面由主客相对扩展为邻里共饮；一个“呼”字让全诗从幽静走向热闹，情绪自然舒展。"
+}

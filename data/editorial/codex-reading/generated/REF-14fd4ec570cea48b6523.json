@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-14fd4ec570cea48b6523",
+  "version_id": "REF-14fd4ec570cea48b6523:v1",
+  "title": "西江月·题溧阳三塔寺",
+  "canonical_body_sha256": "5eb2bcca104cae831f54169085bcd48276904246d074cb0ae3e335c5b931175c",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "e92490ec6ddb1f20c27d38e1c52373323484aa7ab26ed94e879a00dcce47b2ef",
+    "generated_at": "2026-10-25T09:42:19.615150+00:00",
+    "raw_result_sha256": "d650ce01c280143e9017d8439c590902e5e3da39f524cd1575aa8a43f9581a03",
+    "batch_run": "batch-00050-e92490ec6ddb-5d5e0amy",
+    "original_sources": [
+      {
+        "title": "西江月·题溧阳三塔寺·原文底本",
+        "url": "https://haitang.app/works/11708",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "向湖边的春色问一声好，距离上次来这里，又已经三年了。东风吹送着我乘坐的小船渡过湖面，一丝丝柳条轻拂着我的脸。",
+    "如今我已习惯世间道路上的种种经历，这颗心无论走到哪里都安闲自在。寒光亭下，湖水澄澈开阔，如同天空，一群沙鸥从水边飞起。"
+  ],
+  "annotations": [
+    {
+      "term": "问讯",
+      "content": "问候、致意，这里把湖边春色当作可以重逢的故人。"
+    },
+    {
+      "term": "世路",
+      "content": "人生在世的经历与处境，包含仕途、人事中的曲折。"
+    },
+    {
+      "term": "悠然",
+      "content": "安闲自得、不受拘束的样子。"
+    },
+    {
+      "term": "寒光亭",
+      "content": "词中所写湖边亭子的名称。"
+    },
+    {
+      "term": "一片",
+      "content": "形容一群沙鸥同时飞起时连成一片的景象。"
+    }
+  ],
+  "background": "题目表明此词题写于溧阳三塔寺相关游览情境，正文写词人隔了三年重来湖边，乘船赏春，并在寒光亭附近观水看鸥。作品将重游旧地的亲切感与经历世路后的自我排遣相联系；具体作年及三年间的经历，材料未予交代。",
+  "appreciation": "“问讯湖边春色”把自然写成老友，重游的亲切先于身世感慨出现。“东风吹我”与“杨柳丝丝拂面”都让景物主动亲近人，形成轻柔舒展的节奏。下片“已惯”透露悠然背后曾有世路磨炼，“到处悠然”则是对此的自我回应。结尾不再议论，以“水如天”的澄明承接内心安定，又以沙鸥飞起打破静景，使全词停留在开阔而有生机的画面中。"
+}

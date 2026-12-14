@@ -1,0 +1,60 @@
+{
+  "work_id": "SCH-32eace0fe709cc14245e",
+  "version_id": "SCH-32eace0fe709cc14245e:v1",
+  "title": "早春呈水部张十八员外",
+  "canonical_body_sha256": "dea23801397ad9d6bf160430c75ccaa1f01a8b028e35bb2e01fedf28023ca518",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "46e28a357fe0c091bb9db3adce8c94ecf7fbb65529d49816ccf330a341be68c8",
+    "generated_at": "2026-10-25T08:38:02.984258+00:00",
+    "raw_result_sha256": "0089bd965d4c5e3c4eb963738e8585fac5c16f705c2e5069c1c185f9f2b5786b",
+    "batch_run": "batch-00001-46e28a357fe0-5hrwvc6n",
+    "original_sources": [
+      {
+        "title": "早春呈水部张十八员外·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "京城街道上落着细雨，滋润得像酥油一般；新生的草远看透出淡绿，走近却几乎看不出颜色。",
+    "这正是一年中最美好的春光，远远胜过柳色浓密如烟、遍布京城的时候。"
+  ],
+  "annotations": [
+    {
+      "term": "天街",
+      "content": "京城的街道。"
+    },
+    {
+      "term": "润如酥",
+      "content": "像酥油一样细腻滋润，形容春雨柔细温润。"
+    },
+    {
+      "term": "近却无",
+      "content": "近看时草芽稀疏，远处连成一片的淡绿色反而不明显。"
+    },
+    {
+      "term": "绝胜",
+      "content": "远远胜过。"
+    },
+    {
+      "term": "烟柳",
+      "content": "枝叶繁密、远看如烟的柳树。"
+    },
+    {
+      "term": "皇都",
+      "content": "帝都、京城。"
+    }
+  ],
+  "background": "这首七言绝句是写给水部张十八员外的呈赠之作，所写是京城早春的小雨与初生草色。题目中的官职、排行标明赠诗对象，正文则着重交流对早春景致的欣赏。仅凭所给材料，无法确定具体写作年月及赠诗经过。",
+  "appreciation": "诗从细雨触感入手，“润如酥”写出早春柔和的滋养，随后捕捉草色因观看距离而变化的微妙现象。“遥看”有色、“近却无”，使刚刚萌发的春意带着若有若无的层次。后两句由描写转为判断，以“最是”“绝胜”连用，鲜明表达对初春的偏爱。浓密烟柳通常更易引人注目，诗人却珍惜尚未繁盛的清新生机，也借赠诗邀友人共同发现这份细致的美。"
+}

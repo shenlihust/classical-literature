@@ -1,0 +1,59 @@
+{
+  "work_id": "SCH-1fef885baef7dbb1d05e",
+  "version_id": "SCH-1fef885baef7dbb1d05e:v1",
+  "title": "村晚",
+  "canonical_body_sha256": "0ff23373849bc5ec81460027d17c79ff30c6b99aa082b24513f1f1ba27be2956",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "c4fd026e646e6b89ccd8f8e263ba145f4a300a2db58a4ca215c1f43874ee6033",
+    "generated_at": "2026-10-25T08:27:13.144023+00:00",
+    "raw_result_sha256": "1d214f798b60278b404d825e6eb4f8bee3d398bb00813572bd1ef568051266b1",
+    "original_sources": [
+      {
+        "title": "村晚·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "池塘四周长满青草，塘水涨得满满的；山峰仿佛衔住将落的太阳，山和落日的倒影浸在透着凉意的水波里。",
+    "牧童横坐在牛背上回家，拿着短笛，不按固定的曲调，随口吹奏。"
+  ],
+  "annotations": [
+    {
+      "term": "陂",
+      "content": "池塘，也可指塘岸；这里写池塘水满的景象。"
+    },
+    {
+      "term": "衔",
+      "content": "用嘴含住，这里把山峰遮住部分落日的样子写得像衔着太阳。"
+    },
+    {
+      "term": "寒漪",
+      "content": "带着凉意的水面波纹。"
+    },
+    {
+      "term": "横牛背",
+      "content": "横坐在牛背上。"
+    },
+    {
+      "term": "无腔",
+      "content": "没有固定的曲调。"
+    },
+    {
+      "term": "信口",
+      "content": "随口，任意地吹奏。"
+    }
+  ],
+  "background": "雷震这首七言绝句围绕“村晚”展开，以池塘、落日、牧童和笛声构成乡村傍晚的图景。正文没有交代具体村落与写作缘起，因而不宜补定作地或作年。诗中自然景物与归牧生活相互映照，重在呈现乡野日常的安闲情趣。",
+  "appreciation": "前两句由“草满”“水满”写出池塘周围丰茂充盈的景象，再用“衔”“浸”把山、落日和水波连成一体，画面静中有动。“寒漪”又给温暖的夕照添入清凉的触感。后两句转向牧童，“横牛背”的姿态显得自在，“无腔信口吹”则把这种自在化为可听见的笛声。全诗从远景移到人物，由视觉转入听觉，没有直接说闲适，却让乡村晚归的松弛心境自然流露。"
+}

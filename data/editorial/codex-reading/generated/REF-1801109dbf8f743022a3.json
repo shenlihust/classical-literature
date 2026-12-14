@@ -1,0 +1,58 @@
+{
+  "work_id": "REF-1801109dbf8f743022a3",
+  "version_id": "REF-1801109dbf8f743022a3:v1",
+  "title": "水槛遣心（其一）",
+  "canonical_body_sha256": "0ea1dabfbb000e3ac9c307e1950b9cb0e9a64a2336910824211ab478717acb4b",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "4f860c6909faa1a3244584a8ee5c4be8ed8d48f7b58670957121b2914ef9bf97",
+    "generated_at": "2026-10-25T09:46:05.011604+00:00",
+    "raw_result_sha256": "49dda62281a77ec8326dbdde036df68e93ec0c0445409de19f59941d16115400",
+    "batch_run": "batch-00052-4f860c6909fa-udh39jwa",
+    "original_sources": [
+      {
+        "title": "水槛遣心（其一）·原文底本",
+        "url": "https://haitang.app/works/83361",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "住处远离城郭，轩廊开敞；前面没有村落遮挡，能够眺望很远。",
+    "清澈的江水涨得平阔，几乎看不出岸边；幽静的树木到了傍晚，繁花更显满枝。",
+    "细雨中，鱼儿浮出水面；微风里，燕子斜斜地飞翔。",
+    "城里有十万户人家，这里却只有两三户。"
+  ],
+  "annotations": [
+    {
+      "term": "去郭",
+      "content": "远离城郭。"
+    },
+    {
+      "term": "轩楹",
+      "content": "轩廊及其柱子，这里指临水住处的建筑。"
+    },
+    {
+      "term": "赊",
+      "content": "远，指视野伸展得很远。"
+    },
+    {
+      "term": "平少岸",
+      "content": "江水平阔，露出的岸边很少。"
+    },
+    {
+      "term": "出",
+      "content": "指鱼儿浮出水面。"
+    }
+  ],
+  "background": "题目中的“水槛”指临水的栏槛，全诗写诗人在临水居处眺望遣怀的所见。远离城郭的住宅、开阔江面和鱼燕活动，构成幽静而富有生机的环境。所给材料没有交代具体写作年月与居处名称，能够确定的是作品着重表现郊居观景的心境。",
+  "appreciation": "首联从“去郭”“无村”写起，先排除城市和村落的遮蔽，为“眺望赊”展开宽远视野。颔联由开阔江面转向幽树繁花，一疏一密，层次分明。颈联尤其细致：“出”写鱼儿因细雨而浮动，“斜”写燕子随微风而改变飞姿，轻微气候因生命活动变得可见。末联以城中十万户对照此地两三家，重新点明幽居环境，也使前面的宁静景物成为诗人舒展心绪的依托。"
+}

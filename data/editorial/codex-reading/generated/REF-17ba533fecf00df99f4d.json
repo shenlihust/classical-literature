@@ -1,0 +1,64 @@
+{
+  "work_id": "REF-17ba533fecf00df99f4d",
+  "version_id": "REF-17ba533fecf00df99f4d:v1",
+  "title": "浪淘沙·探春",
+  "canonical_body_sha256": "ee8debd0412d7768c1fdc29bc533115c2ad858c8531a3d8f50a339894d825d40",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "4f860c6909faa1a3244584a8ee5c4be8ed8d48f7b58670957121b2914ef9bf97",
+    "generated_at": "2026-10-25T09:46:05.010809+00:00",
+    "raw_result_sha256": "7c86de851d0e252b0154aa31920a083607b88f06e9193aaaaa95c19aa387bab5",
+    "batch_run": "batch-00052-4f860c6909fa-udh39jwa",
+    "original_sources": [
+      {
+        "title": "浪淘沙·探春·原文底本",
+        "url": "https://haitang.app/works/630414",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "昨天走出东城，试着探寻春天的消息。墙头的红杏隐隐显出浓艳的颜色，仿佛红霞倾泻下来。栏杆里面的各种花草还没有吐芽，春天却早已经回来了。",
+    "华美的道路上，带着芳香的尘土已经敛息，前面的村庄雪后放晴。春神用心安排春事，不辞辛劳。料想春光最先到达的地方，已经吹开了梅花。"
+  ],
+  "annotations": [
+    {
+      "term": "暗如倾",
+      "content": "写墙头红杏隐约呈现浓艳欲泻的春色。"
+    },
+    {
+      "term": "槛",
+      "content": "栏杆。"
+    },
+    {
+      "term": "绮陌",
+      "content": "华美的道路。"
+    },
+    {
+      "term": "敛",
+      "content": "收敛、止息，指尘土不再飞扬。"
+    },
+    {
+      "term": "雪霁",
+      "content": "雪停后天气放晴。"
+    },
+    {
+      "term": "东君",
+      "content": "掌管春天的神，这里指带来春光的自然力量。"
+    },
+    {
+      "term": "梅英",
+      "content": "梅花。"
+    }
+  ],
+  "background": "这首词围绕出城“探春”展开，以墙头红杏、栏内群芳和雪后村庄写春意初回。上下片兼有眼前所见与心中推想，呈现寒意未尽时寻找春讯的兴味。所给材料未交代具体作年、东城所在地点及此次出游的其他经过。",
+  "appreciation": "“试探”二字写出寻春时轻轻试问的心情。上片以墙头红杏和栏内未吐之芽相映，表现春意到来的先后差异；“早已回春”则从有限的花木迹象中作出欣喜判断。下片置入“雪霁前村”，使寒与暖同时在场，春天因而更显可寻可待。“东君用意不辞辛”把节令变化写成春神细心经营，结尾再由眼前转入想象，以先开的梅花延伸视野，使探春的兴致在词外继续。"
+}

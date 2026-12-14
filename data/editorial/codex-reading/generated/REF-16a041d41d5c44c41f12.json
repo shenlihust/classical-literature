@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-16a041d41d5c44c41f12",
+  "version_id": "REF-16a041d41d5c44c41f12:v1",
+  "title": "醉桃源（以阮郎归歌之亦可）",
+  "canonical_body_sha256": "1813c956ad38a6f66446a69904e2fff11286e6eeb5c8bb165c2debd38b29f325",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "f3c7caa0f779ec055ee9743cb9512de55f5ae67cb619ee5dd5b0afdffa1d826b",
+    "generated_at": "2026-10-25T09:43:43.048048+00:00",
+    "raw_result_sha256": "d127270f739ee55affeb3548a91e162ffd394f557b0e95f6f921dba59ff0fa4e",
+    "batch_run": "batch-00051-f3c7caa0f779-kf4g_tfm",
+    "original_sources": [
+      {
+        "title": "醉桃源（以阮郎归歌之亦可）·原文底本",
+        "url": "https://haitang.app/works/638413",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "碧蓝的天空清澈如水，弯月细得像眉毛。城头的漏壶缓缓滴水，夜间的时光显得格外漫长。风吹绿波，彩绘的船儿随之移动，那正是我们初次相见、含羞相对的时候。",
+    "银烛的光暗淡下来，翠色的帘子低垂着，两人的爱意彼此都明白。像楚王梦会神女那样令人销魂，到了清晨，云影飞散，欢会也随之结束。这隐秘的欢聚，往后难以再约定了。"
+  ],
+  "annotations": [
+    {
+      "term": "银漏",
+      "content": "计时的漏壶；这里用来表现夜间时间的流逝。"
+    },
+    {
+      "term": "画船",
+      "content": "装饰彩绘的船。"
+    },
+    {
+      "term": "芳心",
+      "content": "美好的情意，这里指相恋双方的爱慕之心。"
+    },
+    {
+      "term": "楚台",
+      "content": "借楚王与巫山神女梦中相会的故事，指男女的欢会。"
+    },
+    {
+      "term": "晓云飞",
+      "content": "借神女化云的意象写天明离散。"
+    },
+    {
+      "term": "幽欢",
+      "content": "私下而隐秘的欢会。"
+    }
+  ],
+  "background": "本词以月夜舟行和帘内相会为场景，写初见时的娇羞、两情相知与欢会难再的惆怅。题下注明也可用《阮郎归》的曲调演唱，提示其词乐关系。具体相会对象、写作时间及是否实有所指，正文没有提供足够依据。",
+  "appreciation": "上片以“天如水”“月如眉”铺出澄净柔婉的夜色，“银漏迟”又使期待中的时间变得缓慢。绿波、夜风、画船逐步把远景引向人物，末句才点明“初见”的娇羞。下片收进烛光与垂帘之内，“两自知”省去言语，显出情意的默契。随后“楚台”“晓云”突然将欢会推向消散，结句“难再期”回过头来笼罩此前的美好，使全词的清丽景象都带上追忆的伤感。"
+}

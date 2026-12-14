@@ -1,0 +1,63 @@
+{
+  "work_id": "REF-043b6c98a8955eaa54a1",
+  "version_id": "REF-043b6c98a8955eaa54a1:v1",
+  "title": "道德经（第八章）",
+  "canonical_body_sha256": "01cc2c90dc242e0df79be37cb5f7a92bcd6f8995920a29d00e1a0cbd9ea7307e",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "e8964264fdf635e13f789b87f19f9ea28311c03a6a5efd15bcfb6399c70db45e",
+    "generated_at": "2026-10-25T09:21:58.527834+00:00",
+    "raw_result_sha256": "b1fdf67c4f1f2082cb9d339e16c4e94222098a9cf7c2a9a111607836245b6b8b",
+    "batch_run": "batch-00034-e8964264fdf6-rcrr80wa",
+    "original_sources": [
+      {
+        "title": "道德经（第八章）·原文底本",
+        "url": "https://haitang.app/works/633660",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "最高的善如同水：水善于滋养万物，却不与万物争夺。它停留在人们所厌弃的低下地方，所以接近于道。居处，贵在选择合宜的地方；内心，贵在像深潭一样沉静深厚；与人交往，贵在仁爱；说话，贵在诚实守信；处理政事，贵在治理有序；办事，贵在发挥能力；行动，贵在把握时机。正因为不与人争，所以没有过失，也不会招来怨咎。"
+  ],
+  "annotations": [
+    {
+      "term": "上善",
+      "content": "最高境界的善。"
+    },
+    {
+      "term": "处",
+      "content": "居处、停留，此处指水居于低下之地。"
+    },
+    {
+      "term": "几于道",
+      "content": "接近于道；“几”意为接近。"
+    },
+    {
+      "term": "渊",
+      "content": "深潭，用以形容内心沉静深厚。"
+    },
+    {
+      "term": "与",
+      "content": "与人交往、相处。"
+    },
+    {
+      "term": "动善时",
+      "content": "行动能够顺应并把握合宜的时机。"
+    },
+    {
+      "term": "尤",
+      "content": "过失，亦含由此招致的责怨。"
+    }
+  ],
+  "background": "本章以水说明理想的德行，将滋养万物、居于低处而不争的特性，同人的居处、心性、交往和处事联系起来。它属于借物说理的哲理散文，重点在阐明“不争”与合宜行动的关系。所给文本未提供具体写作情境，无法据此补定年代或论说对象。",
+  "appreciation": "“上善若水”先提出贯穿全章的比喻，随后从“利万物”与“处众人之所恶”两面说明水的品格：有所给予，又甘居低下。中间七个“善”构成整齐排比，将自然之水引向人的实际生活，其中既有沉静的心性，也有治理、办事和择时的能力。末句回扣“不争”，使开头的譬喻获得伦理上的归结。全章并非只劝人退让，而是把有益于物、处事得宜与减少争竞连成一体。"
+}

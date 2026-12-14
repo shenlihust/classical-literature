@@ -1,0 +1,55 @@
+{
+  "work_id": "REF-1783345251437a73fdc3",
+  "version_id": "REF-1783345251437a73fdc3:v1",
+  "title": "同柳吴兴何山送刘馀杭",
+  "canonical_body_sha256": "5f7be8853396ccf71239e70f3635f0fa3e362a93981cc0de171f7c2f7eb4622a",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "4f860c6909faa1a3244584a8ee5c4be8ed8d48f7b58670957121b2914ef9bf97",
+    "generated_at": "2026-10-25T09:46:05.009274+00:00",
+    "raw_result_sha256": "620e3f290bd17ce5d1539a2437899888de82c722cfd0a40b4236832024a54d68",
+    "batch_run": "batch-00052-4f860c6909fa-udh39jwa",
+    "original_sources": [
+      {
+        "title": "同柳吴兴何山送刘馀杭·原文底本",
+        "url": "https://haitang.app/works/635111",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "友人珍重这场离别，在山峰脚下摆下酒宴。",
+    "河边的青草沿着水流绵延，山涧里的薇草高低错落。",
+    "轻云像丝线一样连缀着远处的山峰，细雨洗润着山上的草木。",
+    "屋檐边有水鸟停歇，窗前有野外的萤火虫飞舞。",
+    "你随着碧绿的水波远去，我伴着清风返回。"
+  ],
+  "annotations": [
+    {
+      "term": "王孙",
+      "content": "本指贵族子弟，这里用来尊称送别中的友人。"
+    },
+    {
+      "term": "畿",
+      "content": "附近、边际；“峰之畿”指山峰脚下或近旁。"
+    },
+    {
+      "term": "纫",
+      "content": "穿联、连缀，写轻云萦连远山的样子。"
+    },
+    {
+      "term": "山衣",
+      "content": "山上覆盖的草木，仿佛山的衣裳。"
+    }
+  ],
+  "background": "这是一首山间置酒送别的五言诗，题目表明诗人与柳吴兴一道，在何山送别刘馀杭。正文由宴饮写到山水草木、檐窗禽萤，最后交代友人乘水远行、自己归去。具体作年及几人交往经过，仅据所给材料不能确定。",
+  "appreciation": "开篇以“重离别”点明惜别之意，随即把情绪藏入山间景物。“逶迤”与“参差”分别写出水边草势的绵延和涧中植物的错落；“纫”“沐”又使云雨有了细致温柔的动作。檐端水禽停息，窗上野萤飞动，静与动相映，送别的时间也渐向暮夜推移。结尾以“君”“我”、“远”“归”对举，写出两条分开的行程，不直说悲伤，却让清风绿波都带上依依之情。"
+}

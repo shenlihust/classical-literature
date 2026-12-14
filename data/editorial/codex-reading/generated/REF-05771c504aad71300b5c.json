@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-05771c504aad71300b5c",
+  "version_id": "REF-05771c504aad71300b5c:v1",
+  "title": "春宵",
+  "canonical_body_sha256": "87e2da1583d203f8bd562b4048dbc22d7c1759d186689a9c82b82015fca008a5",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "cb4d2423fe323146936a7998050a6f0fecce4507365f97634215c7fd8851759a",
+    "generated_at": "2026-10-25T09:22:39.007472+00:00",
+    "raw_result_sha256": "b37820d0cd1273c09ea4bae117db447a7422b13d870f0a125ecaee2c0fe7958d",
+    "batch_run": "batch-00035-cb4d2423fe32-a44stg5m",
+    "original_sources": [
+      {
+        "title": "春宵·原文底本",
+        "url": "https://haitang.app/works/629134",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "春夜的一刻光阴价值千金，花儿散发清香，月下铺展着朦胧的阴影。",
+    "楼台上的歌声和管乐细细传来，设着秋千的庭院里，夜色已经深沉。"
+  ],
+  "annotations": [
+    {
+      "term": "春宵",
+      "content": "春天的夜晚。"
+    },
+    {
+      "term": "一刻",
+      "content": "短暂的一段时间，此处不必拘定为现代计时的十五分钟。"
+    },
+    {
+      "term": "月有阴",
+      "content": "月光下有朦胧的阴影，写春夜明暗相映的景象。"
+    },
+    {
+      "term": "歌管",
+      "content": "歌声与管乐声。"
+    },
+    {
+      "term": "细细",
+      "content": "形容声音轻微悠远。"
+    },
+    {
+      "term": "夜沉沉",
+      "content": "夜色浓重、夜已深的样子。"
+    }
+  ],
+  "background": "这首诗描绘春夜的花香、月影和楼台乐声，以“一刻值千金”直接点出良夜可贵。后半转向深夜中的楼台与秋千院落，形成有声与幽静相映的景象。材料没有说明具体作年和写作场合，不能据此附会某次宴游。",
+  "appreciation": "首句直言春宵珍贵，随后用花香和月影说明这份可贵如何可感：嗅觉与视觉相互补充，情绪明净而含蓄。后两句由眼前景物转向空间深处，楼台歌管只剩“细细”之声，秋千庭院则沉入浓夜。声音渐轻、夜色渐深，使时间流逝有了具体形态。全诗不再反复劝人惜时，而让春夜的幽美与将逝自行显现，留下欣赏与留恋交织的余味。"
+}

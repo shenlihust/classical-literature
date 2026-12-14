@@ -1,0 +1,24 @@
+{
+  "author": "高鼎",
+  "id": "10247",
+  "url": "https://haitang.app/authors/10247",
+  "complete_page": true,
+  "reference_count": 1,
+  "reference_works": [
+    {
+      "title": "村居",
+      "author": "高鼎",
+      "body": "草长莺飞二月天，拂堤杨柳醉春烟。\n儿童散学归来早，忙趁东风放纸鸢。",
+      "url": "https://haitang.app/works/11043",
+      "author_page": "https://haitang.app/authors/10247?page=1"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://haitang.app/authors/10247?page=1",
+      "page": 1,
+      "declared_total": 1,
+      "html_sha256": "eae4d3b953c03a8ff622989dc3ba3ddefc0514eaa1ab696a9d5bfbacad94b1c9"
+    }
+  ]
+}

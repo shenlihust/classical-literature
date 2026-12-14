@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-0ed4db7b898b04d7de21",
+  "version_id": "REF-0ed4db7b898b04d7de21:v1",
+  "title": "阮郎归",
+  "canonical_body_sha256": "15d2b7e9db6ff4039379097f84356f26e1dab002768819db66143df918113b48",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "58abf98b81a1578f1666853e9568ecad5f6bff7d7db10ba44de36767f10b4cb1",
+    "generated_at": "2026-10-25T09:37:00.422534+00:00",
+    "raw_result_sha256": "7e20bc5dbfe32ca93b90431f469fe5660b349fb5d826767128f769e0e6726e0e",
+    "batch_run": "batch-00045-58abf98b81a1-5vgdshdc",
+    "original_sources": [
+      {
+        "title": "阮郎归·原文底本",
+        "url": "https://haitang.app/works/431765",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "一叶渔舟轻易地驶进春山深处，仙人居处的岁月悠闲自在。雕花窗户和薄纱帘幕映衬着红润美丽的容颜，这一场相逢仿佛发生在醉梦之间。",
+    "松间露气清冷，海上的云霞深红，我匆匆整理船桨，驾舟返回。落花悄无声息，流水潺潺作响，往后想再找到这条路，却很困难。"
+  ],
+  "annotations": [
+    {
+      "term": "仙家",
+      "content": "仙人居住的地方，词中指宛如仙境的幽美居处。"
+    },
+    {
+      "term": "绮窗",
+      "content": "装饰精美、有雕纹的窗户。"
+    },
+    {
+      "term": "纱幌",
+      "content": "薄纱制成的帘幕。"
+    },
+    {
+      "term": "殷",
+      "content": "深红色，此处读yān。"
+    },
+    {
+      "term": "整棹",
+      "content": "整理船桨，指准备驾船出发。"
+    }
+  ],
+  "background": "这首词以渔舟进入春山、偶逢佳人而后离去为线索，借仙家与醉梦的语汇，营造现实和幻境交错的相逢经验。题目只标词牌，没有交代具体本事；写作时间、地点和人物身份均无法由所给材料确定，不宜把词中相遇直接落实为作者经历。",
+  "appreciation": "上片的“容易”与结尾的“难”遥相照应，构成全词最有意味的反差：进入仙境似乎毫不费力，离开之后却再难重寻。“日月闲”放缓时间，“绮窗纱幌”又以柔美细节显出佳人的身影，但“醉梦间”已暗示相逢难以把握。下片骤用“松露冷”唤回清醒，以深红云霞映衬归舟的仓促。末句前先铺落花无声、流水有声的空景，使离别后的失落不靠直说，而从道路消隐、好景难留中自然生出。"
+}

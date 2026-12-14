@@ -1,0 +1,64 @@
+{
+  "work_id": "REF-0628514769b04e838ab5",
+  "version_id": "REF-0628514769b04e838ab5:v1",
+  "title": "江神子·别徐州",
+  "canonical_body_sha256": "37da5e99764ae26f506fcd194b817828ec20457e9f05c83b6f90daa36e32da60",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "261a2dfcea3d78338cd842412a7cbe2a5029b2c75177590dfe0eb72c35cd33d0",
+    "generated_at": "2026-10-25T09:24:43.471508+00:00",
+    "raw_result_sha256": "bd0149693858d1b21a356a3680f069f3410bc08d5d67fb7cadadff7a1cc876e5",
+    "batch_run": "batch-00036-261a2dfcea3d-dtjvat68",
+    "original_sources": [
+      {
+        "title": "江神子·别徐州·原文底本",
+        "url": "https://haitang.app/works/10149",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "流落天涯，心中的愁思没有穷尽。好不容易相逢，却又匆匆离别。与佳人携手，含着眼泪折下残余的红花。想问东风，还能留下多少春光？纵然春天仍在，我又能与谁共同度过？",
+    "三月的隋堤旁，河水宽缓流动。我背向北归的大雁，前往吴中。回头遥望彭城，清澈的泗水与淮水相通。我想把千点相思的泪水寄托水流送去，它却流不到楚地江水的东面。"
+  ],
+  "annotations": [
+    {
+      "term": "残红",
+      "content": "春日将尽时尚存的红花。"
+    },
+    {
+      "term": "隋堤",
+      "content": "隋代运河沿岸的堤岸，此处是离徐州行程中的水边景物。"
+    },
+    {
+      "term": "溶溶",
+      "content": "水流宽缓、充盈的样子。"
+    },
+    {
+      "term": "背归鸿",
+      "content": "与北归大雁背向而行，写自己南去。"
+    },
+    {
+      "term": "吴中",
+      "content": "古吴地一带，这里指离开徐州后的前往之处。"
+    },
+    {
+      "term": "彭城",
+      "content": "徐州的古称。"
+    },
+    {
+      "term": "清泗",
+      "content": "清澈的泗水。"
+    }
+  ],
+  "background": "题目说明这是一首离别徐州之作，正文写匆促相逢后的分别，并点出南去吴中、回望彭城的行程。携手折花与寄泪流水交织，使惜春和惜别相互映照。具体作年、同行者以及“佳人”的确切身份，不能仅据所给材料确定。",
+  "appreciation": "上片以“思无穷”统摄全篇，“既相逢，却匆匆”用短促句式写出聚少离速。“和泪折残红”把春残与离情合在一个动作里，接着“与谁同”将伤春推进为无人共赏的孤独。下片从近前携手转入舟行远景，“背归鸿”借方向相反的大雁突出漂泊。“回首”再将目光拉回徐州，最后想托水寄泪而不可达，使地理上的阻隔化作感情无法传递的怅惘。"
+}

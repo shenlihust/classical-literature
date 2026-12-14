@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-0d5216861097eff71e46",
+  "version_id": "REF-0d5216861097eff71e46:v1",
+  "title": "菩萨蛮",
+  "canonical_body_sha256": "c0d31d0e518cecc27e8c20aa4d1a5d6804cf37b092ce029d2e4876c7bb4f3d19",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "6d003161dcfc3d6b243d8c1fee632a939b31f485784d3f0af0ddfecde5060f77",
+    "generated_at": "2026-10-25T09:34:47.915706+00:00",
+    "raw_result_sha256": "238f8bb1162b2fb562081c9e9569853ff8d1cbb946856edfe02b524539926da0",
+    "batch_run": "batch-00044-6d003161dcfc-1xelar69",
+    "original_sources": [
+      {
+        "title": "菩萨蛮·原文底本",
+        "url": "https://haitang.app/works/90083",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "铜簧发出清脆的音韵，竹管奏出清亮的乐声；新曲缓缓演奏，纤细如玉的手指随之移动。彼此的目光暗暗勾连，明净如秋水的眼波横转，仿佛就要流溢出来。",
+    "绣帘深处，男女亲密欢会，一相见便彼此契合，倾诉衷情。宴席结束，一切又归于空寂，只在春日的睡梦中，迷迷蒙蒙地重寻欢会。"
+  ],
+  "annotations": [
+    {
+      "term": "铜簧",
+      "content": "乐器中的铜制簧片，这里借指带簧的管乐器及其声音。"
+    },
+    {
+      "term": "寒竹",
+      "content": "竹制管乐器；“寒”着重形容声音清亮。"
+    },
+    {
+      "term": "纤玉",
+      "content": "以细润的玉比喻女子纤美的手指。"
+    },
+    {
+      "term": "相钩",
+      "content": "彼此牵引、勾连，指目光暗中传情。"
+    },
+    {
+      "term": "雨云",
+      "content": "借云雨之意写男女亲密欢会。"
+    },
+    {
+      "term": "衷素",
+      "content": "内心真挚的情意。"
+    }
+  ],
+  "background": "这首《菩萨蛮》以奏乐、传情和宴后梦境为内容，呈现私密欢会及其消散后的感受。词中人物关系通过眼神和绣户场景暗示，并未交代具体身份。仅凭所给正文，无法确定写作年月，也不能把这次欢会认定为作者生活中的某件实事。",
+  "appreciation": "上片先从声音入手，“韵脆”与“慢奏”使清亮音色和舒缓节奏相互映衬，随后镜头移向“纤玉”与眼波，音乐逐渐成为传情的背景。“暗相钩”写得隐秘，“横欲流”又使情意几乎溢出。下片由绣户内的契合直转“宴罢又成空”，欢会越亲密，散后的空落越明显。末句把现实中不能留住的情景移入春梦，既延续柔艳气氛，也让迷惘与失落笼罩全篇。"
+}

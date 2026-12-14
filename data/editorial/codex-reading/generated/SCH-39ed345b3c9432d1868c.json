@@ -1,0 +1,58 @@
+{
+  "work_id": "SCH-39ed345b3c9432d1868c",
+  "version_id": "SCH-39ed345b3c9432d1868c:v1",
+  "title": "江汉",
+  "canonical_body_sha256": "12d3b21de07dffc9a0148560c55467d60bb21a6608bcf5099a165d7bf785f552",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "9f27e7c2a0c634c2727328a04e96297ac7fd96b6445bfd60063d49b599660a9c",
+    "generated_at": "2026-10-25T08:41:37.439475+00:00",
+    "raw_result_sha256": "9efc178b76e4e1c8b067e18875460c62ad637702b413afc8249afbd4bf5ea1c5",
+    "batch_run": "batch-00002-9f27e7c2a0c6-8s9j52t4",
+    "original_sources": [
+      {
+        "title": "江汉·原文底本",
+        "url": "https://haitang.app/works/83552",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "我是在江汉一带思念归乡的旅客，是天地之间一个迂拙的读书人。",
+    "一片浮云和我一样远在天边，漫漫长夜里的月亮也和我一样孤独。",
+    "虽然已如落日般到了暮年，我的心志仍然雄壮；秋风吹来，觉得病体也将恢复。",
+    "自古以来留下老马，并不一定是为了用它奔走长途。"
+  ],
+  "annotations": [
+    {
+      "term": "江汉",
+      "content": "长江、汉水及其相关地域，诗中指客居之地。"
+    },
+    {
+      "term": "腐儒",
+      "content": "迂拙无用的读书人，诗人在此自嘲。"
+    },
+    {
+      "term": "永夜",
+      "content": "漫长的夜晚。"
+    },
+    {
+      "term": "落日",
+      "content": "既写日暮景象，也寄托年老之感。"
+    },
+    {
+      "term": "老马",
+      "content": "借老马虽衰仍有经验可用的意思，表达自期。"
+    }
+  ],
+  "background": "这首诗围绕江汉客居中的思归与自励展开。诗人自称“腐儒”，又以片云、孤月写漂泊处境，继而借落日、秋风和老马申明暮年仍有志向。所给正文显示其年老多病，却没有提供足以确定具体作年、居处的材料。",
+  "appreciation": "开篇把“思归客”置于广大的“乾坤”之中，个人的渺小与失意由此显出。“片云”“永夜月”分别承接漂泊和孤独，使抽象心绪化为可见景象。第三联以“犹壮”“欲苏”转折：落日并未消磨壮心，秋风反而带来恢复的希望。结尾借老马立意，强调价值不只在奔走远途，也在经验与见识。全诗从自嘲、孤寂转向自信，低沉处仍保留不肯自弃的力量。"
+}

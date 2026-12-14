@@ -1,0 +1,60 @@
+{
+  "work_id": "SCH-a64795b18c747f380d1e",
+  "version_id": "SCH-a64795b18c747f380d1e:v1",
+  "title": "稚子弄冰",
+  "canonical_body_sha256": "88432105c93705c02b2d1636241b3cf45dfb73a746971eb1d655821c844838e4",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "889a20a029192dd84f9624429368aa6c6cd35a99e1c283be8877d5f2b7c079f9",
+    "generated_at": "2026-10-25T08:57:09.080902+00:00",
+    "raw_result_sha256": "3a1e9d10fdc589d1cf2d4664dc45375dfd9252e895a55e75eeebf0732cf1d0c3",
+    "batch_run": "batch-00016-889a20a02919-lsjs8w48",
+    "original_sources": [
+      {
+        "title": "稚子弄冰·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "小孩子清早从金属盆里取出结成的冰块，用彩色丝线穿起来，当作银铮敲打。",
+    "敲出的声音像玉磬一样清亮，穿过树林回响；忽然冰块落地，发出仿佛玻璃破碎般的声音。"
+  ],
+  "annotations": [
+    {
+      "term": "稚子",
+      "content": "年幼的孩子。"
+    },
+    {
+      "term": "金盆",
+      "content": "金属制成的盆，“金”不必理解为黄金。"
+    },
+    {
+      "term": "脱",
+      "content": "使冰块脱离盆壁，将它取出。"
+    },
+    {
+      "term": "银铮",
+      "content": "一种金属打击乐器，此处是孩子用冰块模仿的发声器物。"
+    },
+    {
+      "term": "玉磬",
+      "content": "玉石制成的打击乐器，借以形容冰声清亮；“磬”读qìng。"
+    },
+    {
+      "term": "玻璃",
+      "content": "古时也可指晶莹的玉石，此处取其碎裂时清脆的声响作比。"
+    }
+  ],
+  "background": "这首七言绝句写儿童在寒冷清晨取冰、穿冰、敲冰的游戏。诗人以日常小事为题材，着重捕捉孩子把冰块当作乐器的想象以及冰块忽然碎落的瞬间。正文没有说明孩子身份、具体地点和作年，不宜把这一场景补写为某次可考的家庭事件。",
+  "appreciation": "首句“脱”写出冰块从盆中完整取出的动作，“彩丝穿取”紧接着展示孩子自制玩具的巧思。诗中“金盆”“彩丝”“银铮”色泽鲜明，使寒冰也有了活泼趣味。第三句重点转向听觉，以“玉磬”比拟清响，“穿林”又将声音送向远处。末句一个“忽”陡然打断悠扬回声，完整的冰块变为碎响。诗不补写孩子的神情，却通过声音的突变，让读者体会游戏由得意转为惊讶的一瞬。"
+}

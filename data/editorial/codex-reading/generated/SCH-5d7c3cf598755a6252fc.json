@@ -1,0 +1,71 @@
+{
+  "work_id": "SCH-5d7c3cf598755a6252fc",
+  "version_id": "SCH-5d7c3cf598755a6252fc:v1",
+  "title": "南乡子·登京口北固亭有怀",
+  "canonical_body_sha256": "7a842b68e6c9174e77fb1e9b05f5b59860a42b73a33f9a9dfc1fcf2edd9bd2ce",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "cdd566e1e2b1add76eb01bc5257ac2c6831afb89e42412872aacbbee406e3622",
+    "generated_at": "2026-10-25T08:43:51.981486+00:00",
+    "raw_result_sha256": "f1dceea04cc0b22a950482195ce7f5e2797958bd86d2f0197d1efc135199a082",
+    "batch_run": "batch-00006-cdd566e1e2b1-3cl0lzbn",
+    "original_sources": [
+      {
+        "title": "南乡子·登京口北固亭有怀·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "到哪里才能望见中原故土呢？",
+    "登上北固楼，眼前尽是江山风光。",
+    "千百年来，经历了多少国家兴起和衰亡的大事？",
+    "往事遥远而漫长，感慨也无穷无尽。",
+    "只有没有尽头的长江，仍旧滚滚流去。",
+    "孙权年轻时就统率千军万马，雄踞东南，征战从未停息。",
+    "天下英雄之中，谁能够与他匹敌？",
+    "只有曹操和刘备。",
+    "生儿子就该生孙仲谋这样的儿子！"
+  ],
+  "annotations": [
+    {
+      "term": "神州",
+      "content": "这里指词人登楼北望所怀念的中原故土。"
+    },
+    {
+      "term": "悠悠",
+      "content": "写历史岁月的悠远，也包含绵延不尽的感慨。"
+    },
+    {
+      "term": "兜鍪",
+      "content": "头盔，借指戴盔作战的将士。"
+    },
+    {
+      "term": "坐断",
+      "content": "占据、雄踞，写孙权据有东南的局面。"
+    },
+    {
+      "term": "敌手",
+      "content": "能够相互抗衡的对手。"
+    },
+    {
+      "term": "曹刘",
+      "content": "曹操和刘备，词中用来衬托孙权的英雄地位。"
+    },
+    {
+      "term": "孙仲谋",
+      "content": "孙权，字仲谋，是下片追怀的中心人物。"
+    }
+  ],
+  "background": "题目点明词人登临京口北固亭而有所感怀。正文由眼前江山引出千古兴亡，再转向曾据有东南的孙权，以历史英雄寄托对国家局势和有为人物的关切。材料能够确定登临怀古的场景，不能据此补定具体作年或任职背景。",
+  "appreciation": "全词以三组问答贯穿。“何处望神州”先把登临的视线引向故土，紧接“满眼风光”，秀丽景色中已含不能尽望故国的怅惘。“千古兴亡”转入历史纵深，“悠悠”与滚滚长江相接，使抽象感慨化为可见的流动。下片由漫长历史聚焦年少统兵的孙权，以“战未休”突出其进取精神。最后问敌手、答“曹刘”，再以赞语收束，借对英雄的推重寄寓现实期待。"
+}

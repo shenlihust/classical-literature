@@ -1,0 +1,51 @@
+{
+  "work_id": "REF-1f82c0a524fad0f9d611",
+  "version_id": "REF-1f82c0a524fad0f9d611:v1",
+  "title": "人间词话·第七则",
+  "canonical_body_sha256": "a73c6828d8a71b91e4878e1a7078f0d496be5f35c4d9ee9e81be82e99b24a5b2",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "623e89426f6d89b50edcfdca00040572966e9a04bff65574b49c6ff97ae0bc30",
+    "generated_at": "2026-10-25T09:56:49.991105+00:00",
+    "raw_result_sha256": "da918ce2ca26c5195d8d3746911de239f4dd8777e04bc6cf71ffba8931033a5d",
+    "batch_run": "batch-00061-623e89426f6d-xymd5ct7",
+    "original_sources": [
+      {
+        "title": "人间词话·第七则·原文底本",
+        "url": "https://haitang.app/works/636562",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "“红杏枝头春意闹”这句词，写红杏枝头春意蓬勃，用上一个“闹”字，整个艺术境界就都显现出来了。“云破月来花弄影”这句词，写云层散开、月亮露出、花枝摆弄着自己的影子，用上一个“弄”字，整个艺术境界也就都显现出来了。"
+  ],
+  "annotations": [
+    {
+      "term": "着",
+      "content": "使用、安放，指在词句中选用某个字。"
+    },
+    {
+      "term": "闹",
+      "content": "把春意写得热烈而富有生机，使红杏盛开的景象带上活跃的动感。"
+    },
+    {
+      "term": "弄",
+      "content": "摆弄、逗弄，将花枝与月下花影的摇动写得仿佛有意有情。"
+    },
+    {
+      "term": "境界",
+      "content": "作品通过景物、情感及其相互关系呈现出的完整艺术世界。"
+    }
+  ],
+  "background": "本则属于《人间词话》的词学短评，以两句写景词说明炼字与境界的关系。论述集中于“闹”“弄”两个字，关注语言如何使景象鲜活并显出情味。所给材料能够确定评论对象和主旨，不能据此确定本则具体写作时间。",
+  "appreciation": "这一则采用两个并列例证，先摘出词句，再点明关键字，最后都归结为“境界全出”，结构简洁而判断鲜明。“闹”使视觉中的红杏盛开具有热烈活跃的气氛，“弄”则让花影的摇曳带上主动的姿态。两字的作用都不限于修饰单个景物，而是牵动整句的生命感。王国维借此说明，准确的炼字能够把景物之间的关系与作者的感受一同唤醒。"
+}

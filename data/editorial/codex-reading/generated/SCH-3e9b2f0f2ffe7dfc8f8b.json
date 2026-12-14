@@ -1,0 +1,56 @@
+{
+  "work_id": "SCH-3e9b2f0f2ffe7dfc8f8b",
+  "version_id": "SCH-3e9b2f0f2ffe7dfc8f8b:v1",
+  "title": "嫦娥",
+  "canonical_body_sha256": "233bcbab16c9ae62effb150d5b54a8ee2aed089502451aa66dba11c757345cc9",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "9f27e7c2a0c634c2727328a04e96297ac7fd96b6445bfd60063d49b599660a9c",
+    "generated_at": "2026-10-25T08:41:37.443329+00:00",
+    "raw_result_sha256": "982ee8da73c7879735b257826412dd6f24269e20d6aaf54711188ccb270f43b5",
+    "batch_run": "batch-00002-9f27e7c2a0c6-8s9j52t4",
+    "original_sources": [
+      {
+        "title": "嫦娥·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "云母屏风上映着幽暗的烛光，银河渐渐西落，黎明的星辰也沉没了。",
+    "嫦娥想必后悔偷吃了长生的灵药，面对碧海青天，夜夜都怀着孤寂的心情。"
+  ],
+  "annotations": [
+    {
+      "term": "云母屏风",
+      "content": "用云母装饰的屏风，能映现烛光。"
+    },
+    {
+      "term": "长河",
+      "content": "银河。"
+    },
+    {
+      "term": "晓星",
+      "content": "拂晓时天空中尚可见的星辰。"
+    },
+    {
+      "term": "灵药",
+      "content": "神话中能使人长生、升天的药。"
+    },
+    {
+      "term": "夜夜心",
+      "content": "夜夜面对广阔天空时的心绪，这里着重表现孤独与悔恨。"
+    }
+  ],
+  "background": "这首诗借嫦娥服药奔月的神话展开想象。前两句呈现室内残烛与天外星河，后两句转向嫦娥在碧海青天中的夜夜孤独。诗中没有交代观察者身份，也未明说寄托对象；具体作年及是否对应作者某段经历，不能仅凭这些诗句确定。",
+  "appreciation": "“烛影深”把室内光线写得幽暗，“长河渐落晓星沉”又将时间推至将明未明，暗示凝望已经持续很久。后两句从人间不眠的场景转入月宫，以“应悔”作推想，让遥远的神话人物具有切身的情感。“碧海青天”看似辽阔澄明，却因“夜夜心”成为无法摆脱的孤独空间。诗没有点明人间主人公的身世，而以嫦娥的悔意回应前面的长夜，使清冷景象与深隐心事互相映照。"
+}

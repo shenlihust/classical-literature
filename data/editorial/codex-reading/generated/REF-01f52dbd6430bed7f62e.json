@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-01f52dbd6430bed7f62e",
+  "version_id": "REF-01f52dbd6430bed7f62e:v1",
+  "title": "长相思·云一緺",
+  "canonical_body_sha256": "d708635e171c3306d9dec178c80b051ddb5fafaa95de3d430007ff7e94c56950",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "ced71f5c72b31eae5a7631d183a092c32e6d1d723bb0997f63e41bf29e14cc36",
+    "generated_at": "2026-10-25T09:17:50.192208+00:00",
+    "raw_result_sha256": "319321dca1f7c7ad616377d37ba0580adcc49e6ab56440e5b22ff8cd9f3f6caf",
+    "batch_run": "batch-00032-ced71f5c72b3-r6sspf6f",
+    "original_sources": [
+      {
+        "title": "长相思·云一緺·原文底本",
+        "url": "https://haitang.app/works/12026",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "云样的头发盘成一束，插着一支梭形玉簪，身穿淡色的衫衣和轻薄的罗裳。她轻轻皱起两弯青黛色、如螺纹般秀美的眉毛。",
+    "秋风阵阵，雨声相伴，帘外长着两三丛芭蕉。夜这样漫长，叫人如何熬过！"
+  ],
+  "annotations": [
+    {
+      "term": "緺",
+      "content": "量词，此处用于盘束的发髻。"
+    },
+    {
+      "term": "玉一梭",
+      "content": "一支梭形的玉簪。"
+    },
+    {
+      "term": "双黛螺",
+      "content": "两弯以青黛描画、形似螺纹的秀眉。"
+    },
+    {
+      "term": "相和",
+      "content": "相互应和，此处写雨声伴着风声。"
+    },
+    {
+      "term": "窠",
+      "content": "丛，株丛，此处用于芭蕉。"
+    }
+  ],
+  "background": "这首《长相思》先写女子的发饰、衣着与眉间愁态，再转到秋夜风雨和帘外芭蕉。题调与正文共同指向长夜相思的闺情场景。材料没有说明人物身份和现实缘由，也不足以据此判断具体作年。",
+  "appreciation": "上片从发髻、玉簪写到淡衫薄罗，以简短句式勾勒人物的清秀形象。“轻颦”是画面中的细微变化，前面的服饰描摹因此转入内心愁绪，却仍未明说缘由。下片把目光移到帘外，秋风与雨声相和，芭蕉成为声音落下的具体所在；外界越有声，室内独处的难耐越明显。结尾“夜长人奈何”由描摹转为直接叹问，既回应词调的绵长情思，也使无法排遣的等待停留在未获回答的问句中。"
+}

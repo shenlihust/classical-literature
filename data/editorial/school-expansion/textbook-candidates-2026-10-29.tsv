@@ -1,0 +1,393 @@
+source_file	source_volume_unverified	source_title	source_author	match_status	candidate_work_ids	candidate_titles_authors
+poems.json	1年级上册	咏鹅	骆宾王	题名作者正文首段一致	SCH-0f063fa410a377c489c5	咏鹅 / 骆宾王
+poems.json	1年级下册	静夜思	李白	题名作者正文首段一致	W01	静夜思 / 李白
+poems.json	1年级下册	春晓	孟浩然	题名作者正文首段一致	SCH-8d6101a18cc9fcbb74b9	春晓 / 孟浩然
+poems.json	1年级上册	悯农二首(其二)	李绅	题名作者正文首段一致	SCH-d012959691e973ea91db	悯农二首(其二) / 李绅
+poems.json	2年级上册	登鹳雀楼	王之涣	题名作者正文首段一致	SCH-ba5b239194e7a1e50725	登鹳雀楼 / 王之涣
+poems.json	2年级上册	望庐山瀑布	李白	题名未匹配		
+poems.json	2年级下册	绝句	杜甫	题名作者正文首段一致	SCH-314cd05c02ca426fa6b8	绝句 / 杜甫
+poems.json	2年级上册	江雪	柳宗元	题名作者正文首段一致	SCH-3b44b5b5db890fdd7314	江雪 / 柳宗元
+poems.json	1年级下册	寻隐者不遇	贾岛	题名作者正文首段一致	SCH-ed6a14c0a346cfdc995d	寻隐者不遇 / 贾岛
+poems.json	1年级下册	池上	白居易	题名作者正文首段一致	SCH-b8a58ce7f76ae170b297	池上 / 白居易
+poems.json	1年级下册	小池	杨万里	题名作者正文首段一致	SCH-1c97e9e09539c06814c2	小池 / 杨万里
+poems.json	1年级下册	画鸡	唐寅	题名作者正文首段一致	SCH-0d7c1feabd09f9769e29	画鸡 / 唐寅
+poems.json	2年级下册	村居	高鼎	题名作者正文首段一致	SCH-489172197541e5135833	村居 / 高鼎
+poems.json	3年级上册	所见	袁枚	题名作者正文首段一致	SCH-053877d0990e5a256438	所见 / 袁枚
+poems.json	1年级上册	画	王维	题名作者正文首段一致	SCH-4cf7ca0a821687e43d10	画 / 王维
+poems.json	1年级上册	江南	汉乐府	题名候选待核对	SCH-6a422afebc83223895c7	江南 / 
+poems.json	1年级下册	风	李峤	题名作者正文首段一致	SCH-be17bdecec9efedcd0d4	风 / 李峤
+poems.json	1年级上册	古朗月行（节选）	李白	题名作者正文首段一致	SCH-022e48bfce575ff0e7e7	古朗月行（节选） / 李白
+poems.json	1年级下册	赠汪伦	李白	题名作者正文首段一致	SCH-21dee75a0455ae19f3e2	赠汪伦 / 李白
+poems.json	2年级上册	敕勒歌	北朝民歌	题名候选待核对	SCH-78b5c59eafed4dbad391	敕勒歌 / 
+poems.json	2年级上册	赋得古原草送别	白居易	题名作者正文首段一致	SCH-4b483cee5f8d41f2356b	赋得古原草送别 / 白居易
+poems.json	2年级上册	梅花	王安石	题名作者正文首段一致	SCH-91ff5b0ff8a34d89a8e7	梅花 / 王安石
+poems.json	2年级上册	小儿垂钓	胡令能	题名作者正文首段一致	SCH-2861c76125ce125a009a	小儿垂钓 / 胡令能
+poems.json	1年级下册	悯农·其一	李绅	题名作者正文首段一致	SCH-3dd1194086b73e76b3c6	悯农·其一 / 李绅
+poems.json	2年级下册	晓出净慈寺送林子方	杨万里	题名作者正文首段一致	SCH-6be15990c8be232ea50b	晓出净慈寺送林子方 / 杨万里
+poems.json	2年级下册	夜宿山寺	李白	题名作者正文首段一致	SCH-dd976194552368dbf3c7	夜宿山寺 / 李白
+poems.json	2年级下册	咏柳	贺知章	题名作者正文首段一致	SCH-77b48a5ecd94270a240d	咏柳 / 贺知章
+poems.json	2年级下册	舟夜书所见	查慎行	题名作者正文首段一致	SCH-6a9e2746cd57d2148155	舟夜书所见 / 查慎行
+poems.json	3年级上册	采莲曲	王昌龄	题名作者正文首段一致	SCH-e25fc3667241ff912834	采莲曲 / 王昌龄
+poems.json	3年级上册	山行	杜牧	题名作者正文首段一致	SCH-ef3a9e4f0a1a1e61d23e	山行 / 杜牧
+poems.json	3年级上册	望洞庭	刘禹锡	题名作者正文首段一致	SCH-17b3766d8c9ea089805c	望洞庭 / 刘禹锡
+poems.json	3年级上册	望天门山	李白	题名作者正文首段一致	SCH-f723137e2c0d9889d22c	望天门山 / 李白
+poems.json	3年级上册	夜书所见	叶绍翁	题名作者正文首段一致	SCH-c37eca006cd909714588	夜书所见 / 叶绍翁
+poems.json	3年级上册	饮湖上初晴后雨	苏轼	题名作者正文首段一致	SCH-65ee30337e49937a16cf	饮湖上初晴后雨 / 苏轼
+poems.json	3年级上册	早发白帝城	李白	题名作者正文首段一致	SCH-5e9d811ef8fff1e414bb	早发白帝城 / 李白
+poems.json	3年级下册	滁州西涧	韦应物	题名作者正文首段一致	SCH-079a851b8a08a30bd43f	滁州西涧 / 韦应物
+poems.json	3年级下册	大林寺桃花	白居易	题名作者正文首段一致	SCH-274a46af373b0370b0a6	大林寺桃花 / 白居易
+poems.json	3年级下册	惠崇春江晚景	苏轼	题名作者正文首段一致	SCH-bb5a2456bf54974501ba	惠崇春江晚景 / 苏轼
+poems.json	3年级下册	九月九日忆山东兄弟	王维	题名作者正文首段一致	SCH-f10293b661ee47b0fab2	九月九日忆山东兄弟 / 王维
+poems.json	3年级下册	清明	杜牧	题名作者正文首段一致	SCH-98613edcaf320a8c45eb	清明 / 杜牧
+poems.json	3年级下册	三衢道中	曾几	题名作者正文首段一致	SCH-40efcc37745efd14f828	三衢道中 / 曾几
+poems.json	3年级下册	忆江南·江南好	白居易	题名作者正文首段一致	SCH-c5794061afe1713411e2	忆江南·江南好 / 白居易
+poems.json	3年级下册	元日	王安石	题名作者正文首段一致	SCH-4703d210479e7b9f40bb	元日 / 王安石
+poems.json	4年级上册	别董大	高适	题名未匹配		
+poems.json	4年级上册	嫦娥	李商隐	题名作者正文首段一致	SCH-3e9b2f0f2ffe7dfc8f8b	嫦娥 / 李商隐
+poems.json	4年级上册	出塞	王昌龄	题名未匹配		
+poems.json	4年级上册	鹿柴	王维	题名作者正文首段一致	W07	鹿柴 / 王维
+poems.json	4年级上册	暮江吟	白居易	题名作者正文首段一致	SCH-02a6614055f52c8893e4	暮江吟 / 白居易
+poems.json	4年级上册	夏日绝句	李清照	题名作者正文首段一致	SCH-f62f40007e5c1283f445	夏日绝句 / 李清照
+poems.json	4年级上册	雪梅	卢梅坡	题名作者正文首段一致	SCH-3b0de0de97b610e05f9d	雪梅 / 卢梅坡
+poems.json	4年级下册	独坐敬亭山	李白	题名作者正文首段一致	SCH-9971da9c464a7f02843e	独坐敬亭山 / 李白
+poems.json	4年级下册	蜂	罗隐	题名作者正文首段一致	SCH-832795106f312f267059	蜂 / 罗隐
+poems.json	4年级下册	芙蓉楼送辛渐	王昌龄	题名作者正文首段一致	SCH-1f3f5c836c008b9f5795	芙蓉楼送辛渐 / 王昌龄
+poems.json	4年级下册	墨梅	王冕	题名候选待核对	SCH-adf8698873df04f674da	墨梅 / 王冕
+poems.json	4年级下册	清平乐·村居	辛弃疾	题名作者正文首段一致	SCH-4977246cd50eb45d04ff	清平乐·村居 / 辛弃疾
+poems.json	4年级下册	宿新市徐公店	杨万里	题名作者正文首段一致	SCH-4d44e49dafbaeebcf899	宿新市徐公店 / 杨万里
+poems.json	5年级上册	枫桥夜泊	张继	题名作者正文首段一致	SCH-c61dd42739fa184b9ce7	枫桥夜泊 / 张继
+poems.json	5年级上册	观书有感二首·其一	朱熹	题名作者正文首段一致	SCH-f431f6000d8519074e58	观书有感二首·其一 / 朱熹
+poems.json	5年级上册	乞巧	林杰	题名作者正文首段一致	SCH-7a561fcb675800241b1b	乞巧 / 林杰
+poems.json	5年级上册	山居秋暝	王维	题名作者正文首段一致	W06	山居秋暝 / 王维
+poems.json	5年级上册	示儿	陆游	题名作者正文首段一致	SCH-c4cee10c43ddb7c6efd9	示儿 / 陆游
+poems.json	5年级上册	题临安邸	林升	题名作者正文首段一致	SCH-15972b422957177d95ce	题临安邸 / 林升
+poems.json	5年级上册	渔歌子·西塞山前白鹭飞	张志和	题名作者正文首段一致	SCH-71bf4bce8df7676d4df1	渔歌子·西塞山前白鹭飞 / 张志和
+poems.json	5年级上册	长相思·山一程	纳兰性德	题名作者正文首段一致	SCH-079951ce7d260985dfb9	长相思·山一程 / 纳兰性德
+poems.json	5年级下册	从军行	王昌龄	多个强候选	REF-8a76f20b4d94545a8fcd;SCH-2393eb61ff15b73d7282	从军行 / 王昌龄;从军行 / 王昌龄
+poems.json	5年级下册	村晚	雷震	题名作者正文首段一致	SCH-1fef885baef7dbb1d05e	村晚 / 雷震
+poems.json	5年级下册	黄鹤楼送孟浩然之广陵	李白	题名作者正文首段一致	SCH-1ce8be42d9ba316a1e45	黄鹤楼送孟浩然之广陵 / 李白
+poems.json	5年级下册	凉州词	王翰	题名未匹配		
+poems.json	5年级下册	鸟鸣涧	王维	题名作者正文首段一致	SCH-49a27bb1f2b050508c44	鸟鸣涧 / 王维
+poems.json	5年级下册	秋夜将晓出篱门迎凉有感	陆游	题名作者正文首段一致	SCH-ad47060202f60ad354f6	秋夜将晓出篱门迎凉有感 / 陆游
+poems.json	4年级下册	四时田园杂兴·其二十五	范成大	题名作者正文首段一致	SCH-0df4bd45cf991d31e86e	四时田园杂兴·其二十五 / 范成大
+poems.json	5年级下册	送元二使安西	王维	题名作者正文首段一致	SCH-eba08fd2dc3c9f1aac2f	送元二使安西 / 王维
+poems.json	5年级下册	乡村四月	翁卷	题名作者正文首段一致	SCH-cffa11521926f343455d	乡村四月 / 翁卷
+poems.json	5年级下册	稚子弄冰	杨万里	题名作者正文首段一致	SCH-a64795b18c747f380d1e	稚子弄冰 / 杨万里
+poems.json	6年级上册	过故人庄	孟浩然	题名作者正文首段一致	SCH-e5499d0195e5b91ed420	过故人庄 / 孟浩然
+poems.json	6年级上册	回乡偶书	贺知章	题名作者正文首段一致	SCH-c04c6c721001cf74d406	回乡偶书 / 贺知章
+poems.json	6年级上册	江南春	杜牧	题名作者正文首段一致	SCH-6555213b83499e6c2f2a	江南春 / 杜牧
+poems.json	6年级上册	浪淘沙·九曲黄河万里沙	刘禹锡	题名作者正文首段一致	SCH-6f3848ab7b6a7806f432	浪淘沙·九曲黄河万里沙 / 刘禹锡
+poems.json	6年级上册	六月二十七日望湖楼醉书	苏轼	题名作者正文首段一致	SCH-ae4f38afec0df2582f27	六月二十七日望湖楼醉书 / 苏轼
+poems.json	6年级上册	书湖阴先生壁	王安石	题名未匹配		
+poems.json	6年级上册	宿建德江	孟浩然	题名作者正文首段一致	SCH-9074561980a762700226	宿建德江 / 孟浩然
+poems.json	6年级上册	西江月·夜行黄沙道中	辛弃疾	题名作者正文首段一致	SCH-17daacdeeeadb484ae95	西江月·夜行黄沙道中 / 辛弃疾
+poems.json	6年级下册	卜算子·送鲍浩然之浙东	王观	题名作者正文首段一致	SCH-6ff9b8bdecdd29d861ed	卜算子·送鲍浩然之浙东 / 王观
+poems.json	6年级下册	采薇	佚名	题名候选待核对	SCH-e492d2388acc5cf08216	采薇 / 
+poems.json	6年级下册	春夜喜雨	杜甫	题名作者正文首段一致	SCH-9303c14f39dc4b0f6cf0	春夜喜雨 / 杜甫
+poems.json	6年级下册	寒食	韩翃	题名作者正文首段一致	SCH-5302bbaa4ab7e6e16728	寒食 / 韩翃
+poems.json	6年级下册	江上渔者	范仲淹	题名作者正文首段一致	SCH-d36cfd77502a7803ce27	江上渔者 / 范仲淹
+poems.json	6年级下册	马诗	李贺	题名作者正文首段一致	SCH-6de331ba998ad08a9fc4	马诗 / 李贺
+poems.json	6年级下册	泊船瓜洲	王安石	题名作者正文首段一致	SCH-421f958329e1460624d7	泊船瓜洲 / 王安石
+poems.json	6年级下册	清平乐·春归何处	黄庭坚	题名作者正文首段一致	SCH-8279426b267da651fc02	清平乐·春归何处 / 黄庭坚
+poems.json	6年级下册	十五夜望月	王建	题名作者正文首段一致	SCH-b54080b63cf291b61bf8	十五夜望月 / 王建
+poems.json	6年级下册	石灰吟	于谦	题名作者正文首段一致	SCH-e86ce84e6e00e0498211	石灰吟 / 于谦
+poems.json	6年级下册	迢迢牵牛星	佚名	题名候选待核对	SCH-09c957333c6abc61f34f	迢迢牵牛星 / 
+poems.json	6年级下册	闻官军收河南河北	杜甫	题名作者正文首段一致	SCH-65137f431500b8572b72	闻官军收河南河北 / 杜甫
+poems.json	6年级下册	游园不值	叶绍翁	题名作者正文首段一致	SCH-56a0f5d83c1e8f9b3203	游园不值 / 叶绍翁
+poems.json	6年级下册	早春呈水部张十八员外	韩愈	题名作者正文首段一致	SCH-32eace0fe709cc14245e	早春呈水部张十八员外 / 韩愈
+poems.json	6年级下册	长歌行	汉乐府	题名候选待核对	REF-8a91feda7cf38b935031;REF-c9bf3d63208d6e5f37ea;SCH-50a0d71ff58f272dec46	长歌行 / 陆游;长歌行 / 李白;长歌行 / 
+poems.json	6年级下册	竹石	郑燮	题名作者正文首段一致	SCH-a487e51dbeba08f9ab5f	竹石 / 郑燮
+poems.json	7年级上册	次北固山下	王湾	题名作者正文首段一致	SCH-0f00a0aaf101e5dd8feb	次北固山下 / 王湾
+poems.json	7年级上册	峨眉山月歌	李白	题名作者正文首段一致	SCH-a750a61a1971ab09af51	峨眉山月歌 / 李白
+poems.json	7年级上册	江南逢李龟年	杜甫	题名作者正文首段一致	SCH-603bb52a21b8a5b81b2c	江南逢李龟年 / 杜甫
+poems.json	7年级上册	十一月四日风雨大作二首·其二	陆游	题名作者正文首段一致	SCH-0ac9822cc286a4beb8de	十一月四日风雨大作二首·其二 / 陆游
+poems.json	7年级上册	天净沙·秋思	马致远	题名作者正文首段一致	SCH-b660944951581d00a23e	天净沙·秋思 / 马致远
+poems.json	7年级上册	潼关	谭嗣同	题名作者正文首段一致	SCH-203d1186156b7a1af4a9	潼关 / 谭嗣同
+poems.json	7年级上册	闻王昌龄左迁龙标遥有此寄	李白	题名作者正文首段一致	SCH-b20ddf36194f2e654b65	闻王昌龄左迁龙标遥有此寄 / 李白
+poems.json	7年级上册	行军九日思长安故园	岑参	题名作者正文首段一致	SCH-37bde3373bc7b00a8430	行军九日思长安故园 / 岑参
+poems.json	7年级上册	夜上受降城闻笛	李益	题名作者正文首段一致	SCH-dd43ad6cdabf84ef1db8	夜上受降城闻笛 / 李益
+poems.json	7年级上册	夜雨寄北	李商隐	题名作者正文首段一致	SCH-8a436c3066aa6269d0ed	夜雨寄北 / 李商隐
+poems.json	7年级下册	春夜洛城闻笛 / 春夜洛阳城闻笛	李白	题名作者正文首段一致	SCH-8890dd206669482b7d6c	春夜洛城闻笛 / 春夜洛阳城闻笛 / 李白
+poems.json	7年级下册	登飞来峰	王安石	题名作者正文首段一致	SCH-29e069992a5e3ea759c3	登飞来峰 / 王安石
+poems.json	7年级下册	登幽州台歌	陈子昂	题名作者正文首段一致	SCH-2154c15c8cfa5130a206	登幽州台歌 / 陈子昂
+poems.json	7年级下册	逢入京使	岑参	题名作者正文首段一致	SCH-907852c0dc405009d864	逢入京使 / 岑参
+poems.json	7年级下册	过松源晨炊漆公店	杨万里	题名作者正文首段一致	SCH-33f0ee5013f52a10bdbd	过松源晨炊漆公店 / 杨万里
+poems.json	7年级下册	己亥杂诗·其五	龚自珍	题名作者正文首段一致	SCH-d89092fa251748e97be6	己亥杂诗·其五 / 龚自珍
+poems.json	7年级下册	贾生	李商隐	题名作者正文首段一致	SCH-1c95ef21afe7c3f15057	贾生 / 李商隐
+poems.json	7年级下册	泊秦淮	杜牧	题名作者正文首段一致	SCH-54ce6c115ddf7f0e5c3a	泊秦淮 / 杜牧
+poems.json	7年级下册	晚春二首·其一	韩愈	题名作者正文首段一致	SCH-25bc6f47ad0f278b76c1	晚春二首·其一 / 韩愈
+poems.json	7年级下册	望岳	杜甫	题名作者正文首段一致	SCH-b38b694bc753027328c6	望岳 / 杜甫
+poems.json	7年级下册	游山西村	陆游	题名作者正文首段一致	SCH-8f893907e94e7a8c80ab	游山西村 / 陆游
+poems.json	7年级下册	约客 / 有约	赵师秀	题名作者正文首段一致	SCH-1c502340a948a3cd669b	约客 / 有约 / 赵师秀
+poems.json	7年级下册	竹里馆	王维	题名作者正文首段一致	SCH-c9b5d5bcfef1ad7f2e59	竹里馆 / 王维
+poems.json	8年级上册	赤壁	杜牧	题名作者正文首段一致	SCH-ee0164925c64af1048a1	赤壁 / 杜牧
+poems.json	8年级上册	春望	杜甫	题名作者正文首段一致	W04	春望 / 杜甫
+poems.json	8年级上册	渡荆门送别	李白	题名作者正文首段一致	SCH-111ec552eeb492aaa5ef	渡荆门送别 / 李白
+poems.json	8年级上册	龟虽寿	曹操	题名作者正文首段一致	SCH-738b4fee916f66287283	龟虽寿 / 曹操
+poems.json	8年级上册	黄鹤楼 / 登黄鹤楼	崔颢	题名作者正文首段一致	SCH-02c14e171535ff173021	黄鹤楼 / 登黄鹤楼 / 崔颢
+poems.json	8年级上册	钱塘湖春行	白居易	题名作者正文首段一致	SCH-1419ca4fafd483e1a509	钱塘湖春行 / 白居易
+poems.json	8年级上册	如梦令·常记溪亭日暮	李清照	题名作者正文首段一致	SCH-366669ad555b9747f42c	如梦令·常记溪亭日暮 / 李清照
+poems.json	8年级上册	使至塞上	王维	题名作者正文首段一致	SCH-ee58163d38cd4f9d3876	使至塞上 / 王维
+poems.json	8年级上册	泰山梁甫行	曹植	题名作者正文首段一致	SCH-e5a2afbc6e92de67a5a8	泰山梁甫行 / 曹植
+poems.json	8年级上册	庭中有奇树	佚名	题名候选待核对	SCH-0c5950120eda379e3da1	庭中有奇树 / 
+poems.json	8年级上册	相见欢·金陵城上西楼	朱敦儒	题名作者正文首段一致	SCH-fc5157309eb31bc11b72	相见欢·金陵城上西楼 / 朱敦儒
+poems.json	8年级上册	雁门太守行	李贺	题名候选待核对	SCH-88c122ef34867fa008bd	雁门太守行 / 李贺
+poems.json	8年级上册	野望	王绩	题名作者正文首段一致	SCH-260a2f11b81c1adc14a8	野望 / 王绩
+poems.json	8年级上册	饮酒·其五	陶渊明	题名作者正文首段一致	SCH-bda9507d4256adb5818f	饮酒·其五 / 陶渊明
+poems.json	8年级上册	渔家傲·天接云涛连晓雾	李清照	题名作者正文首段一致	SCH-9e15ff533eedcb02388f	渔家傲·天接云涛连晓雾 / 李清照
+poems.json	8年级上册	赠从弟	刘桢	多个强候选	REF-55a4b9d068140c788121;SCH-36cab9c2a6f81a3b6c42	赠从弟 / 刘桢;赠从弟 / 刘桢
+poems.json	8年级下册	卜算子·黄州定慧院寓居作	苏轼	题名作者正文首段一致	SCH-793fa5826672f3c03785	卜算子·黄州定慧院寓居作 / 苏轼
+poems.json	8年级下册	关雎	佚名	题名候选待核对	SCH-ae5c40db23486274301f	关雎 / 
+poems.json	8年级下册	蒹葭	佚名	题名候选待核对	SCH-a572c7d5653f6dc16c8e	蒹葭 / 
+poems.json	8年级下册	式微	佚名	题名候选待核对	SCH-04261960a1dff3a4682b	式微 / 
+poems.json	8年级下册	送杜少府之任蜀州 	王勃	题名作者正文首段一致	SCH-ad083f1553932c30c7bf	送杜少府之任蜀州 / 王勃
+poems.json	8年级下册	送友人	李白	题名作者正文首段一致	SCH-752faac3fcbf1696dccb	送友人 / 李白
+poems.json	8年级下册	题破山寺后禅院	常建	题名作者正文首段一致	SCH-9c763bc312bb6a5ba575	题破山寺后禅院 / 常建
+poems.json	8年级下册	望洞庭湖赠张丞相	孟浩然	题名作者正文首段一致	SCH-bacc55e135557e3da74b	望洞庭湖赠张丞相 / 孟浩然
+poems.json	8年级下册	子衿	佚名	题名候选待核对	SCH-c55e600707724b2ca1c4	子衿 / 
+poems.json	9年级上册	酬乐天扬州初逢席上见赠	刘禹锡	题名作者正文首段一致	SCH-d8430acc636f4de4da47	酬乐天扬州初逢席上见赠 / 刘禹锡
+poems.json	9年级上册	丑奴儿·书博山道中壁	辛弃疾	题名作者正文首段一致	SCH-e10402629176cbe8d71e	丑奴儿·书博山道中壁 / 辛弃疾
+poems.json	9年级上册	沁园春·雪	毛泽东	题名未匹配		
+poems.json	9年级上册	商山早行	温庭筠	题名作者正文首段一致	SCH-686369cfa7e40784b851	商山早行 / 温庭筠
+poems.json	9年级上册	水调歌头·明月几时有	苏轼	题名作者正文首段一致	W09	水调歌头·明月几时有 / 苏轼
+poems.json	9年级上册	无题·相见时难别亦难	李商隐	题名作者正文首段一致	SCH-31f5f14f3105de83265f	无题·相见时难别亦难 / 李商隐
+poems.json	9年级上册	咸阳城东楼 / 咸阳城西楼晚眺 / 西门	许浑	题名作者正文首段一致	SCH-07e9021d63dc713108fa	咸阳城东楼 / 咸阳城西楼晚眺 / 西门 / 许浑
+poems.json	9年级上册	行路难·其一	李白	题名作者正文首段一致	SCH-4c6c457c1c4d7806a297	行路难·其一 / 李白
+poems.json	9年级上册	行香子·树绕村庄	秦观	题名作者正文首段一致	SCH-c1550ac0f318a0baacf5	行香子·树绕村庄 / 秦观
+poems.json	9年级上册	月夜忆舍弟	杜甫	题名候选待核对	SCH-ed1fbe73f67cdfbe5912	月夜忆舍弟 / 杜甫
+poems.json	9年级上册	长沙过贾谊宅	刘长卿	题名作者正文首段一致	SCH-f4aea30a87bfb66db4d9	长沙过贾谊宅 / 刘长卿
+poems.json	9年级上册	左迁至蓝关示侄孙湘	韩愈	题名作者正文首段一致	SCH-0de6048c97d67fbf92d3	左迁至蓝关示侄孙湘 / 韩愈
+poems.json	9年级下册	白雪歌送武判官归京	岑参	题名作者正文首段一致	SCH-f860255d076c4cc2e020	白雪歌送武判官归京 / 岑参
+poems.json	9年级下册	别云间	夏完淳	题名作者正文首段一致	SCH-1da39519ff25390b0212	别云间 / 夏完淳
+poems.json	9年级下册	朝天子·咏喇叭	王磐	题名作者正文首段一致	SCH-e6af852acfffd71ccdf2	朝天子·咏喇叭 / 王磐
+poems.json	9年级下册	定风波·莫听穿林打叶声	苏轼	题名作者正文首段一致	SCH-396bd673113d9c5c2649	定风波·莫听穿林打叶声 / 苏轼
+poems.json	9年级下册	过零丁洋	文天祥	题名作者正文首段一致	SCH-ae57f91eb4136e40cc54	过零丁洋 / 文天祥
+poems.json	6年级下册	浣溪沙·游蕲水清泉寺	苏轼	题名作者正文首段一致	SCH-f1d6157a62e7d0a29e95	浣溪沙·游蕲水清泉寺 / 苏轼
+poems.json	9年级下册	江城子·密州出猎	苏轼	题名作者正文首段一致	SCH-5953432cfe9755e2e493	江城子·密州出猎 / 苏轼
+poems.json	9年级下册	临江仙·夜登小阁忆洛中旧游	陈与义	题名作者正文首段一致	SCH-cfdb9c95bb503862ff8a	临江仙·夜登小阁忆洛中旧游 / 陈与义
+poems.json	9年级下册	满江红·小住京华	秋瑾	题名作者正文首段一致	SCH-cb7b59558ec8464eb202	满江红·小住京华 / 秋瑾
+poems.json	9年级下册	南安军	文天祥	题名作者正文首段一致	SCH-0da5c9f27d959cbf4785	南安军 / 文天祥
+poems.json	9年级下册	南乡子·登京口北固亭有怀	辛弃疾	题名作者正文首段一致	SCH-5d7c3cf598755a6252fc	南乡子·登京口北固亭有怀 / 辛弃疾
+poems.json	9年级下册	破阵子·为陈同甫赋壮词以寄之	辛弃疾	题名作者正文首段一致	SCH-5a1b7da6cccf223f5f08	破阵子·为陈同甫赋壮词以寄之 / 辛弃疾
+poems.json	9年级下册	山坡羊·骊山怀古	张养浩	题名作者正文首段一致	SCH-cde0ff8d6960f0f1489e	山坡羊·骊山怀古 / 张养浩
+poems.json	9年级下册	山坡羊·潼关怀古	张养浩	题名作者正文首段一致	SCH-b98a5c78fae52f9c3b96	山坡羊·潼关怀古 / 张养浩
+poems.json	9年级下册	十五从军征	佚名	题名候选待核对	SCH-a42bedfd1674d13292ff	十五从军征 / 
+poems.json	9年级下册	太常引·建康中秋夜为吕叔潜赋	辛弃疾	题名作者正文首段一致	SCH-96ff40ec8b952b3a9daa	太常引·建康中秋夜为吕叔潜赋 / 辛弃疾
+poems.json	9年级下册	渔家傲·秋思	范仲淹	题名作者正文首段一致	W15	渔家傲·秋思 / 范仲淹
+poems.json	1年级下册	人之初(节选)	王应麟	题名作者正文首段一致	SCH-aed3a6b933b67f610359	人之初(节选) / 王应麟
+poems.json	3年级上册	赠刘景文	苏轼	题名作者正文首段一致	SCH-9a8da48df92d96f0f040	赠刘景文 / 苏轼
+poems.json	4年级上册	题西林壁	苏轼	题名作者正文首段一致	W08	题西林壁 / 苏轼
+poems.json	4年级上册	塞下曲	卢纶	题名候选待核对	REF-870a2b54edf6fafd3505	塞下曲 / 王昌龄
+poems.json	4年级下册	江畔独步寻花	杜甫	题名作者正文首段一致	SCH-762ea413d05da92dcbab	江畔独步寻花 / 杜甫
+poems.json	5年级上册	己亥杂诗	龚自珍	题名未匹配		
+poems.json	6年级上册	春日	朱熹	题名作者正文首段一致	SCH-ddb085edf9a96c731e94	春日 / 朱熹
+poems.json	3年级下册	绝句·迟日江山丽	杜甫	题名作者正文首段一致	SCH-82e103452dde4d6c6ead	绝句·迟日江山丽 / 杜甫
+poems.json	5年级下册	四时田园杂兴·其三十一	范成大	题名候选待核对	SCH-9147c09f72a03ecf0383	四时田园杂兴·其三十一 / 范成大
+poems.json	3年级上册	司马光	宋代	题名候选待核对	SCH-090b572213d4169454fe	司马光 / 
+poems.json	3年级下册	守株待兔	韩非子	题名候选待核对	SCH-c16f78bc0f8d4940f51b	守株待兔 / 韩非
+poems.json	4年级上册	精卫填海	山海经	题名候选待核对	SCH-8248f078023d0b248656	精卫填海 / 
+poems.json	4年级上册	王戎不取道旁李	刘义庆	题名作者正文首段一致	SCH-75438e62e168220bf931	王戎不取道旁李 / 刘义庆
+poems.json	4年级下册	囊萤夜读	晋书	题名候选待核对	SCH-37d0e9e6091b51fecaa3	囊萤夜读 / 
+poems.json	4年级下册	铁杵成针	郑之珍	题名候选待核对	SCH-0e1a2a5f230321a07926	铁杵成针 / 祝穆
+poems.json	5年级上册	古人谈读书	朱熹	题名未匹配		
+poems.json	5年级上册	少年中国说(节选)	梁启超	题名作者正文首段一致	SCH-8946d1d60b7911e1f8b6	少年中国说(节选) / 梁启超
+poems.json	5年级下册	自相矛盾	韩非子	题名候选待核对	SCH-bfaabaddb40039de5556	自相矛盾 / 韩非
+poems.json	5年级下册	杨氏之子	刘义庆	题名作者正文首段一致	SCH-e853deb381d02aaf170b	杨氏之子 / 刘义庆
+poems.json	6年级上册	伯牙鼓琴	吕氏春秋	题名候选待核对	REF-0a936a10cafaa31dc568;SCH-1e056db991596b591d70	伯牙鼓琴 / 吕不韦;伯牙鼓琴 / 
+poems.json	6年级上册	书戴高画牛	苏轼	题名作者正文首段一致	SCH-5e35b934182eb818dd38	书戴高画牛 / 苏轼
+poems.json	6年级下册	学弈	孟子	题名作者正文首段一致	SCH-45243b3d1a5f21eaa6b2	学弈 / 孟子
+poems.json	6年级下册	两小儿辩日	列御寇	题名作者正文首段一致	SCH-f74c56ef436c5c5cd80f	两小儿辩日 / 列御寇
+poems.json	5年级册次不明	观书有感二首·其二	朱熹	题名作者正文首段一致	SCH-c0cd838c6eefb3d11fc2	观书有感二首·其二 / 朱熹
+poems.json	7年级册次不明	步出夏门行·观沧海	曹操	题名作者正文首段一致	SCH-165408809fa5c0a44b67	步出夏门行·观沧海 / 曹操
+poems.json	7年级册次不明	咏雪 / 咏雪联句	刘义庆	题名作者正文首段一致	SCH-c49277605e62c54c89de	咏雪 / 咏雪联句 / 刘义庆
+poems.json	7年级册次不明	陈太丘与友期 / 期行	刘义庆	题名作者正文首段一致	SCH-ff2da050420e042d01e3	陈太丘与友期 / 期行 / 刘义庆
+poems.json	7年级册次不明	论语十二章	佚名	题名未匹配		
+poems.json	7年级册次不明	诫子书	诸葛亮	题名作者正文首段一致	SCH-ea6c31de19d8321b8641	诫子书 / 诸葛亮
+poems.json	7年级册次不明	狼	蒲松龄	题名未匹配		
+poems.json	7年级册次不明	穿井得一人	吕不韦	题名作者正文首段一致	SCH-b3a9d1849fc1e938ef31	穿井得一人 / 吕不韦
+poems.json	7年级册次不明	杞人忧天	《列子》	题名候选待核对	SCH-40e968eced4d48bd14bf	杞人忧天 / 
+poems.json	7年级册次不明	爱莲说	周敦颐	题名作者正文首段一致	SCH-7553c792289f87044fa2	爱莲说 / 周敦颐
+poems.json	7年级册次不明	陋室铭	刘禹锡	题名作者正文首段一致	SCH-689a76cd9d1b770eff50	陋室铭 / 刘禹锡
+poems.json	7年级册次不明	木兰诗	佚名	题名候选待核对	SCH-2bb81aa452f88539e58b	木兰诗 / 
+poems.json	7年级册次不明	孙权劝学	司马光 撰	题名候选待核对	SCH-bfbab14a2f5e9f24c9b6	孙权劝学 / 司马光
+poems.json	7年级册次不明	卖油翁	欧阳修	题名作者正文首段一致	SCH-78b982413c619412ab29	卖油翁 / 欧阳修
+poems.json	7年级册次不明	活板	沈括	题名作者正文首段一致	SCH-6ec2bcf3eebde34a664f	活板 / 沈括
+poems.json	8年级册次不明	浣溪沙·一曲新词酒一杯	晏殊	题名作者正文首段一致	SCH-99d67890e335566a6e36	浣溪沙·一曲新词酒一杯 / 晏殊
+poems.json	8年级册次不明	采桑子·轻舟短棹西湖好	欧阳修	题名作者正文首段一致	SCH-7ce6499b45e6c589e8f8	采桑子·轻舟短棹西湖好 / 欧阳修
+poems.json	8年级册次不明	三峡	郦道元	题名作者正文首段一致	SCH-32529c3385ee20cbe1e2	三峡 / 郦道元
+poems.json	8年级册次不明	答谢中书书	陶弘景	题名作者正文首段一致	SCH-92c853760a1fd35ba7bb	答谢中书书 / 陶弘景
+poems.json	8年级册次不明	记承天寺夜游	苏轼	题名作者正文首段一致	W11	记承天寺夜游 / 苏轼
+poems.json	8年级册次不明	与朱元思书	吴均	题名作者正文首段一致	SCH-b08b972dfd1894e96789	与朱元思书 / 吴均
+poems.json	8年级册次不明	得道多助，失道寡助	孟子及其弟子	题名候选待核对	SCH-0d106def1f92ddc99cf8	得道多助，失道寡助 / 孟子
+poems.json	8年级册次不明	愚公移山	列御寇	题名作者正文首段一致	SCH-45625526ae6872d7e18c	愚公移山 / 列御寇
+poems.json	8年级册次不明	富贵不能淫	孟子	题名作者正文首段一致	SCH-16c3e235d1955b8d6267	富贵不能淫 / 孟子
+poems.json	8年级册次不明	周亚夫军细柳	司马迁	题名作者正文首段一致	SCH-5e46416c4a417f79a7eb	周亚夫军细柳 / 司马迁
+poems.json	8年级册次不明	石壕吏	杜甫	题名作者正文首段一致	SCH-92b3e1e140836e046d34	石壕吏 / 杜甫
+poems.json	8年级下册	茅屋为秋风所破歌	杜甫	题名作者正文首段一致	SCH-4e924a59e0977c3e9cdc	茅屋为秋风所破歌 / 杜甫
+poems.json	8年级册次不明	卖炭翁	白居易	题名作者正文首段一致	SCH-0e5825bc2dd8ee27608e	卖炭翁 / 白居易
+poems.json	8年级册次不明	卜算子·咏梅	陆游	题名作者正文首段一致	SCH-0db64f7368aa8fb3dfcc	卜算子·咏梅 / 陆游
+poems.json	8年级册次不明	桃花源记	陶渊明	题名作者正文首段一致	W19	桃花源记 / 陶渊明
+poems.json	8年级册次不明	小石潭记	柳宗元	题名作者正文首段一致	SCH-dc7dfe27a674988cfefb	小石潭记 / 柳宗元
+poems.json	8年级册次不明	核舟记	魏学洢	多个强候选	REF-70fb7f1597318ab7291a;SCH-54abb52f8583ad5c6528	核舟记 / 魏学洢;核舟记 / 魏学洢
+poems.json	8年级册次不明	大道之行也	佚名	题名候选待核对	SCH-6de6763e3efb74e6c8b3	大道之行也 / 
+poems.json	8年级册次不明	杂说四·马说	韩愈	题名作者正文首段一致	SCH-77b37672420bf250e621	杂说四·马说 / 韩愈
+poems.json	8年级册次不明	庄子与惠子游于濠梁	佚名	题名候选待核对	SCH-1ef27dbb638831f83ace	庄子与惠子游于濠梁 / 
+poems.json	8年级册次不明	虽有嘉肴	《礼记·学记》	题名候选待核对	SCH-e7878e4e909de1cb7844	虽有嘉肴 / 
+poems.json	8年级册次不明	北冥有鱼	庄周	题名候选待核对	SCH-c5a8edd646dc81400819	北冥有鱼 / 庄子
+poems.json	9年级册次不明	岳阳楼记	范仲淹	题名作者正文首段一致	W14	岳阳楼记 / 范仲淹
+poems.json	9年级册次不明	醉翁亭记	欧阳修	题名作者正文首段一致	W16	醉翁亭记 / 欧阳修
+poems.json	9年级册次不明	湖心亭看雪	张岱	题名作者正文首段一致	SCH-d0ebb21fb1ff28829488	湖心亭看雪 / 张岱
+poems.json	9年级册次不明	智取生辰纲	施耐庵	题名作者正文首段一致	SCH-9eadb0d5dbb0d743a1a1	智取生辰纲 / 施耐庵
+poems.json	9年级册次不明	范进中举	吴敬梓	题名作者正文首段一致	SCH-cb6af6f4d76cb3a3da41	范进中举 / 吴敬梓
+poems.json	9年级册次不明	三顾茅庐	罗贯中	题名作者正文首段一致	SCH-bb0b37cc6952998135ad	三顾茅庐 / 罗贯中
+poems.json	9年级册次不明	刘姥姥进大观园	曹雪芹	题名作者正文首段一致	SCH-064454ca4a3f325fafad	刘姥姥进大观园 / 曹雪芹
+poems.json	9年级册次不明	浣溪沙·身向云山那畔行	纳兰性德	题名作者正文首段一致	SCH-74337e0a562c23899cb9	浣溪沙·身向云山那畔行 / 纳兰性德
+poems.json	9年级册次不明	鱼我所欲也	孟子及其弟子	题名候选待核对	SCH-6b7c6e13001cb604a3a9	鱼我所欲也 / 孟子
+poems.json	9年级册次不明	唐雎不辱使命	刘向 撰	题名候选待核对	SCH-c558263f7e67831fabd9	唐雎不辱使命 / 刘向
+poems.json	9年级册次不明	曹刿论战	左丘明	题名候选待核对	SCH-54c63a34af6e7eb25937	曹刿论战 / 左丘明
+poems.json	9年级册次不明	邹忌讽齐王纳谏	刘向 撰	题名候选待核对	SCH-f68369da7793734c8468	邹忌讽齐王纳谏 / 刘向
+poems.json	9年级册次不明	送东阳马生序	宋濂	题名作者正文首段一致	SCH-9da4da5e1a06bb109f30	送东阳马生序 / 宋濂
+poems.json	9年级册次不明	前出师表	诸葛亮	题名作者正文首段一致	SCH-f870c2863939e3faea55	前出师表 / 诸葛亮
+poems.json	9年级册次不明	陈涉世家	司马迁	题名作者正文首段一致	SCH-acb0b8f02d990519fb91	陈涉世家 / 司马迁
+poems.json	7年级上册	秋词·其一	刘禹锡	题名作者正文首段一致	SCH-7b8e1155d2ea09cc8f5e	秋词·其一 / 刘禹锡
+poems.json	10年级上册	永遇乐·京口北固亭怀古	辛弃疾	题名作者正文首段一致	SCH-574f09a598c44e2f74d6	永遇乐·京口北固亭怀古 / 辛弃疾
+poems.json	10年级上册	鹊桥仙·纤云弄巧	秦观	题名作者正文首段一致	SCH-9b9cbac5bccf1bcfea5d	鹊桥仙·纤云弄巧 / 秦观
+poems.json	10年级上册	虞美人·春花秋月何时了	李煜	题名作者正文首段一致	SCH-2359efe77451b66c2623	虞美人·春花秋月何时了 / 李煜
+poems.json	10年级上册	涉江采芙蓉	佚名	题名候选待核对	SCH-48d646108af0796f44f4	涉江采芙蓉 / 
+poems.json	10年级上册	静女	佚名	题名候选待核对	SCH-825b9bc5630599db7185	静女 / 
+poems.json	10年级上册	登泰山记	姚鼐	题名作者正文首段一致	SCH-90d167c6cd0baa3f5f41	登泰山记 / 姚鼐
+poems.json	10年级上册	前赤壁赋	苏轼	题名作者正文首段一致	W10	前赤壁赋 / 苏轼
+poems.json	10年级上册	师说	韩愈	题名作者正文首段一致	W20	师说 / 韩愈
+poems.json	10年级上册	劝学	荀子	题名作者正文首段一致	SCH-e0576a589b357c58951b	劝学 / 荀子
+poems.json	10年级上册	声声慢·寻寻觅觅	李清照	题名作者正文首段一致	SCH-955df88468a89c879bbe	声声慢·寻寻觅觅 / 李清照
+poems.json	10年级上册	沁园春·长沙	毛泽东	题名未匹配		
+poems.json	10年级上册	念奴娇·赤壁怀古	苏轼	题名作者正文首段一致	SCH-44392109c7732b205f76	念奴娇·赤壁怀古 / 苏轼
+poems.json	10年级上册	琵琶行	白居易	题名未匹配		
+poems.json	10年级上册	登高	杜甫	题名作者正文首段一致	W05	登高 / 杜甫
+poems.json	10年级上册	梦游天姥吟留别	李白	题名作者正文首段一致	SCH-2434ccae92be6f611356	梦游天姥吟留别 / 李白
+poems.json	10年级上册	归园田居·其一	陶渊明	题名作者正文首段一致	W18	归园田居·其一 / 陶渊明
+poems.json	10年级上册	短歌行	曹操	题名作者正文首段一致	SCH-817df832f0b73ba882b4	短歌行 / 曹操
+poems.json	10年级上册	插秧歌	杨万里	题名作者正文首段一致	SCH-5bf10089ea33bcbb8978	插秧歌 / 杨万里
+poems.json	10年级上册	芣苢	佚名	题名候选待核对	SCH-a3d25b62ae39bfc1b841	芣苢 / 
+poems.json	10年级下册	谏太宗十思疏	魏征	题名作者正文首段一致	SCH-d57fa9d0b05cd3f5afcd	谏太宗十思疏 / 魏征
+poems.json	10年级下册	惊梦·皂罗袍	汤显祖	题名作者正文首段一致	SCH-6f65c64b7b92e2dda8cc	惊梦·皂罗袍 / 汤显祖
+poems.json	10年级下册	念奴娇·过洞庭	张孝祥	题名作者正文首段一致	SCH-31dce4db82302adedaec	念奴娇·过洞庭 / 张孝祥
+poems.json	10年级下册	桂枝香·金陵怀古	王安石	题名作者正文首段一致	SCH-3d8c4e7acf773736a053	桂枝香·金陵怀古 / 王安石
+poems.json	10年级下册	登岳阳楼	杜甫	题名作者正文首段一致	SCH-c3701d5f8b6d0cccfdcb	登岳阳楼 / 杜甫
+poems.json	10年级下册	与妻书	林觉民	题名作者正文首段一致	SCH-29e970d4c3b1db3fcdcb	与妻书 / 林觉民
+poems.json	10年级下册	六国论	苏洵	题名作者正文首段一致	W13	六国论 / 苏洵
+poems.json	10年级下册	阿房宫赋	杜牧	题名作者正文首段一致	SCH-16f699ec170aa3867505	阿房宫赋 / 杜牧
+poems.json	10年级下册	答司马谏议书	王安石	题名作者正文首段一致	SCH-d5383ee12c8b4de6d8a6	答司马谏议书 / 王安石
+poems.json	10年级下册	子路、曾皙、冉有、公西华侍坐	《论语》	题名候选待核对	SCH-3942847ff5f1a36593d0	子路、曾皙、冉有、公西华侍坐 / 
+poems.json	10年级下册	促织	蒲松龄	题名作者正文首段一致	SCH-0ab79e171a1c8a67bc4a	促织 / 蒲松龄
+poems.json	10年级下册	谏逐客书	李斯	题名作者正文首段一致	SCH-d62e987596979384442d	谏逐客书 / 李斯
+poems.json	10年级下册	杂剧·感天动地窦娥冤	关汉卿	题名作者正文首段一致	SCH-bff3a8874db41b431022	杂剧·感天动地窦娥冤 / 关汉卿
+poems.json	10年级下册	鸿门宴	司马迁	题名作者正文首段一致	SCH-583f3acfa8e22933581e	鸿门宴 / 司马迁
+poems.json	10年级下册	烛之武退秦师	左丘明	题名作者正文首段一致	SCH-cf6ca8388971712ff6da	烛之武退秦师 / 左丘明
+poems.json	10年级下册	庖丁解牛	庄周	题名候选待核对	REF-50a5e47d9d45b507ed54;SCH-87df8c44549b7756d496	庖丁解牛 / 庄子;庖丁解牛 / 庄子
+poems.json	10年级下册	齐桓晋文之事	孟子及弟子	题名候选待核对	SCH-57d41f75e1909c2ca231	齐桓晋文之事 / 孟子
+poems.json	11年级上册	大学之道	《礼记》	题名候选待核对	SCH-8ce68725d4c719a454d5	大学之道 / 
+poems.json	11年级上册	人皆有不忍人之心	孟子	题名作者正文首段一致	SCH-2922866921564dda7560	人皆有不忍人之心 / 孟子
+poems.json	11年级上册	老子四章	老子	题名作者正文首段一致	SCH-502821287a1609fa30ce	老子四章 / 老子
+poems.json	11年级上册	五石之瓠	庄周	题名候选待核对	SCH-b81d889346fffba45664	五石之瓠 / 庄子
+poems.json	11年级上册	兼爱	墨子	题名作者正文首段一致	SCH-746e4b2c3557bbe38ad6	兼爱 / 墨子
+poems.json	11年级上册	秦风·无衣	佚名	题名候选待核对	SCH-8119e0ea8ff43fdee590	秦风·无衣 / 
+poems.json	11年级上册	春江花月夜	张若虚	题名作者正文首段一致	SCH-15eb8062c778e9d92624	春江花月夜 / 张若虚
+poems.json	11年级上册	将进酒	李白	题名作者正文首段一致	W03	将进酒 / 李白
+poems.json	11年级上册	江城子·乙卯正月二十日夜记梦	苏轼	题名作者正文首段一致	SCH-5f33b7c70edade993446	江城子·乙卯正月二十日夜记梦 / 苏轼
+poems.json	11年级下册	屈原列传	司马迁	题名作者正文首段一致	SCH-570e5c5a2ce91c8b991b	屈原列传 / 司马迁
+poems.json	11年级下册	苏武传(节选)	班固	题名作者正文首段一致	SCH-fa76b772c7e859881b6d	苏武传(节选) / 班固
+poems.json	11年级下册	五代史伶官传序	欧阳修	题名作者正文首段一致	SCH-d241902126bfe156b915	五代史伶官传序 / 欧阳修
+poems.json	11年级下册	过秦论·上篇	贾谊	题名作者正文首段一致	SCH-07eceea61901716d4590	过秦论·上篇 / 贾谊
+poems.json	11年级下册	燕歌行·并序	高适	题名作者正文首段一致	SCH-9b2851a3464707f3677a	燕歌行·并序 / 高适
+poems.json	11年级下册	李凭箜篌引	李贺	题名作者正文首段一致	SCH-54d9c5d8401eae710b78	李凭箜篌引 / 李贺
+poems.json	11年级下册	锦瑟	李商隐	题名作者正文首段一致	SCH-8825feecc0d052c983ab	锦瑟 / 李商隐
+poems.json	11年级下册	书愤五首·其一	陆游	题名作者正文首段一致	SCH-b5ee71d889b8ef2c449f	书愤五首·其一 / 陆游
+poems.json	12年级上册	兰亭集序	王羲之	题名作者正文首段一致	SCH-e7485c6b2e0c7d1d1c5a	兰亭集序 / 王羲之
+poems.json	12年级上册	临安春雨初霁	陆游	题名作者正文首段一致	SCH-fd3bd1a84366d1b07f98	临安春雨初霁 / 陆游
+poems.json	12年级上册	登快阁	黄庭坚	题名作者正文首段一致	SCH-9521037880bb41f8f7ed	登快阁 / 黄庭坚
+poems.json	12年级上册	客至	杜甫	题名作者正文首段一致	SCH-c63209361c323a68e6ea	客至 / 杜甫
+poems.json	12年级上册	拟行路难·其四	鲍照	题名作者正文首段一致	SCH-5457473d1f72a1328383	拟行路难·其四 / 鲍照
+poems.json	12年级上册	离骚(节选)	屈原	题名作者正文首段一致	SCH-f0b62192eeddabe2c85a	离骚(节选) / 屈原
+poems.json	12年级上册	石钟山记	苏轼	题名候选待核对	SCH-a182fdf24ce2f2be5307	石钟山记 / 苏轼
+poems.json	12年级上册	种树郭橐驼传	柳宗元	题名作者正文首段一致	SCH-bd55ce2130280aa0a9ec	种树郭橐驼传 / 柳宗元
+poems.json	12年级上册	归去来兮辞·并序	陶渊明	题名作者正文首段一致	SCH-e7ef63287bddc2c752ea	归去来兮辞·并序 / 陶渊明
+poems.json	12年级上册	氓	佚名	题名候选待核对	SCH-7e6df199197030de2567	氓 / 
+poems.json	12年级上册	项脊轩志	归有光	题名作者正文首段一致	SCH-aba9ccfc81db5bb8115a	项脊轩志 / 归有光
+poems.json	12年级上册	陈情表	西晋·李密	题名候选待核对	SCH-f914f93a433136c91824	陈情表 / 李密
+poems.json	12年级上册	扬州慢·淮左名都	姜夔	题名作者正文首段一致	SCH-b247c1c96a430a903e0b	扬州慢·淮左名都 / 姜夔
+poems.json	12年级上册	望海潮·东南形胜	柳永	题名作者正文首段一致	SCH-df9a98de6db14818935a	望海潮·东南形胜 / 柳永
+poems.json	12年级上册	蜀相	杜甫	题名作者正文首段一致	SCH-28eda2fa7c390034a0b3	蜀相 / 杜甫
+poems.json	12年级上册	蜀道难	李白	题名作者正文首段一致	SCH-66deca296b6fb802a29e	蜀道难 / 李白
+poems.json	12年级上册	孔雀东南飞	佚名	题名候选待核对	SCH-89c8d92b3001edc6d7dd	孔雀东南飞 / 
+poems_highschool.json	高中必修（上册）	永遇乐·京口北固亭怀古	辛弃疾	题名作者正文首段一致	SCH-574f09a598c44e2f74d6	永遇乐·京口北固亭怀古 / 辛弃疾
+poems_highschool.json	高中必修（上册）	鹊桥仙·纤云弄巧	秦观	题名作者正文首段一致	SCH-9b9cbac5bccf1bcfea5d	鹊桥仙·纤云弄巧 / 秦观
+poems_highschool.json	高中必修（上册）	虞美人·春花秋月何时了	李煜	题名作者正文首段一致	SCH-2359efe77451b66c2623	虞美人·春花秋月何时了 / 李煜
+poems_highschool.json	高中必修（上册）	涉江采芙蓉	佚名	题名候选待核对	SCH-48d646108af0796f44f4	涉江采芙蓉 / 
+poems_highschool.json	高中必修（上册）	静女	佚名	题名候选待核对	SCH-825b9bc5630599db7185	静女 / 
+poems_highschool.json	高中必修（上册）	登泰山记	姚鼐	题名作者正文首段一致	SCH-90d167c6cd0baa3f5f41	登泰山记 / 姚鼐
+poems_highschool.json	高中必修（上册）	前赤壁赋	苏轼	题名作者正文首段一致	W10	前赤壁赋 / 苏轼
+poems_highschool.json	高中必修（上册）	师说	韩愈	题名作者正文首段一致	W20	师说 / 韩愈
+poems_highschool.json	高中必修（上册）	劝学	荀子	题名作者正文首段一致	SCH-e0576a589b357c58951b	劝学 / 荀子
+poems_highschool.json	高中必修（上册）	声声慢·寻寻觅觅	李清照	题名作者正文首段一致	SCH-955df88468a89c879bbe	声声慢·寻寻觅觅 / 李清照
+poems_highschool.json	高中必修（上册）	沁园春·长沙	毛泽东	题名未匹配		
+poems_highschool.json	高中必修（上册）	念奴娇·赤壁怀古	苏轼	题名作者正文首段一致	SCH-44392109c7732b205f76	念奴娇·赤壁怀古 / 苏轼
+poems_highschool.json	高中必修（上册）	琵琶行	白居易	题名未匹配		
+poems_highschool.json	高中必修（上册）	登高	杜甫	题名作者正文首段一致	W05	登高 / 杜甫
+poems_highschool.json	高中必修（上册）	梦游天姥吟留别	李白	题名作者正文首段一致	SCH-2434ccae92be6f611356	梦游天姥吟留别 / 李白
+poems_highschool.json	高中必修（上册）	归园田居·其一	陶渊明	题名作者正文首段一致	W18	归园田居·其一 / 陶渊明
+poems_highschool.json	高中必修（上册）	短歌行	曹操	题名作者正文首段一致	SCH-817df832f0b73ba882b4	短歌行 / 曹操
+poems_highschool.json	高中必修（上册）	插秧歌	杨万里	题名作者正文首段一致	SCH-5bf10089ea33bcbb8978	插秧歌 / 杨万里
+poems_highschool.json	高中必修（上册）	芣苢	佚名	题名候选待核对	SCH-a3d25b62ae39bfc1b841	芣苢 / 
+poems_highschool.json	高中必修（下册）	谏太宗十思疏	魏征	题名作者正文首段一致	SCH-d57fa9d0b05cd3f5afcd	谏太宗十思疏 / 魏征
+poems_highschool.json	高中必修（下册）	惊梦·皂罗袍	汤显祖	题名作者正文首段一致	SCH-6f65c64b7b92e2dda8cc	惊梦·皂罗袍 / 汤显祖
+poems_highschool.json	高中必修（下册）	念奴娇·过洞庭	张孝祥	题名作者正文首段一致	SCH-31dce4db82302adedaec	念奴娇·过洞庭 / 张孝祥
+poems_highschool.json	高中必修（下册）	桂枝香·金陵怀古	王安石	题名作者正文首段一致	SCH-3d8c4e7acf773736a053	桂枝香·金陵怀古 / 王安石
+poems_highschool.json	高中必修（下册）	登岳阳楼	杜甫	题名作者正文首段一致	SCH-c3701d5f8b6d0cccfdcb	登岳阳楼 / 杜甫
+poems_highschool.json	高中必修（下册）	与妻书	林觉民	题名作者正文首段一致	SCH-29e970d4c3b1db3fcdcb	与妻书 / 林觉民
+poems_highschool.json	高中必修（下册）	六国论	苏洵	题名作者正文首段一致	W13	六国论 / 苏洵
+poems_highschool.json	高中必修（下册）	阿房宫赋	杜牧	题名作者正文首段一致	SCH-16f699ec170aa3867505	阿房宫赋 / 杜牧
+poems_highschool.json	高中必修（下册）	答司马谏议书	王安石	题名作者正文首段一致	SCH-d5383ee12c8b4de6d8a6	答司马谏议书 / 王安石
+poems_highschool.json	高中必修（下册）	子路、曾皙、冉有、公西华侍坐	《论语》	题名候选待核对	SCH-3942847ff5f1a36593d0	子路、曾皙、冉有、公西华侍坐 / 
+poems_highschool.json	高中必修（下册）	促织	蒲松龄	题名作者正文首段一致	SCH-0ab79e171a1c8a67bc4a	促织 / 蒲松龄
+poems_highschool.json	高中必修（下册）	谏逐客书	李斯	题名作者正文首段一致	SCH-d62e987596979384442d	谏逐客书 / 李斯
+poems_highschool.json	高中必修（下册）	杂剧·感天动地窦娥冤	关汉卿	题名作者正文首段一致	SCH-bff3a8874db41b431022	杂剧·感天动地窦娥冤 / 关汉卿
+poems_highschool.json	高中必修（下册）	鸿门宴	司马迁	题名作者正文首段一致	SCH-583f3acfa8e22933581e	鸿门宴 / 司马迁
+poems_highschool.json	高中必修（下册）	烛之武退秦师	左丘明	题名作者正文首段一致	SCH-cf6ca8388971712ff6da	烛之武退秦师 / 左丘明
+poems_highschool.json	高中必修（下册）	庖丁解牛	庄周	题名候选待核对	REF-50a5e47d9d45b507ed54;SCH-87df8c44549b7756d496	庖丁解牛 / 庄子;庖丁解牛 / 庄子
+poems_highschool.json	高中必修（下册）	齐桓晋文之事	孟子及弟子	题名候选待核对	SCH-57d41f75e1909c2ca231	齐桓晋文之事 / 孟子
+poems_highschool.json	高中选修（上册）	论语十二章	佚名	题名未匹配		
+poems_highschool.json	高中选修（上册）	大学之道	《礼记》	题名候选待核对	SCH-8ce68725d4c719a454d5	大学之道 / 
+poems_highschool.json	高中选修（上册）	人皆有不忍人之心	孟子	题名作者正文首段一致	SCH-2922866921564dda7560	人皆有不忍人之心 / 孟子
+poems_highschool.json	高中选修（上册）	老子四章	老子	题名作者正文首段一致	SCH-502821287a1609fa30ce	老子四章 / 老子
+poems_highschool.json	高中选修（上册）	五石之瓠	庄周	题名候选待核对	SCH-b81d889346fffba45664	五石之瓠 / 庄子
+poems_highschool.json	高中选修（上册）	兼爱	墨子	题名作者正文首段一致	SCH-746e4b2c3557bbe38ad6	兼爱 / 墨子
+poems_highschool.json	高中选修（上册）	秦风·无衣	佚名	题名候选待核对	SCH-8119e0ea8ff43fdee590	秦风·无衣 / 
+poems_highschool.json	高中选修（上册）	春江花月夜	张若虚	题名作者正文首段一致	SCH-15eb8062c778e9d92624	春江花月夜 / 张若虚
+poems_highschool.json	高中选修（上册）	将进酒	李白	题名作者正文首段一致	W03	将进酒 / 李白
+poems_highschool.json	高中选修（上册）	江城子·乙卯正月二十日夜记梦	苏轼	题名作者正文首段一致	SCH-5f33b7c70edade993446	江城子·乙卯正月二十日夜记梦 / 苏轼
+poems_highschool.json	高中选修（中册）	屈原列传	司马迁	题名作者正文首段一致	SCH-570e5c5a2ce91c8b991b	屈原列传 / 司马迁
+poems_highschool.json	高中选修（中册）	苏武传(节选)	班固	题名作者正文首段一致	SCH-fa76b772c7e859881b6d	苏武传(节选) / 班固
+poems_highschool.json	高中选修（中册）	五代史伶官传序	欧阳修	题名作者正文首段一致	SCH-d241902126bfe156b915	五代史伶官传序 / 欧阳修
+poems_highschool.json	高中选修（中册）	过秦论·上篇	贾谊	题名作者正文首段一致	SCH-07eceea61901716d4590	过秦论·上篇 / 贾谊
+poems_highschool.json	高中选修（中册）	燕歌行·并序	高适	题名作者正文首段一致	SCH-9b2851a3464707f3677a	燕歌行·并序 / 高适
+poems_highschool.json	高中选修（中册）	李凭箜篌引	李贺	题名作者正文首段一致	SCH-54d9c5d8401eae710b78	李凭箜篌引 / 李贺
+poems_highschool.json	高中选修（中册）	锦瑟	李商隐	题名作者正文首段一致	SCH-8825feecc0d052c983ab	锦瑟 / 李商隐
+poems_highschool.json	高中选修（中册）	书愤五首·其一	陆游	题名作者正文首段一致	SCH-b5ee71d889b8ef2c449f	书愤五首·其一 / 陆游
+poems_highschool.json	高中选修（下册）	兰亭集序	王羲之	题名作者正文首段一致	SCH-e7485c6b2e0c7d1d1c5a	兰亭集序 / 王羲之
+poems_highschool.json	高中选修（下册）	临安春雨初霁	陆游	题名作者正文首段一致	SCH-fd3bd1a84366d1b07f98	临安春雨初霁 / 陆游
+poems_highschool.json	高中选修（下册）	登快阁	黄庭坚	题名作者正文首段一致	SCH-9521037880bb41f8f7ed	登快阁 / 黄庭坚
+poems_highschool.json	高中选修（下册）	客至	杜甫	题名作者正文首段一致	SCH-c63209361c323a68e6ea	客至 / 杜甫
+poems_highschool.json	高中选修（下册）	拟行路难·其四	鲍照	题名作者正文首段一致	SCH-5457473d1f72a1328383	拟行路难·其四 / 鲍照
+poems_highschool.json	高中选修（下册）	离骚(节选)	屈原	题名作者正文首段一致	SCH-f0b62192eeddabe2c85a	离骚(节选) / 屈原
+poems_highschool.json	高中选修（下册）	石钟山记	苏轼	题名候选待核对	SCH-a182fdf24ce2f2be5307	石钟山记 / 苏轼
+poems_highschool.json	高中选修（下册）	种树郭橐驼传	柳宗元	题名作者正文首段一致	SCH-bd55ce2130280aa0a9ec	种树郭橐驼传 / 柳宗元
+poems_highschool.json	高中选修（下册）	归去来兮辞·并序	陶渊明	题名作者正文首段一致	SCH-e7ef63287bddc2c752ea	归去来兮辞·并序 / 陶渊明
+poems_highschool.json	高中选修（下册）	氓	佚名	题名候选待核对	SCH-7e6df199197030de2567	氓 / 
+poems_highschool.json	高中选修（下册）	项脊轩志	归有光	题名作者正文首段一致	SCH-aba9ccfc81db5bb8115a	项脊轩志 / 归有光
+poems_highschool.json	高中选修（下册）	陈情表	西晋·李密	题名候选待核对	SCH-f914f93a433136c91824	陈情表 / 李密
+poems_highschool.json	高中选修（下册）	扬州慢·淮左名都	姜夔	题名作者正文首段一致	SCH-b247c1c96a430a903e0b	扬州慢·淮左名都 / 姜夔
+poems_highschool.json	高中选修（下册）	望海潮·东南形胜	柳永	题名作者正文首段一致	SCH-df9a98de6db14818935a	望海潮·东南形胜 / 柳永
+poems_highschool.json	高中选修（下册）	蜀相	杜甫	题名作者正文首段一致	SCH-28eda2fa7c390034a0b3	蜀相 / 杜甫
+poems_highschool.json	高中选修（下册）	蜀道难	李白	题名作者正文首段一致	SCH-66deca296b6fb802a29e	蜀道难 / 李白
+poems_highschool.json	高中选修（下册）	孔雀东南飞	佚名	题名候选待核对	SCH-89c8d92b3001edc6d7dd	孔雀东南飞 / 

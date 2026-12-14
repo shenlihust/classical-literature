@@ -1,0 +1,62 @@
+{
+  "work_id": "REF-209831eb660f3f9b3f5f",
+  "version_id": "REF-209831eb660f3f9b3f5f:v1",
+  "title": "晚晴",
+  "canonical_body_sha256": "49fd16f9c7c80adf37e47c53ff9ef671db29d227d4682a93ee47a90cb94fe486",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "7bdb111a2103f0b71be87264c55f22c9ea2afeffe2c592bff98d9335539d09dc",
+    "generated_at": "2026-10-25T09:57:39.852498+00:00",
+    "raw_result_sha256": "ea61ef71ab376c58c20db056be6722961ff52caa30b706569a7cc198da31aa0b",
+    "batch_run": "batch-00062-7bdb111a2103-lb9z1jzl",
+    "original_sources": [
+      {
+        "title": "晚晴·原文底本",
+        "url": "https://haitang.app/works/10330",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "我幽居在高处，俯视着两重城墙之间的地带；春天虽然过去，初夏仍然清爽。",
+    "上天仿佛怜惜幽暗处的小草，人们也格外珍惜傍晚的晴光。",
+    "晴光同时使高阁更显高远，又轻轻照入小窗，添上一片明亮。",
+    "南方鸟儿的巢被晒干之后，它们飞回巢中，身姿也显得更加轻快。"
+  ],
+  "annotations": [
+    {
+      "term": "夹城",
+      "content": "两重城墙之间的地带或通道。"
+    },
+    {
+      "term": "幽草",
+      "content": "生长在幽暗、僻静地方的小草。"
+    },
+    {
+      "term": "晚晴",
+      "content": "傍晚时分天气转晴，也指此时的晴光。"
+    },
+    {
+      "term": "迥",
+      "content": "高远、开阔。"
+    },
+    {
+      "term": "微注",
+      "content": "轻轻投射进来，形容夕阳照入小窗。"
+    },
+    {
+      "term": "越鸟",
+      "content": "南方的鸟，越为古代南方地域之称。"
+    }
+  ],
+  "background": "《晚晴》以春去夏来的傍晚晴景为题材。诗中观察位置在可俯视夹城的高处，景物包括幽草、高阁、小窗和归鸟，形成雨后天晴的清新气息。正文未说明居所、任职情形或具体作年，背景只能据所写时令与观看场景加以说明。",
+  "appreciation": "首联用“深居”确立安静的观看位置，“夏犹清”点出时令转换中的舒适感。颔联从幽草写到人间，以“怜”“重”赋予晴光温柔而可贵的意味。随后高阁与小窗一远一近，使抽象的惜晴之情落实为光线的变化。末联不再直接写阳光，而写鸟巢变干、归鸟轻飞，以生灵的轻快回应先前的怜惜。全诗由静观到欣悦，情感随着晴意逐层舒展。"
+}

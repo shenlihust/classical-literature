@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-01005f032b4c77432c9f",
+  "version_id": "REF-01005f032b4c77432c9f:v1",
+  "title": "品令·迢迢征路",
+  "canonical_body_sha256": "b61cbf0edb998be8de7bf3dde930dedcfbe9d7c531ce1d5bee19fa4268b1eb70",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "ced71f5c72b31eae5a7631d183a092c32e6d1d723bb0997f63e41bf29e14cc36",
+    "generated_at": "2026-10-25T09:17:50.187259+00:00",
+    "raw_result_sha256": "6d05c30abc021f96955e73652d1d5078a71a351d022dfa0f739bd1d0cb7db78d",
+    "batch_run": "batch-00032-ced71f5c72b3-r6sspf6f",
+    "original_sources": [
+      {
+        "title": "品令·迢迢征路·原文底本",
+        "url": "https://haitang.app/works/468641",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "远行的路漫长遥远，我又乘着小船往金陵去。西风吹着黄叶，淡烟笼着衰草，平坦的沙洲上天色将晚。回头望那高高的城郭，每走一步，便又比前一步离它更远。",
+    "江边那朱红的门户，正是当初分别的地方，哪里忍心再去追想。今晚住进山中的旅舍，怎么承受得住这么多愁绪？只好劳烦这丝罗手巾，擦去一行行如雨的眼泪。"
+  ],
+  "annotations": [
+    {
+      "term": "迢迢",
+      "content": "形容路途遥远。"
+    },
+    {
+      "term": "小舸",
+      "content": "小船。"
+    },
+    {
+      "term": "分携",
+      "content": "分手，离别。"
+    },
+    {
+      "term": "怎生",
+      "content": "怎么，如何。"
+    },
+    {
+      "term": "揾取",
+      "content": "擦拭，拭去。"
+    }
+  ],
+  "background": "本词写乘舟前往金陵途中的离情，以秋日江行和夜宿山馆为主要场景。上片呈现远去时所见，下片回忆江边分别，并设想今夜难眠。材料未说明同行者、离别对象及具体作年，不宜据此落实某次行程。",
+  "appreciation": "“又小舸、金陵去”中的“又”给远行添上一层反复奔波的意味。西风、黄叶、衰草与将暮的平沙连成萧瑟背景，“一步远如一步”则把空间距离写成逐步增加的心理负担。下片由回望高城收束到“江边朱户”，离愁因此有了具体寄托；继而由往事转向今夜山馆，尚未到来的孤宿已令人难以承受。末句说“辛苦罗巾”，以近乎口语的拟人写泪，语气轻而情意沉。"
+}

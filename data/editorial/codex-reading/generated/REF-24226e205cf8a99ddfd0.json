@@ -1,0 +1,68 @@
+{
+  "work_id": "REF-24226e205cf8a99ddfd0",
+  "version_id": "REF-24226e205cf8a99ddfd0:v1",
+  "title": "木兰花令",
+  "canonical_body_sha256": "ae117c7da142cae1b3cb1f98a86054618ee1e840ff0dff2f6f4c5ec46f4a7c80",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "27aa35a348993ff9c966a9cd2c08cd9a2971a8f71572ea1fc5ace9bc2d15b456",
+    "generated_at": "2026-10-25T10:02:23.925092+00:00",
+    "raw_result_sha256": "9c6eccf45fc337e1dbd88c1325086a754ac0d972223d8eb0532c9d68d6c3d6c5",
+    "batch_run": "batch-00065-27aa35a34899-4oc0f8fm",
+    "original_sources": [
+      {
+        "title": "木兰花令·原文底本",
+        "url": "https://haitang.app/works/638678",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "黔中的男女趁着晴朗的白日出游，花开时节的一点寒意透过轻薄的罗袖。他们争着寻找可以穿行的石孔，说这样能够求得男孩；又买来江鱼，两条鱼用柳条穿在一起。",
+    "竹枝歌唱得动听，便把船移过去靠近听歌的人。女子依傍着眼前风光，垂着青绿色的衣袖。她斟满芦酒，指着周围和谐欢聚的情景，祝愿自己与郎君长久相守，年寿也这样绵长。"
+  ],
+  "annotations": [
+    {
+      "term": "黔中",
+      "content": "古代地域名，这里指词中民众出游的地方。"
+    },
+    {
+      "term": "花信",
+      "content": "花开的消息或时节，这里点明春日。"
+    },
+    {
+      "term": "穿石",
+      "content": "穿行石孔的求子习俗。"
+    },
+    {
+      "term": "宜男",
+      "content": "有利于生育男孩，表现当时民俗中的愿望。"
+    },
+    {
+      "term": "双贯柳",
+      "content": "两条鱼用柳条穿在一起。"
+    },
+    {
+      "term": "竹枝",
+      "content": "竹枝歌，带有地方民歌特色的歌唱形式。"
+    },
+    {
+      "term": "芦酒",
+      "content": "地方饮酒风俗中的酒，通常以芦管吸饮。"
+    },
+    {
+      "term": "谐围",
+      "content": "字面指和谐欢聚的周围情景；此处文义较简约，宜联系祝愿相守的下句理解。"
+    }
+  ],
+  "background": "这首《木兰花令》以黔中春日游乐为题材，写男女出游、穿石求子、买鱼、听歌与饮酒等活动。词中保留鲜明的地方生活和民俗气息，末尾转入男女长相守的祝愿。材料没有提供具体节日、作年及场所，个别简奥措辞也不宜强作确解。",
+  "appreciation": "上片先用晴昼与轻寒交代出游的天气，罗袖透寒使春意带着贴身的感觉。随后“争寻”“更买”连续写动作，民众的兴致由游赏转到求子、买鱼的具体生活。下片由竹枝歌引出移船，画面随歌声移动，再聚焦翠袖与酒杯。结尾把公共的节日欢游收束为与郎相守的私愿，地方风物因而有了亲切的人情温度，词意活泼而柔婉。"
+}

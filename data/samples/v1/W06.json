@@ -1,0 +1,607 @@
+{
+  "id": "W06",
+  "title": "山居秋暝",
+  "author_ids": [
+    "P08"
+  ],
+  "kind": "poem",
+  "form": "五言律诗",
+  "tune": null,
+  "status": "draft",
+  "revision": 2,
+  "script": "Hans",
+  "composition_date": null,
+  "version": {
+    "id": "W06-v1",
+    "primary_source_id": "SW06",
+    "supporting_source_ids": [
+      "SP06"
+    ],
+    "display_text": "空山新雨后，天气晚来秋。\n明月松间照，清泉石上流。\n竹喧归浣女，莲动下渔舟。\n随意春芳歇，王孙自可留。",
+    "transform_note": "简体转写，标点和段落按阅读结构整理。全文按主底本简体转写；王孙为借用古语的称谓，不直接建立人物实体。",
+    "review_status": "needs_editor_review"
+  },
+  "segments": [
+    {
+      "id": "W06-v1-title",
+      "version_id": "W06-v1",
+      "parent_id": null,
+      "kind": "title",
+      "ordinal": 0,
+      "text": "山居秋暝"
+    },
+    {
+      "id": "W06-v1-p1",
+      "version_id": "W06-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 1,
+      "text": "空山新雨后，天气晚来秋。"
+    },
+    {
+      "id": "W06-v1-p1-s1",
+      "version_id": "W06-v1",
+      "parent_id": "W06-v1-p1",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "空山新雨后，天气晚来秋。"
+    },
+    {
+      "id": "W06-v1-p2",
+      "version_id": "W06-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 2,
+      "text": "明月松间照，清泉石上流。"
+    },
+    {
+      "id": "W06-v1-p2-s1",
+      "version_id": "W06-v1",
+      "parent_id": "W06-v1-p2",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "明月松间照，清泉石上流。"
+    },
+    {
+      "id": "W06-v1-p3",
+      "version_id": "W06-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 3,
+      "text": "竹喧归浣女，莲动下渔舟。"
+    },
+    {
+      "id": "W06-v1-p3-s1",
+      "version_id": "W06-v1",
+      "parent_id": "W06-v1-p3",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "竹喧归浣女，莲动下渔舟。"
+    },
+    {
+      "id": "W06-v1-p4",
+      "version_id": "W06-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 4,
+      "text": "随意春芳歇，王孙自可留。"
+    },
+    {
+      "id": "W06-v1-p4-s1",
+      "version_id": "W06-v1",
+      "parent_id": "W06-v1-p4",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "随意春芳歇，王孙自可留。"
+    }
+  ],
+  "pronunciations": [
+    {
+      "segment_id": "W06-v1-title",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "ai_authored",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "山",
+          "reading": "shān"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "居",
+          "reading": "jū"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "秋",
+          "reading": "qiū"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "暝",
+          "reading": "míng"
+        }
+      ]
+    },
+    {
+      "segment_id": "W06-v1-p1-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "空",
+          "reading": "kōng"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "山",
+          "reading": "shān"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "新",
+          "reading": "xīn"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "雨",
+          "reading": "yǔ"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "后",
+          "reading": "hòu"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "天",
+          "reading": "tiān"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "气",
+          "reading": "qì"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "晚",
+          "reading": "wǎn"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "来",
+          "reading": "lái"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "秋",
+          "reading": "qiū"
+        }
+      ]
+    },
+    {
+      "segment_id": "W06-v1-p2-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "明",
+          "reading": "míng"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "月",
+          "reading": "yuè"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "松",
+          "reading": "sōng"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "间",
+          "reading": "jiān"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "照",
+          "reading": "zhào"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "清",
+          "reading": "qīng"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "泉",
+          "reading": "quán"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "石",
+          "reading": "shí"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "上",
+          "reading": "shàng"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "流",
+          "reading": "liú"
+        }
+      ]
+    },
+    {
+      "segment_id": "W06-v1-p3-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "竹",
+          "reading": "zhú"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "喧",
+          "reading": "xuān"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "归",
+          "reading": "guī"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "浣",
+          "reading": "huàn"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "女",
+          "reading": "nǚ"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "莲",
+          "reading": "lián"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "动",
+          "reading": "dòng"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "下",
+          "reading": "xià"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "渔",
+          "reading": "yú"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "舟",
+          "reading": "zhōu"
+        }
+      ]
+    },
+    {
+      "segment_id": "W06-v1-p4-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "随",
+          "reading": "suí"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "意",
+          "reading": "yì"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "春",
+          "reading": "chūn"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "芳",
+          "reading": "fāng"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "歇",
+          "reading": "xiē"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "王",
+          "reading": "wáng"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "孙",
+          "reading": "sūn"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "自",
+          "reading": "zì"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "可",
+          "reading": "kě"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "留",
+          "reading": "liú"
+        }
+      ]
+    }
+  ],
+  "teaching": [
+    {
+      "id": "W06-v1-tr1",
+      "kind": "translation",
+      "content": "幽静的山中刚下过雨，傍晚的天气带来了秋意。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W06-v1-p1-s1",
+          "start": 0,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": "W06-v1-tr2",
+      "kind": "translation",
+      "content": "明月从松林之间照下来，清澈的泉水在石上流淌。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W06-v1-p2-s1",
+          "start": 0,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": "W06-v1-tr3",
+      "kind": "translation",
+      "content": "竹林里传来喧笑，是洗衣的女子归来；莲叶摇动，是渔舟顺流而下。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W06-v1-p3-s1",
+          "start": 0,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": "W06-v1-tr4",
+      "kind": "translation",
+      "content": "任凭春天的花草凋谢，这里的秋景仍足以让人留下。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W06-v1-p4-s1",
+          "start": 0,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": "W06-v1-note1",
+      "kind": "annotation",
+      "term": "暝",
+      "content": "日暮，读míng。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W06-v1-title",
+          "start": 3,
+          "end": 4
+        }
+      ]
+    },
+    {
+      "id": "W06-v1-note2",
+      "kind": "annotation",
+      "term": "浣女",
+      "content": "洗衣的女子，浣读huàn。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W06-v1-p3-s1",
+          "start": 3,
+          "end": 5
+        }
+      ]
+    },
+    {
+      "id": "W06-v1-note3",
+      "kind": "annotation",
+      "term": "歇",
+      "content": "消歇、凋谢。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W06-v1-p4-s1",
+          "start": 4,
+          "end": 5
+        }
+      ]
+    },
+    {
+      "id": "W06-v1-note4",
+      "kind": "annotation",
+      "term": "王孙",
+      "content": "借用古语中的称谓，此处寄寓诗人留居山中的意愿。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W06-v1-p4-s1",
+          "start": 6,
+          "end": 8
+        }
+      ]
+    },
+    {
+      "id": "W06-v1-guide",
+      "kind": "guide",
+      "content": "山中并非没有人，空山写的是幽静感。月与泉、洗衣女与渔舟构成动静交织的晚景，最后自然引出愿意留居的心情。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W06-v1-p1",
+          "start": 0,
+          "end": 12
+        },
+        {
+          "segment_id": "W06-v1-p2",
+          "start": 0,
+          "end": 12
+        },
+        {
+          "segment_id": "W06-v1-p3",
+          "start": 0,
+          "end": 12
+        },
+        {
+          "segment_id": "W06-v1-p4",
+          "start": 0,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": "W06-v1-background",
+      "kind": "background",
+      "content": "《山居秋暝》写秋日傍晚雨后的山居景象，通常联系王维的辋川生活理解，具体写作年月不宜强定。暝点出日暮，秋点出时令，新雨则使空气、光线与水声都呈现清新感。诗人的官员身份与山居生活可以并存，不应因为作品向往山林，就认定写作时已经彻底辞官。\n\n结尾反用《楚辞·招隐士》劝王孙归来的意思，表达山中值得停留。先了解这层传统，便能看出这首写景诗并不只是记录风景，还在说明作者愿意把心安顿在哪里。",
+      "method": "ai_synthesized_from_chinese_references",
+      "status": "draft",
+      "source_ids": [
+        "EW06",
+        "EW06B"
+      ],
+      "anchors": [
+        {
+          "segment_id": "W06-v1-title",
+          "start": 0,
+          "end": 4
+        }
+      ]
+    },
+    {
+      "id": "W06-v1-appreciation",
+      "kind": "appreciation",
+      "content": "空山并非真的没有人，而是先给出一种远离尘嚣、清朗开阔的感受。明月照松与清泉流石，一上一下，一静一动；光线可以看见，水声仿佛可以听见，山居的空间由不同感官共同建立。作者没有大段解释安静，而让细节使读者自己感到安静。\n\n竹喧与莲动尤其值得慢读。诗句先写声音和动静，再揭示是浣女归来、渔舟经过，读者的认识顺序与置身山中的人相似：先有所感，再辨认来源。山居因此包含劳动与归家的生活气息，不是一处拒绝人群的空寂世界。\n\n尾联从眼前秋景转向选择。即使春芳已歇，这里的秋色与生活仍值得留恋；反用招隐典故，改变了山中不可久留的传统说法。诗的意味就在这里完成：让人愿意留下的，不只是漂亮景色，还有清净自然的生活秩序。\n\n理解这首诗，可以避免把每一景物都硬译成一种人格品质。先读清月、泉、竹、莲以及人的活动怎样互相配合，再体会诗人的留恋，情感就会从景物中自然显现。",
+      "method": "ai_synthesized_from_chinese_references",
+      "status": "draft",
+      "source_ids": [
+        "EW06",
+        "EW06B"
+      ],
+      "anchors": [
+        {
+          "segment_id": "W06-v1-title",
+          "start": 0,
+          "end": 4
+        }
+      ]
+    }
+  ],
+  "proofreading": {
+    "status": "completed",
+    "reviewer_kind": "ai",
+    "reviewed_on": "2026-10-24",
+    "scope": [
+      "固定版本古代原文对照",
+      "全篇逐字拼音语境校读",
+      "逐段译文、注释和导读复核"
+    ],
+    "source_ids": [
+      "SW06",
+      "SP06"
+    ],
+    "notes": [
+      "全文按主底本简体转写；王孙为借用古语的称谓，不直接建立人物实体。",
+      "注音初稿来自pypinyin 0.55.0，语境覆盖见editorial/pinyin-context-overrides.json；未经过人工终审。",
+      "已核对教育局普通话拼音PDF；标点、异文沿用主底本；一、不使用本调，非语流变调。"
+    ],
+    "publication_status": "unpublished"
+  }
+}

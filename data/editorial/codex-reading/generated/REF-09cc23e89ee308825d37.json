@@ -1,0 +1,52 @@
+{
+  "work_id": "REF-09cc23e89ee308825d37",
+  "version_id": "REF-09cc23e89ee308825d37:v1",
+  "title": "临江仙·夜归临皋",
+  "canonical_body_sha256": "bc5bfb4453b4d6d236317747776caaec2b113df6f6f3629928a104fa69f6f2a4",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "6437f3aba50f3d8b72715cf8773e8b4484ffb2f37aa26d5d921188298df665b0",
+    "generated_at": "2026-10-25T09:30:13.448814+00:00",
+    "raw_result_sha256": "ae49525a08d77800345da503a21bdfe585ef7a980f35f805a18aa074223cdf2e",
+    "batch_run": "batch-00040-6437f3aba50f-g678i0ua",
+    "original_sources": [
+      {
+        "title": "临江仙·夜归临皋·原文底本",
+        "url": "https://haitang.app/works/10001",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "夜里在东坡饮酒，醒了又醉，回来时大约已是三更。家童早已鼾声如雷，怎么敲门都不答应，我便倚着手杖听江水的声音。",
+    "常常遗憾自己不能自主支配这副身躯，什么时候才能忘掉忙碌纷扰的追逐？夜深了，风也停了，绸纹般的水波渐渐平静。真想就此驾着小船远去，把余下的人生寄托在江海之间。"
+  ],
+  "annotations": [
+    {
+      "term": "仿佛",
+      "content": "约莫，大概。"
+    },
+    {
+      "term": "营营",
+      "content": "为名利、事务奔忙不休的样子。"
+    },
+    {
+      "term": "夜阑",
+      "content": "夜深。"
+    },
+    {
+      "term": "縠纹",
+      "content": "细绉纱上的纹路，这里比喻细密的水波。"
+    }
+  ],
+  "background": "词题点明夜间归返临皋的情境，正文由东坡饮酒写到门外听江，再引出摆脱世务、泛舟江海的愿望。这是一首把生活片段与内心感慨相结合的词。所给材料未交代具体作年，不能据此补定详细经历。",
+  "appreciation": "上片先用“醒复醉”写饮酒后的状态，再以家童“鼻息已雷鸣”形成略带诙谐的生活场面。“敲门都不应”使行动停住，“倚杖听江声”便将外在阻碍转为独处的契机。下片由“此身非我有”直陈不能自主的苦闷，“营营”点出精神负担。待风静波平，心境也转向开阔；末尾小舟远逝的想象，将片刻清静推进为安顿余生的愿望。"
+}

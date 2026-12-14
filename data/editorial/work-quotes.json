@@ -1,0 +1,349 @@
+{
+  "revision": 2,
+  "selection_method": "AI 根据常见文学阅读知识选编候选佳句，再逐字核对本项目已有原文；未抓取海棠名句名单，未逐条核验流传度或权威选本依据。",
+  "quotes": [
+    {
+      "id": "Q-W01-01",
+      "work_version_id": "W01-v1",
+      "text": "举头望明月，低头思故乡。",
+      "selection_note": "AI 根据常见文学阅读知识选编，引用已与本项目原文逐字核对；未逐条核验流传度或权威选本依据，不代表完整名句名单或客观排名。",
+      "anchors": [
+        {
+          "segment_id": "W01-v1-p2-s1",
+          "start_offset": 0,
+          "end_offset": 12
+        }
+      ]
+    },
+    {
+      "id": "Q-W02-01",
+      "work_version_id": "W02-v1",
+      "text": "飞流直下三千尺，疑是银河落九天。",
+      "selection_note": "AI 根据常见文学阅读知识选编，引用已与本项目原文逐字核对；未逐条核验流传度或权威选本依据，不代表完整名句名单或客观排名。",
+      "anchors": [
+        {
+          "segment_id": "W02-v1-p2-s1",
+          "start_offset": 0,
+          "end_offset": 16
+        }
+      ]
+    },
+    {
+      "id": "Q-W03-01",
+      "work_version_id": "W03-v1",
+      "text": "天生我材必有用，千金散尽还复来。",
+      "selection_note": "AI 根据常见文学阅读知识选编，引用已与本项目原文逐字核对；未逐条核验流传度或权威选本依据，不代表完整名句名单或客观排名。",
+      "anchors": [
+        {
+          "segment_id": "W03-v1-p2-s2",
+          "start_offset": 0,
+          "end_offset": 16
+        }
+      ]
+    },
+    {
+      "id": "Q-W03-02",
+      "work_version_id": "W03-v1",
+      "text": "人生得意须尽欢，莫使金樽空对月。",
+      "selection_note": "AI 根据常见文学阅读知识选编，引用已与本项目原文逐字核对；未逐条核验流传度或权威选本依据，不代表完整名句名单或客观排名。",
+      "anchors": [
+        {
+          "segment_id": "W03-v1-p2-s1",
+          "start_offset": 0,
+          "end_offset": 16
+        }
+      ]
+    },
+    {
+      "id": "Q-W04-01",
+      "work_version_id": "W04-v1",
+      "text": "烽火连三月，家书抵万金。",
+      "selection_note": "AI 根据常见文学阅读知识选编，引用已与本项目原文逐字核对；未逐条核验流传度或权威选本依据，不代表完整名句名单或客观排名。",
+      "anchors": [
+        {
+          "segment_id": "W04-v1-p3-s1",
+          "start_offset": 0,
+          "end_offset": 12
+        }
+      ]
+    },
+    {
+      "id": "Q-W05-01",
+      "work_version_id": "W05-v1",
+      "text": "无边落木萧萧下，不尽长江滚滚来。",
+      "selection_note": "AI 根据常见文学阅读知识选编，引用已与本项目原文逐字核对；未逐条核验流传度或权威选本依据，不代表完整名句名单或客观排名。",
+      "anchors": [
+        {
+          "segment_id": "W05-v1-p2-s1",
+          "start_offset": 0,
+          "end_offset": 16
+        }
+      ]
+    },
+    {
+      "id": "Q-W06-01",
+      "work_version_id": "W06-v1",
+      "text": "明月松间照，清泉石上流。",
+      "selection_note": "AI 根据常见文学阅读知识选编，引用已与本项目原文逐字核对；未逐条核验流传度或权威选本依据，不代表完整名句名单或客观排名。",
+      "anchors": [
+        {
+          "segment_id": "W06-v1-p2-s1",
+          "start_offset": 0,
+          "end_offset": 12
+        }
+      ]
+    },
+    {
+      "id": "Q-W07-01",
+      "work_version_id": "W07-v1",
+      "text": "空山不见人，但闻人语响。",
+      "selection_note": "AI 根据常见文学阅读知识选编，引用已与本项目原文逐字核对；未逐条核验流传度或权威选本依据，不代表完整名句名单或客观排名。",
+      "anchors": [
+        {
+          "segment_id": "W07-v1-p1-s1",
+          "start_offset": 0,
+          "end_offset": 12
+        }
+      ]
+    },
+    {
+      "id": "Q-W08-01",
+      "work_version_id": "W08-v1",
+      "text": "不识庐山真面目，只缘身在此山中。",
+      "selection_note": "AI 根据常见文学阅读知识选编，引用已与本项目原文逐字核对；未逐条核验流传度或权威选本依据，不代表完整名句名单或客观排名。",
+      "anchors": [
+        {
+          "segment_id": "W08-v1-p2-s1",
+          "start_offset": 0,
+          "end_offset": 16
+        }
+      ]
+    },
+    {
+      "id": "Q-W09-01",
+      "work_version_id": "W09-v1",
+      "text": "明月几时有？把酒问青天。",
+      "selection_note": "AI 根据常见文学阅读知识选编，引用已与本项目原文逐字核对；未逐条核验流传度或权威选本依据，不代表完整名句名单或客观排名。",
+      "anchors": [
+        {
+          "segment_id": "W09-v1-p2-s1",
+          "start_offset": 0,
+          "end_offset": 6
+        },
+        {
+          "segment_id": "W09-v1-p2-s2",
+          "start_offset": 0,
+          "end_offset": 6
+        }
+      ]
+    },
+    {
+      "id": "Q-W09-02",
+      "work_version_id": "W09-v1",
+      "text": "人有悲欢离合，月有阴晴圆缺，此事古难全。",
+      "selection_note": "AI 根据常见文学阅读知识选编，引用已与本项目原文逐字核对；未逐条核验流传度或权威选本依据，不代表完整名句名单或客观排名。",
+      "anchors": [
+        {
+          "segment_id": "W09-v1-p3-s3",
+          "start_offset": 0,
+          "end_offset": 20
+        }
+      ]
+    },
+    {
+      "id": "Q-W09-03",
+      "work_version_id": "W09-v1",
+      "text": "但愿人长久，千里共婵娟。",
+      "selection_note": "AI 根据常见文学阅读知识选编，引用已与本项目原文逐字核对；未逐条核验流传度或权威选本依据，不代表完整名句名单或客观排名。",
+      "anchors": [
+        {
+          "segment_id": "W09-v1-p3-s4",
+          "start_offset": 0,
+          "end_offset": 12
+        }
+      ]
+    },
+    {
+      "id": "Q-W10-01",
+      "work_version_id": "W10-v1",
+      "text": "清风徐来，水波不兴。",
+      "selection_note": "AI 根据常见文学阅读知识选编，引用已与本项目原文逐字核对；未逐条核验流传度或权威选本依据，不代表完整名句名单或客观排名。",
+      "anchors": [
+        {
+          "segment_id": "W10-v1-p1-s2",
+          "start_offset": 0,
+          "end_offset": 10
+        }
+      ]
+    },
+    {
+      "id": "Q-W10-02",
+      "work_version_id": "W10-v1",
+      "text": "哀吾生之须臾，羡长江之无穷。",
+      "selection_note": "AI 根据常见文学阅读知识选编，引用已与本项目原文逐字核对；未逐条核验流传度或权威选本依据，不代表完整名句名单或客观排名。",
+      "anchors": [
+        {
+          "segment_id": "W10-v1-p3-s7",
+          "start_offset": 0,
+          "end_offset": 14
+        }
+      ]
+    },
+    {
+      "id": "Q-W11-01",
+      "work_version_id": "W11-v1",
+      "text": "庭下如积水空明，水中藻荇交横，盖竹柏影也。",
+      "selection_note": "AI 根据常见文学阅读知识选编，引用已与本项目原文逐字核对；未逐条核验流传度或权威选本依据，不代表完整名句名单或客观排名。",
+      "anchors": [
+        {
+          "segment_id": "W11-v1-p2-s1",
+          "start_offset": 0,
+          "end_offset": 21
+        }
+      ]
+    },
+    {
+      "id": "Q-W12-01",
+      "work_version_id": "W12-v1",
+      "text": "文者，气之所形",
+      "selection_note": "AI 根据常见文学阅读知识选编，引用已与本项目原文逐字核对；未逐条核验流传度或权威选本依据，不代表完整名句名单或客观排名。",
+      "anchors": [
+        {
+          "segment_id": "W12-v1-p1-s1",
+          "start_offset": 18,
+          "end_offset": 25
+        }
+      ]
+    },
+    {
+      "id": "Q-W13-01",
+      "work_version_id": "W13-v1",
+      "text": "以地事秦，犹抱薪救火，薪不尽，火不灭。",
+      "selection_note": "AI 根据常见文学阅读知识选编，引用已与本项目原文逐字核对；未逐条核验流传度或权威选本依据，不代表完整名句名单或客观排名。",
+      "anchors": [
+        {
+          "segment_id": "W13-v1-p2-s9",
+          "start_offset": 5,
+          "end_offset": 24
+        }
+      ]
+    },
+    {
+      "id": "Q-W14-01",
+      "work_version_id": "W14-v1",
+      "text": "不以物喜，不以己悲。",
+      "selection_note": "AI 根据常见文学阅读知识选编，引用已与本项目原文逐字核对；未逐条核验流传度或权威选本依据，不代表完整名句名单或客观排名。",
+      "anchors": [
+        {
+          "segment_id": "W14-v1-p5-s3",
+          "start_offset": 0,
+          "end_offset": 10
+        }
+      ]
+    },
+    {
+      "id": "Q-W14-02",
+      "work_version_id": "W14-v1",
+      "text": "先天下之忧而忧，后天下之乐而乐",
+      "selection_note": "AI 根据常见文学阅读知识选编，引用已与本项目原文逐字核对；未逐条核验流传度或权威选本依据，不代表完整名句名单或客观排名。",
+      "anchors": [
+        {
+          "segment_id": "W14-v1-p5-s6",
+          "start_offset": 4,
+          "end_offset": 19
+        }
+      ]
+    },
+    {
+      "id": "Q-W15-01",
+      "work_version_id": "W15-v1",
+      "text": "浊酒一杯家万里，燕然未勒归无计。",
+      "selection_note": "AI 根据常见文学阅读知识选编，引用已与本项目原文逐字核对；未逐条核验流传度或权威选本依据，不代表完整名句名单或客观排名。",
+      "anchors": [
+        {
+          "segment_id": "W15-v1-p2-s1",
+          "start_offset": 0,
+          "end_offset": 16
+        }
+      ]
+    },
+    {
+      "id": "Q-W16-01",
+      "work_version_id": "W16-v1",
+      "text": "醉翁之意不在酒，在乎山水之间也。",
+      "selection_note": "AI 根据常见文学阅读知识选编，引用已与本项目原文逐字核对；未逐条核验流传度或权威选本依据，不代表完整名句名单或客观排名。",
+      "anchors": [
+        {
+          "segment_id": "W16-v1-p1-s11",
+          "start_offset": 0,
+          "end_offset": 16
+        }
+      ]
+    },
+    {
+      "id": "Q-W17-01",
+      "work_version_id": "W17-v1",
+      "text": "百忧感其心，万事劳其形。",
+      "selection_note": "AI 根据常见文学阅读知识选编，引用已与本项目原文逐字核对；未逐条核验流传度或权威选本依据，不代表完整名句名单或客观排名。",
+      "anchors": [
+        {
+          "segment_id": "W17-v1-p5-s4",
+          "start_offset": 0,
+          "end_offset": 12
+        }
+      ]
+    },
+    {
+      "id": "Q-W18-01",
+      "work_version_id": "W18-v1",
+      "text": "久在樊笼里，复得返自然。",
+      "selection_note": "AI 根据常见文学阅读知识选编，引用已与本项目原文逐字核对；未逐条核验流传度或权威选本依据，不代表完整名句名单或客观排名。",
+      "anchors": [
+        {
+          "segment_id": "W18-v1-p10-s1",
+          "start_offset": 0,
+          "end_offset": 12
+        }
+      ]
+    },
+    {
+      "id": "Q-W19-01",
+      "work_version_id": "W19-v1",
+      "text": "黄发垂髫，并怡然自乐。",
+      "selection_note": "AI 根据常见文学阅读知识选编，引用已与本项目原文逐字核对；未逐条核验流传度或权威选本依据，不代表完整名句名单或客观排名。",
+      "anchors": [
+        {
+          "segment_id": "W19-v1-p2-s8",
+          "start_offset": 0,
+          "end_offset": 11
+        }
+      ]
+    },
+    {
+      "id": "Q-W20-01",
+      "work_version_id": "W20-v1",
+      "text": "师者，所以传道受业解惑也。",
+      "selection_note": "AI 根据常见文学阅读知识选编，引用已与本项目原文逐字核对；未逐条核验流传度或权威选本依据，不代表完整名句名单或客观排名。",
+      "anchors": [
+        {
+          "segment_id": "W20-v1-p1-s2",
+          "start_offset": 0,
+          "end_offset": 13
+        }
+      ]
+    },
+    {
+      "id": "Q-W20-02",
+      "work_version_id": "W20-v1",
+      "text": "闻道有先后，术业有专攻",
+      "selection_note": "AI 根据常见文学阅读知识选编，引用已与本项目原文逐字核对；未逐条核验流传度或权威选本依据，不代表完整名句名单或客观排名。",
+      "anchors": [
+        {
+          "segment_id": "W20-v1-p6-s4",
+          "start_offset": 18,
+          "end_offset": 29
+        }
+      ]
+    }
+  ]
+}

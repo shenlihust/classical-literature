@@ -1,0 +1,62 @@
+{
+  "work_id": "SCH-971f0f688cc2fa057b39",
+  "version_id": "SCH-971f0f688cc2fa057b39:v1",
+  "title": "听蜀僧濬弹琴",
+  "canonical_body_sha256": "8d64af3c346fbd22401528c475cbf57c932716466298aed122f764f5ac13d7f7",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "45f2daedba982016143e52df5167fdcead05301193205e898212872fb91748e5",
+    "generated_at": "2026-10-25T08:52:14.704028+00:00",
+    "raw_result_sha256": "932073b289c9e2eebb274707c835e6f926f233caf0ef87798c0737762fa6374a",
+    "batch_run": "batch-00013-45f2daedba98-lol0umkr",
+    "original_sources": [
+      {
+        "title": "听蜀僧濬弹琴·原文底本",
+        "url": "https://haitang.app/works/10218",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "蜀地的僧人怀抱名琴，从峨眉山向西而下。",
+    "他为我挥手拨弦一奏，仿佛听见千山万壑间的松涛。",
+    "我的羁旅之心仿佛被流水般的琴声洗净，琴音的余响融入秋日的钟声。",
+    "不知不觉间，青山已进入暮色，秋云也暗暗地重叠了好几层。"
+  ],
+  "annotations": [
+    {
+      "term": "绿绮",
+      "content": "古代名琴的名称，这里借指僧人所抱的好琴。"
+    },
+    {
+      "term": "一挥手",
+      "content": "挥手拨弦，指开始弹琴。"
+    },
+    {
+      "term": "万壑松",
+      "content": "千山万壑间松林的涛声，用来比喻琴声的宏阔。"
+    },
+    {
+      "term": "客心",
+      "content": "旅居在外之人的心绪。"
+    },
+    {
+      "term": "流水",
+      "content": "以流水形容琴声，也使人联想到古琴曲《流水》及知音之意。"
+    },
+    {
+      "term": "霜钟",
+      "content": "秋日的钟声，与诗中的秋云相应。"
+    }
+  ],
+  "background": "这首五言律诗围绕听蜀僧濬弹琴的经历展开，以峨眉山交代弹琴者的来处，以秋山暮色写听琴时的环境。诗重在表现琴声造成的听觉想象与心境变化。材料没有说明具体会面地点、作年以及僧濬的更多生平情况。",
+  "appreciation": "首联从“抱绿绮”的人物形象起笔，琴与峨眉山相连，带出山林气息。“一挥手”动作简洁，紧接“万壑松”却展开雄浑的声音世界，形成强烈伸展。颈联以“洗”写琴声进入内心的作用，再让余音与钟声交融，使音乐仿佛延续到周围天地。尾联不直说演奏高妙，而写听者浑然不觉山暮云暗，以时间悄然流逝证明沉浸之深，也使全诗从琴声自然归于寂静的秋景。"
+}

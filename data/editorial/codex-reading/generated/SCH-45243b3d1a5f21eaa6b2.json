@@ -1,0 +1,71 @@
+{
+  "work_id": "SCH-45243b3d1a5f21eaa6b2",
+  "version_id": "SCH-45243b3d1a5f21eaa6b2:v1",
+  "title": "学弈",
+  "canonical_body_sha256": "91c50797e7911da869f473d14fad908544b2fcf6e91f62510f77991fab8f1ac2",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "bf3713e5859b863d55226e357efd80b01e58fdbe5215b57a874b05e7eb7f3413",
+    "generated_at": "2026-10-25T08:39:49.786155+00:00",
+    "raw_result_sha256": "e7338908de6476fe0f188ebd143a666983e4eea508d44929bdce3d6b85b4253c",
+    "batch_run": "batch-00003-bf3713e5859b-o_tx0qni",
+    "original_sources": [
+      {
+        "title": "学弈·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "弈秋是全国擅长下棋的人。",
+    "让弈秋教两个人下棋，其中一个专心一意，只听弈秋的教导；另一个虽然也在听，心里却一直想着有天鹅将要飞来，想拉弓搭上系着丝绳的箭去射它。",
+    "后一个人虽然和前一个人一起学习，却比不上前一个人。",
+    "这是因为他的智力不如前一个人吗？",
+    "回答说：不是这样的。"
+  ],
+  "annotations": [
+    {
+      "term": "弈",
+      "content": "下围棋。"
+    },
+    {
+      "term": "通国",
+      "content": "全国。"
+    },
+    {
+      "term": "诲",
+      "content": "教导。"
+    },
+    {
+      "term": "惟弈秋之为听",
+      "content": "只听弈秋的教导，强调专心听讲。"
+    },
+    {
+      "term": "鸿鹄",
+      "content": "天鹅。"
+    },
+    {
+      "term": "援",
+      "content": "引、拉，这里指拿起弓并拉弓。"
+    },
+    {
+      "term": "缴",
+      "content": "系在箭上的丝绳，这里连同箭一起说。"
+    },
+    {
+      "term": "与",
+      "content": "同“欤”，句末语气词，表示疑问。"
+    }
+  ],
+  "background": "这是孟子借学棋阐明道理的说理短文。故事安排两名学生接受同一位名手的教导，以听讲时不同的心思解释学习效果的差异。所给文字没有进一步交代谈话对象和论说上下文，可确定的重点是专心与分心的对照，不宜增添人物经历。",
+  "appreciation": "开篇先强调弈秋“通国之善弈”，保证教师水平相同；继而以“其一人”“一人”并列，集中展示两种听讲状态。专心者只写一句，分心者却展开想象鸿鹄、拉弓射鸟的心理过程，使注意力偏离课堂的情形格外鲜明。“俱学”而“弗若”形成结果上的反差，末尾再设问排除智力不足的解释。全文不铺陈学棋细节，而以严格的对照把成效差异指向是否专注，论意清楚有力。"
+}

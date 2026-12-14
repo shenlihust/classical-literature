@@ -1,0 +1,66 @@
+{
+  "work_id": "SCH-4f2a1270448b029bdc1b",
+  "version_id": "SCH-4f2a1270448b029bdc1b:v1",
+  "title": "南湖早春",
+  "canonical_body_sha256": "3f3dad9a5de1420e01c112bc3aeab6a7dfa77fc61979acdc66da10f05ffc4a87",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "b34452bc7723bfeb504d0246b42128d5d0202718921b4f59e6442a36c4476e8e",
+    "generated_at": "2026-10-25T08:37:37.889293+00:00",
+    "raw_result_sha256": "e8e4d246a17e02512a8c67453e53bd894bcd10403eafa2c91835a9e8c55e6b67",
+    "batch_run": "batch-00004-b34452bc7723-i43u3x1r",
+    "original_sources": [
+      {
+        "title": "南湖早春·原文底本",
+        "url": "https://haitang.app/works/78532",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "风向转变，云层散开，雨后刚刚放晴；夕阳的光辉映照湖边，又温暖又明亮。",
+    "山杏开花，细碎的红色错落地点缀其间；水中的蘋草新生，一片嫩绿平平铺展开来。",
+    "白雁低垂着翅膀，飞起来仍显得沉重；黄鹂舌头还不灵便，鸣声尚未婉转成调。",
+    "并不是说江南的春天不好，只是我年年衰弱多病，欣赏春景的兴致也随之减少。"
+  ],
+  "annotations": [
+    {
+      "term": "风回",
+      "content": "风向回转，天气随之出现变化。"
+    },
+    {
+      "term": "返照",
+      "content": "夕阳映照的光。"
+    },
+    {
+      "term": "碎红",
+      "content": "细碎、零星的红色，指初开的山杏花。"
+    },
+    {
+      "term": "水蘋",
+      "content": "生于水中的蘋草，是诗中铺展新绿的水生植物。"
+    },
+    {
+      "term": "舌涩",
+      "content": "鸣叫还不流利婉转，以舌头不灵便形容早春黄鹂的声音。"
+    },
+    {
+      "term": "不道",
+      "content": "不是说，并非认为。"
+    },
+    {
+      "term": "心情",
+      "content": "这里指游赏春景的兴致。"
+    }
+  ],
+  "background": "白居易这首七言律诗围绕南湖早春展开，记录雨后放晴时湖边的光色、花草和鸟态。末联点出衰病使赏春兴致减退，形成美景与个人感受之间的张力。材料未明确南湖的具体所在及作诗年份，不宜据题名补入未经交代的经历。",
+  "appreciation": "首联由风回、云断写到雨晴、返照，天气转明的过程也让湖边获得暖意。颔联以“乱点”写山杏的零星红花，以“平铺”写水蘋的连片新绿，点与面的安排使景色有了层次。颈联的白雁飞重、黄鹂语涩，细致捕捉早春尚未舒展的生命状态。结尾“不道”先肯定春光，再道出衰病减兴，前面越是写得明丽，末尾无法尽情领受春色的惆怅便越清楚。"
+}

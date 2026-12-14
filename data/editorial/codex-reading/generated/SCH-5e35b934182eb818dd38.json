@@ -1,0 +1,73 @@
+{
+  "work_id": "SCH-5e35b934182eb818dd38",
+  "version_id": "SCH-5e35b934182eb818dd38:v1",
+  "title": "书戴高画牛",
+  "canonical_body_sha256": "b5301898aef214c1fa93d2b570239e28159abdcbe14abb214c41d670722e4bc7",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "cdd566e1e2b1add76eb01bc5257ac2c6831afb89e42412872aacbbee406e3622",
+    "generated_at": "2026-10-25T08:43:51.982044+00:00",
+    "raw_result_sha256": "cc6758377b553b8cdb40964af239de695f9ace6d6d6af02fd3a6c7de033d4a45",
+    "batch_run": "batch-00006-cdd566e1e2b1-3cl0lzbn",
+    "original_sources": [
+      {
+        "title": "书戴高画牛·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "蜀地有一位杜处士，喜爱书法和绘画，珍藏的作品以百件计算。",
+    "其中有戴嵩画的一轴《牛》，他尤其喜爱，用锦缎做画套，用玉装饰卷轴，经常随身带着。",
+    "一天，他晾晒书画，有个牧童看见这幅画，拍着手大笑，说：“这幅画画的是牛在争斗。",
+    "牛争斗时，力气用在角上，尾巴会夹进两条后腿之间；现在画中的牛却摆着尾巴争斗，画错了。”",
+    "杜处士笑着认为他说得对。",
+    "古话说：“耕田的事应当问男仆，织布的事应当问女仆。”",
+    "这话的道理是不能改变的。"
+  ],
+  "annotations": [
+    {
+      "term": "处士",
+      "content": "对未出仕读书人的称呼，文中用以称杜姓藏画者。"
+    },
+    {
+      "term": "所宝",
+      "content": "所珍藏、所珍视的书画作品。"
+    },
+    {
+      "term": "锦囊玉轴",
+      "content": "用锦缎做画套、用玉装饰卷轴，表现收藏者的珍爱。"
+    },
+    {
+      "term": "曝",
+      "content": "放在日光下晾晒。"
+    },
+    {
+      "term": "拊掌",
+      "content": "拍手。"
+    },
+    {
+      "term": "搐",
+      "content": "收缩，指牛尾巴向内缩夹。"
+    },
+    {
+      "term": "掉尾",
+      "content": "摆动尾巴。"
+    },
+    {
+      "term": "然之",
+      "content": "认为他说得对；然，认为正确。"
+    }
+  ],
+  "background": "所给标题中的“戴高”与正文的“戴嵩”不一致，内容整理依正文展开。这是一篇围绕藏画、观画写成的短文，以牧童指出斗牛画的问题，说明实际经验对于判断的重要。材料未提供写作时间与地点，也不足以核定题名差异的来源。",
+  "appreciation": "文章先写杜处士收藏丰富，又以“锦囊玉轴”“常以自随”突出他对画的珍爱，为牧童的“大笑”蓄势。牧童并非笼统否定，而是抓住用角发力、尾巴内缩与画中“掉尾”的矛盾，给出具体理由。处士“笑而然之”，使冲突化为坦然接受指正，也显出其可取之处。结尾以耕织古语归纳故事，把欣赏名作引向向熟悉实务者求教的道理，叙事简短，转折鲜明。"
+}

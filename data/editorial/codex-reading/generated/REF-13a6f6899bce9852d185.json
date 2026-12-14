@@ -1,0 +1,58 @@
+{
+  "work_id": "REF-13a6f6899bce9852d185",
+  "version_id": "REF-13a6f6899bce9852d185:v1",
+  "title": "简卢陟",
+  "canonical_body_sha256": "c658e1c5318463f336421e4dea9b0aa46d9a75d8510ab309e2e0dfe21ccaea61",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "3ab464f86225f073ed0088a817414211118e2823798dcff7bb45129270babd6d",
+    "generated_at": "2026-10-25T09:41:54.359710+00:00",
+    "raw_result_sha256": "2a7471b35c06f2ba6e41c9057d72fe44f80f50632c1ed19b787fd11d142693a0",
+    "batch_run": "batch-00049-3ab464f86225-5zafau7s",
+    "original_sources": [
+      {
+        "title": "简卢陟·原文底本",
+        "url": "https://haitang.app/works/11414",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "可惜这高雅的《白雪》曲，始终没有遇到能够赏识它的知音。",
+    "你在军旅之中忧惧不安，在淮海一带困顿辗转，白白消磨着岁月。",
+    "山涧旁的树木还含着清晨的雨水，山鸟在将尽的春光里婉转鸣叫。",
+    "我这里有一瓢酒，可以用来慰藉你奔波劳顿的辛苦。"
+  ],
+  "annotations": [
+    {
+      "term": "白雪曲",
+      "content": "古代高雅曲调，诗中用来比喻不易被人赏识的才华。"
+    },
+    {
+      "term": "恓惶",
+      "content": "忧虑不安、处境困苦的样子。"
+    },
+    {
+      "term": "蹉跎",
+      "content": "光阴虚度，事情未能有所进展。"
+    },
+    {
+      "term": "哢",
+      "content": "鸟婉转鸣叫。"
+    },
+    {
+      "term": "风尘",
+      "content": "指奔波途中和世事纷扰所带来的劳苦。"
+    }
+  ],
+  "background": "题中“简”表明这是一首寄赠卢陟的诗。作品从才华无人赏识写到军旅困顿，继而以暮春山景和一瓢酒表达慰问。正文能够确认的是友人间的怜惜与关怀，至于具体作年、寄赠地点及卢陟当时的详细职任，材料不足以确定。",
+  "appreciation": "开头以“白雪曲”比拟高才，以“未遇知音”点出失意的根本。“恓惶”“蹉跎”连用，使军旅与淮海不只是地点，也成为不安和岁月流逝的背景。第三联忽然转入朝雨、涧树、山鸟，清润的景色让沉重的情绪稍稍舒缓，“馀春”又暗含光阴将尽的惆怅。结尾不作空泛劝慰，只说“我有一瓢酒”，用朴素而具体的相待，把对友人才遇的同情收束为可亲的情谊。"
+}

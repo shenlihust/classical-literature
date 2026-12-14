@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-0933b5c6c65ab258d101",
+  "version_id": "REF-0933b5c6c65ab258d101:v1",
+  "title": "西江月·用惠洪韵",
+  "canonical_body_sha256": "d360de965d0e64c51038eff47f1547b5de0a7186e1fd86131c0fbbbd4daffa72",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "5890b318a006251af2818273173f952fcdcc357333244beaae70ec120037697c",
+    "generated_at": "2026-10-25T09:26:39.082653+00:00",
+    "raw_result_sha256": "3f5c00efe1690349c322c06b42500d8b97c9bc919c987ee2766a45c9757ed11e",
+    "batch_run": "batch-00039-5890b318a006-6h0uzwz7",
+    "original_sources": [
+      {
+        "title": "西江月·用惠洪韵·原文底本",
+        "url": "https://haitang.app/works/577687",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "细细的清风轻摇竹枝，悠长的暖日催开鲜花。幽香的帷帐中，人深深醉卧；娇媚的话语和柔美的声音婉转动听。",
+    "声音柔美婉转，话语娇媚；家中人醉卧在深深的帷帐里。芬芳的花朵在温暖悠长的日光中开放，竹枝随着细细的清风轻轻摇动。"
+  ],
+  "annotations": [
+    {
+      "term": "迟迟",
+      "content": "舒缓悠长的样子，这里写春日和暖而漫长。"
+    },
+    {
+      "term": "香帏",
+      "content": "带着香气的帷帐。"
+    },
+    {
+      "term": "娅姹",
+      "content": "形容声音娇柔婉转。"
+    },
+    {
+      "term": "姹娅",
+      "content": "与“娅姹”意义相近，形容娇美悦耳的声音，也配合全词的回文安排。"
+    },
+    {
+      "term": "撼",
+      "content": "摇动，此处指清风轻摇竹枝。"
+    }
+  ],
+  "background": "题目中的“用惠洪韵”表明这是一首依照惠洪词韵写成的作品。正文描写清风、暖日、竹花与帷帐中的醉卧、娇语，下片又把上片文字倒转重组，具有回文词的形式特点。具体唱和缘由、人物及创作时间，所给材料不能确定。",
+  "appreciation": "上片先由清风摇竹、暖日开花写外景，再进入香帏醉卧与娇声媚语，空间从庭外转向室内。下片循相反方向展开，从声音和醉卧回到花、日、竹、风，构成往复回环。逐字倒转并非机械重复：“风清撼竹”变为“竹撼清风”，景物在句中的位置随之改变，阅读感受也重新流动。“细细”“迟迟”的叠字维持舒缓节奏，使精巧的文字游戏与慵懒温柔的春日气息相互配合。"
+}

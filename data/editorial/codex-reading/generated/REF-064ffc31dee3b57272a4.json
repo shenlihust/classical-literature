@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-064ffc31dee3b57272a4",
+  "version_id": "REF-064ffc31dee3b57272a4:v1",
+  "title": "除夜自石湖归苕溪十首（其一）",
+  "canonical_body_sha256": "b063219991ee0dd177edb855873f991b81cfeadd026a9a83f6d8f9b0460fd361",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "261a2dfcea3d78338cd842412a7cbe2a5029b2c75177590dfe0eb72c35cd33d0",
+    "generated_at": "2026-10-25T09:24:43.473393+00:00",
+    "raw_result_sha256": "153b9d3adce461832d74f8910a945340dbe870b07a5de1f5c09844202352d337",
+    "batch_run": "batch-00036-261a2dfcea3d-dtjvat68",
+    "original_sources": [
+      {
+        "title": "除夜自石湖归苕溪十首（其一）·原文底本",
+        "url": "https://haitang.app/works/485661",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "细小的青草穿出沙土，积雪已经消融了一半；昔日吴宫所在一带烟霭清冷，水流迢迢伸向远方。",
+    "竹林里的梅花无人看见，却让风把它的清香吹送了一整夜，送过那座石桥。"
+  ],
+  "annotations": [
+    {
+      "term": "穿沙",
+      "content": "穿过沙土长出，写细草初生。"
+    },
+    {
+      "term": "销",
+      "content": "消融。"
+    },
+    {
+      "term": "吴宫",
+      "content": "古代吴地宫苑的称谓，这里点染吴地景物及其历史气息。"
+    },
+    {
+      "term": "迢迢",
+      "content": "遥远绵长的样子，形容水路伸向远方。"
+    },
+    {
+      "term": "吹香",
+      "content": "风吹送花香。"
+    }
+  ],
+  "background": "题目写明除夕从石湖返回苕溪，本篇是十首组诗中的第一首。诗中半融积雪与初生细草相映，竹梅的香气又使寒夜带出春意。正文只呈现归途中景物，具体年份、路线细节及沿途交游，均不能由所给材料确定。",
+  "appreciation": "“细草穿沙”以细小动作写新生，“雪半销”则让冬尽春来的变化停在将成未成之间。第二句转入“烟冷”“水迢迢”，景物由近而远，夜行的清寒与空阔随之展开。后两句另换感官：梅花藏在竹中，视觉上“无人见”，香气却越过石桥抵达行人。“一夜”延长了这种无声的存在，既回应除夜，也使幽独的归程浸润在清香与生意之中。"
+}

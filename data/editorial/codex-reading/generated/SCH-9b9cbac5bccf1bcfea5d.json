@@ -1,0 +1,62 @@
+{
+  "work_id": "SCH-9b9cbac5bccf1bcfea5d",
+  "version_id": "SCH-9b9cbac5bccf1bcfea5d:v1",
+  "title": "鹊桥仙·纤云弄巧",
+  "canonical_body_sha256": "a37b22325b219f94dd20b1342f7e15b039cb8b3d64ab7d3c19ae5bcc527b0322",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "930a0cc671cd3006bc9cb2ab805c096018bc84d6976d04a5928f28b14d846a81",
+    "generated_at": "2026-10-25T08:55:04.011071+00:00",
+    "raw_result_sha256": "2273dd58841255c0423be33fac95dd3ce5821840295b7f94a564892ff7b0b58f",
+    "batch_run": "batch-00014-930a0cc671cd-g0two0_6",
+    "original_sources": [
+      {
+        "title": "鹊桥仙·纤云弄巧·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems_highschool.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "纤细的云彩变幻出精巧的花样，飞驰的星星传递离别的愁情；他们悄悄渡过遥远的银河。",
+    "在秋风清凉、露珠晶莹的时节相逢一次，便胜过人世间无数次的相聚。",
+    "柔情像流水一样绵绵不尽，美好的相会又像梦一样短暂，怎忍心回望那踏上鹊桥、分别归去的道路？",
+    "两个人的感情如果能够长久不变，又何必一定要朝朝暮暮相守呢？"
+  ],
+  "annotations": [
+    {
+      "term": "纤云",
+      "content": "轻细的云彩。"
+    },
+    {
+      "term": "弄巧",
+      "content": "展现巧妙的变化，兼与织女的巧艺相呼应。"
+    },
+    {
+      "term": "银汉",
+      "content": "银河，牛郎织女传说中阻隔二人的天河。"
+    },
+    {
+      "term": "金风玉露",
+      "content": "秋风与清露，点明七夕相会的清秋环境。"
+    },
+    {
+      "term": "忍顾",
+      "content": "怎忍回看，写面对离别归路的不舍。"
+    },
+    {
+      "term": "朝朝暮暮",
+      "content": "每天从早到晚，这里指日常长相厮守。"
+    }
+  ],
+  "background": "这首词借牛郎织女渡银河、会鹊桥的传说写爱情，以秋夜相会与随即分别构成情境。它既保留七夕故事的离愁，又提出对长久感情的理解。所给材料没有交代现实中的寄托对象，不能确定具体赠答关系或写作年月。",
+  "appreciation": "上片由纤云、飞星写到暗渡银河，轻巧的天象中含着遥远相思。“一相逢”与“人间无数”形成数量上的强烈对照，把感情的价值落在相知的深度。下片“柔情似水”写绵长，“佳期如梦”写短促，两种时间感交织，逼出“忍顾”的离别痛楚。末两句没有抹去这种痛楚，而是以“两情”能否长久重新衡量相聚与分离。由写景、叙会转入议论，既有温柔眷恋，也有超越眼前离别的坚定。"
+}

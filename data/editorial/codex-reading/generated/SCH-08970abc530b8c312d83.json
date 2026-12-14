@@ -1,0 +1,61 @@
+{
+  "work_id": "SCH-08970abc530b8c312d83",
+  "version_id": "SCH-08970abc530b8c312d83:v1",
+  "title": "春日忆李白",
+  "canonical_body_sha256": "b40586620f1b6f66c3307361867bf8534baf149f5d58bf032fd67f4669097a5a",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "25b8e503e70e4c0bd66ab3bbd74978320cbde9f5c86bc7fc1d36518735a098ad",
+    "generated_at": "2026-10-25T08:05:15.256382+00:00",
+    "raw_result_sha256": "3064325e2d7e4009cceabf1ce481d840485f5ea6376b911023c0e188c055fef0",
+    "original_sources": [
+      {
+        "title": "春日忆李白·原文底本",
+        "url": "https://haitang.app/works/10989",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "李白啊，你的诗无人能敌，飘逸洒脱的诗思超出常人。",
+    "你的诗有庾信那样的清新，又有鲍照那样的俊美飘逸。",
+    "我这里是渭北春日的树木，你那里是江东日暮的云彩，我们遥隔两地，各对眼前景物。",
+    "什么时候才能再共饮一杯酒，与你细细讨论诗文呢？"
+  ],
+  "annotations": [
+    {
+      "term": "不群",
+      "content": "不同于常人，超出一般。"
+    },
+    {
+      "term": "庾开府",
+      "content": "庾信，曾任开府仪同三司，故以官名称之。"
+    },
+    {
+      "term": "鲍参军",
+      "content": "鲍照，曾任参军，故以官名称之。"
+    },
+    {
+      "term": "俊逸",
+      "content": "俊美洒脱，形容诗歌风格。"
+    },
+    {
+      "term": "樽",
+      "content": "盛酒的器具，这里借指酒。"
+    },
+    {
+      "term": "论文",
+      "content": "讨论诗文及其写作。"
+    }
+  ],
+  "background": "这首诗以春日怀念李白为题，兼具评诗与忆友的内容。正文先赞赏李白诗才，再以渭北、江东的景象写两地相隔，最后盼望重聚饮酒论诗。所给材料不足以确定具体作年、居所及上次相聚的经过。",
+  "appreciation": "开头直呼“白也”，语气亲切，“诗无敌”又将赞赏推至极高。次联以庾信、鲍照分别标举清新与俊逸，使评价具有明确的风格内涵。至“渭北春天树，江东日暮云”，诗笔由论诗转为怀人：两地景物并列，无须直说距离，离情已经浮现。尾联以“何时”发问，将眼前的遥望转成未来重逢的期待；“重”与“细”又暗示共同论诗的亲密经验，使才情上的推重归于友情。"
+}

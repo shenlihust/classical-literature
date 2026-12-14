@@ -1,0 +1,64 @@
+{
+  "work_id": "SCH-7ce6499b45e6c589e8f8",
+  "version_id": "SCH-7ce6499b45e6c589e8f8:v1",
+  "title": "采桑子·轻舟短棹西湖好",
+  "canonical_body_sha256": "edb1b5717427a4fc4852c8b9daa5db74a46e6d840516ae05f6cb3395a915a6b7",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "2dc3e66ef16e844cc19aa808224080f79158012bd063559f0868e7633268cb7c",
+    "generated_at": "2026-10-25T08:48:25.665047+00:00",
+    "raw_result_sha256": "cb275ff3c631c4a4431c67f8ffa046c61103d27f727bef907e2cac19524d5dcd",
+    "batch_run": "batch-00010-2dc3e66ef16e-k8_hrviv",
+    "original_sources": [
+      {
+        "title": "采桑子·轻舟短棹西湖好·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "乘着轻巧的小船，用短桨缓缓划行，西湖风光多么美好：碧绿的湖水曲折延展，长堤上铺满芳草，隐隐约约的笙歌声一路从各处传来。",
+    "没有风，水面像琉璃一样平滑，几乎感觉不到船在移动；船行只轻轻荡起波纹，惊起沙洲上的水鸟，贴着岸边飞去。"
+  ],
+  "annotations": [
+    {
+      "term": "短棹",
+      "content": "短桨；这里指用短桨划船游湖。"
+    },
+    {
+      "term": "逶迤",
+      "content": "曲折绵延的样子。"
+    },
+    {
+      "term": "笙歌",
+      "content": "吹笙与歌唱的声音，泛指游乐中的音乐歌声。"
+    },
+    {
+      "term": "琉璃滑",
+      "content": "形容水面像琉璃一样光洁平滑。"
+    },
+    {
+      "term": "涟漪",
+      "content": "细小的水波。"
+    },
+    {
+      "term": "沙禽",
+      "content": "栖息在沙洲或水边的鸟。"
+    },
+    {
+      "term": "掠岸",
+      "content": "贴近岸边轻快地飞过。"
+    }
+  ],
+  "background": "这首《采桑子》写轻舟游西湖的见闻，欧阳修以水色、长堤、笙歌和沙禽表现游湖之乐。作品属于以湖景和闲游体验为中心的写景词。所给正文未标明西湖的具体地理归属，也没有交代作年与游伴，不能仅据题文补出这些细节。",
+  "appreciation": "起句先以“西湖好”明白点出游赏之乐，再铺开绿水、芳草与笙歌，视觉与听觉相互补充。“隐隐”让音乐保持适当距离，与轻舟缓行的节奏相合。下片从湖岸风景转向水面感受，“琉璃滑”写出极静，“不觉船移”则把静景化为乘船者的身体体验。随后涟漪微动，沙禽惊飞，动作逐层放大。结尾以鸟飞打破平静，却仍轻快舒展，使全词的闲适富有生机。"
+}

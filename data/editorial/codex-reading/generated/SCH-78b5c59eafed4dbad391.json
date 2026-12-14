@@ -1,0 +1,57 @@
+{
+  "work_id": "SCH-78b5c59eafed4dbad391",
+  "version_id": "SCH-78b5c59eafed4dbad391:v1",
+  "title": "敕勒歌",
+  "canonical_body_sha256": "856bf4e692539a17b41cbc8ad1113a8a61df3891075f6cc2c615fbd771638d35",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "2dc3e66ef16e844cc19aa808224080f79158012bd063559f0868e7633268cb7c",
+    "generated_at": "2026-10-25T08:48:25.663296+00:00",
+    "raw_result_sha256": "0a406793497cf2e0db48abba9d9b0b912e39d17a8d6f9937f890e4e18903ae6a",
+    "batch_run": "batch-00010-2dc3e66ef16e-k8_hrviv",
+    "original_sources": [
+      {
+        "title": "敕勒歌·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "敕勒人生活的平原，就在阴山脚下。",
+    "天空像一顶圆形毡帐，笼罩着四面辽阔的原野。",
+    "天空苍青而高远，原野辽阔而无边；风吹过，牧草低伏，显露出成群的牛羊。"
+  ],
+  "annotations": [
+    {
+      "term": "敕勒川",
+      "content": "敕勒人聚居的平原；川指平原。"
+    },
+    {
+      "term": "阴山",
+      "content": "山脉名，诗中用来标明草原所在的方位。"
+    },
+    {
+      "term": "穹庐",
+      "content": "游牧人居住的圆顶毡帐。"
+    },
+    {
+      "term": "四野",
+      "content": "四周的原野。"
+    },
+    {
+      "term": "见",
+      "content": "同“现”，显露出来。"
+    }
+  ],
+  "background": "这首歌以敕勒川和阴山为背景，描绘草原天空、牧草与牛羊，具有民歌鲜明的地域色彩。诗中以牧民熟悉的毡帐比喻天空，显出生活经验与自然感受的紧密联系。所给材料未署作者，不能据此确定个人作者及具体创作时间。",
+  "appreciation": "开头两句直接点出地名与山势，寥寥数语便安置了整幅草原图景。“天似穹庐”用日常居所比喻辽阔天空，既贴近牧民生活，又让天地成为完整的空间。“天苍苍，野茫茫”以重叠音节舒展视野和声调。结尾忽然引入风的运动，草低而牛羊显现，静态远景随之活起来。牛羊的出现还使辽阔草原具有丰饶、亲切的生活意味，情感自然融在景物之中。"
+}

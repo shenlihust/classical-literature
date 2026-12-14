@@ -1,0 +1,62 @@
+{
+  "work_id": "REF-1740370dc38ee24aa15a",
+  "version_id": "REF-1740370dc38ee24aa15a:v1",
+  "title": "三闾祠",
+  "canonical_body_sha256": "36215b2d51772f16a171b408404eb1e455378c02d5055df5d557b0165c527a0f",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "f3c7caa0f779ec055ee9743cb9512de55f5ae67cb619ee5dd5b0afdffa1d826b",
+    "generated_at": "2026-10-25T09:43:43.049650+00:00",
+    "raw_result_sha256": "15e0b813fdd9dda6b4c6bf660a327da8d59c6d4a70a786bc4f9a076e9ec2601a",
+    "batch_run": "batch-00051-f3c7caa0f779-kf4g_tfm",
+    "original_sources": [
+      {
+        "title": "三闾祠·原文底本",
+        "url": "https://haitang.app/works/367238",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "放眼望过平远的江山，再把目光收回，只见那座古祠冷落幽静，背向城郭而开。",
+    "不要怨恨整个世间都没有理解你的人，平庸的人哪有不嫉妒才士的呢？",
+    "被放逐又岂能消除你对国家灭亡的悲恨？直到如今，每逢节令，人们仍为你牵动楚地的哀思！",
+    "湘水边的兰草、沅水边的白芷年年青绿，仿佛还能想见你那吟诗的魂魄，自由地来往其间。"
+  ],
+  "annotations": [
+    {
+      "term": "漠漠",
+      "content": "寂静冷落的样子，这里形容古祠。"
+    },
+    {
+      "term": "举世",
+      "content": "整个世间、所有世人。"
+    },
+    {
+      "term": "忌才",
+      "content": "嫉妒有才能的人。"
+    },
+    {
+      "term": "岁时",
+      "content": "一年中的节令时日，这里指引发纪念哀思的时节。"
+    },
+    {
+      "term": "湘兰沅芷",
+      "content": "湘水边的兰草和沅水边的白芷，承接屈原作品中的香草意象。"
+    },
+    {
+      "term": "吟魂",
+      "content": "诗人的魂魄，这里指屈原之魂。"
+    }
+  ],
+  "background": "三闾祠是祭祀屈原的祠庙，本诗是一篇凭吊之作。诗人由临江古祠的景象，想到屈原遭忌被逐与心系故国的悲愤，最后借湘兰沅芷寄托追怀。题目与正文未交代此次凭吊的具体年月，也不足以确定诗人另有所指的人事。",
+  "appreciation": "首联先放眼江山，再收向“背城”的古祠，空间由开阔转为寂寥，为凭吊定下肃静的气氛。颔联以“莫嫌”直接向屈原说话，把遭遇放入庸人忌才的世情中理解，语气兼有安慰与愤激。颈联反问“肯消”，突出放逐不能移易的故国之情，又以楚人长久的哀思回应“无知己”。末联不再议论，让年年生长的香草承载“吟魂”，使历史悲愤转为绵延不绝的精神存在。"
+}

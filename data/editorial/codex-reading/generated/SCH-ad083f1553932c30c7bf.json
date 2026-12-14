@@ -1,0 +1,66 @@
+{
+  "work_id": "SCH-ad083f1553932c30c7bf",
+  "version_id": "SCH-ad083f1553932c30c7bf:v1",
+  "title": "送杜少府之任蜀州",
+  "canonical_body_sha256": "863ef5e1dd331543ea6ebe80395027669f6345709fd83234b0512ab364a24a8f",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "93ce12b691b9f1ccd187e7b4c1278c53f51fd065350ac74f87b93e651f437c20",
+    "generated_at": "2026-10-25T09:00:47.717025+00:00",
+    "raw_result_sha256": "e0729c347cc808fa82b69eac743ed6a9cb8cc0dfe96ac04778cbcec0a97ec8ed",
+    "batch_run": "batch-00018-93ce12b691b9-1lqsij_e",
+    "original_sources": [
+      {
+        "title": "送杜少府之任蜀州·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "长安城有三秦大地拱卫；隔着迷蒙的风烟，遥望蜀地的五津。",
+    "我与你离别的心情彼此相通，因为我们同样都是远离家乡、在外做官的人。",
+    "只要四海之内有了解自己的朋友，即使远在天边，也像近邻一样亲近。",
+    "不要在这分手的岔路口，像儿女一般相对流泪，把衣巾都沾湿了。"
+  ],
+  "annotations": [
+    {
+      "term": "城阙",
+      "content": "城楼、宫阙，这里代指长安。"
+    },
+    {
+      "term": "三秦",
+      "content": "关中地区的别称，诗中用来写长安周围的地域形势。"
+    },
+    {
+      "term": "五津",
+      "content": "蜀地岷江一带的五处渡口，诗中借指友人赴任的蜀地。"
+    },
+    {
+      "term": "宦游",
+      "content": "离开家乡，在外任职或求仕。"
+    },
+    {
+      "term": "比邻",
+      "content": "近邻，形容知己虽远而情谊亲近。"
+    },
+    {
+      "term": "无为",
+      "content": "不要，不必。"
+    },
+    {
+      "term": "歧路",
+      "content": "分岔的道路，此处指送别分手的地方。"
+    }
+  ],
+  "background": "这是一首送友人赴蜀任职的五言律诗，题目表明送别对象为杜少府。诗由长安与蜀地的空间距离展开，写同为宦游者的惜别与慰勉。仅凭题目和正文，不能确定杜少府的具体生平、此次送行的确切时间与地点。",
+  "appreciation": "首联将“城阙”“三秦”与“风烟”“五津”并置，把送别放入辽阔空间，远行的距离由此可感。“同是宦游人”随即从山川转向处境，以共同经历解释彼此的离情。颈联“海内”与“天涯”极写相隔之远，却以“比邻”化解距离，提出知己相通的信念。末联顺势劝止泪别，使感情由理解离愁转向相互振作，明朗而不失温厚。"
+}

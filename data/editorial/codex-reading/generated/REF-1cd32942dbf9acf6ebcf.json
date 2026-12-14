@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-1cd32942dbf9acf6ebcf",
+  "version_id": "REF-1cd32942dbf9acf6ebcf:v1",
+  "title": "一落索·眉共春山争秀",
+  "canonical_body_sha256": "77c3c4ca652904d14dc143ab655d16c7a6a66687972d83ce9c22a914507d800e",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "e37b6d38415391ff37c7a14470d585aa7df7fdd66ab6628d50befc5415be828c",
+    "generated_at": "2026-10-25T09:52:57.357043+00:00",
+    "raw_result_sha256": "cdaedf4263bd7b9ea607400fcc6d828a911109e9571256ea2fb9ec9bd8a8aeef",
+    "batch_run": "batch-00058-e37b6d384153-1md_ag5s",
+    "original_sources": [
+      {
+        "title": "一落索·眉共春山争秀·原文底本",
+        "url": "https://haitang.app/works/12021",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "你的双眉能与春山争比秀美，可惜总是紧紧皱着。不要让清亮的泪水沾湿花枝，恐怕花儿也会像人一样，因忧愁而消瘦。",
+    "音色清润的玉箫已经闲置很久，因为懂得这声音、理解这心意的人实在稀少。若想知道我每天倚着栏杆有多少忧愁，只管去问亭前的柳树。"
+  ],
+  "annotations": [
+    {
+      "term": "春山",
+      "content": "春天秀美的山色，此处用来映衬女子眉毛的秀丽。"
+    },
+    {
+      "term": "可怜",
+      "content": "此处含惋惜、怜惜之意，怜其秀眉常因愁而皱。"
+    },
+    {
+      "term": "清润",
+      "content": "清亮而温润，形容箫声。"
+    },
+    {
+      "term": "知音",
+      "content": "既指能够欣赏乐声的人，也指能够理解内心情意的人。"
+    },
+    {
+      "term": "问取",
+      "content": "询问；“取”是语助成分。"
+    }
+  ],
+  "background": "这首词围绕一位愁苦者的眉容、泪水、玉箫与倚栏身影展开，属于借人物情态抒写幽怨的短词。正文未明说愁绪由何事引起，也没有交代人物身份；可从“知音稀有”看出情感难获理解，不能据此坐实具体爱情经历。",
+  "appreciation": "上片先写眉如春山之秀，再以“长皱”揭出忧愁，让美貌与愁态同时呈现。“莫将清泪湿花枝”是一句怜惜的劝慰，继而想象花也会“如人瘦”，把人的憔悴移入花中。下片由容貌转向声音，玉箫“闲久”使知音难遇的孤独变得可感。末句不直说愁有多深，而请人问柳；亭前柳长久见证倚栏身影，使日日积累的忧愁获得含蓄而绵长的表达。"
+}

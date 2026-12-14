@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-1e82ef7b6d7d69443c8b",
+  "version_id": "REF-1e82ef7b6d7d69443c8b:v1",
+  "title": "忆江南·归依三宝赞",
+  "canonical_body_sha256": "5b4c8c2e72552b1490f1b37ba755dcef89e654d855b56bc9e5befd5a30d2077f",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "15b4dc2d4fd99f8caf4c2452ac4893aeed0d25dc54968b05b629fa2947359380",
+    "generated_at": "2026-10-25T09:56:43.885688+00:00",
+    "raw_result_sha256": "fadad2f3e07055623956e97cc89a68d5f0a66492e9188896ed26fa39e5a398e3",
+    "batch_run": "batch-00060-15b4dc2d4fd9-o0gnnlti",
+    "original_sources": [
+      {
+        "title": "忆江南·归依三宝赞·原文底本",
+        "url": "https://haitang.app/works/324025",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "我愿归依佛法，一切佛法都微妙得难以用思考和言语穷尽。愿我的眼、耳、鼻、舌、身、意常保安静，不受纷扰，心如明净的宝月，映照在澄澈的琉璃上。",
+    "彻底领悟佛法，从此不再有疑惑。"
+  ],
+  "annotations": [
+    {
+      "term": "归依",
+      "content": "信受并依止，把佛法作为精神上的依靠。"
+    },
+    {
+      "term": "法法",
+      "content": "种种佛法、每一法门。"
+    },
+    {
+      "term": "六根",
+      "content": "佛教所说的眼、耳、鼻、舌、身、意六种认识外界的根门。"
+    },
+    {
+      "term": "寂静",
+      "content": "内心安定，不被外物扰动。"
+    },
+    {
+      "term": "琉璃",
+      "content": "佛教珍视的透明宝物，词中借其澄澈表现心境清净。"
+    },
+    {
+      "term": "了法",
+      "content": "明白、透彻领悟佛法。"
+    }
+  ],
+  "background": "题目标明这是一篇以词调写成的佛教赞辞，所给文字集中赞颂三宝中的“法”。全篇采用归依、发愿、求悟的口吻，把宗教修持愿望凝成短章。正文没有具体交游和生活事件，不能据此确定写作年月或某次佛事活动。",
+  "appreciation": "起句“归依法”直陈依止之心，随后“法法不思议”展开对佛法深妙的赞叹。中间从抽象赞颂转向切身发愿，以“六根常寂静”写修持目标，再用“宝月映琉璃”使清净心境成为可见的光色：明月与透明宝物相映，既明亮又安定。结句“了法更无疑”收回领悟本身，使全篇形成从信受、净心到解疑的清晰推进。"
+}

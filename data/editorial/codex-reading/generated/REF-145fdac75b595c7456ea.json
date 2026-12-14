@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-145fdac75b595c7456ea",
+  "version_id": "REF-145fdac75b595c7456ea:v1",
+  "title": "忆秦娥",
+  "canonical_body_sha256": "a29c0295a0c9b4850f290c9d57de4ac607f713325b8a47adbb33b59978aa42a0",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "e92490ec6ddb1f20c27d38e1c52373323484aa7ab26ed94e879a00dcce47b2ef",
+    "generated_at": "2026-10-25T09:42:19.614665+00:00",
+    "raw_result_sha256": "9a4612a5f9d89df8ccbc4366c3c2bf1bad3b73eced8901e13a8c539b718d4293",
+    "batch_run": "batch-00050-e92490ec6ddb-5d5e0amy",
+    "original_sources": [
+      {
+        "title": "忆秦娥·原文底本",
+        "url": "https://haitang.app/works/10122",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "箫声低沉呜咽，秦地女子从梦中惊醒，楼上正照着明月。楼上的明月依旧，年年柳树泛青，总让人想起在灞陵伤心送别的情景。",
+    "清秋时节，登上乐游原，通往咸阳的古道上，所思之人的踪迹和消息都已断绝。踪迹和消息都已断绝，只见西风吹拂，夕阳余光照着汉代帝王的陵墓与陵前建筑。"
+  ],
+  "annotations": [
+    {
+      "term": "咽",
+      "content": "声音低沉阻塞，形容箫声如同呜咽。"
+    },
+    {
+      "term": "秦娥",
+      "content": "秦地女子，在词中是梦醒怀人的人物。"
+    },
+    {
+      "term": "灞陵",
+      "content": "长安附近的地名，与古人折柳送别的文化记忆相关。"
+    },
+    {
+      "term": "乐游原",
+      "content": "长安附近可登临远眺的高地。"
+    },
+    {
+      "term": "音尘",
+      "content": "消息与踪迹，这里指所思之人的消息行踪。"
+    },
+    {
+      "term": "汉家陵阙",
+      "content": "汉代帝王的陵墓及陵前建筑，使眼前秋景带上历史兴亡之感。"
+    }
+  ],
+  "background": "此词题署李白，以秦地女子怀人为线索，铺展秦楼、灞陵、乐游原和咸阳古道等空间。其情境兼有闺中伤别与登临怀古意味。本篇的作者归属历来有讨论，所给材料不足以进一步判断，也不能确定具体作年与写作缘起。",
+  "appreciation": "“箫声咽”以听觉起笔，把梦醒时的幽怨压缩在一个“咽”字中。“秦楼月”复唱，使瞬间月色延伸为年年重现的离别记忆；柳色更新，人的伤别却不断重复。下片由楼中移向原上、古道，视野骤然开阔，“音尘绝”又把期待彻底阻断。最后不用直接抒情，而以“西风残照，汉家陵阙”收束，使个人相思融入辽远苍凉的历史景象，余意格外深长。"
+}

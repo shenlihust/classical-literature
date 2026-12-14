@@ -1,0 +1,52 @@
+{
+  "work_id": "SCH-d012959691e973ea91db",
+  "version_id": "SCH-d012959691e973ea91db:v1",
+  "title": "悯农二首(其二)",
+  "canonical_body_sha256": "81f6fefb0205c88776004c13d6a5d1887b107d8b27b520105a6eb87f5e1a383c",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "f17893b7edaa0f04527ab66f079c344f8e2604a9020d518446f1f96c6e500c03",
+    "generated_at": "2026-10-25T09:08:15.830414+00:00",
+    "raw_result_sha256": "c0b0edd3d465629c0919ccb491932ae62fb5b78c3f80a0c4e5c552554b5d2aef",
+    "batch_run": "batch-00025-f17893b7edaa-xv_yeo_8",
+    "original_sources": [
+      {
+        "title": "悯农二首(其二)·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "正午时分，农人顶着烈日在田里锄草，汗水一滴滴落在禾苗下面的泥土上。",
+    "有谁知道，盘中的饭食，每一粒都凝结着农人的辛苦劳动。"
+  ],
+  "annotations": [
+    {
+      "term": "锄禾",
+      "content": "在庄稼地里松土除草。"
+    },
+    {
+      "term": "日当午",
+      "content": "太阳正在头顶，指正午时分。"
+    },
+    {
+      "term": "餐",
+      "content": "饭食。"
+    },
+    {
+      "term": "皆",
+      "content": "全都，每一粒无一例外。"
+    }
+  ],
+  "background": "这首诗围绕农人正午锄地与人们日常进食两个场景展开，以汗水和粮食建立联系，表达对农业劳动艰辛的体察。题目“悯农”点明关怀农人的立场。所给正文没有交代具体地点、写作时间或某一次亲历的农事，不能据此补造背景。",
+  "appreciation": "前两句把劳动放在“日当午”的酷热时刻，既写农人持续锄地，也用“汗滴”这一细节让辛劳变得可见。汗水落入禾下泥土，又自然引向粮食的生长。后两句由田间转到餐盘，以“谁知”发问，促使读者重新看待熟悉的饭食。“粒粒”把注意力缩到最小的一粒米，“皆辛苦”则将所有粮食与劳动相连，语言简短，却有鲜明的劝诫力量。"
+}

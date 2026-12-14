@@ -1,0 +1,60 @@
+{
+  "work_id": "SCH-ad47060202f60ad354f6",
+  "version_id": "SCH-ad47060202f60ad354f6:v1",
+  "title": "秋夜将晓出篱门迎凉有感",
+  "canonical_body_sha256": "4f4e6a3dea61b0c23b9809941b4212ba71ee19e4fa5093dd0370175df191c616",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "93ce12b691b9f1ccd187e7b4c1278c53f51fd065350ac74f87b93e651f437c20",
+    "generated_at": "2026-10-25T09:00:47.717537+00:00",
+    "raw_result_sha256": "46ecb72637ac9b3d669b6ddaf62f3d85374caf1063b1361138212cdd9ed4bcd5",
+    "batch_run": "batch-00018-93ce12b691b9-1lqsij_e",
+    "original_sources": [
+      {
+        "title": "秋夜将晓出篱门迎凉有感·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "绵延三万里的黄河向东奔流入海，高达五千仞的华山向上直摩苍天。",
+    "沦陷区的百姓在敌骑扬起的尘土中，眼泪都已流尽；他们向南盼望朝廷的军队，又苦苦等过了一年。"
+  ],
+  "annotations": [
+    {
+      "term": "河",
+      "content": "黄河。"
+    },
+    {
+      "term": "仞",
+      "content": "古代长度单位；“五千仞”以夸张写山势高耸，并非精确测量。"
+    },
+    {
+      "term": "岳",
+      "content": "这里指华山，以高峻山岳象征中原壮丽山河。"
+    },
+    {
+      "term": "遗民",
+      "content": "沦陷地区仍生活在异族统治下、心向故国的百姓。"
+    },
+    {
+      "term": "胡尘",
+      "content": "敌方骑兵扬起的尘土，借指金兵侵占及其统治。"
+    },
+    {
+      "term": "王师",
+      "content": "朝廷的军队，此处指百姓盼望北上的宋军。"
+    }
+  ],
+  "background": "题目设置秋夜将晓、出篱门迎凉的场景，所给四句却把视线投向北方山河与沦陷区百姓。诗中“南望王师”呈现百姓盼望朝廷收复失地的处境，也寄托陆游的忧思。材料未提供确切作年与写作地点，不能据此补定。",
+  "appreciation": "“三万里”与“五千仞”一写横向奔流，一写纵向高耸，以夸张勾勒黄河、华山的雄伟气象。“东入海”“上摩天”又使山河充满力量。后两句骤然转向山河中的人：“泪尽”将苦难推到极处，“南望”使期待有了明确方向。末尾“又一年”不写一次失望，而写希望反复落空的漫长岁月，壮丽山河与无助遗民相互映照，悲愤因此更为深沉。"
+}

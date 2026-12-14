@@ -1,0 +1,61 @@
+{
+  "work_id": "SCH-6f65c64b7b92e2dda8cc",
+  "version_id": "SCH-6f65c64b7b92e2dda8cc:v1",
+  "title": "惊梦·皂罗袍",
+  "canonical_body_sha256": "f32102bab3ea36a9097e2c533fbad76e014f14e810c945c8fd1e033e4e1bd959",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "7961b007ce938f6ca0e45f317d80241873c5cfedc516d859a62a9fbdde9fdc62",
+    "generated_at": "2026-10-25T08:47:14.699723+00:00",
+    "raw_result_sha256": "67c0a543e50569aa08e6a30bdde8111be8ca4e5fd5edf3b506397c3d0819a37f",
+    "batch_run": "batch-00009-7961b007ce93-_49mx_ns",
+    "original_sources": [
+      {
+        "title": "惊梦·皂罗袍·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems_highschool.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "原来满园鲜艳的紫花红花已经开遍，像这样美好的春色，竟全被丢在破井残墙之间，无人欣赏。",
+    "面对这美好的时光、动人的景色，叫人如何是好！能让人心情舒畅的赏春乐事，究竟在哪一家的庭院里呢！",
+    "彩绘的亭轩旁，云霞早晨飞起，傍晚舒卷；细雨如丝，轻风阵阵，烟波之上荡着画船。深居锦屏之内的人，把这美好的春光看得太轻贱了！"
+  ],
+  "annotations": [
+    {
+      "term": "姹紫嫣红",
+      "content": "形容花朵颜色鲜艳、姿态娇美，这里写满园盛开的春花。"
+    },
+    {
+      "term": "断井颓垣",
+      "content": "毁坏的井栏、倒塌的墙壁，点出园景荒凉、少人照料。"
+    },
+    {
+      "term": "翠轩",
+      "content": "装饰华美、色彩青翠的亭轩。"
+    },
+    {
+      "term": "锦屏人",
+      "content": "居住在华美屏风之内的人，这里指深居闺中的女子。"
+    },
+    {
+      "term": "忒",
+      "content": "太，过于。"
+    },
+    {
+      "term": "韶光",
+      "content": "美好的春光，也含有青春年华的意味。"
+    }
+  ],
+  "background": "这是汤显祖戏曲《牡丹亭》中《惊梦》的一段唱词，皂罗袍是曲牌。唱词围绕游园所见展开，由繁花、残墙写到云霞烟波，呈现深居闺中的女子初见春色时的惊喜与感伤。所给材料不能确定具体创作年月。",
+  "appreciation": "开头“原来”带出骤然发现春色的惊喜，“姹紫嫣红”与“断井颓垣”紧接着相对，使繁盛之美蒙上被冷落的悲哀。“良辰美景”本应引出欢悦，却转为“奈何”“谁家”的追问，显出人物与快乐生活之间的隔膜。末段铺陈云霞、风雨、画船，将视野推向广阔天地，最终以“韶光贱”收束。对春光遭到辜负的感叹，也寄寓着对青春被幽闭、生命未获舒展的惋惜。"
+}

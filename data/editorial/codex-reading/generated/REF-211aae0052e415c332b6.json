@@ -1,0 +1,55 @@
+{
+  "work_id": "REF-211aae0052e415c332b6",
+  "version_id": "REF-211aae0052e415c332b6:v1",
+  "title": "杂曲歌辞竹枝",
+  "canonical_body_sha256": "3d631784fb5386015bd0f455f236d21d86d1f4c47f794ef25f218161c778f85a",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "7bdb111a2103f0b71be87264c55f22c9ea2afeffe2c592bff98d9335539d09dc",
+    "generated_at": "2026-10-25T09:57:39.856265+00:00",
+    "raw_result_sha256": "21ba607352d360bada6cdc6d5bcf786d000be6cd450ff88c113909fcf1e81686",
+    "batch_run": "batch-00062-7bdb111a2103-lb9z1jzl",
+    "original_sources": [
+      {
+        "title": "杂曲歌辞竹枝·原文底本",
+        "url": "https://haitang.app/works/111351",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "山桃的红花开满山头，蜀地江中的春水拍打着山脚流去。红花容易衰谢，就像郎君的情意；江水奔流没有尽头，就像我的愁思。"
+  ],
+  "annotations": [
+    {
+      "term": "上头",
+      "content": "上面，这里指山头。"
+    },
+    {
+      "term": "蜀江",
+      "content": "蜀地的江流。"
+    },
+    {
+      "term": "郎意",
+      "content": "女子所爱的男子对她的情意。"
+    },
+    {
+      "term": "侬",
+      "content": "我，诗中女子的自称。"
+    },
+    {
+      "term": "无限",
+      "content": "没有穷尽，形容流水不息，也照应愁思绵长。"
+    }
+  ],
+  "background": "《竹枝》属于带有民歌风味的歌辞，本篇以蜀地山桃与春江为背景，借女子口吻诉说情意受挫后的愁苦。题目中的“杂曲歌辞”体现歌辞分类，正文没有交代人物姓名和实际事件，也不足以确定具体写作地点与时间。",
+  "appreciation": "前两句先让红花与春水同时进入画面：花开山头，色彩鲜明；水拍山流，动势不断。后两句分别承接花与水，将自然景物转为情感比喻。“花红易衰”写郎情短促，“水流无限”写女子愁思无穷，形成时间长短的鲜明对照。诗没有铺叙相恋经过，而让同一组景物先写春色、再说心事。明丽开篇与哀怨结尾相映，使女子的怨意直白而有余味。"
+}

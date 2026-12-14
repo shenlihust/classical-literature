@@ -1,0 +1,64 @@
+{
+  "work_id": "REF-2035669f7c5650001327",
+  "version_id": "REF-2035669f7c5650001327:v1",
+  "title": "减字木兰花",
+  "canonical_body_sha256": "dd9112625efac73d141e0dba45e4d3dc44ffdd439f803f5de441eb9f69d325b8",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "623e89426f6d89b50edcfdca00040572966e9a04bff65574b49c6ff97ae0bc30",
+    "generated_at": "2026-10-25T09:56:49.996284+00:00",
+    "raw_result_sha256": "db53a1aa47dbc2bdace0bf0037fd0d71d6e67c5459a0c91a4cbff6c40b01605b",
+    "batch_run": "batch-00061-623e89426f6d-xymd5ct7",
+    "original_sources": [
+      {
+        "title": "减字木兰花·原文底本",
+        "url": "https://haitang.app/works/375605",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "烛焰摇动着光影，寒意透过薄薄的被子，我刚要醒来。想要不再思念，可这孤独的睡眠偏偏不肯放过我，使我不能不伤心断肠。",
+    "苍茫无际的青天啊，无论天上还是人间，这份情意都守着当初的一句承诺。银河难以渡通，我愿安稳地忍受风波，才能让最初相从相伴的心愿得到实现。"
+  ],
+  "annotations": [
+    {
+      "term": "烛花",
+      "content": "这里指摇曳的烛焰及其映出的光影。"
+    },
+    {
+      "term": "疏衾",
+      "content": "单薄的被子。"
+    },
+    {
+      "term": "待",
+      "content": "想要、打算。"
+    },
+    {
+      "term": "碧落",
+      "content": "青天、天空。"
+    },
+    {
+      "term": "情一诺",
+      "content": "以一诺概括感情中的承诺，表示始终守信不渝。"
+    },
+    {
+      "term": "银汉",
+      "content": "银河，借指相爱者之间难以跨越的阻隔。"
+    },
+    {
+      "term": "稳耐",
+      "content": "安定心志，耐心承受。"
+    }
+  ],
+  "background": "这首词从寒夜孤眠写起，转而向天上人间申说情意与承诺，表现相隔难通而仍愿坚守的心境。下片使用银河阻隔的传统意象。题目和正文未说明所念之人的身份，也未明确阻隔是否出于死亡，故不宜直接坐实为某次悼亡经历。",
+  "appreciation": "上片紧贴身体感受展开：烛影摇晃、薄被透冷，人在半醒时最难抵御思念。“待不思量”写主动克制，“不许”却仿佛让孤眠反过来逼迫自己，双重否定把无可逃避的痛苦写得曲折。下片从卧室骤然推向“茫茫碧落”，空间扩大，情意也提升为贯通天上人间的承诺。“银汉难通”承认阻隔的严酷，末句仍以耐受风波回应，使全词由脆弱的夜愁走向执着的自誓。"
+}

@@ -1,0 +1,57 @@
+{
+  "work_id": "SCH-04261960a1dff3a4682b",
+  "version_id": "SCH-04261960a1dff3a4682b:v1",
+  "title": "式微",
+  "canonical_body_sha256": "1a566ad63e2e26656489c1bb6ed55f02d145907d3e412349bd9d56ff363067d6",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "25b8e503e70e4c0bd66ab3bbd74978320cbde9f5c86bc7fc1d36518735a098ad",
+    "generated_at": "2026-10-25T08:05:15.254791+00:00",
+    "raw_result_sha256": "116f7b2faa7e1bd7c7cefa4d0ad823062610ce7ae8a08534b529c7f125447855",
+    "original_sources": [
+      {
+        "title": "式微·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "天黑了，天黑了，为什么还不回去？",
+    "若不是为了您，我们为什么还要待在露水中！",
+    "天黑了，天黑了，为什么还不回去？",
+    "若不是为了您自身，我们为什么还要待在泥地里！"
+  ],
+  "annotations": [
+    {
+      "term": "式微",
+      "content": "天色衰暗，指天黑；“式”为语助词。"
+    },
+    {
+      "term": "胡不归",
+      "content": "为什么不回去。“胡”意为为什么。"
+    },
+    {
+      "term": "微君",
+      "content": "若不是为了您。“微”在此表示假设性的否定。"
+    },
+    {
+      "term": "中露",
+      "content": "露水之中，指身处露湿的环境。"
+    },
+    {
+      "term": "躬",
+      "content": "自身，身体。"
+    }
+  ],
+  "background": "《式微》采用重章复唱的诗歌形式，写天色已暗而仍身处露水、泥地的人发出归去的愿望，并把滞留原因指向“君”。正文呈现出劳苦与怨问，但未说明说话者和“君”的确切身份；其具体事件背景不能仅凭这些诗句确定。",
+  "appreciation": "两章都以“式微，式微”起头，短促的复沓既交代天色，也传出一再催归的焦急。“胡不归”表面询问自己，接下来的“微君之故”“微君之躬”却把不能归去的原因推向对方，怨意因此含蓄而清楚。第二章将“中露”换作“泥中”，让身体所受的困苦更加具体。全诗没有铺叙劳作经过，仅凭反复的问句和少量词语替换，就使归心、疲惫与不平逐层加深。"
+}

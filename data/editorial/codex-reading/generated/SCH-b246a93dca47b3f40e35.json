@@ -1,0 +1,60 @@
+{
+  "work_id": "SCH-b246a93dca47b3f40e35",
+  "version_id": "SCH-b246a93dca47b3f40e35:v1",
+  "title": "重阳席上赋白菊",
+  "canonical_body_sha256": "ee5aa3d295a0b70cb72ace9bd3c57c12eb7f4db7e4253e122921ab0354732644",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "7a18f27b2ea271ded50a4b37ba9249a8d2b3441a10eb5b2d5f92e9c8ed48c2b0",
+    "generated_at": "2026-10-25T08:59:51.083849+00:00",
+    "raw_result_sha256": "c16378fed730044fca3248daf09b40070663775b05ba1946d2268e9fd30a13bf",
+    "batch_run": "batch-00019-7a18f27b2ea2-1w2n5gt7",
+    "original_sources": [
+      {
+        "title": "重阳席上赋白菊·原文底本",
+        "url": "https://haitang.app/works/11251",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "满园盛开的菊花一片浓艳的金黄，其中却有一丛孤零零的白菊，颜色洁白如霜。",
+    "这情景恰似今天的歌舞酒宴上，一位白发老人走进了一群年轻人中间。"
+  ],
+  "annotations": [
+    {
+      "term": "郁金黄",
+      "content": "浓艳鲜明的金黄色。"
+    },
+    {
+      "term": "孤丛",
+      "content": "单独的一丛，这里指黄菊中独见的白菊。"
+    },
+    {
+      "term": "色似霜",
+      "content": "颜色像霜一样洁白。"
+    },
+    {
+      "term": "还似",
+      "content": "恰似、又像。"
+    },
+    {
+      "term": "白头翁",
+      "content": "头发花白的老人，诗人借以自指。"
+    },
+    {
+      "term": "少年场",
+      "content": "年轻人聚集的场合。"
+    }
+  ],
+  "background": "题目点明这是重阳宴席上吟咏白菊的作品。正文把满园黄菊中的一丛白菊，与歌酒席间置身少年之中的白发老人相联系，带有即景取譬和自我调侃的意味。材料没有说明宴席地点、参与者身份及具体写作年份。",
+  "appreciation": "前两句先铺陈“满园”的金黄，再用“中有”挑出白菊，数量上的众与孤、颜色上的黄与白，同时形成鲜明对照。“似霜”既写花色，也暗暗为后文的白发作准备。后两句由花园转向“今朝歌酒席”，把白菊比成少年群中的老人，咏物因而转成自况。“还似”语气轻松，使年龄差异不只带来迟暮之感，也生出席间诙谐的情趣。全诗借一个贴切的比喻，让花与人的形象自然重合。"
+}

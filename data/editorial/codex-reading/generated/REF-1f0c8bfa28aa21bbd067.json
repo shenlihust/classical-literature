@@ -1,0 +1,62 @@
+{
+  "work_id": "REF-1f0c8bfa28aa21bbd067",
+  "version_id": "REF-1f0c8bfa28aa21bbd067:v1",
+  "title": "与诸子登岘山",
+  "canonical_body_sha256": "efaec973d17db9167d07e09514d74ed3f6fef6584d5f4af65ee5969cbbe07297",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "15b4dc2d4fd99f8caf4c2452ac4893aeed0d25dc54968b05b629fa2947359380",
+    "generated_at": "2026-10-25T09:56:43.888173+00:00",
+    "raw_result_sha256": "deb3cc261aaaef48722c0760757afc92f1494224b6a713a5fe1e8f406d5a25ec",
+    "batch_run": "batch-00060-15b4dc2d4fd9-o0gnnlti",
+    "original_sources": [
+      {
+        "title": "与诸子登岘山·原文底本",
+        "url": "https://haitang.app/works/10548",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "人间的事情不断更替，一代代人来去，便形成了古往今来的历史。",
+    "山河之间留存着前人的名胜古迹，我们这些人今天又来登山游览。",
+    "水位下降，鱼梁洲显得浅露；天气寒冷，云梦泽越发显得深远。",
+    "纪念羊公的石碑上，文字仍然存在，我读完之后，不禁泪湿衣襟。"
+  ],
+  "annotations": [
+    {
+      "term": "代谢",
+      "content": "交替、更替，指人事随时间不断变化。"
+    },
+    {
+      "term": "胜迹",
+      "content": "著名的古迹、值得游览凭吊的遗迹。"
+    },
+    {
+      "term": "鱼梁",
+      "content": "鱼梁洲，诗中登山所望见的江中洲地。"
+    },
+    {
+      "term": "梦泽",
+      "content": "云梦泽，古代大泽之名，此处写远望所见的水泽景象。"
+    },
+    {
+      "term": "羊公碑",
+      "content": "纪念晋代羊祜的碑，承载后人对其德政的追念。"
+    },
+    {
+      "term": "襟",
+      "content": "衣服胸前的部分。"
+    }
+  ],
+  "background": "题目说明诗人与同游者一起登岘山，正文写远眺江洲水泽，并读纪念羊祜的石碑。作品由登临古迹引出人事更替的感叹，将眼前景物与前贤遗泽相联系。具体同游者姓名、写作年月，所给材料没有交代，不宜另作推定。",
+  "appreciation": "首联先提出“人事有代谢”，把一次登山放进古今交替的长流。次联“留”与“复”相承：江山保存胜迹，后来者不断登临，变化之中也有延续。颈联不急于抒情，以“水落”“天寒”写疏朗清冷的远景，让凭吊的气氛自然沉静下来。最后落到碑字与泪痕，抽象的古今感慨化为读碑者的切身感动，也显出德行能够超越一时兴亡的力量。"
+}

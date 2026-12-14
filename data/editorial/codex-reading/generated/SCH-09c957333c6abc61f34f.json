@@ -1,0 +1,66 @@
+{
+  "work_id": "SCH-09c957333c6abc61f34f",
+  "version_id": "SCH-09c957333c6abc61f34f:v1",
+  "title": "迢迢牵牛星",
+  "canonical_body_sha256": "4ee79a3a93782058917673671231c2592c1fc227c7e4f3b097c4c5d560f50fa6",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "d2090ac3eabe0fd37feb9f4af9a54e382da7919ed46e229233d1bbe298b486de",
+    "generated_at": "2026-10-25T08:11:28.075453+00:00",
+    "raw_result_sha256": "eeadec7339e8a03040b8a83e71856f39f1ffe1d78c4dd998f6f989bc1aab5129",
+    "original_sources": [
+      {
+        "title": "迢迢牵牛星·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "远远的是牵牛星，明亮皎洁的是银河边的织女星。",
+    "织女伸出纤细洁白的双手，摆弄织机，发出札札的织布声。",
+    "她整天也织不成完整的花纹，眼泪像雨水一样落下。",
+    "银河清清浅浅，两人相隔又能有多远呢！",
+    "只隔着一道清澈的河水，却只能含情相望，无法交谈。"
+  ],
+  "annotations": [
+    {
+      "term": "迢迢",
+      "content": "遥远的样子。"
+    },
+    {
+      "term": "河汉女",
+      "content": "银河边的织女，诗中将织女星人格化。"
+    },
+    {
+      "term": "擢",
+      "content": "伸出，举起。"
+    },
+    {
+      "term": "机杼",
+      "content": "织机与梭子，这里指织布的器具。"
+    },
+    {
+      "term": "章",
+      "content": "织物上的花纹。"
+    },
+    {
+      "term": "零",
+      "content": "落下。"
+    },
+    {
+      "term": "脉脉",
+      "content": "含情凝视、情意难以表达的样子。"
+    }
+  ],
+  "background": "本诗没有提供作者姓名，借牵牛、织女隔河相望的星空想象，表达相爱者不能相聚的忧伤。作品采用五言形式，将天上星辰写成有动作、有泪水的人物。正文重点是织女的劳作与凝望，具体创作时间和现实寄托无法据此确定。",
+  "appreciation": "诗先用“迢迢”“皎皎”勾勒星空，再将视线移近织女的双手与织机，天上景象因而有了人的生活气息。“终日不成章”写劳作停滞，“泣涕零如雨”随即揭示内心悲苦。后半反复强调银河“清且浅”、相隔并不遥远，却以“不得语”收束，形成距离很近而阻隔极深的矛盾。叠词贯穿全诗，使声音回环，也让凝望与思念显得绵长。"
+}

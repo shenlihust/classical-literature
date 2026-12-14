@@ -1,0 +1,58 @@
+{
+  "work_id": "SCH-f3430d941441569cc5b6",
+  "version_id": "SCH-f3430d941441569cc5b6:v1",
+  "title": "送友人入蜀",
+  "canonical_body_sha256": "96b8f88e36c80a5470dfe8affbef4f5ac61bf5d6545762c1027998a52d349110",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "4b39dd93dce38686307d37cf962391530d34c71d7ad210717880f7b77baa3525",
+    "generated_at": "2026-10-25T09:14:14.484764+00:00",
+    "raw_result_sha256": "572d2c69970dc8bd0aef45461f82381c1783011bf4d7e3bcdd303dfcf502ec85",
+    "batch_run": "batch-00029-4b39dd93dce3-926p2ejz",
+    "original_sources": [
+      {
+        "title": "送友人入蜀·原文底本",
+        "url": "https://haitang.app/works/634742",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "听说通往蜀地的道路崎岖险阻，很不容易行走。",
+    "山崖仿佛迎着人的面庞拔地而起，云气紧挨着马头升腾。",
+    "芳美的树木笼罩着由秦地入蜀的栈道，春天的流水环绕着蜀中的城郭。",
+    "人生的显达或沉沦，想来各有定数，不必再去向君平那样的卜者询问。"
+  ],
+  "annotations": [
+    {
+      "term": "见说",
+      "content": "听说。"
+    },
+    {
+      "term": "蚕丛",
+      "content": "传说中的古蜀君王，这里借指蜀地。"
+    },
+    {
+      "term": "秦栈",
+      "content": "从秦地通往蜀地山间的栈道。"
+    },
+    {
+      "term": "升沉",
+      "content": "仕途上的升进与沉落，也泛指人生得失。"
+    },
+    {
+      "term": "君平",
+      "content": "严君平，古代曾在蜀地卖卜的人；这里用作占问前程的典故。"
+    }
+  ],
+  "background": "这是一首送朋友入蜀的五言律诗。正文先叮咛蜀道难行，再想象山崖、云气、芳树和春水，最后转为对前程得失的劝慰。友人的姓名、入蜀目的以及送别的具体时间地点，题目与正文均未交代，不能自行补充。",
+  "appreciation": "首联以“见说”引出蜀道崎岖，含有关切而不作过重渲染。颔联抓住旅人的视线：山从面前耸起，云在马头生出，以逼近感写出山路的险高。颈联忽换芳树与春流，险途又呈现清美景色，使送别不止于忧虑。末联由道路转到人生的“升沉”，以不必问卜宽解友人对前程的牵挂。全诗在险与美、担忧与安慰之间展开，语言简净而情意周到。"
+}

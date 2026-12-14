@@ -1,0 +1,70 @@
+{
+  "work_id": "SCH-b5ee71d889b8ef2c449f",
+  "version_id": "SCH-b5ee71d889b8ef2c449f:v1",
+  "title": "书愤五首·其一",
+  "canonical_body_sha256": "ab60cc501ab6526f6289448941f836ff586ea4f186283f3dc25dfc65c704e8c5",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "7a18f27b2ea271ded50a4b37ba9249a8d2b3441a10eb5b2d5f92e9c8ed48c2b0",
+    "generated_at": "2026-10-25T08:59:51.085750+00:00",
+    "raw_result_sha256": "0943b64e6cf8cba47c1ac97e729e721482c285cb4eba5d0aafd9ded76c6a246c",
+    "batch_run": "batch-00019-7a18f27b2ea2-1w2n5gt7",
+    "original_sources": [
+      {
+        "title": "书愤五首·其一·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems_highschool.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "年轻时哪里知道世间的事情这样艰难，向北遥望中原，收复失地的豪气如山一般雄壮。",
+    "记得瓜洲渡口，战船出现在夜雪之中；大散关前，披甲的战马驰骋在秋风里。",
+    "我曾自许能像边塞长城一样保卫国家，如今这期许却落了空；镜中衰老的鬓发，已经先变得斑白。",
+    "诸葛亮那篇《出师表》真是名传后世，千百年来，有谁能够与他相提并论呢！"
+  ],
+  "annotations": [
+    {
+      "term": "那知",
+      "content": "哪里知道。“那”在这里相当于“哪”。"
+    },
+    {
+      "term": "中原",
+      "content": "此处指诗人盼望收复的北方失地。"
+    },
+    {
+      "term": "楼船",
+      "content": "高大的战船。"
+    },
+    {
+      "term": "铁马",
+      "content": "披着铁甲的战马，借指精锐骑兵。"
+    },
+    {
+      "term": "塞上长城",
+      "content": "边防的坚强屏障，诗人借此比喻自己保卫国家的志向。"
+    },
+    {
+      "term": "空自许",
+      "content": "徒然自我期许，抱负未能实现。"
+    },
+    {
+      "term": "出师一表",
+      "content": "指诸葛亮的《出师表》。"
+    },
+    {
+      "term": "伯仲间",
+      "content": "可以相提并论、难分高下的地位。"
+    }
+  ],
+  "background": "这首诗以“书愤”为题，回顾早年北望中原的豪情和军事场景，对照如今鬓发斑白、抱负未展的处境。结尾推崇诸葛亮及其《出师表》，寄托报国志意。所给材料不足以确定具体写作年份，也未详细交代诗中军事场面的历史经过。",
+  "appreciation": "首联把“早岁”的豪气与对“世事艰”的后来认识并置，愤慨由此生根。颔联不用完整叙事，只把“楼船”“夜雪”“铁马”“秋风”等意象排成两幅战地图景，节奏凝练，气势雄壮。颈联转入镜前，“空”字使“塞上长城”的自许骤然落空，“先斑”又写出功业未成而年华已逝的痛切。尾联仰望诸葛亮，以赞叹和反问重申报国理想。全诗从壮志回忆转入现实悲愤，结尾仍保持昂扬的精神尺度。"
+}

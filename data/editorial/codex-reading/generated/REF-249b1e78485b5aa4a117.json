@@ -1,0 +1,66 @@
+{
+  "work_id": "REF-249b1e78485b5aa4a117",
+  "version_id": "REF-249b1e78485b5aa4a117:v1",
+  "title": "秦州杂诗二十首（其十九）",
+  "canonical_body_sha256": "eff4d56035a961cc38a0992b8914fc9dbbaea0c4a62869ab9d16e56faeaef97a",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "2d8c907c873e7ecb340f34f5e26299ba379621f51dd90d8811e5905b6e2e215d",
+    "generated_at": "2026-10-25T10:05:53.969981+00:00",
+    "raw_result_sha256": "dcd6b82c556cb2e044c9e99440308a7efd711f071ce7a5e3a2255c94c1014647",
+    "batch_run": "batch-00066-2d8c907c873e-ldy6rxlw",
+    "original_sources": [
+      {
+        "title": "秦州杂诗二十首（其十九）·原文底本",
+        "url": "https://haitang.app/works/83251",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "凤林一带的战事还没有平息，通向鱼海的道路一直艰险难行。",
+    "报警的烽火高耸入云，孤悬远方的军队驻地，营中的水井已经干涸。",
+    "风势连着极西的边地一同震动，月光越过北庭，照着寒冷的疆场。",
+    "年长的父老思念飞将军那样的良将，什么时候才会商议筑坛拜将、任用能人呢？"
+  ],
+  "annotations": [
+    {
+      "term": "戈未息",
+      "content": "战争尚未停止；“戈”代指战事。"
+    },
+    {
+      "term": "候火",
+      "content": "用于侦警、传递敌情的烽火。"
+    },
+    {
+      "term": "悬军",
+      "content": "远离后援、孤悬在外的军队。"
+    },
+    {
+      "term": "幕井",
+      "content": "军营中的水井；“幕”指营幕。"
+    },
+    {
+      "term": "西极",
+      "content": "极西的边远地区。"
+    },
+    {
+      "term": "飞将",
+      "content": "借指像汉代李广那样威名远播、善于御敌的将领。"
+    },
+    {
+      "term": "筑坛",
+      "content": "筑坛拜将，借指郑重选拔和任用统兵人才。"
+    }
+  ],
+  "background": "本篇为题示《秦州杂诗二十首》中的第十九首，以凤林、鱼海、北庭等边地名称铺开战争图景。诗中关切烽警、孤军与军需困境，最终归结到对良将的期待。仅据题目及正文，不能确定各处军情的具体发生时间。",
+  "appreciation": "首联用“未息”“常难”突出边患持续、交通受阻。次联将视线落到高处烽火和低处枯井，一上一下，同时写出警报紧迫与孤军困乏。“风连”“月过”把多个边地联成辽阔而寒冷的空间，使战争压力不局限于一座营垒。末联由景象转为父老的愿望，“思飞将”点出缺少能将的忧虑，“何时”以问句收束，将沉重的边情化为迫切的用人之问。"
+}

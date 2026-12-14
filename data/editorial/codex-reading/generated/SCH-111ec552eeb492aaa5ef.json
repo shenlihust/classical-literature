@@ -1,0 +1,61 @@
+{
+  "work_id": "SCH-111ec552eeb492aaa5ef",
+  "version_id": "SCH-111ec552eeb492aaa5ef:v1",
+  "title": "渡荆门送别",
+  "canonical_body_sha256": "56e4d7fada1a1b9753097337e72d8fe713a119b4f7d40ba1f669188159c29faf",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "3eed71c12a30af2cbe943676efde09d885006665f1aa69991c492e052dd40d96",
+    "generated_at": "2026-10-25T08:16:34.570987+00:00",
+    "raw_result_sha256": "36d418a827459cd9d3a8cc30558018c59738e96a6027b48c77e4a2fb62ed3414",
+    "original_sources": [
+      {
+        "title": "渡荆门送别·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "我乘船远渡，来到荆门以外，到楚地游历。",
+    "群山随着平原的展开渐渐消失，江水流入辽阔无边的原野。",
+    "月亮映入江中，仿佛天上飞下来的一面明镜；云气升起，结成海市蜃楼般的景象。",
+    "我依然眷恋这来自故乡的江水，它一路送着我的行船，远行万里。"
+  ],
+  "annotations": [
+    {
+      "term": "荆门",
+      "content": "荆门山，是诗中乘舟经过、进入楚地的地理标志。"
+    },
+    {
+      "term": "楚国",
+      "content": "古代楚国所在的地区，这里泛指楚地。"
+    },
+    {
+      "term": "大荒",
+      "content": "辽阔无边的原野。"
+    },
+    {
+      "term": "天镜",
+      "content": "天上的明镜，比喻映在江中的明月。"
+    },
+    {
+      "term": "海楼",
+      "content": "海市蜃楼，这里形容云气变幻如楼台的景象。"
+    },
+    {
+      "term": "怜",
+      "content": "喜爱、眷恋。"
+    }
+  ],
+  "background": "这是一首写乘舟经过荆门、前往楚地游历的五言律诗。题目虽有“送别”，正文并未出现明确送行的人物，而以故乡江水相送作结。诗中山势转尽、平野展开，构成远游途中鲜明的空间变化；具体作年与完整行程未由所给材料交代。",
+  "appreciation": "首联交代远游方向，颔联随船行展开视野：“随”使山势仿佛向后退去，“入”写江水奔向广野，山地与平原的转换因此具有流动感。颈联把视线移向月影与云气，明镜般的月和楼台般的云，使辽阔江面又添奇丽。尾联由观景转为抒情，将故乡水写成主动送行的伙伴。题中的“送别”至此获得回应，远游的新鲜与对故乡的眷恋也自然相接。"
+}

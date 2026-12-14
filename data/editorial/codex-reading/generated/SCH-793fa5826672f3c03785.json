@@ -1,0 +1,62 @@
+{
+  "work_id": "SCH-793fa5826672f3c03785",
+  "version_id": "SCH-793fa5826672f3c03785:v1",
+  "title": "卜算子·黄州定慧院寓居作",
+  "canonical_body_sha256": "cd12160bff4ff3049eee5722a14d7822a5ccb9552e2910b21e9f18762a45491e",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "2dc3e66ef16e844cc19aa808224080f79158012bd063559f0868e7633268cb7c",
+    "generated_at": "2026-10-25T08:48:25.664536+00:00",
+    "raw_result_sha256": "1907eb427895683ad90984ea976d67056eb5b4138c34ee77705baa4b38212b3b",
+    "batch_run": "batch-00010-2dc3e66ef16e-k8_hrviv",
+    "original_sources": [
+      {
+        "title": "卜算子·黄州定慧院寓居作·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "一弯残月挂在枝叶稀疏的梧桐上，夜已深，漏声停歇，人们刚刚安静下来。",
+    "不时看见幽居的人独自来回走动，仿佛一只孤雁若有若无的身影。",
+    "孤雁受惊飞起，却又回头张望；它心中有怨恨，却没有谁能理解。",
+    "它挑遍寒冷的枝头，也不肯停栖，最后落在寂寞而寒冷的沙洲上。"
+  ],
+  "annotations": [
+    {
+      "term": "漏断",
+      "content": "漏壶报时的声音停歇，点明夜深。"
+    },
+    {
+      "term": "幽人",
+      "content": "幽居独处的人，词中带有作者自我投影的意味。"
+    },
+    {
+      "term": "缥缈",
+      "content": "隐约、若有若无的样子。"
+    },
+    {
+      "term": "孤鸿",
+      "content": "离群独飞的大雁。"
+    },
+    {
+      "term": "省",
+      "content": "理解、知晓。"
+    },
+    {
+      "term": "沙洲",
+      "content": "江河中由泥沙淤积而成的陆地。"
+    }
+  ],
+  "background": "题目说明这首词写于苏轼寓居黄州定慧院期间，正文以深夜庭院与孤鸿形象构成幽独境界。词中人的独行与雁的择栖彼此映照，可见自我寄托。材料没有提供具体年月及写作缘起，不宜据此编定某一事件作为全词唯一解释。",
+  "appreciation": "“缺月”“疏桐”“漏断”先从光线、树影与声音写出夜深人静。“幽人”独行与“孤鸿影”紧接，使人与鸟的界限渐渐相融。下片沿孤鸿的动作展开：“惊起”显出不安，“回头”又带出留恋和怨意；“无人省”将外在孤独推进到内心不被理解。“拣尽”与“不肯”使孤鸿具有主动选择的意志，结尾“沙洲冷”则写出坚持选择所承受的清寒。孤高与寂寞因此相互交织。"
+}

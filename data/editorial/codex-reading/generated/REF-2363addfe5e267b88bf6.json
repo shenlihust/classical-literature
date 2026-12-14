@@ -1,0 +1,58 @@
+{
+  "work_id": "REF-2363addfe5e267b88bf6",
+  "version_id": "REF-2363addfe5e267b88bf6:v1",
+  "title": "寄朱锡圭",
+  "canonical_body_sha256": "f593acf0085e04c93dc8fc9855fd47f592b5d1fb78b2c9e297951b1cd5069066",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "27aa35a348993ff9c966a9cd2c08cd9a2971a8f71572ea1fc5ace9bc2d15b456",
+    "generated_at": "2026-10-25T10:02:23.921632+00:00",
+    "raw_result_sha256": "96e38f6b6850bfd92ffbab015e65bb1bec2ae25ae373a840b8cdf03fa7987ae2",
+    "batch_run": "batch-00065-27aa35a34899-4oc0f8fm",
+    "original_sources": [
+      {
+        "title": "寄朱锡圭·原文底本",
+        "url": "https://haitang.app/works/107903",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "你远远泊舟在外，与谁作伴？一路从古树掩映的地方驶来。",
+    "长江上，有人映着月色垂钓；旷野里，野火乘风燃烧。",
+    "云梦大泽吞纳着辽阔的楚地，福建群山密集，逼近大海，形势险阻。",
+    "此时船桅下的江水涌起波涛，仿佛也与你所追怀的屈原声息相通。"
+  ],
+  "annotations": [
+    {
+      "term": "远泊",
+      "content": "在远方停船寄宿，点出水上羁旅。"
+    },
+    {
+      "term": "梦泽",
+      "content": "云梦泽，古代楚地的大泽，这里用来表现楚地水域的广大。"
+    },
+    {
+      "term": "阨",
+      "content": "阻塞、逼迫，写群山临海的险阻形势。"
+    },
+    {
+      "term": "樯",
+      "content": "船上的桅杆。"
+    },
+    {
+      "term": "屈原通",
+      "content": "与屈原相通；诗句将江涛与对屈原的追怀联系起来，含有精神相契之意。"
+    }
+  ],
+  "background": "这是一首寄给朱锡圭的五言律诗，以远方泊舟起笔，铺展长江、楚泽与闽山的行旅景象，最后引入屈原。诗中兼有对友人孤旅的关切和精神品格的寄托。仅据题目与正文，不能确定写作年月及友人此次行程的具体缘由。",
+  "appreciation": "首联以“与谁同”发问，把远行的孤独放在壮阔景色之前。颔联“人钓月”清幽，“火烧风”猛烈，静与动、冷与热相互映衬，拓宽了旅途的感受。颈联用“吞”“阨”写水泽与山势，使地域景观具有逼人的力量。末联收回“樯底水”，由眼前波涛转向屈原，使寄友之情添上历史回响，也让浩大的山川景物获得精神上的归宿。"
+}

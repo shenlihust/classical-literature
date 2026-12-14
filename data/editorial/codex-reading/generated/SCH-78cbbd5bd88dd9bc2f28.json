@@ -1,0 +1,58 @@
+{
+  "work_id": "SCH-78cbbd5bd88dd9bc2f28",
+  "version_id": "SCH-78cbbd5bd88dd9bc2f28:v1",
+  "title": "夜泊牛渚怀古",
+  "canonical_body_sha256": "874fe98c92fa5545180b695b8f195e546589a22c03df95069d46edd3b9a9a057",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "2dc3e66ef16e844cc19aa808224080f79158012bd063559f0868e7633268cb7c",
+    "generated_at": "2026-10-25T08:48:25.664223+00:00",
+    "raw_result_sha256": "019f75d5cc92d710f319327d4cbbaac21244ab5bfead2e3367a928c37245c3b7",
+    "batch_run": "batch-00010-2dc3e66ef16e-k8_hrviv",
+    "original_sources": [
+      {
+        "title": "夜泊牛渚怀古·原文底本",
+        "url": "https://haitang.app/works/10535",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "夜晚泊在牛渚附近的长江水上，青色的天空没有一片云。",
+    "我登上船头仰望秋月，只能徒然追想谢将军。",
+    "我也能够高声吟咏诗篇，可惜这位赏识诗才的人已经无法听见。",
+    "明天早晨就要挂起船帆离去，枫叶正在纷纷飘落。"
+  ],
+  "annotations": [
+    {
+      "term": "牛渚",
+      "content": "长江边的地名，诗中为夜间泊舟之处。"
+    },
+    {
+      "term": "谢将军",
+      "content": "指谢尚；诗中借他赏识吟诗者的故事寄托对知音的向往。"
+    },
+    {
+      "term": "高咏",
+      "content": "高声吟诵诗歌。"
+    },
+    {
+      "term": "斯人",
+      "content": "此人，指上文的谢将军。"
+    },
+    {
+      "term": "帆席",
+      "content": "船帆，古时可用席作帆。"
+    }
+  ],
+  "background": "这首五言律诗以牛渚夜泊为场景，由清朗秋月触发对谢将军的追怀，并把怀古转为寻求知音的感慨。末尾预想翌晨扬帆，呈现旅途中的短暂停留。所给材料不足以确定作年及此次行程，诗中谢将军应结合赏识诗才的典故理解。",
+  "appreciation": "首联只写江夜与无云青天，空阔清明的背景为怀古留出余地。“望秋月”由眼前景引向古人，一个“空”字已点出追怀不能相接的失落。颈联以“余亦”转到自身，表明怀念谢将军实含希望诗才被理解的愿望；“不可闻”却使愿望落空。末联不再直抒感慨，而写明朝扬帆与枫叶纷落。行程仍将继续，知音难遇的惆怅则融入飘零秋景，余意绵长。"
+}

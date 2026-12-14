@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-05cfbe3cc067db3370e9",
+  "version_id": "REF-05cfbe3cc067db3370e9:v1",
+  "title": "少年游·黄钟楼月",
+  "canonical_body_sha256": "915bac7f0246020ed0020ae9d83c8df428f992f11530b6607b6b6cf9b7c74131",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "261a2dfcea3d78338cd842412a7cbe2a5029b2c75177590dfe0eb72c35cd33d0",
+    "generated_at": "2026-10-25T09:24:43.469090+00:00",
+    "raw_result_sha256": "8da2eb51494dc82e9486dc911e4a978038a3d19042cb04580bed32e6129b55cc",
+    "batch_run": "batch-00036-261a2dfcea3d-dtjvat68",
+    "original_sources": [
+      {
+        "title": "少年游·黄钟楼月·原文底本",
+        "url": "https://haitang.app/works/472992",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "小小的歌楼檐角高翘，在夜色中隐约浮现；一弯清冷的月亮，像银钩一般悬挂。笙歌声响彻宴席，灯光透出帘幕，这一派景象仿佛扬州。",
+    "当年容光焕发，面色白皙得胜过春雪，曾陪伴美人同游。今天重新来到这里，却再没有人问候，只能独自倚着栏杆发愁。"
+  ],
+  "annotations": [
+    {
+      "term": "檐牙",
+      "content": "屋檐翘出的部分，形状如牙。"
+    },
+    {
+      "term": "倡楼",
+      "content": "歌女歌唱娱客的楼馆。"
+    },
+    {
+      "term": "银钩",
+      "content": "银色的弯钩，这里比喻一弯月亮。"
+    },
+    {
+      "term": "聒席",
+      "content": "声响充满宴席；“聒”突出笙歌的喧响。"
+    },
+    {
+      "term": "欺春雪",
+      "content": "胜过春雪，形容当年面容白皙明净。"
+    },
+    {
+      "term": "阑",
+      "content": "栏杆。"
+    }
+  ],
+  "background": "这首词以歌楼月夜为场景，把眼前重游与昔日携美人同游相对照。上片呈现楼阁、笙歌和灯火，下片明确写“当时”与“今日”的落差。正文只说景象“似扬州”，不能据此断定写作地点，具体作年及美人身份也无从确定。",
+  "appreciation": "上片从檐角与凉月写起，先有朦胧清冷的远观，再让笙歌和灯火穿出帘幕，形成热闹的近景。“似扬州”将歌楼风景染上繁华意味。下片以“当时”引出青春容光和相伴之乐，随即用“今日重来”骤然折回现实。楼中景象依然可观，人事却已变换；“更无人问”层层收紧，最后只剩独倚栏杆的身影，繁华因而成为孤独的衬托。"
+}

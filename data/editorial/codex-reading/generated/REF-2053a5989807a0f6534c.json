@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-2053a5989807a0f6534c",
+  "version_id": "REF-2053a5989807a0f6534c:v1",
+  "title": "谒金门",
+  "canonical_body_sha256": "f49fe3051943b60cc0a27bff9dbc7807f5fc8dfe941c3188493f16e296d6b898",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "7bdb111a2103f0b71be87264c55f22c9ea2afeffe2c592bff98d9335539d09dc",
+    "generated_at": "2026-10-25T09:57:39.849917+00:00",
+    "raw_result_sha256": "7f282b64fd14403096064029037f5121b33a7e86f32f06f86cbfbb6457b45d4c",
+    "batch_run": "batch-00062-7bdb111a2103-lb9z1jzl",
+    "original_sources": [
+      {
+        "title": "谒金门·原文底本",
+        "url": "https://haitang.app/works/375629",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "细风轻轻飘动，清晨的碧蓝天空映在水里。镜面般的水上浮着湿润的云影，清澈的景象还没有看尽，雨后才放晴，春光却已匆匆流逝。",
+    "梦里，那淡淡的螺黛眉是谁描画的？帘外飘落的红花小小的。独自睡醒起来，心绪寂寂无声，这一腔愁情寄托到哪里才好？"
+  ],
+  "annotations": [
+    {
+      "term": "风丝",
+      "content": "形容轻细如丝的微风。"
+    },
+    {
+      "term": "一镜",
+      "content": "以镜子比喻平静明澈的水面。"
+    },
+    {
+      "term": "草草",
+      "content": "匆忙、仓促，这里含有春光短促、转眼消逝之意。"
+    },
+    {
+      "term": "轻螺",
+      "content": "淡淡的螺黛眉，指以青黑色眉黛轻轻描成的眉毛。"
+    },
+    {
+      "term": "扫",
+      "content": "描画，指画眉。"
+    }
+  ],
+  "background": "《谒金门》是词牌名。本篇以雨后清晓为场景，由水天云影、帘外落花写到梦醒独处，属于借春景抒写幽情的小令。梦中画眉与醒后孤眠形成对照，但所怀念的具体人物及写作时间，仅凭题目和正文不能确定。",
+  "appreciation": "上片先铺开清晓水景：“水浸碧天”把天空写入水中，“一镜湿云”又使云影带上雨后的润泽。清澈景物本可流连，“春草草”却忽然点出春光易逝。下片由外景转入梦境与闺房，“谁扫”留下亲密往事的空缺，“落花红小”则把春残缩成帘外细景。结尾从“独睡”推进到无处寄愁，问句无人作答，使清美景色最终沉入孤寂。"
+}

@@ -1,0 +1,59 @@
+{
+  "work_id": "REF-243c1da2edddbe7cd763",
+  "version_id": "REF-243c1da2edddbe7cd763:v1",
+  "title": "双调·大德歌·夏",
+  "canonical_body_sha256": "e281b4a8c40b70f50f3c123b50b1025e976eb552507b117eef31466ddf9c62cf",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "27aa35a348993ff9c966a9cd2c08cd9a2971a8f71572ea1fc5ace9bc2d15b456",
+    "generated_at": "2026-10-25T10:02:23.926137+00:00",
+    "raw_result_sha256": "fc543ab801d4351cb9be0c2a9af4852d1e3a75bcf0289441a7d9b770b9c32fd4",
+    "batch_run": "batch-00065-27aa35a34899-4oc0f8fm",
+    "original_sources": [
+      {
+        "title": "双调·大德歌·夏·原文底本",
+        "url": "https://haitang.app/works/12410",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "我那可爱又叫人怨的心上人，远在天涯，偏偏那里的绿杨就那么能留住他的马。百无聊赖地坐在南窗下面，屡次对着清风想念他。眉毛淡了，又让谁来替我描画呢？如今我消瘦得厉害，连石榴花也羞于戴上了。"
+  ],
+  "annotations": [
+    {
+      "term": "俏冤家",
+      "content": "对心上人的亲昵称呼，爱恋中带着埋怨。"
+    },
+    {
+      "term": "系马",
+      "content": "拴住马，借指远人停留不归。"
+    },
+    {
+      "term": "困坐",
+      "content": "无精打采、百无聊赖地坐着。"
+    },
+    {
+      "term": "数",
+      "content": "屡次、多次。"
+    },
+    {
+      "term": "蛾眉",
+      "content": "细长秀美的眉毛。"
+    },
+    {
+      "term": "瘦岩岩",
+      "content": "形容十分消瘦的样子。"
+    }
+  ],
+  "background": "这支散曲以夏日闺中思念为内容，采用女子口吻，写远人滞留与独处者的相思。绿杨、南窗、清风、石榴花构成季节背景，画眉与簪花则关联日常妆饰和亲密生活。正文未提供具体人物身世，也不能据此认定为作者亲身经历。",
+  "appreciation": "开头三个短句语气鲜活，“俏冤家”把爱与怨一并说出。“偏那里绿杨堪系马”不直接责怪远人，却迁怨于留马的绿杨，显出思念中的娇嗔。中段从天涯收回南窗，困坐与清风突出无人相伴的漫长时光。最后以无人画眉、羞戴榴花层层深入，由妆饰冷落写到身体消瘦。鲜艳的夏花反衬憔悴的人，使相思落实为可见的生活细节。"
+}

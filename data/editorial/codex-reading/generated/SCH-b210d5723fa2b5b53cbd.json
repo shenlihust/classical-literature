@@ -1,0 +1,62 @@
+{
+  "work_id": "SCH-b210d5723fa2b5b53cbd",
+  "version_id": "SCH-b210d5723fa2b5b53cbd:v1",
+  "title": "孤雁",
+  "canonical_body_sha256": "a8b30a5c19fc5458842cb8ba141d0689f8c8596616ad3390d46758fb40757c61",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "7a18f27b2ea271ded50a4b37ba9249a8d2b3441a10eb5b2d5f92e9c8ed48c2b0",
+    "generated_at": "2026-10-25T08:59:51.083359+00:00",
+    "raw_result_sha256": "defac4cb1f11fffda26501f039f06eef4050901cb8431ca20965bdad0df043a5",
+    "batch_run": "batch-00019-7a18f27b2ea2-1w2n5gt7",
+    "original_sources": [
+      {
+        "title": "孤雁·原文底本",
+        "url": "https://haitang.app/works/12032",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "失群的孤雁顾不上饮水啄食，一边飞翔，一边鸣叫，声声都在思念同伴。",
+    "谁来怜惜这一片孤单的身影？它与雁群失散，彼此隔着万重云层。",
+    "它望到视线的尽头，仿佛仍能看见同伴；哀伤越深，越仿佛又听见了同伴的呼唤。",
+    "野鸦全不理解它的心情，只顾各自纷乱地鸣叫喧闹。"
+  ],
+  "annotations": [
+    {
+      "term": "饮啄",
+      "content": "饮水、啄食。"
+    },
+    {
+      "term": "念群",
+      "content": "思念失散的雁群。"
+    },
+    {
+      "term": "一片影",
+      "content": "孤雁单薄而孤独的身影。"
+    },
+    {
+      "term": "相失",
+      "content": "彼此失散。"
+    },
+    {
+      "term": "望尽",
+      "content": "望到视线尽头，极力远望。"
+    },
+    {
+      "term": "无意绪",
+      "content": "不理解孤雁思群的心情，显得漠不关心。"
+    }
+  ],
+  "background": "这首咏物诗以失群孤雁为描写中心，通过不饮不食、飞鸣寻伴等动作表现它的执着与悲伤，又用野鸦作对照。作品具有借物寄情的意味，但仅凭所给正文，不能把孤雁对应到某一具体人物、事件或确定的创作年月。",
+  "appreciation": "开篇“不饮啄”写孤雁连生存所需也顾不上，立即突出寻群心切；“飞鸣”则把行动与声音合在一起。“一片影”对“万重云”，以极小的孤影面对无边阻隔，强化失散的痛苦。第三联由外在动作深入内心，“似犹见”“如更闻”写思念深到产生若有若无的感受，使寻找显得执着而无望。结尾突然转写野鸦，纷乱的喧声与孤雁的哀鸣形成反差，也让孤独包含了不被理解的悲凉。"
+}

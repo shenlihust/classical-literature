@@ -1,0 +1,52 @@
+{
+  "work_id": "REF-05b139cedd894d4be16f",
+  "version_id": "REF-05b139cedd894d4be16f:v1",
+  "title": "陪族叔刑部侍郎晔及中书贾舍人至游洞庭五首·其二",
+  "canonical_body_sha256": "0024ffe16f3daab861c7a3da0813d84cc2fa7dc1109dfaed9cb542fe53250d2a",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "261a2dfcea3d78338cd842412a7cbe2a5029b2c75177590dfe0eb72c35cd33d0",
+    "generated_at": "2026-10-25T09:24:43.468175+00:00",
+    "raw_result_sha256": "dc243cb5572015b8e5313e3eec5b803d848486445cfa7fb0af6f77ba4de601b3",
+    "batch_run": "batch-00036-261a2dfcea3d-dtjvat68",
+    "original_sources": [
+      {
+        "title": "陪族叔刑部侍郎晔及中书贾舍人至游洞庭五首·其二·原文底本",
+        "url": "https://haitang.app/works/88423",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "夜里的洞庭南湖，秋水澄澈，没有烟霭。真想乘着水流，一直驶上青天。",
+    "姑且向洞庭湖赊取一片月色，再把船驶到白云边上买酒。"
+  ],
+  "annotations": [
+    {
+      "term": "南湖",
+      "content": "这里指洞庭湖的湖面。"
+    },
+    {
+      "term": "耐可",
+      "content": "表示愿望的语气，近于“何妨”“真想”。"
+    },
+    {
+      "term": "赊",
+      "content": "赊取，先取用而暂不付钱；这里把月色写成可以借取的事物。"
+    },
+    {
+      "term": "将船",
+      "content": "驾船、把船驶去。"
+    }
+  ],
+  "background": "题目表明，这是陪同族叔及贾舍人游洞庭的一组诗中的第二首。正文集中写秋夜湖上乘舟，清水、月色、白云共同构成近乎仙境的空间。作品未交代此次游览的具体年份和经过，不宜据此补写人物生平或行程细节。",
+  "appreciation": "“秋水夜无烟”先将湖面写得澄明无隔，水天界线由此淡去，才自然生出“乘流直上天”的奇想。后两句进一步把月色当作可以赊取的物品，把白云边当作可以买酒的所在。两个日常动作“赊”“买”被放入广大空明的天地，既亲切又奇逸。全诗从眼前清景走向自由想象，以轻快语调表现夜游的兴致和不受拘束的精神。"
+}

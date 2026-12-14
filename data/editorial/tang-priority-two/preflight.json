@@ -1,0 +1,5749 @@
+{
+  "checked_on": "2026-10-28",
+  "target": {
+    "database": "classical_literature",
+    "schema": "public",
+    "server_host": "192.168.148.2/32",
+    "server_port": 5432,
+    "client_endpoint": "127.0.0.1:5433"
+  },
+  "before": {
+    "person": 219,
+    "author_profile": 217,
+    "work": 3568,
+    "work_version": 3568
+  },
+  "curated_sha256": "5fd178e14d09b8ee199e718e82b33af975093e42d6584dad53cb8f04522f025b",
+  "anthology": {
+    "page": "唐诗三百首",
+    "revision": 7911040,
+    "url": "https://zh.wikisource.org/w/index.php?oldid=7911040",
+    "html_sha256": "7f8a4239ca7476783d1bffec8f3fd3bd34c478ade56707b5c42d9df180499af7",
+    "entry_count": 320
+  },
+  "coverage": [
+    {
+      "collection": "T300",
+      "entry_no": "1",
+      "title": "贼退示官吏",
+      "source_attribution": "元结",
+      "normalized_attribution": "元结",
+      "incipit_for_disambiguation": "",
+      "source_author": "元结",
+      "source_title": "贼退示官吏",
+      "page": "賊退示官吏",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "2",
+      "title": "同从弟南斋玩月忆山阴崔少府",
+      "source_attribution": "王昌龄",
+      "normalized_attribution": "王昌龄",
+      "incipit_for_disambiguation": "",
+      "source_author": "王昌龄",
+      "source_title": "同从弟南斋玩月忆山阴崔少府",
+      "page": "同從弟南齋翫月憶山陰崔少府",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "3",
+      "title": "送綦毋潜落第还乡",
+      "source_attribution": "王维",
+      "normalized_attribution": "王维",
+      "incipit_for_disambiguation": "",
+      "source_author": "王维",
+      "source_title": "送綦毋潜落第还乡",
+      "page": "送綦毋潛落第還鄉",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "4",
+      "title": "送别",
+      "source_attribution": "王维",
+      "normalized_attribution": "王维",
+      "incipit_for_disambiguation": "",
+      "source_author": "王维",
+      "source_title": "送别",
+      "page": "送別_(下馬飲君酒)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "5",
+      "title": "青谿",
+      "source_attribution": "王维",
+      "normalized_attribution": "王维",
+      "incipit_for_disambiguation": "",
+      "source_author": "王维",
+      "source_title": "青谿",
+      "page": "青谿",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "6",
+      "title": "渭川田家",
+      "source_attribution": "王维",
+      "normalized_attribution": "王维",
+      "incipit_for_disambiguation": "",
+      "source_author": "王维",
+      "source_title": "渭川田家",
+      "page": "渭川田家",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "7",
+      "title": "西施咏",
+      "source_attribution": "王维",
+      "normalized_attribution": "王维",
+      "incipit_for_disambiguation": "",
+      "source_author": "王维",
+      "source_title": "西施咏",
+      "page": "西施詠",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "8",
+      "title": "与高适薛据登慈恩寺浮图",
+      "source_attribution": "岑参",
+      "normalized_attribution": "岑参",
+      "incipit_for_disambiguation": "",
+      "source_author": "岑参",
+      "source_title": "与高适薛据登慈恩寺浮图",
+      "page": "與高適薛據登慈恩寺浮圖",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "9",
+      "title": "下终南山过斛斯山人宿置酒",
+      "source_attribution": "李白",
+      "normalized_attribution": "李白",
+      "incipit_for_disambiguation": "",
+      "source_author": "李白",
+      "source_title": "下终南山过斛斯山人宿置酒",
+      "page": "下終南山過斛斯山人宿置酒",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "10",
+      "title": "月下独酌",
+      "source_attribution": "李白",
+      "normalized_attribution": "李白",
+      "incipit_for_disambiguation": "",
+      "source_author": "李白",
+      "source_title": "月下独酌",
+      "page": "月下獨酌_(花間一壺酒)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "11",
+      "title": "春思",
+      "source_attribution": "李白",
+      "normalized_attribution": "李白",
+      "incipit_for_disambiguation": "",
+      "source_author": "李白",
+      "source_title": "春思",
+      "page": "春思_(李白)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "12",
+      "title": "望岳",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "望岳",
+      "page": "望嶽_(岱宗夫如何)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "13",
+      "title": "赠卫八处士",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "赠卫八处士",
+      "page": "贈衛八處士",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "14",
+      "title": "佳人",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "佳人",
+      "page": "佳人_(杜甫)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "15",
+      "title": "梦李白 之一",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "梦李白",
+      "page": "夢李白_(死別已吞聲)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "16",
+      "title": "梦李白 之二",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "梦李白",
+      "page": "夢李白_(浮雲終日行)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "17",
+      "title": "秋登兰山寄张五",
+      "source_attribution": "孟浩然",
+      "normalized_attribution": "孟浩然",
+      "incipit_for_disambiguation": "",
+      "source_author": "孟浩然",
+      "source_title": "秋登兰山寄张五",
+      "page": "秋登蘭山寄張五",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "18",
+      "title": "夏日南亭怀辛大",
+      "source_attribution": "孟浩然",
+      "normalized_attribution": "孟浩然",
+      "incipit_for_disambiguation": "",
+      "source_author": "孟浩然",
+      "source_title": "夏日南亭怀辛大",
+      "page": "夏日南亭懷辛大",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "19",
+      "title": "宿业师山房待丁大不至",
+      "source_attribution": "孟浩然",
+      "normalized_attribution": "孟浩然",
+      "incipit_for_disambiguation": "",
+      "source_author": "孟浩然",
+      "source_title": "宿业师山房待丁大不至",
+      "page": "宿業師山房待丁大不至",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "20",
+      "title": "寻西山隐者不遇",
+      "source_attribution": "丘为",
+      "normalized_attribution": "丘为",
+      "incipit_for_disambiguation": "",
+      "source_author": "丘为",
+      "source_title": "寻西山隐者不遇",
+      "page": "尋西山隱者不遇",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "21",
+      "title": "晨诣超师院读禅经",
+      "source_attribution": "柳宗元",
+      "normalized_attribution": "柳宗元",
+      "incipit_for_disambiguation": "",
+      "source_author": "柳宗元",
+      "source_title": "晨诣超师院读禅经",
+      "page": "晨詣超師院讀禪經",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "22",
+      "title": "溪居",
+      "source_attribution": "柳宗元",
+      "normalized_attribution": "柳宗元",
+      "incipit_for_disambiguation": "",
+      "source_author": "柳宗元",
+      "source_title": "溪居",
+      "page": "溪居",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "23",
+      "title": "郡斋雨中与诸文士燕集",
+      "source_attribution": "韦应物",
+      "normalized_attribution": "韦应物",
+      "incipit_for_disambiguation": "",
+      "source_author": "韦应物",
+      "source_title": "郡斋雨中与诸文士燕集",
+      "page": "郡齋雨中與諸文士燕集",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "24",
+      "title": "初发扬子寄元大校书",
+      "source_attribution": "韦应物",
+      "normalized_attribution": "韦应物",
+      "incipit_for_disambiguation": "",
+      "source_author": "韦应物",
+      "source_title": "初发扬子寄元大校书",
+      "page": "初發揚子寄元大校書",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "25",
+      "title": "寄全椒山中道士",
+      "source_attribution": "韦应物",
+      "normalized_attribution": "韦应物",
+      "incipit_for_disambiguation": "",
+      "source_author": "韦应物",
+      "source_title": "寄全椒山中道士",
+      "page": "寄全椒山中道士",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "26",
+      "title": "长安遇冯著",
+      "source_attribution": "韦应物",
+      "normalized_attribution": "韦应物",
+      "incipit_for_disambiguation": "",
+      "source_author": "韦应物",
+      "source_title": "长安遇冯著",
+      "page": "長安遇馮著",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "27",
+      "title": "夕次盱眙县",
+      "source_attribution": "韦应物",
+      "normalized_attribution": "韦应物",
+      "incipit_for_disambiguation": "",
+      "source_author": "韦应物",
+      "source_title": "夕次盱眙县",
+      "page": "夕次盱眙縣",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "28",
+      "title": "东郊",
+      "source_attribution": "韦应物",
+      "normalized_attribution": "韦应物",
+      "incipit_for_disambiguation": "",
+      "source_author": "韦应物",
+      "source_title": "东郊",
+      "page": "東郊",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "29",
+      "title": "送杨氏女",
+      "source_attribution": "韦应物",
+      "normalized_attribution": "韦应物",
+      "incipit_for_disambiguation": "",
+      "source_author": "韦应物",
+      "source_title": "送杨氏女",
+      "page": "送楊氏女",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "30",
+      "title": "宿王昌龄隐居",
+      "source_attribution": "常建",
+      "normalized_attribution": "常建",
+      "incipit_for_disambiguation": "",
+      "source_author": "常建",
+      "source_title": "宿王昌龄隐居",
+      "page": "宿王昌齡隱居",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "31",
+      "title": "感遇 之一",
+      "source_attribution": "张九龄",
+      "normalized_attribution": "张九龄",
+      "incipit_for_disambiguation": "",
+      "source_author": "张九龄",
+      "source_title": "感遇",
+      "page": "感遇_(孤鴻海上來)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "32",
+      "title": "感遇 之二",
+      "source_attribution": "张九龄",
+      "normalized_attribution": "张九龄",
+      "incipit_for_disambiguation": "",
+      "source_author": "张九龄",
+      "source_title": "感遇",
+      "page": "感遇_(蘭葉春葳蕤)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "33",
+      "title": "感遇 之三",
+      "source_attribution": "张九龄",
+      "normalized_attribution": "张九龄",
+      "incipit_for_disambiguation": "",
+      "source_author": "张九龄",
+      "source_title": "感遇",
+      "page": "感遇_(幽林歸獨臥)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "34",
+      "title": "感遇 之四",
+      "source_attribution": "张九龄",
+      "normalized_attribution": "张九龄",
+      "incipit_for_disambiguation": "",
+      "source_author": "张九龄",
+      "source_title": "感遇",
+      "page": "感遇_(江南有丹橘)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "35",
+      "title": "春泛若耶溪",
+      "source_attribution": "綦毋潜",
+      "normalized_attribution": "綦毋潜",
+      "incipit_for_disambiguation": "",
+      "source_author": "綦毋潜",
+      "source_title": "春泛若耶溪",
+      "page": "春泛若耶溪",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "36",
+      "title": "石鱼湖上醉歌并序",
+      "source_attribution": "元结",
+      "normalized_attribution": "元结",
+      "incipit_for_disambiguation": "",
+      "source_author": "元结",
+      "source_title": "石鱼湖上醉歌并序",
+      "page": "石魚湖上醉歌並序",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "37",
+      "title": "长恨歌",
+      "source_attribution": "白居易",
+      "normalized_attribution": "白居易",
+      "incipit_for_disambiguation": "",
+      "source_author": "白居易",
+      "source_title": "长恨歌",
+      "page": "長恨歌",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "38",
+      "title": "琵琶行并序",
+      "source_attribution": "白居易",
+      "normalized_attribution": "白居易",
+      "incipit_for_disambiguation": "",
+      "source_author": "白居易",
+      "source_title": "琵琶行并序",
+      "page": "琵琶行",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "39",
+      "title": "走马川行奉送封大夫出师西征",
+      "source_attribution": "岑参",
+      "normalized_attribution": "岑参",
+      "incipit_for_disambiguation": "",
+      "source_author": "岑参",
+      "source_title": "走马川行奉送封大夫出师西征",
+      "page": "走馬川行奉送封大夫出師西征",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "40",
+      "title": "轮台歌奉送封大夫出师西征",
+      "source_attribution": "岑参",
+      "normalized_attribution": "岑参",
+      "incipit_for_disambiguation": "",
+      "source_author": "岑参",
+      "source_title": "轮台歌奉送封大夫出师西征",
+      "page": "輪臺歌奉送封大夫出師西征",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "41",
+      "title": "白雪歌送武判官归京",
+      "source_attribution": "岑参",
+      "normalized_attribution": "岑参",
+      "incipit_for_disambiguation": "",
+      "source_author": "岑参",
+      "source_title": "白雪歌送武判官归京",
+      "page": "白雪歌送武判官歸京",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "42",
+      "title": "庐山谣寄卢侍御虚舟",
+      "source_attribution": "李白",
+      "normalized_attribution": "李白",
+      "incipit_for_disambiguation": "",
+      "source_author": "李白",
+      "source_title": "庐山谣寄卢侍御虚舟",
+      "page": "廬山謠寄盧侍禦虛舟",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "43",
+      "title": "梦游天姥吟留别",
+      "source_attribution": "李白",
+      "normalized_attribution": "李白",
+      "incipit_for_disambiguation": "",
+      "source_author": "李白",
+      "source_title": "梦游天姥吟留别",
+      "page": "夢遊天姥吟留別",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "44",
+      "title": "金陵酒肆留别",
+      "source_attribution": "李白",
+      "normalized_attribution": "李白",
+      "incipit_for_disambiguation": "",
+      "source_author": "李白",
+      "source_title": "金陵酒肆留别",
+      "page": "金陵酒肆留別",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "45",
+      "title": "宣州谢朓楼饯别校书叔云",
+      "source_attribution": "李白",
+      "normalized_attribution": "李白",
+      "incipit_for_disambiguation": "",
+      "source_author": "李白",
+      "source_title": "宣州谢朓楼饯别校书叔云",
+      "page": "宣州謝朓樓餞別校書叔雲",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "46",
+      "title": "韩碑",
+      "source_attribution": "李商隐",
+      "normalized_attribution": "李商隐",
+      "incipit_for_disambiguation": "",
+      "source_author": "李商隐",
+      "source_title": "韩碑",
+      "page": "韓碑",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "47",
+      "title": "古意",
+      "source_attribution": "李颀",
+      "normalized_attribution": "李颀",
+      "incipit_for_disambiguation": "",
+      "source_author": "李颀",
+      "source_title": "古意",
+      "page": "古意_(李頎)",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "48",
+      "title": "送陈章甫",
+      "source_attribution": "李颀",
+      "normalized_attribution": "李颀",
+      "incipit_for_disambiguation": "",
+      "source_author": "李颀",
+      "source_title": "送陈章甫",
+      "page": "送陳章甫",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "49",
+      "title": "琴歌",
+      "source_attribution": "李颀",
+      "normalized_attribution": "李颀",
+      "incipit_for_disambiguation": "",
+      "source_author": "李颀",
+      "source_title": "琴歌",
+      "page": "琴歌_(李頎)",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "50",
+      "title": "听董大弹胡笳兼寄语弄房给事",
+      "source_attribution": "李颀",
+      "normalized_attribution": "李颀",
+      "incipit_for_disambiguation": "",
+      "source_author": "李颀",
+      "source_title": "听董大弹胡笳兼寄语弄房给事",
+      "page": "聽董大彈胡笳兼寄語弄房給事",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "51",
+      "title": "听安万善吹觱篥歌",
+      "source_attribution": "李颀",
+      "normalized_attribution": "李颀",
+      "incipit_for_disambiguation": "",
+      "source_author": "李颀",
+      "source_title": "听安万善吹觱篥歌",
+      "page": "聽安萬善吹觱篥歌",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "52",
+      "title": "韦讽录事宅观曹将军画马图",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "韦讽录事宅观曹将军画马图",
+      "page": "韋諷錄事宅觀曹將軍畫馬圖",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "53",
+      "title": "丹青引赠曹霸将军",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "丹青引赠曹霸将军",
+      "page": "丹青引贈曹霸將軍",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "54",
+      "title": "寄韩谏议注",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "寄韩谏议注",
+      "page": "寄韓諫議注",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "55",
+      "title": "古柏行",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "古柏行",
+      "page": "古柏行",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "56",
+      "title": "观公孙大娘弟子舞剑器行并序",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "观公孙大娘弟子舞剑器行并序",
+      "page": "觀公孫大娘弟子舞劍器行並序",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "57",
+      "title": "夜归鹿门歌",
+      "source_attribution": "孟浩然",
+      "normalized_attribution": "孟浩然",
+      "incipit_for_disambiguation": "",
+      "source_author": "孟浩然",
+      "source_title": "夜归鹿门歌",
+      "page": "夜歸鹿門歌",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "58",
+      "title": "渔翁",
+      "source_attribution": "柳宗元",
+      "normalized_attribution": "柳宗元",
+      "incipit_for_disambiguation": "",
+      "source_author": "柳宗元",
+      "source_title": "渔翁",
+      "page": "漁翁",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "59",
+      "title": "登幽州台歌",
+      "source_attribution": "陈子昂",
+      "normalized_attribution": "陈子昂",
+      "incipit_for_disambiguation": "",
+      "source_author": "陈子昂",
+      "source_title": "登幽州台歌",
+      "page": "登幽州臺歌",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "60",
+      "title": "山石",
+      "source_attribution": "韩愈",
+      "normalized_attribution": "韩愈",
+      "incipit_for_disambiguation": "",
+      "source_author": "韩愈",
+      "source_title": "山石",
+      "page": "山石",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "61",
+      "title": "八月十五夜赠张功曹",
+      "source_attribution": "韩愈",
+      "normalized_attribution": "韩愈",
+      "incipit_for_disambiguation": "",
+      "source_author": "韩愈",
+      "source_title": "八月十五夜赠张功曹",
+      "page": "八月十五夜贈張功曹",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "62",
+      "title": "谒衡岳庙遂宿岳寺题门楼",
+      "source_attribution": "韩愈",
+      "normalized_attribution": "韩愈",
+      "incipit_for_disambiguation": "",
+      "source_author": "韩愈",
+      "source_title": "谒衡岳庙遂宿岳寺题门楼",
+      "page": "謁衡嶽廟遂宿嶽寺題門樓",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "63",
+      "title": "石鼓歌",
+      "source_attribution": "韩愈",
+      "normalized_attribution": "韩愈",
+      "incipit_for_disambiguation": "",
+      "source_author": "韩愈",
+      "source_title": "石鼓歌",
+      "page": "石鼓歌_(韓愈)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "64",
+      "title": "出塞",
+      "source_attribution": "王之涣",
+      "normalized_attribution": "王之涣",
+      "incipit_for_disambiguation": "",
+      "source_author": "王之涣",
+      "source_title": "出塞",
+      "page": "出塞_(王之渙)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "65",
+      "title": "出塞",
+      "source_attribution": "王昌龄",
+      "normalized_attribution": "王昌龄",
+      "incipit_for_disambiguation": "",
+      "source_author": "王昌龄",
+      "source_title": "出塞",
+      "page": "出塞_(秦時明月漢時關)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "66",
+      "title": "塞下曲 之一",
+      "source_attribution": "王昌龄",
+      "normalized_attribution": "王昌龄",
+      "incipit_for_disambiguation": "",
+      "source_author": "王昌龄",
+      "source_title": "塞下曲",
+      "page": "塞下曲_(蟬鳴空桑林)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "67",
+      "title": "塞下曲 之二",
+      "source_attribution": "王昌龄",
+      "normalized_attribution": "王昌龄",
+      "incipit_for_disambiguation": "",
+      "source_author": "王昌龄",
+      "source_title": "塞下曲",
+      "page": "塞下曲_(飲馬渡秋水)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "68",
+      "title": "长信怨",
+      "source_attribution": "王昌龄",
+      "normalized_attribution": "王昌龄",
+      "incipit_for_disambiguation": "",
+      "source_author": "王昌龄",
+      "source_title": "长信怨",
+      "page": "長信怨_(王昌齡)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "69",
+      "title": "渭城曲",
+      "source_attribution": "王维",
+      "normalized_attribution": "王维",
+      "incipit_for_disambiguation": "",
+      "source_author": "王维",
+      "source_title": "渭城曲",
+      "page": "渭城曲",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "70",
+      "title": "秋夜曲",
+      "source_attribution": "王维",
+      "normalized_attribution": "王维",
+      "incipit_for_disambiguation": "",
+      "source_author": "王维",
+      "source_title": "秋夜曲",
+      "page": "秋夜曲_(王維)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "71",
+      "title": "洛阳女儿行",
+      "source_attribution": "王维",
+      "normalized_attribution": "王维",
+      "incipit_for_disambiguation": "",
+      "source_author": "王维",
+      "source_title": "洛阳女儿行",
+      "page": "洛陽女兒行",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "72",
+      "title": "老将行",
+      "source_attribution": "王维",
+      "normalized_attribution": "王维",
+      "incipit_for_disambiguation": "",
+      "source_author": "王维",
+      "source_title": "老将行",
+      "page": "老將行_(王維)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "73",
+      "title": "桃源行",
+      "source_attribution": "王维",
+      "normalized_attribution": "王维",
+      "incipit_for_disambiguation": "",
+      "source_author": "王维",
+      "source_title": "桃源行",
+      "page": "桃源行_(王維)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "74",
+      "title": "清平调 之一",
+      "source_attribution": "李白",
+      "normalized_attribution": "李白",
+      "incipit_for_disambiguation": "",
+      "source_author": "李白",
+      "source_title": "清平调",
+      "page": "清平調_(雲想衣裳花想容)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "75",
+      "title": "清平调 之二",
+      "source_attribution": "李白",
+      "normalized_attribution": "李白",
+      "incipit_for_disambiguation": "",
+      "source_author": "李白",
+      "source_title": "清平调",
+      "page": "清平調_(一枝紅艷露凝香)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "76",
+      "title": "清平调 之三",
+      "source_attribution": "李白",
+      "normalized_attribution": "李白",
+      "incipit_for_disambiguation": "",
+      "source_author": "李白",
+      "source_title": "清平调",
+      "page": "清平調_(名花傾國兩相歡)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "77",
+      "title": "将进酒",
+      "source_attribution": "李白",
+      "normalized_attribution": "李白",
+      "incipit_for_disambiguation": "",
+      "source_author": "李白",
+      "source_title": "将进酒",
+      "page": "將進酒_(李白)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "78",
+      "title": "玉阶怨",
+      "source_attribution": "李白",
+      "normalized_attribution": "李白",
+      "incipit_for_disambiguation": "",
+      "source_author": "李白",
+      "source_title": "玉阶怨",
+      "page": "玉階怨_(李白)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "79",
+      "title": "长相思 之一",
+      "source_attribution": "李白",
+      "normalized_attribution": "李白",
+      "incipit_for_disambiguation": "",
+      "source_author": "李白",
+      "source_title": "长相思",
+      "page": "長相思_(長相思在長安)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "80",
+      "title": "长相思 之二",
+      "source_attribution": "李白",
+      "normalized_attribution": "李白",
+      "incipit_for_disambiguation": "",
+      "source_author": "李白",
+      "source_title": "长相思",
+      "page": "長相思_(日色欲盡花含煙)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "81",
+      "title": "行路难 之一",
+      "source_attribution": "李白",
+      "normalized_attribution": "李白",
+      "incipit_for_disambiguation": "",
+      "source_author": "李白",
+      "source_title": "行路难",
+      "page": "行路難_(金樽清酒斗十千)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "82",
+      "title": "行路难 之二",
+      "source_attribution": "李白",
+      "normalized_attribution": "李白",
+      "incipit_for_disambiguation": "",
+      "source_author": "李白",
+      "source_title": "行路难",
+      "page": "行路難_(大道如青天)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "83",
+      "title": "行路难 之三",
+      "source_attribution": "李白",
+      "normalized_attribution": "李白",
+      "incipit_for_disambiguation": "",
+      "source_author": "李白",
+      "source_title": "行路难",
+      "page": "行路難_(有耳莫洗潁川水)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "84",
+      "title": "长干行",
+      "source_attribution": "李白",
+      "normalized_attribution": "李白",
+      "incipit_for_disambiguation": "",
+      "source_author": "李白",
+      "source_title": "长干行",
+      "page": "長干行_(妾髮初覆額)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "85",
+      "title": "蜀道难",
+      "source_attribution": "李白",
+      "normalized_attribution": "李白",
+      "incipit_for_disambiguation": "",
+      "source_author": "李白",
+      "source_title": "蜀道难",
+      "page": "蜀道難_(李白)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "86",
+      "title": "子夜吴歌 之春歌",
+      "source_attribution": "李白",
+      "normalized_attribution": "李白",
+      "incipit_for_disambiguation": "",
+      "source_author": "李白",
+      "source_title": "子夜吴歌",
+      "page": "子夜吳歌/春歌",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "87",
+      "title": "子夜吴歌 之夏歌",
+      "source_attribution": "李白",
+      "normalized_attribution": "李白",
+      "incipit_for_disambiguation": "",
+      "source_author": "李白",
+      "source_title": "子夜吴歌",
+      "page": "子夜吳歌/夏歌",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "88",
+      "title": "子夜吴歌 之秋歌",
+      "source_attribution": "李白",
+      "normalized_attribution": "李白",
+      "incipit_for_disambiguation": "",
+      "source_author": "李白",
+      "source_title": "子夜吴歌",
+      "page": "子夜吳歌/秋歌",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "89",
+      "title": "子夜吴歌 之冬歌",
+      "source_attribution": "李白",
+      "normalized_attribution": "李白",
+      "incipit_for_disambiguation": "",
+      "source_author": "李白",
+      "source_title": "子夜吴歌",
+      "page": "子夜吳歌/冬歌",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "90",
+      "title": "关山月",
+      "source_attribution": "李白",
+      "normalized_attribution": "李白",
+      "incipit_for_disambiguation": "",
+      "source_author": "李白",
+      "source_title": "关山月",
+      "page": "關山月_(李白)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "91",
+      "title": "江南曲",
+      "source_attribution": "李益",
+      "normalized_attribution": "李益",
+      "incipit_for_disambiguation": "",
+      "source_author": "李益",
+      "source_title": "江南曲",
+      "page": "江南曲_(嫁得瞿塘賈)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "92",
+      "title": "古从军行",
+      "source_attribution": "李颀",
+      "normalized_attribution": "李颀",
+      "incipit_for_disambiguation": "",
+      "source_author": "李颀",
+      "source_title": "古从军行",
+      "page": "古從軍行",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "93",
+      "title": "兵车行",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "兵车行",
+      "page": "兵車行",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "94",
+      "title": "丽人行",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "丽人行",
+      "page": "麗人行",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "95",
+      "title": "哀江头",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "哀江头",
+      "page": "哀江頭",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "96",
+      "title": "哀王孙",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "哀王孙",
+      "page": "哀王孫",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "97",
+      "title": "金缕衣",
+      "source_attribution": "杜秋娘",
+      "normalized_attribution": "杜秋娘",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜秋娘",
+      "source_title": "金缕衣",
+      "page": "金縷衣",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "98",
+      "title": "独不见",
+      "source_attribution": "沈佺期",
+      "normalized_attribution": "沈佺期",
+      "incipit_for_disambiguation": "",
+      "source_author": "沈佺期",
+      "source_title": "独不见",
+      "page": "獨不見_(沈佺期)",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "99",
+      "title": "烈女操",
+      "source_attribution": "孟郊",
+      "normalized_attribution": "孟郊",
+      "incipit_for_disambiguation": "",
+      "source_author": "孟郊",
+      "source_title": "烈女操",
+      "page": "烈女操",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "100",
+      "title": "游子吟",
+      "source_attribution": "孟郊",
+      "normalized_attribution": "孟郊",
+      "incipit_for_disambiguation": "",
+      "source_author": "孟郊",
+      "source_title": "游子吟",
+      "page": "遊子吟_(孟郊)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "101",
+      "title": "燕歌行 并序",
+      "source_attribution": "高适",
+      "normalized_attribution": "高适",
+      "incipit_for_disambiguation": "",
+      "source_author": "高适",
+      "source_title": "燕歌行",
+      "page": "燕歌行_(高適)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "102",
+      "title": "长干行之一",
+      "source_attribution": "崔颢",
+      "normalized_attribution": "崔颢",
+      "incipit_for_disambiguation": "",
+      "source_author": "崔颢",
+      "source_title": "长干行之一",
+      "page": "長干行之一",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "103",
+      "title": "长干行之二",
+      "source_attribution": "崔颢",
+      "normalized_attribution": "崔颢",
+      "incipit_for_disambiguation": "",
+      "source_author": "崔颢",
+      "source_title": "长干行之二",
+      "page": "長干行之二",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "104",
+      "title": "塞下曲之一",
+      "source_attribution": "卢纶",
+      "normalized_attribution": "卢纶",
+      "incipit_for_disambiguation": "",
+      "source_author": "卢纶",
+      "source_title": "塞下曲之一",
+      "page": "塞下曲之一",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "105",
+      "title": "塞下曲之二",
+      "source_attribution": "卢纶",
+      "normalized_attribution": "卢纶",
+      "incipit_for_disambiguation": "",
+      "source_author": "卢纶",
+      "source_title": "塞下曲之二",
+      "page": "塞下曲之二",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "106",
+      "title": "塞下曲之三",
+      "source_attribution": "卢纶",
+      "normalized_attribution": "卢纶",
+      "incipit_for_disambiguation": "",
+      "source_author": "卢纶",
+      "source_title": "塞下曲之三",
+      "page": "塞下曲之三",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "107",
+      "title": "塞下曲之四",
+      "source_attribution": "卢纶",
+      "normalized_attribution": "卢纶",
+      "incipit_for_disambiguation": "",
+      "source_author": "卢纶",
+      "source_title": "塞下曲之四",
+      "page": "塞下曲之四",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "108",
+      "title": "送杜少府之任蜀州",
+      "source_attribution": "王勃",
+      "normalized_attribution": "王勃",
+      "incipit_for_disambiguation": "",
+      "source_author": "王勃",
+      "source_title": "送杜少府之任蜀州",
+      "page": "送杜少府之任蜀州",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "109",
+      "title": "送梓州李使君",
+      "source_attribution": "王维",
+      "normalized_attribution": "王维",
+      "incipit_for_disambiguation": "",
+      "source_author": "王维",
+      "source_title": "送梓州李使君",
+      "page": "送梓州李使君",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "110",
+      "title": "汉江临眺",
+      "source_attribution": "王维",
+      "normalized_attribution": "王维",
+      "incipit_for_disambiguation": "",
+      "source_author": "王维",
+      "source_title": "汉江临眺",
+      "page": "漢江臨眺",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "111",
+      "title": "终南别业",
+      "source_attribution": "王维",
+      "normalized_attribution": "王维",
+      "incipit_for_disambiguation": "",
+      "source_author": "王维",
+      "source_title": "终南别业",
+      "page": "終南別業",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "112",
+      "title": "终南山",
+      "source_attribution": "王维",
+      "normalized_attribution": "王维",
+      "incipit_for_disambiguation": "",
+      "source_author": "王维",
+      "source_title": "终南山",
+      "page": "終南山_(王維)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "113",
+      "title": "酬张少府",
+      "source_attribution": "王维",
+      "normalized_attribution": "王维",
+      "incipit_for_disambiguation": "",
+      "source_author": "王维",
+      "source_title": "酬张少府",
+      "page": "酬張少府",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "114",
+      "title": "过香积寺",
+      "source_attribution": "王维",
+      "normalized_attribution": "王维",
+      "incipit_for_disambiguation": "",
+      "source_author": "王维",
+      "source_title": "过香积寺",
+      "page": "過香積寺",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "115",
+      "title": "辋川闲居赠裴秀才迪",
+      "source_attribution": "王维",
+      "normalized_attribution": "王维",
+      "incipit_for_disambiguation": "",
+      "source_author": "王维",
+      "source_title": "辋川闲居赠裴秀才迪",
+      "page": "輞川閑居贈裴秀才迪",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "116",
+      "title": "山居秋暝",
+      "source_attribution": "王维",
+      "normalized_attribution": "王维",
+      "incipit_for_disambiguation": "",
+      "source_author": "王维",
+      "source_title": "山居秋暝",
+      "page": "山居秋暝",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "117",
+      "title": "归嵩山作",
+      "source_attribution": "王维",
+      "normalized_attribution": "王维",
+      "incipit_for_disambiguation": "",
+      "source_author": "王维",
+      "source_title": "归嵩山作",
+      "page": "歸嵩山作",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "118",
+      "title": "次北固山下",
+      "source_attribution": "王湾",
+      "normalized_attribution": "王湾",
+      "incipit_for_disambiguation": "",
+      "source_author": "王湾",
+      "source_title": "次北固山下",
+      "page": "次北固山下",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "119",
+      "title": "云阳馆与韩绅宿别",
+      "source_attribution": "司空曙",
+      "normalized_attribution": "司空曙",
+      "incipit_for_disambiguation": "",
+      "source_author": "司空曙",
+      "source_title": "云阳馆与韩绅宿别",
+      "page": "雲陽館與韓紳宿別",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "120",
+      "title": "喜外弟卢纶见宿",
+      "source_attribution": "司空曙",
+      "normalized_attribution": "司空曙",
+      "incipit_for_disambiguation": "",
+      "source_author": "司空曙",
+      "source_title": "喜外弟卢纶见宿",
+      "page": "喜外弟盧綸見宿",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "121",
+      "title": "贼平后送人北归",
+      "source_attribution": "司空曙",
+      "normalized_attribution": "司空曙",
+      "incipit_for_disambiguation": "",
+      "source_author": "司空曙",
+      "source_title": "贼平后送人北归",
+      "page": "賊平後送人北歸",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "122",
+      "title": "赋得古原草送别",
+      "source_attribution": "白居易",
+      "normalized_attribution": "白居易",
+      "incipit_for_disambiguation": "",
+      "source_author": "白居易",
+      "source_title": "赋得古原草送别",
+      "page": "賦得古原草送別",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "123",
+      "title": "题大庾岭北驿",
+      "source_attribution": "宋之问",
+      "normalized_attribution": "宋之问",
+      "incipit_for_disambiguation": "",
+      "source_author": "宋之问",
+      "source_title": "题大庾岭北驿",
+      "page": "題大庾嶺北驛",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "124",
+      "title": "寄左省杜拾遗",
+      "source_attribution": "岑参",
+      "normalized_attribution": "岑参",
+      "incipit_for_disambiguation": "",
+      "source_author": "岑参",
+      "source_title": "寄左省杜拾遗",
+      "page": "寄左省杜拾遺",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "125",
+      "title": "听蜀僧濬弹琴",
+      "source_attribution": "李白",
+      "normalized_attribution": "李白",
+      "incipit_for_disambiguation": "",
+      "source_author": "李白",
+      "source_title": "听蜀僧濬弹琴",
+      "page": "聽蜀僧濬彈琴",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "126",
+      "title": "夜泊牛渚怀古",
+      "source_attribution": "李白",
+      "normalized_attribution": "李白",
+      "incipit_for_disambiguation": "",
+      "source_author": "李白",
+      "source_title": "夜泊牛渚怀古",
+      "page": "夜泊牛渚懷古",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "127",
+      "title": "赠孟浩然",
+      "source_attribution": "李白",
+      "normalized_attribution": "李白",
+      "incipit_for_disambiguation": "",
+      "source_author": "李白",
+      "source_title": "赠孟浩然",
+      "page": "贈孟浩然",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "128",
+      "title": "渡荆门送别",
+      "source_attribution": "李白",
+      "normalized_attribution": "李白",
+      "incipit_for_disambiguation": "",
+      "source_author": "李白",
+      "source_title": "渡荆门送别",
+      "page": "渡荊門送別",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "129",
+      "title": "送友人",
+      "source_attribution": "李白",
+      "normalized_attribution": "李白",
+      "incipit_for_disambiguation": "",
+      "source_author": "李白",
+      "source_title": "送友人",
+      "page": "送友人_(李白)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "130",
+      "title": "喜见外弟又言别",
+      "source_attribution": "李益",
+      "normalized_attribution": "李益",
+      "incipit_for_disambiguation": "",
+      "source_author": "李益",
+      "source_title": "喜见外弟又言别",
+      "page": "喜見外弟又言別",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "131",
+      "title": "凉思",
+      "source_attribution": "李商隐",
+      "normalized_attribution": "李商隐",
+      "incipit_for_disambiguation": "",
+      "source_author": "李商隐",
+      "source_title": "凉思",
+      "page": "涼思",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "132",
+      "title": "北青萝",
+      "source_attribution": "李商隐",
+      "normalized_attribution": "李商隐",
+      "incipit_for_disambiguation": "",
+      "source_author": "李商隐",
+      "source_title": "北青萝",
+      "page": "北青蘿",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "133",
+      "title": "蝉",
+      "source_attribution": "李商隐",
+      "normalized_attribution": "李商隐",
+      "incipit_for_disambiguation": "",
+      "source_author": "李商隐",
+      "source_title": "蝉",
+      "page": "蟬_(李商隱)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "134",
+      "title": "风雨",
+      "source_attribution": "李商隐",
+      "normalized_attribution": "李商隐",
+      "incipit_for_disambiguation": "",
+      "source_author": "李商隐",
+      "source_title": "风雨",
+      "page": "風雨_(李商隱)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "135",
+      "title": "落花",
+      "source_attribution": "李商隐",
+      "normalized_attribution": "李商隐",
+      "incipit_for_disambiguation": "",
+      "source_author": "李商隐",
+      "source_title": "落花",
+      "page": "落花_(李商隱)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "136",
+      "title": "登岳阳楼",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "登岳阳楼",
+      "page": "登岳陽樓_(杜甫)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "137",
+      "title": "奉济驿重送严公四韵",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "奉济驿重送严公四韵",
+      "page": "奉濟驛重送嚴公四韻",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "138",
+      "title": "别房太尉墓",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "别房太尉墓",
+      "page": "別房太尉墓",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "139",
+      "title": "旅夜书怀",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "旅夜书怀",
+      "page": "旅夜書懷",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "140",
+      "title": "至德二载甫自京金光门出 间道归凤翔 乾元初从左拾遗移华州掾 与亲故别 因出此门 有悲往事",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "至德二载甫自京金光门出 间道归凤翔 乾元初从左拾遗移华州掾 与亲故别 因出此门 有悲往事",
+      "page": "至德二載甫自京金光門出_間道歸鳳翔_乾元初從左拾遺移華州掾_與親故別_因出此門_有悲往事",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "141",
+      "title": "月夜忆舍弟",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "月夜忆舍弟",
+      "page": "月夜憶舍弟",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "142",
+      "title": "天末怀李白",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "天末怀李白",
+      "page": "天末懷李白",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "143",
+      "title": "月夜",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "月夜",
+      "page": "月夜_(杜甫)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "144",
+      "title": "春望",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "春望",
+      "page": "春望",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "145",
+      "title": "春宿左省",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "春宿左省",
+      "page": "春宿左省",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "146",
+      "title": "旅宿",
+      "source_attribution": "杜牧",
+      "normalized_attribution": "杜牧",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜牧",
+      "source_title": "旅宿",
+      "page": "旅宿_(杜牧)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "147",
+      "title": "春宫怨",
+      "source_attribution": "杜荀鹤",
+      "normalized_attribution": "杜荀鹤",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜荀鹤",
+      "source_title": "春宫怨",
+      "page": "春宮怨",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "148",
+      "title": "和晋陵路丞早春游望",
+      "source_attribution": "杜审言",
+      "normalized_attribution": "杜审言",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜审言",
+      "source_title": "和晋陵路丞早春游望",
+      "page": "和晉陵路丞早春遊望",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "149",
+      "title": "杂诗",
+      "source_attribution": "沈佺期",
+      "normalized_attribution": "沈佺期",
+      "incipit_for_disambiguation": "",
+      "source_author": "沈佺期",
+      "source_title": "杂诗",
+      "page": "雜詩_(沈佺期)",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "150",
+      "title": "宿桐庐江寄广陵旧游",
+      "source_attribution": "孟浩然",
+      "normalized_attribution": "孟浩然",
+      "incipit_for_disambiguation": "",
+      "source_author": "孟浩然",
+      "source_title": "宿桐庐江寄广陵旧游",
+      "page": "宿桐廬江寄廣陵舊遊",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "151",
+      "title": "留别王维",
+      "source_attribution": "孟浩然",
+      "normalized_attribution": "孟浩然",
+      "incipit_for_disambiguation": "",
+      "source_author": "孟浩然",
+      "source_title": "留别王维",
+      "page": "留別王維_(孟浩然)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "152",
+      "title": "早寒有怀",
+      "source_attribution": "孟浩然",
+      "normalized_attribution": "孟浩然",
+      "incipit_for_disambiguation": "",
+      "source_author": "孟浩然",
+      "source_title": "早寒有怀",
+      "page": "早寒有懷",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "153",
+      "title": "岁暮归南山",
+      "source_attribution": "孟浩然",
+      "normalized_attribution": "孟浩然",
+      "incipit_for_disambiguation": "",
+      "source_author": "孟浩然",
+      "source_title": "岁暮归南山",
+      "page": "歲暮歸南山",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "154",
+      "title": "过故人庄",
+      "source_attribution": "孟浩然",
+      "normalized_attribution": "孟浩然",
+      "incipit_for_disambiguation": "",
+      "source_author": "孟浩然",
+      "source_title": "过故人庄",
+      "page": "過故人莊",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "155",
+      "title": "秦中感秋寄远上人",
+      "source_attribution": "孟浩然",
+      "normalized_attribution": "孟浩然",
+      "incipit_for_disambiguation": "",
+      "source_author": "孟浩然",
+      "source_title": "秦中感秋寄远上人",
+      "page": "秦中感秋寄遠上人",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "156",
+      "title": "临洞庭赠张丞相",
+      "source_attribution": "孟浩然",
+      "normalized_attribution": "孟浩然",
+      "incipit_for_disambiguation": "",
+      "source_author": "孟浩然",
+      "source_title": "临洞庭赠张丞相",
+      "page": "臨洞庭贈張丞相",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "157",
+      "title": "与诸子登岘山",
+      "source_attribution": "孟浩然",
+      "normalized_attribution": "孟浩然",
+      "incipit_for_disambiguation": "",
+      "source_author": "孟浩然",
+      "source_title": "与诸子登岘山",
+      "page": "與諸子登峴山",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "158",
+      "title": "宴梅道士山房",
+      "source_attribution": "孟浩然",
+      "normalized_attribution": "孟浩然",
+      "incipit_for_disambiguation": "",
+      "source_author": "孟浩然",
+      "source_title": "宴梅道士山房",
+      "page": "宴梅道士山房",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "159",
+      "title": "章台夜思",
+      "source_attribution": "韦庄",
+      "normalized_attribution": "韦庄",
+      "incipit_for_disambiguation": "",
+      "source_author": "韦庄",
+      "source_title": "章台夜思",
+      "page": "章臺夜思",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "160",
+      "title": "淮上喜会梁川故人",
+      "source_attribution": "韦应物",
+      "normalized_attribution": "韦应物",
+      "incipit_for_disambiguation": "",
+      "source_author": "韦应物",
+      "source_title": "淮上喜会梁川故人",
+      "page": "淮上喜會梁川故人",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "161",
+      "title": "赋得暮雨送李胄",
+      "source_attribution": "韦应物",
+      "normalized_attribution": "韦应物",
+      "incipit_for_disambiguation": "",
+      "source_author": "韦应物",
+      "source_title": "赋得暮雨送李胄",
+      "page": "賦得暮雨送李冑",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "162",
+      "title": "经邹鲁祭孔子而叹之",
+      "source_attribution": "唐玄宗",
+      "normalized_attribution": "李隆基",
+      "incipit_for_disambiguation": "",
+      "source_author": "唐玄宗",
+      "source_title": "经邹鲁祭孔子而叹之",
+      "page": "經鄒魯祭孔子而歎之",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "163",
+      "title": "灞上秋居",
+      "source_attribution": "马戴",
+      "normalized_attribution": "马戴",
+      "incipit_for_disambiguation": "",
+      "source_author": "马戴",
+      "source_title": "灞上秋居",
+      "page": "灞上秋居",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "164",
+      "title": "楚江怀古",
+      "source_attribution": "马戴",
+      "normalized_attribution": "马戴",
+      "incipit_for_disambiguation": "",
+      "source_author": "马戴",
+      "source_title": "楚江怀古",
+      "page": "楚江懷古_(馬戴)",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "165",
+      "title": "除夜有怀",
+      "source_attribution": "崔涂",
+      "normalized_attribution": "崔涂",
+      "incipit_for_disambiguation": "",
+      "source_author": "崔涂",
+      "source_title": "除夜有怀",
+      "page": "除夜有懷_(崔塗)",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "166",
+      "title": "孤雁",
+      "source_attribution": "崔涂",
+      "normalized_attribution": "崔涂",
+      "incipit_for_disambiguation": "",
+      "source_author": "崔涂",
+      "source_title": "孤雁",
+      "page": "孤雁",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "167",
+      "title": "题破山寺后禅院",
+      "source_attribution": "常建",
+      "normalized_attribution": "常建",
+      "incipit_for_disambiguation": "",
+      "source_author": "常建",
+      "source_title": "题破山寺后禅院",
+      "page": "題破山寺後禪院",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "168",
+      "title": "望月怀远",
+      "source_attribution": "张九龄",
+      "normalized_attribution": "张九龄",
+      "incipit_for_disambiguation": "",
+      "source_author": "张九龄",
+      "source_title": "望月怀远",
+      "page": "望月懷遠",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "169",
+      "title": "书边事",
+      "source_attribution": "张乔",
+      "normalized_attribution": "张乔",
+      "incipit_for_disambiguation": "",
+      "source_author": "张乔",
+      "source_title": "书边事",
+      "page": "書邊事_(張喬)",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "170",
+      "title": "没蕃故人",
+      "source_attribution": "张籍",
+      "normalized_attribution": "张籍",
+      "incipit_for_disambiguation": "",
+      "source_author": "张籍",
+      "source_title": "没蕃故人",
+      "page": "沒蕃故人",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "171",
+      "title": "秋日赴阙题潼关驿楼",
+      "source_attribution": "许浑",
+      "normalized_attribution": "许浑",
+      "incipit_for_disambiguation": "",
+      "source_author": "许浑",
+      "source_title": "秋日赴阙题潼关驿楼",
+      "page": "秋日赴闕題潼關驛樓",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "172",
+      "title": "早秋",
+      "source_attribution": "许浑",
+      "normalized_attribution": "许浑",
+      "incipit_for_disambiguation": "",
+      "source_author": "许浑",
+      "source_title": "早秋",
+      "page": "早秋",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "173",
+      "title": "送人东游",
+      "source_attribution": "温庭筠",
+      "normalized_attribution": "温庭筠",
+      "incipit_for_disambiguation": "",
+      "source_author": "温庭筠",
+      "source_title": "送人东游",
+      "page": "送人東遊",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "174",
+      "title": "寻陆鸿渐不遇",
+      "source_attribution": "僧皎然",
+      "normalized_attribution": "皎然",
+      "incipit_for_disambiguation": "",
+      "source_author": "僧皎然",
+      "source_title": "寻陆鸿渐不遇",
+      "page": "尋陸鴻漸不遇",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "175",
+      "title": "寻南溪常道士",
+      "source_attribution": "刘长卿",
+      "normalized_attribution": "刘长卿",
+      "incipit_for_disambiguation": "",
+      "source_author": "刘长卿",
+      "source_title": "寻南溪常道士",
+      "page": "尋南溪常道士",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "176",
+      "title": "新年作",
+      "source_attribution": "刘长卿",
+      "normalized_attribution": "刘长卿",
+      "incipit_for_disambiguation": "",
+      "source_author": "刘长卿",
+      "source_title": "新年作",
+      "page": "新年作_(劉長卿)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "177",
+      "title": "秋日登吴公台上寺远眺",
+      "source_attribution": "刘长卿",
+      "normalized_attribution": "刘长卿",
+      "incipit_for_disambiguation": "",
+      "source_author": "刘长卿",
+      "source_title": "秋日登吴公台上寺远眺",
+      "page": "秋日登吳公臺上寺遠眺",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "178",
+      "title": "送李中丞归汉阳别业",
+      "source_attribution": "刘长卿",
+      "normalized_attribution": "刘长卿",
+      "incipit_for_disambiguation": "",
+      "source_author": "刘长卿",
+      "source_title": "送李中丞归汉阳别业",
+      "page": "送李中丞歸漢陽別業",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "179",
+      "title": "饯别王十一南游",
+      "source_attribution": "刘长卿",
+      "normalized_attribution": "刘长卿",
+      "incipit_for_disambiguation": "",
+      "source_author": "刘长卿",
+      "source_title": "饯别王十一南游",
+      "page": "餞別王十一南遊",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "180",
+      "title": "蜀先主庙",
+      "source_attribution": "刘禹锡",
+      "normalized_attribution": "刘禹锡",
+      "incipit_for_disambiguation": "",
+      "source_author": "刘禹锡",
+      "source_title": "蜀先主庙",
+      "page": "蜀先主廟",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "181",
+      "title": "阙题",
+      "source_attribution": "刘眘虚",
+      "normalized_attribution": "刘眘虚",
+      "incipit_for_disambiguation": "",
+      "source_author": "刘眘虚",
+      "source_title": "阙题",
+      "page": "闕題_(劉眘虛)",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "182",
+      "title": "送李端",
+      "source_attribution": "卢纶",
+      "normalized_attribution": "卢纶",
+      "incipit_for_disambiguation": "",
+      "source_author": "卢纶",
+      "source_title": "送李端",
+      "page": "送李端_(盧綸)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "183",
+      "title": "送僧归日本",
+      "source_attribution": "钱起",
+      "normalized_attribution": "钱起",
+      "incipit_for_disambiguation": "",
+      "source_author": "钱起",
+      "source_title": "送僧归日本",
+      "page": "送僧歸日本",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "184",
+      "title": "谷口书斋寄杨补阙",
+      "source_attribution": "钱起",
+      "normalized_attribution": "钱起",
+      "incipit_for_disambiguation": "",
+      "source_author": "钱起",
+      "source_title": "谷口书斋寄杨补阙",
+      "page": "谷口書齋寄楊補闕",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "185",
+      "title": "在狱咏蝉 并序",
+      "source_attribution": "骆宾王",
+      "normalized_attribution": "骆宾王",
+      "incipit_for_disambiguation": "",
+      "source_author": "骆宾王",
+      "source_title": "在狱咏蝉",
+      "page": "在獄詠蟬",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "186",
+      "title": "江乡故人偶集客舍",
+      "source_attribution": "戴叔伦",
+      "normalized_attribution": "戴叔伦",
+      "incipit_for_disambiguation": "",
+      "source_author": "戴叔伦",
+      "source_title": "江乡故人偶集客舍",
+      "page": "江鄉故人偶集客舍",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "187",
+      "title": "酬程近秋夜即事见赠",
+      "source_attribution": "韩翃",
+      "normalized_attribution": "韩翃",
+      "incipit_for_disambiguation": "",
+      "source_author": "韩翃",
+      "source_title": "酬程近秋夜即事见赠",
+      "page": "酬程近秋夜即事見贈",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "188",
+      "title": "遣悲怀之一",
+      "source_attribution": "元稹",
+      "normalized_attribution": "元稹",
+      "incipit_for_disambiguation": "",
+      "source_author": "元稹",
+      "source_title": "遣悲怀之一",
+      "page": "遣悲懷之一",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "189",
+      "title": "遣悲怀之二",
+      "source_attribution": "元稹",
+      "normalized_attribution": "元稹",
+      "incipit_for_disambiguation": "",
+      "source_author": "元稹",
+      "source_title": "遣悲怀之二",
+      "page": "遣悲懷之二",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "190",
+      "title": "遣悲怀之三",
+      "source_attribution": "元稹",
+      "normalized_attribution": "元稹",
+      "incipit_for_disambiguation": "",
+      "source_author": "元稹",
+      "source_title": "遣悲怀之三",
+      "page": "遣悲懷之三",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "191",
+      "title": "和贾舍人早朝大明宫之作",
+      "source_attribution": "王维",
+      "normalized_attribution": "王维",
+      "incipit_for_disambiguation": "",
+      "source_author": "王维",
+      "source_title": "和贾舍人早朝大明宫之作",
+      "page": "和賈舍人早朝大明宮之作",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "192",
+      "title": "赠郭给事",
+      "source_attribution": "王维",
+      "normalized_attribution": "王维",
+      "incipit_for_disambiguation": "",
+      "source_author": "王维",
+      "source_title": "赠郭给事",
+      "page": "贈郭給事",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "193",
+      "title": "奉和圣制从蓬莱向兴庆阁道中留春雨中春望之作应制",
+      "source_attribution": "王维",
+      "normalized_attribution": "王维",
+      "incipit_for_disambiguation": "",
+      "source_author": "王维",
+      "source_title": "奉和圣制从蓬莱向兴庆阁道中留春雨中春望之作应制",
+      "page": "奉和聖製從蓬萊向興慶閣道中留春雨中春望之作應制_(王維)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "194",
+      "title": "积雨辋川庄作",
+      "source_attribution": "王维",
+      "normalized_attribution": "王维",
+      "incipit_for_disambiguation": "",
+      "source_author": "王维",
+      "source_title": "积雨辋川庄作",
+      "page": "積雨輞川莊作",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "195",
+      "title": "自河南经乱，关内阻饥，兄弟离散，各在一处。因望月有感，聊书所怀寄上，浮梁大兄，於潜七兄，乌江十五兄，兼示符离，及下邽弟妹",
+      "source_attribution": "白居易",
+      "normalized_attribution": "白居易",
+      "incipit_for_disambiguation": "",
+      "source_author": "白居易",
+      "source_title": "自河南经乱，关内阻饥，兄弟离散，各在一处。因望月有感，聊书所怀寄上，浮梁大兄，于潜七兄，乌江十五兄，兼示符离，及下邽弟妹",
+      "page": "自河南經亂，關內阻饑，兄弟離散，各在一處。因望月有感，聊書所懷寄上，浮梁大兄，於潛七兄，烏江十五兄，兼示符離，及下邽弟妹",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "196",
+      "title": "奉和中书舍人贾至早朝大明宫",
+      "source_attribution": "岑参",
+      "normalized_attribution": "岑参",
+      "incipit_for_disambiguation": "",
+      "source_author": "岑参",
+      "source_title": "奉和中书舍人贾至早朝大明宫",
+      "page": "奉和中書舍人賈至早朝大明宮",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "197",
+      "title": "登金陵凤凰台",
+      "source_attribution": "李白",
+      "normalized_attribution": "李白",
+      "incipit_for_disambiguation": "",
+      "source_author": "李白",
+      "source_title": "登金陵凤凰台",
+      "page": "登金陵鳳凰臺",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "198",
+      "title": "无题",
+      "source_attribution": "李商隐",
+      "normalized_attribution": "李商隐",
+      "incipit_for_disambiguation": "",
+      "source_author": "李商隐",
+      "source_title": "无题",
+      "page": "無題_(相見時難別亦難)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "199",
+      "title": "无题之一",
+      "source_attribution": "李商隐",
+      "normalized_attribution": "李商隐",
+      "incipit_for_disambiguation": "",
+      "source_author": "李商隐",
+      "source_title": "无题之一",
+      "page": "無題_(鳳尾香羅薄幾重)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "200",
+      "title": "无题之二",
+      "source_attribution": "李商隐",
+      "normalized_attribution": "李商隐",
+      "incipit_for_disambiguation": "",
+      "source_author": "李商隐",
+      "source_title": "无题之二",
+      "page": "無題_(重帷深下莫愁堂)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "201",
+      "title": "锦瑟",
+      "source_attribution": "李商隐",
+      "normalized_attribution": "李商隐",
+      "incipit_for_disambiguation": "",
+      "source_author": "李商隐",
+      "source_title": "锦瑟",
+      "page": "錦瑟",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "202",
+      "title": "隋宫",
+      "source_attribution": "李商隐",
+      "normalized_attribution": "李商隐",
+      "incipit_for_disambiguation": "",
+      "source_author": "李商隐",
+      "source_title": "隋宫",
+      "page": "隋宮_(紫泉宮殿鎖煙霞)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "203",
+      "title": "无题之一",
+      "source_attribution": "李商隐",
+      "normalized_attribution": "李商隐",
+      "incipit_for_disambiguation": "",
+      "source_author": "李商隐",
+      "source_title": "无题之一",
+      "page": "無題_(來是空言去絕蹤)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "204",
+      "title": "无题之二",
+      "source_attribution": "李商隐",
+      "normalized_attribution": "李商隐",
+      "incipit_for_disambiguation": "",
+      "source_author": "李商隐",
+      "source_title": "无题之二",
+      "page": "無題_(颯颯東風細雨來)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "205",
+      "title": "筹笔驿",
+      "source_attribution": "李商隐",
+      "normalized_attribution": "李商隐",
+      "incipit_for_disambiguation": "",
+      "source_author": "李商隐",
+      "source_title": "筹笔驿",
+      "page": "籌筆驛_(李商隱)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "206",
+      "title": "无题",
+      "source_attribution": "李商隐",
+      "normalized_attribution": "李商隐",
+      "incipit_for_disambiguation": "",
+      "source_author": "李商隐",
+      "source_title": "无题",
+      "page": "無題_(昨夜星辰昨夜風)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "207",
+      "title": "春雨",
+      "source_attribution": "李商隐",
+      "normalized_attribution": "李商隐",
+      "incipit_for_disambiguation": "",
+      "source_author": "李商隐",
+      "source_title": "春雨",
+      "page": "春雨_(李商隱)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "208",
+      "title": "送魏万之京",
+      "source_attribution": "李颀",
+      "normalized_attribution": "李颀",
+      "incipit_for_disambiguation": "",
+      "source_author": "李颀",
+      "source_title": "送魏万之京",
+      "page": "送魏萬之京",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "209",
+      "title": "咏怀古迹之一",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "咏怀古迹之一",
+      "page": "詠懷古跡之一",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "210",
+      "title": "咏怀古迹之二",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "咏怀古迹之二",
+      "page": "詠懷古跡之二",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "211",
+      "title": "咏怀古迹之三",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "咏怀古迹之三",
+      "page": "詠懷古跡之三",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "212",
+      "title": "咏怀古迹之四",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "咏怀古迹之四",
+      "page": "詠懷古跡之四",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "213",
+      "title": "咏怀古迹之五",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "咏怀古迹之五",
+      "page": "詠懷古跡之五",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "214",
+      "title": "闻官军收河南河北",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "闻官军收河南河北",
+      "page": "聞官軍收河南河北",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "215",
+      "title": "宿府",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "宿府",
+      "page": "宿府",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "216",
+      "title": "阁夜",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "阁夜",
+      "page": "閣夜",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "217",
+      "title": "登高",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "登高",
+      "page": "登高",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "218",
+      "title": "登楼",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "登楼",
+      "page": "登樓_(杜甫)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "219",
+      "title": "蜀相",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "蜀相",
+      "page": "蜀相",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "220",
+      "title": "客至",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "客至",
+      "page": "客至",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "221",
+      "title": "野望",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "野望",
+      "page": "野望_(西山白雪三奇戍)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "222",
+      "title": "登柳州城楼寄漳汀封连四州刺史",
+      "source_attribution": "柳宗元",
+      "normalized_attribution": "柳宗元",
+      "incipit_for_disambiguation": "",
+      "source_author": "柳宗元",
+      "source_title": "登柳州城楼寄漳汀封连四州刺史",
+      "page": "登柳州城樓寄漳汀封連四州刺史",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "223",
+      "title": "春思",
+      "source_attribution": "皇甫冉",
+      "normalized_attribution": "皇甫冉",
+      "incipit_for_disambiguation": "",
+      "source_author": "皇甫冉",
+      "source_title": "春思",
+      "page": "春思_(皇甫冉)",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "224",
+      "title": "寄李儋元锡",
+      "source_attribution": "韦应物",
+      "normalized_attribution": "韦应物",
+      "incipit_for_disambiguation": "",
+      "source_author": "韦应物",
+      "source_title": "寄李儋元锡",
+      "page": "寄李儋元錫",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "225",
+      "title": "望蓟门",
+      "source_attribution": "祖咏",
+      "normalized_attribution": "祖咏",
+      "incipit_for_disambiguation": "",
+      "source_author": "祖咏",
+      "source_title": "望蓟门",
+      "page": "望薊門",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "226",
+      "title": "贫女",
+      "source_attribution": "秦韬玉",
+      "normalized_attribution": "秦韬玉",
+      "incipit_for_disambiguation": "",
+      "source_author": "秦韬玉",
+      "source_title": "贫女",
+      "page": "貧女(秦韜玉)",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "227",
+      "title": "送李少府贬峡中王少府贬长沙",
+      "source_attribution": "高适",
+      "normalized_attribution": "高适",
+      "incipit_for_disambiguation": "",
+      "source_author": "高适",
+      "source_title": "送李少府贬峡中王少府贬长沙",
+      "page": "送李少府貶峽中王少府貶長沙",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "228",
+      "title": "九日登望仙台呈刘明府",
+      "source_attribution": "崔曙",
+      "normalized_attribution": "崔曙",
+      "incipit_for_disambiguation": "",
+      "source_author": "崔曙",
+      "source_title": "九日登望仙台呈刘明府",
+      "page": "九日登望仙臺呈劉明府",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "229",
+      "title": "黄鹤楼",
+      "source_attribution": "崔颢",
+      "normalized_attribution": "崔颢",
+      "incipit_for_disambiguation": "",
+      "source_author": "崔颢",
+      "source_title": "黄鹤楼",
+      "page": "黃鶴樓_(崔顥)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "230",
+      "title": "行经华阴",
+      "source_attribution": "崔颢",
+      "normalized_attribution": "崔颢",
+      "incipit_for_disambiguation": "",
+      "source_author": "崔颢",
+      "source_title": "行经华阴",
+      "page": "行經華陰",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "231",
+      "title": "利洲南渡",
+      "source_attribution": "温庭筠",
+      "normalized_attribution": "温庭筠",
+      "incipit_for_disambiguation": "",
+      "source_author": "温庭筠",
+      "source_title": "利洲南渡",
+      "page": "利洲南渡",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "232",
+      "title": "苏武庙",
+      "source_attribution": "温庭筠",
+      "normalized_attribution": "温庭筠",
+      "incipit_for_disambiguation": "",
+      "source_author": "温庭筠",
+      "source_title": "苏武庙",
+      "page": "蘇武廟",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "233",
+      "title": "江州重别薛六柳八二员外",
+      "source_attribution": "刘长卿",
+      "normalized_attribution": "刘长卿",
+      "incipit_for_disambiguation": "",
+      "source_author": "刘长卿",
+      "source_title": "江州重别薛六柳八二员外",
+      "page": "江州重別薛六柳八二員外",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "234",
+      "title": "长沙过贾谊宅",
+      "source_attribution": "刘长卿",
+      "normalized_attribution": "刘长卿",
+      "incipit_for_disambiguation": "",
+      "source_author": "刘长卿",
+      "source_title": "长沙过贾谊宅",
+      "page": "長沙過賈誼宅",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "235",
+      "title": "自夏口至鹦鹉洲望岳阳寄元中丞",
+      "source_attribution": "刘长卿",
+      "normalized_attribution": "刘长卿",
+      "incipit_for_disambiguation": "",
+      "source_author": "刘长卿",
+      "source_title": "自夏口至鹦鹉洲望岳阳寄元中丞",
+      "page": "自夏口至鸚鵡洲望岳陽寄元中丞",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "236",
+      "title": "西塞山怀古",
+      "source_attribution": "刘禹锡",
+      "normalized_attribution": "刘禹锡",
+      "incipit_for_disambiguation": "",
+      "source_author": "刘禹锡",
+      "source_title": "西塞山怀古",
+      "page": "西塞山懷古",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "237",
+      "title": "晚次鄂州",
+      "source_attribution": "卢纶",
+      "normalized_attribution": "卢纶",
+      "incipit_for_disambiguation": "",
+      "source_author": "卢纶",
+      "source_title": "晚次鄂州",
+      "page": "晚次鄂州",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "238",
+      "title": "赠阙下裴舍人",
+      "source_attribution": "钱起",
+      "normalized_attribution": "钱起",
+      "incipit_for_disambiguation": "",
+      "source_author": "钱起",
+      "source_title": "赠阙下裴舍人",
+      "page": "贈闕下裴舍人",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "239",
+      "title": "宫词",
+      "source_attribution": "薛逢",
+      "normalized_attribution": "薛逢",
+      "incipit_for_disambiguation": "",
+      "source_author": "薛逢",
+      "source_title": "宫词",
+      "page": "宮詞_(薛逢)",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "240",
+      "title": "同题仙游观",
+      "source_attribution": "韩翃",
+      "normalized_attribution": "韩翃",
+      "incipit_for_disambiguation": "",
+      "source_author": "韩翃",
+      "source_title": "同题仙游观",
+      "page": "同題仙遊觀",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "241",
+      "title": "行宫",
+      "source_attribution": "元稹",
+      "normalized_attribution": "元稹",
+      "incipit_for_disambiguation": "",
+      "source_author": "元稹",
+      "source_title": "行宫",
+      "page": "行宮",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "242",
+      "title": "登鹳雀楼",
+      "source_attribution": "王之涣",
+      "normalized_attribution": "王之涣",
+      "incipit_for_disambiguation": "",
+      "source_author": "王之涣",
+      "source_title": "登鹳雀楼",
+      "page": "登鸛雀樓_(王之渙)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "243",
+      "title": "新嫁娘",
+      "source_attribution": "王建",
+      "normalized_attribution": "王建",
+      "incipit_for_disambiguation": "",
+      "source_author": "王建",
+      "source_title": "新嫁娘",
+      "page": "新嫁娘",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "244",
+      "title": "相思",
+      "source_attribution": "王维",
+      "normalized_attribution": "王维",
+      "incipit_for_disambiguation": "",
+      "source_author": "王维",
+      "source_title": "相思",
+      "page": "相思",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "245",
+      "title": "杂诗",
+      "source_attribution": "王维",
+      "normalized_attribution": "王维",
+      "incipit_for_disambiguation": "",
+      "source_author": "王维",
+      "source_title": "杂诗",
+      "page": "雜詩_(君自故鄉來)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "246",
+      "title": "鹿柴",
+      "source_attribution": "王维",
+      "normalized_attribution": "王维",
+      "incipit_for_disambiguation": "",
+      "source_author": "王维",
+      "source_title": "鹿柴",
+      "page": "鹿柴_(王維)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "247",
+      "title": "竹里馆",
+      "source_attribution": "王维",
+      "normalized_attribution": "王维",
+      "incipit_for_disambiguation": "",
+      "source_author": "王维",
+      "source_title": "竹里馆",
+      "page": "竹里館_(王維)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "248",
+      "title": "送别",
+      "source_attribution": "王维",
+      "normalized_attribution": "王维",
+      "incipit_for_disambiguation": "",
+      "source_author": "王维",
+      "source_title": "送别",
+      "page": "送別_(山中相送罷)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "249",
+      "title": "问刘十九",
+      "source_attribution": "白居易",
+      "normalized_attribution": "白居易",
+      "incipit_for_disambiguation": "",
+      "source_author": "白居易",
+      "source_title": "问刘十九",
+      "page": "問劉十九",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "250",
+      "title": "哥舒歌",
+      "source_attribution": "西鄙人",
+      "normalized_attribution": "西鄙人",
+      "incipit_for_disambiguation": "",
+      "source_author": "西鄙人",
+      "source_title": "哥舒歌",
+      "page": "哥舒歌",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "251",
+      "title": "静夜思",
+      "source_attribution": "李白",
+      "normalized_attribution": "李白",
+      "incipit_for_disambiguation": "",
+      "source_author": "李白",
+      "source_title": "静夜思",
+      "page": "靜夜思",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "252",
+      "title": "怨情",
+      "source_attribution": "李白",
+      "normalized_attribution": "李白",
+      "incipit_for_disambiguation": "",
+      "source_author": "李白",
+      "source_title": "怨情",
+      "page": "怨情_(美人捲珠簾)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "253",
+      "title": "登乐游原",
+      "source_attribution": "李商隐",
+      "normalized_attribution": "李商隐",
+      "incipit_for_disambiguation": "",
+      "source_author": "李商隐",
+      "source_title": "登乐游原",
+      "page": "登樂游原",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "254",
+      "title": "听筝",
+      "source_attribution": "李端",
+      "normalized_attribution": "李端",
+      "incipit_for_disambiguation": "",
+      "source_author": "李端",
+      "source_title": "听筝",
+      "page": "聽箏_(李端)",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "255",
+      "title": "渡汉江",
+      "source_attribution": "李频",
+      "normalized_attribution": "李频",
+      "incipit_for_disambiguation": "",
+      "source_author": "李频",
+      "source_title": "渡汉江",
+      "page": "渡漢江_(李頻)",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "256",
+      "title": "八阵图",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "八阵图",
+      "page": "八陣圖",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "257",
+      "title": "宿建德江",
+      "source_attribution": "孟浩然",
+      "normalized_attribution": "孟浩然",
+      "incipit_for_disambiguation": "",
+      "source_author": "孟浩然",
+      "source_title": "宿建德江",
+      "page": "宿建德江",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "258",
+      "title": "春晓",
+      "source_attribution": "孟浩然",
+      "normalized_attribution": "孟浩然",
+      "incipit_for_disambiguation": "",
+      "source_author": "孟浩然",
+      "source_title": "春晓",
+      "page": "春曉_(孟浩然)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "259",
+      "title": "春怨",
+      "source_attribution": "金昌绪",
+      "normalized_attribution": "金昌绪",
+      "incipit_for_disambiguation": "",
+      "source_author": "金昌绪",
+      "source_title": "春怨",
+      "page": "春怨_(金昌緒)",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "260",
+      "title": "江雪",
+      "source_attribution": "柳宗元",
+      "normalized_attribution": "柳宗元",
+      "incipit_for_disambiguation": "",
+      "source_author": "柳宗元",
+      "source_title": "江雪",
+      "page": "江雪",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "261",
+      "title": "秋夜寄丘员外",
+      "source_attribution": "韦应物",
+      "normalized_attribution": "韦应物",
+      "incipit_for_disambiguation": "",
+      "source_author": "韦应物",
+      "source_title": "秋夜寄丘员外",
+      "page": "秋夜寄丘員外",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "262",
+      "title": "终南望余雪",
+      "source_attribution": "祖咏",
+      "normalized_attribution": "祖咏",
+      "incipit_for_disambiguation": "",
+      "source_author": "祖咏",
+      "source_title": "终南望馀雪",
+      "page": "終南望餘雪",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "263",
+      "title": "何满子",
+      "source_attribution": "张祜",
+      "normalized_attribution": "张祜",
+      "incipit_for_disambiguation": "",
+      "source_author": "张祜",
+      "source_title": "何满子",
+      "page": "何滿子_(張祜)",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "264",
+      "title": "寻隐者不遇",
+      "source_attribution": "贾岛",
+      "normalized_attribution": "贾岛",
+      "incipit_for_disambiguation": "",
+      "source_author": "贾岛",
+      "source_title": "寻隐者不遇",
+      "page": "尋隱者不遇",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "265",
+      "title": "送崔九",
+      "source_attribution": "裴迪",
+      "normalized_attribution": "裴迪",
+      "incipit_for_disambiguation": "",
+      "source_author": "裴迪",
+      "source_title": "送崔九",
+      "page": "送崔九",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "266",
+      "title": "送灵澈",
+      "source_attribution": "刘长卿",
+      "normalized_attribution": "刘长卿",
+      "incipit_for_disambiguation": "",
+      "source_author": "刘长卿",
+      "source_title": "送灵澈",
+      "page": "送靈澈",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "267",
+      "title": "弹琴",
+      "source_attribution": "刘长卿",
+      "normalized_attribution": "刘长卿",
+      "incipit_for_disambiguation": "",
+      "source_author": "刘长卿",
+      "source_title": "弹琴",
+      "page": "彈琴",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "268",
+      "title": "送上人",
+      "source_attribution": "刘长卿",
+      "normalized_attribution": "刘长卿",
+      "incipit_for_disambiguation": "",
+      "source_author": "刘长卿",
+      "source_title": "送上人",
+      "page": "送上人",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "269",
+      "title": "玉台体",
+      "source_attribution": "权德舆",
+      "normalized_attribution": "权德舆",
+      "incipit_for_disambiguation": "",
+      "source_author": "权德舆",
+      "source_title": "玉台体",
+      "page": "玉臺體",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "270",
+      "title": "芙蓉楼送辛渐",
+      "source_attribution": "王昌龄",
+      "normalized_attribution": "王昌龄",
+      "incipit_for_disambiguation": "",
+      "source_author": "王昌龄",
+      "source_title": "芙蓉楼送辛渐",
+      "page": "芙蓉樓送辛漸_(寒雨連天夜入湖)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "271",
+      "title": "闺怨",
+      "source_attribution": "王昌龄",
+      "normalized_attribution": "王昌龄",
+      "incipit_for_disambiguation": "",
+      "source_author": "王昌龄",
+      "source_title": "闺怨",
+      "page": "閨怨_(王昌齡)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "272",
+      "title": "春宫曲",
+      "source_attribution": "王昌龄",
+      "normalized_attribution": "王昌龄",
+      "incipit_for_disambiguation": "",
+      "source_author": "王昌龄",
+      "source_title": "春宫曲",
+      "page": "春宮曲",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "273",
+      "title": "九月九日忆山东兄弟",
+      "source_attribution": "王维",
+      "normalized_attribution": "王维",
+      "incipit_for_disambiguation": "",
+      "source_author": "王维",
+      "source_title": "九月九日忆山东兄弟",
+      "page": "九月九日憶山東兄弟",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "274",
+      "title": "凉州词",
+      "source_attribution": "王翰",
+      "normalized_attribution": "王翰",
+      "incipit_for_disambiguation": "",
+      "source_author": "王翰",
+      "source_title": "凉州词",
+      "page": "涼州詞_(葡萄美酒夜光杯)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "275",
+      "title": "宫词",
+      "source_attribution": "白居易",
+      "normalized_attribution": "白居易",
+      "incipit_for_disambiguation": "",
+      "source_author": "白居易",
+      "source_title": "宫词",
+      "page": "宮詞_(白居易)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "276",
+      "title": "宫中词",
+      "source_attribution": "朱庆余",
+      "normalized_attribution": "朱庆余",
+      "incipit_for_disambiguation": "",
+      "source_author": "朱庆馀",
+      "source_title": "宫中词",
+      "page": "宮中詞",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "277",
+      "title": "近试上张水部",
+      "source_attribution": "朱庆余",
+      "normalized_attribution": "朱庆余",
+      "incipit_for_disambiguation": "",
+      "source_author": "朱庆馀",
+      "source_title": "近试上张水部",
+      "page": "近試上張水部",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "278",
+      "title": "逢入京使",
+      "source_attribution": "岑参",
+      "normalized_attribution": "岑参",
+      "incipit_for_disambiguation": "",
+      "source_author": "岑参",
+      "source_title": "逢入京使",
+      "page": "逢入京使",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "279",
+      "title": "送孟浩然之广陵",
+      "source_attribution": "李白",
+      "normalized_attribution": "李白",
+      "incipit_for_disambiguation": "",
+      "source_author": "李白",
+      "source_title": "送孟浩然之广陵",
+      "page": "送孟浩然之廣陵",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "280",
+      "title": "下江陵",
+      "source_attribution": "李白",
+      "normalized_attribution": "李白",
+      "incipit_for_disambiguation": "",
+      "source_author": "李白",
+      "source_title": "下江陵",
+      "page": "下江陵",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "281",
+      "title": "夜上受降城闻笛",
+      "source_attribution": "李益",
+      "normalized_attribution": "李益",
+      "incipit_for_disambiguation": "",
+      "source_author": "李益",
+      "source_title": "夜上受降城闻笛",
+      "page": "夜上受降城聞笛",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "282",
+      "title": "贾生",
+      "source_attribution": "李商隐",
+      "normalized_attribution": "李商隐",
+      "incipit_for_disambiguation": "",
+      "source_author": "李商隐",
+      "source_title": "贾生",
+      "page": "賈生",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "283",
+      "title": "隋宫",
+      "source_attribution": "李商隐",
+      "normalized_attribution": "李商隐",
+      "incipit_for_disambiguation": "",
+      "source_author": "李商隐",
+      "source_title": "隋宫",
+      "page": "隋宮_(乘興南遊不戒嚴)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "284",
+      "title": "瑶池",
+      "source_attribution": "李商隐",
+      "normalized_attribution": "李商隐",
+      "incipit_for_disambiguation": "",
+      "source_author": "李商隐",
+      "source_title": "瑶池",
+      "page": "瑤池",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "285",
+      "title": "嫦娥",
+      "source_attribution": "李商隐",
+      "normalized_attribution": "李商隐",
+      "incipit_for_disambiguation": "",
+      "source_author": "李商隐",
+      "source_title": "嫦娥",
+      "page": "嫦娥",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "286",
+      "title": "夜雨寄北",
+      "source_attribution": "李商隐",
+      "normalized_attribution": "李商隐",
+      "incipit_for_disambiguation": "",
+      "source_author": "李商隐",
+      "source_title": "夜雨寄北",
+      "page": "夜雨寄北",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "287",
+      "title": "寄令狐郎中",
+      "source_attribution": "李商隐",
+      "normalized_attribution": "李商隐",
+      "incipit_for_disambiguation": "",
+      "source_author": "李商隐",
+      "source_title": "寄令狐郎中",
+      "page": "寄令狐郎中",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "288",
+      "title": "为有",
+      "source_attribution": "李商隐",
+      "normalized_attribution": "李商隐",
+      "incipit_for_disambiguation": "",
+      "source_author": "李商隐",
+      "source_title": "为有",
+      "page": "為有",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "289",
+      "title": "江南逢李龟年",
+      "source_attribution": "杜甫",
+      "normalized_attribution": "杜甫",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜甫",
+      "source_title": "江南逢李龟年",
+      "page": "江南逢李龜年",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "290",
+      "title": "赠别 之一",
+      "source_attribution": "杜牧",
+      "normalized_attribution": "杜牧",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜牧",
+      "source_title": "赠别",
+      "page": "贈別_(娉娉褭褭十三餘)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "291",
+      "title": "赠别 之二",
+      "source_attribution": "杜牧",
+      "normalized_attribution": "杜牧",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜牧",
+      "source_title": "赠别",
+      "page": "贈別_(多情卻似總無情)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "292",
+      "title": "金谷园",
+      "source_attribution": "杜牧",
+      "normalized_attribution": "杜牧",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜牧",
+      "source_title": "金谷园",
+      "page": "金谷園_(杜牧)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "293",
+      "title": "寄扬州韩绰判官",
+      "source_attribution": "杜牧",
+      "normalized_attribution": "杜牧",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜牧",
+      "source_title": "寄扬州韩绰判官",
+      "page": "寄揚州韓綽判官",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "294",
+      "title": "遣怀",
+      "source_attribution": "杜牧",
+      "normalized_attribution": "杜牧",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜牧",
+      "source_title": "遣怀",
+      "page": "遣懷(杜牧)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "295",
+      "title": "秋夕",
+      "source_attribution": "杜牧",
+      "normalized_attribution": "杜牧",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜牧",
+      "source_title": "秋夕",
+      "page": "秋夕_(杜牧)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "296",
+      "title": "将赴吴兴登乐游原",
+      "source_attribution": "杜牧",
+      "normalized_attribution": "杜牧",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜牧",
+      "source_title": "将赴吴兴登乐游原",
+      "page": "將赴吳興登樂游原",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "297",
+      "title": "赤壁",
+      "source_attribution": "杜牧",
+      "normalized_attribution": "杜牧",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜牧",
+      "source_title": "赤壁",
+      "page": "赤壁",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "298",
+      "title": "泊秦淮",
+      "source_attribution": "杜牧",
+      "normalized_attribution": "杜牧",
+      "incipit_for_disambiguation": "",
+      "source_author": "杜牧",
+      "source_title": "泊秦淮",
+      "page": "泊秦淮",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "299",
+      "title": "征人怨",
+      "source_attribution": "柳中庸",
+      "normalized_attribution": "柳中庸",
+      "incipit_for_disambiguation": "",
+      "source_author": "柳中庸",
+      "source_title": "征人怨",
+      "page": "征人怨",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "300",
+      "title": "金陵图",
+      "source_attribution": "韦庄",
+      "normalized_attribution": "韦庄",
+      "incipit_for_disambiguation": "",
+      "source_author": "韦庄",
+      "source_title": "金陵图",
+      "page": "金陵圖",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "301",
+      "title": "滁州西涧",
+      "source_attribution": "韦应物",
+      "normalized_attribution": "韦应物",
+      "incipit_for_disambiguation": "",
+      "source_author": "韦应物",
+      "source_title": "滁州西涧",
+      "page": "滁州西澗",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "302",
+      "title": "桃花谿",
+      "source_attribution": "张旭",
+      "normalized_attribution": "张旭",
+      "incipit_for_disambiguation": "",
+      "source_author": "张旭",
+      "source_title": "桃花谿",
+      "page": "桃花谿",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "303",
+      "title": "寄人",
+      "source_attribution": "张泌",
+      "normalized_attribution": "张泌",
+      "incipit_for_disambiguation": "",
+      "source_author": "张泌",
+      "source_title": "寄人",
+      "page": "寄人_(張泌)",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "304",
+      "title": "题金陵渡",
+      "source_attribution": "张祜",
+      "normalized_attribution": "张祜",
+      "incipit_for_disambiguation": "",
+      "source_author": "张祜",
+      "source_title": "题金陵渡",
+      "page": "題金陵渡",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "305",
+      "title": "赠内人",
+      "source_attribution": "张祜",
+      "normalized_attribution": "张祜",
+      "incipit_for_disambiguation": "",
+      "source_author": "张祜",
+      "source_title": "赠内人",
+      "page": "贈內人",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "306",
+      "title": "集灵台之一",
+      "source_attribution": "张祜",
+      "normalized_attribution": "张祜",
+      "incipit_for_disambiguation": "",
+      "source_author": "张祜",
+      "source_title": "集灵台之一",
+      "page": "集靈臺之一",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "307",
+      "title": "集灵台之二",
+      "source_attribution": "张祜",
+      "normalized_attribution": "张祜",
+      "incipit_for_disambiguation": "",
+      "source_author": "张祜",
+      "source_title": "集灵台之二",
+      "page": "集靈臺之二",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "308",
+      "title": "枫桥夜泊",
+      "source_attribution": "张继",
+      "normalized_attribution": "张继",
+      "incipit_for_disambiguation": "",
+      "source_author": "张继",
+      "source_title": "枫桥夜泊",
+      "page": "楓橋夜泊",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "309",
+      "title": "陇西行",
+      "source_attribution": "陈陶",
+      "normalized_attribution": "陈陶",
+      "incipit_for_disambiguation": "",
+      "source_author": "陈陶",
+      "source_title": "陇西行",
+      "page": "隴西行_(陳陶)",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "310",
+      "title": "杂诗",
+      "source_attribution": "无名氏",
+      "normalized_attribution": "无名氏",
+      "incipit_for_disambiguation": "",
+      "source_author": "无名氏",
+      "source_title": "杂诗",
+      "page": "雜詩_(無名氏)",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "311",
+      "title": "回乡偶书",
+      "source_attribution": "贺知章",
+      "normalized_attribution": "贺知章",
+      "incipit_for_disambiguation": "",
+      "source_author": "贺知章",
+      "source_title": "回乡偶书",
+      "page": "回鄉偶書_(少小離家老大回)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "312",
+      "title": "瑶瑟怨",
+      "source_attribution": "温庭筠",
+      "normalized_attribution": "温庭筠",
+      "incipit_for_disambiguation": "",
+      "source_author": "温庭筠",
+      "source_title": "瑶瑟怨",
+      "page": "瑤瑟怨",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "313",
+      "title": "月夜",
+      "source_attribution": "刘方平",
+      "normalized_attribution": "刘方平",
+      "incipit_for_disambiguation": "",
+      "source_author": "刘方平",
+      "source_title": "月夜",
+      "page": "月夜_(劉方平)",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "314",
+      "title": "春怨",
+      "source_attribution": "刘方平",
+      "normalized_attribution": "刘方平",
+      "incipit_for_disambiguation": "",
+      "source_author": "刘方平",
+      "source_title": "春怨",
+      "page": "春怨_(劉方平)",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "315",
+      "title": "乌衣巷",
+      "source_attribution": "刘禹锡",
+      "normalized_attribution": "刘禹锡",
+      "incipit_for_disambiguation": "",
+      "source_author": "刘禹锡",
+      "source_title": "乌衣巷",
+      "page": "烏衣巷",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "316",
+      "title": "春词",
+      "source_attribution": "刘禹锡",
+      "normalized_attribution": "刘禹锡",
+      "incipit_for_disambiguation": "",
+      "source_author": "刘禹锡",
+      "source_title": "春词",
+      "page": "春詞_(劉禹錫)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "317",
+      "title": "马嵬坡",
+      "source_attribution": "郑畋",
+      "normalized_attribution": "郑畋",
+      "incipit_for_disambiguation": "",
+      "source_author": "郑畋",
+      "source_title": "马嵬坡",
+      "page": "馬嵬坡_(鄭畋)",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "318",
+      "title": "寒食",
+      "source_attribution": "韩翃",
+      "normalized_attribution": "韩翃",
+      "incipit_for_disambiguation": "",
+      "source_author": "韩翃",
+      "source_title": "寒食",
+      "page": "寒食_(韓翃)",
+      "state": "existing_author_out_of_batch"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "319",
+      "title": "已凉",
+      "source_attribution": "韩偓",
+      "normalized_attribution": "韩偓",
+      "incipit_for_disambiguation": "",
+      "source_author": "韩偓",
+      "source_title": "已凉",
+      "page": "已涼",
+      "state": "candidate"
+    },
+    {
+      "collection": "T300",
+      "entry_no": "320",
+      "title": "宫词",
+      "source_attribution": "顾况",
+      "normalized_attribution": "顾况",
+      "incipit_for_disambiguation": "",
+      "source_author": "顾况",
+      "source_title": "宫词",
+      "page": "宮詞_(玉樓天半起笙歌)",
+      "state": "candidate"
+    }
+  ],
+  "new_people": [
+    "元结",
+    "丘为",
+    "綦毋潜",
+    "李颀",
+    "杜秋娘",
+    "沈佺期",
+    "司空曙",
+    "宋之问",
+    "杜荀鹤",
+    "杜审言",
+    "韦庄",
+    "李隆基",
+    "马戴",
+    "崔涂",
+    "张乔",
+    "张籍",
+    "皎然",
+    "刘眘虚",
+    "钱起",
+    "戴叔伦",
+    "皇甫冉",
+    "祖咏",
+    "秦韬玉",
+    "崔曙",
+    "薛逢",
+    "李端",
+    "李频",
+    "金昌绪",
+    "张祜",
+    "裴迪",
+    "权德舆",
+    "朱庆余",
+    "柳中庸",
+    "张旭",
+    "张泌",
+    "陈陶",
+    "刘方平",
+    "郑畋",
+    "韩偓",
+    "顾况"
+  ],
+  "decisions": [
+    {
+      "title": "贼退示官吏",
+      "state": "selected",
+      "work_id": "T2-4ac0d61753fe6b114ce0"
+    },
+    {
+      "title": "寻西山隐者不遇",
+      "state": "selected",
+      "work_id": "T2-b362c1a21a1f2583e360"
+    },
+    {
+      "title": "春泛若耶溪",
+      "state": "selected",
+      "work_id": "T2-995d7ac7e6d4f19dcfc5"
+    },
+    {
+      "title": "石鱼湖上醉歌并序",
+      "state": "selected",
+      "work_id": "T2-8126a9e5582171fbe298"
+    },
+    {
+      "title": "古意",
+      "state": "selected",
+      "work_id": "T2-2b6bee5f5e6380107fb9"
+    },
+    {
+      "title": "送陈章甫",
+      "state": "selected",
+      "work_id": "T2-68e67cff64b90e1bda1c"
+    },
+    {
+      "title": "琴歌",
+      "state": "selected",
+      "work_id": "T2-cd006b47ed4094b18354"
+    },
+    {
+      "title": "听董大弹胡笳兼寄语弄房给事",
+      "state": "selected",
+      "work_id": "T2-b732cb5584136e9f9b6e"
+    },
+    {
+      "title": "听安万善吹觱篥歌",
+      "state": "selected",
+      "work_id": "T2-f29fd290930be4f1d37a"
+    },
+    {
+      "title": "古从军行",
+      "state": "selected",
+      "work_id": "T2-048fbf0696125ae057ab"
+    },
+    {
+      "title": "金缕衣",
+      "state": "selected",
+      "work_id": "T2-2401124132db2ec393bf"
+    },
+    {
+      "title": "独不见",
+      "state": "selected",
+      "work_id": "T2-6952ce0ba67f52c40759"
+    },
+    {
+      "title": "云阳馆与韩绅宿别",
+      "state": "selected",
+      "work_id": "T2-8b156142319f7b685109"
+    },
+    {
+      "title": "喜外弟卢纶见宿",
+      "state": "selected",
+      "work_id": "T2-9a9c795db74e794134e6"
+    },
+    {
+      "title": "贼平后送人北归",
+      "state": "selected",
+      "work_id": "T2-05744a61fe68258ec7bc"
+    },
+    {
+      "title": "题大庾岭北驿",
+      "state": "selected",
+      "work_id": "T2-58d77c376963b9201ae2"
+    },
+    {
+      "title": "春宫怨",
+      "state": "selected",
+      "work_id": "T2-f0b93bc563d2c3b6b4d6"
+    },
+    {
+      "title": "和晋陵路丞早春游望",
+      "state": "selected",
+      "work_id": "T2-506903a520b48114eb61"
+    },
+    {
+      "title": "杂诗·闻道黄龙戍",
+      "state": "selected",
+      "work_id": "T2-c0f495ebb9c0c282104d"
+    },
+    {
+      "title": "章台夜思",
+      "state": "selected",
+      "work_id": "T2-ce4a5a2f957654bbe507"
+    },
+    {
+      "title": "经邹鲁祭孔子而叹之",
+      "state": "selected",
+      "work_id": "T2-183434399c74e760c014"
+    },
+    {
+      "title": "灞上秋居",
+      "state": "selected",
+      "work_id": "T2-8b37c04430f1d7123586"
+    },
+    {
+      "title": "楚江怀古",
+      "state": "selected",
+      "work_id": "T2-5d0e8f5569b672f586a7"
+    },
+    {
+      "title": "除夜有怀",
+      "state": "selected",
+      "work_id": "T2-e994cc055c93f3e45df3"
+    },
+    {
+      "title": "孤雁",
+      "state": "selected",
+      "work_id": "T2-6fe24aa1812180d3f420"
+    },
+    {
+      "title": "书边事",
+      "state": "selected",
+      "work_id": "T2-3576803bdc51e506bffc"
+    },
+    {
+      "title": "没蕃故人",
+      "state": "selected",
+      "work_id": "T2-0e9599252ff1b895fc19"
+    },
+    {
+      "title": "寻陆鸿渐不遇",
+      "state": "selected",
+      "work_id": "T2-173f21e7f77550babb3b"
+    },
+    {
+      "title": "阙题",
+      "state": "selected",
+      "work_id": "T2-6a18e86f8f89d2ae24b2"
+    },
+    {
+      "title": "送僧归日本",
+      "state": "selected",
+      "work_id": "T2-c836dd2f2735a7df7b32"
+    },
+    {
+      "title": "谷口书斋寄杨补阙",
+      "state": "selected",
+      "work_id": "T2-80307c3800a938adfa4d"
+    },
+    {
+      "title": "江乡故人偶集客舍",
+      "state": "selected",
+      "work_id": "T2-1bbb46506bbf83fb2854"
+    },
+    {
+      "title": "送魏万之京",
+      "state": "selected",
+      "work_id": "T2-64b2959e010335b2d3da"
+    },
+    {
+      "title": "春思",
+      "state": "selected",
+      "work_id": "T2-dce8bbdcfd0da01c3ab3"
+    },
+    {
+      "title": "望蓟门",
+      "state": "selected",
+      "work_id": "T2-117b3fb13c0ddb495a86"
+    },
+    {
+      "title": "贫女",
+      "state": "selected",
+      "work_id": "T2-43542db54ca1a6cefd30"
+    },
+    {
+      "title": "九日登望仙台呈刘明府",
+      "state": "selected",
+      "work_id": "T2-4295fdb12fd2412859c0"
+    },
+    {
+      "title": "赠阙下裴舍人",
+      "state": "selected",
+      "work_id": "T2-ea7d239380575ca15fe7"
+    },
+    {
+      "title": "宫词·十二楼中尽晓妆",
+      "state": "selected",
+      "work_id": "T2-f35274406e2964aca718"
+    },
+    {
+      "title": "哥舒歌",
+      "state": "reused",
+      "work_id": "P1-0c5f8fe7808fedd38a16"
+    },
+    {
+      "title": "听筝",
+      "state": "selected",
+      "work_id": "T2-846dc335107293d8ba35"
+    },
+    {
+      "title": "渡汉江",
+      "state": "selected",
+      "work_id": "T2-a7bb1966bc9ad00ab23f"
+    },
+    {
+      "title": "春怨·打起黄莺儿",
+      "state": "selected",
+      "work_id": "T2-f916858d7537f667e27f"
+    },
+    {
+      "title": "终南望余雪",
+      "state": "selected",
+      "work_id": "T2-8b7e5fe21d71eb304297"
+    },
+    {
+      "title": "何满子",
+      "state": "selected",
+      "work_id": "T2-e8f09b6a15b75ccff4a1"
+    },
+    {
+      "title": "送崔九",
+      "state": "selected",
+      "work_id": "T2-f9f369705b7b993b5b23"
+    },
+    {
+      "title": "玉台体",
+      "state": "selected",
+      "work_id": "T2-ad842771ba3c81724022"
+    },
+    {
+      "title": "宫中词",
+      "state": "selected",
+      "work_id": "T2-5b3ed7008b68660dc9c4"
+    },
+    {
+      "title": "近试上张水部",
+      "state": "selected",
+      "work_id": "T2-50b588adb12d7b435e18"
+    },
+    {
+      "title": "征人怨",
+      "state": "selected",
+      "work_id": "T2-f0cd707e92e78ee1d38d"
+    },
+    {
+      "title": "金陵图",
+      "state": "selected",
+      "work_id": "T2-55da69e935ebae0c4208"
+    },
+    {
+      "title": "桃花谿",
+      "state": "selected",
+      "work_id": "T2-330e89e24fa11bc15b48"
+    },
+    {
+      "title": "寄人",
+      "state": "selected",
+      "work_id": "T2-1889816e9cfd6d19e856"
+    },
+    {
+      "title": "题金陵渡",
+      "state": "selected",
+      "work_id": "T2-bdbd19dcca988cc3c695"
+    },
+    {
+      "title": "赠内人",
+      "state": "selected",
+      "work_id": "T2-7326d37380db61659fff"
+    },
+    {
+      "title": "集灵台之一",
+      "state": "selected",
+      "work_id": "T2-9ceb9f8d5756fda787dd"
+    },
+    {
+      "title": "集灵台之二",
+      "state": "selected",
+      "work_id": "T2-1db39fa4b4c7ffb9d9c8"
+    },
+    {
+      "title": "陇西行",
+      "state": "selected",
+      "work_id": "T2-144e014491deb04218d5"
+    },
+    {
+      "title": "杂诗·尽寒食雨草萋萋",
+      "state": "reused",
+      "work_id": "P1-8499a11440bc77f29647"
+    },
+    {
+      "title": "月夜",
+      "state": "selected",
+      "work_id": "T2-d2ab2f76529ebec53fe2"
+    },
+    {
+      "title": "春怨·纱窗日落渐黄昏",
+      "state": "selected",
+      "work_id": "T2-43b23d9c3f5efc0b30c7"
+    },
+    {
+      "title": "马嵬坡",
+      "state": "selected",
+      "work_id": "T2-86b80a07d84326f48e3b"
+    },
+    {
+      "title": "已凉",
+      "state": "selected",
+      "work_id": "T2-9aea47fddc8bfcc87fe6"
+    },
+    {
+      "title": "宫词·玉楼天半起笙歌",
+      "state": "selected",
+      "work_id": "T2-097e4d387cb9592cb774"
+    }
+  ],
+  "text_checks": [
+    {
+      "title": "贼退示官吏",
+      "author": "元结",
+      "entry_no": 1,
+      "first": "癸卯岁，西原贼入道州，焚烧杀掠，几尽而去。明年，贼又攻永破邵，不犯此州边鄙而退，岂力能制敌欤？盖蒙其伤怜而已！诸使何为忍苦征敛！故作诗一篇以示官吏。",
+      "last": "将家就鱼麦，归老江湖边。",
+      "body_sha256": "476bdb245b53dd4ee4858588f730d92df96dc673f9a1282340e436d3b3cb9b63",
+      "html_sha256": "13faa74067e8bfe5cb8aed95cf22b7152a0eec43f3eed1fb423f28a41631852f",
+      "revision": 2619200,
+      "aliases": [
+        "贼退示官吏",
+        "贼退示官吏并序"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "寻西山隐者不遇",
+      "author": "丘为",
+      "entry_no": 20,
+      "first": "绝顶一茅茨，直上三十里。",
+      "last": "兴尽方下山，何必待之子。",
+      "body_sha256": "1e4367317bdd19ca5ea3648e5905ceb0c298cf9be85519acb36f69bf46c1fb99",
+      "html_sha256": "6786820dd96a21899df1f835aa540f21ce09c11205e085cb4c34ea3187b0d6bf",
+      "revision": 1982048,
+      "aliases": [
+        "寻西山隐者不遇",
+        "山行寻隐者不遇"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "春泛若耶溪",
+      "author": "綦毋潜",
+      "entry_no": 35,
+      "first": "幽意无断绝，此去随所偶。",
+      "last": "生事且弥漫，愿为持竿叟。",
+      "body_sha256": "2e3774d2034016b8734724cc8545b94ae6bdb25ead623a9566e2fafdeff40e91",
+      "html_sha256": "160f25d8e332d456b0d52845c6cc42487298f330269949903a4c737a23912baa",
+      "revision": 1981880,
+      "aliases": [
+        "春泛若耶溪"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "石鱼湖上醉歌并序",
+      "author": "元结",
+      "entry_no": 36,
+      "first": "漫叟以公田米酿酒，因休暇，则载酒于湖上，时取一醉；欢醉中，据湖岸，引臂向鱼取酒，使舫载之，遍饮坐者。意疑倚巴丘，酌于君山之上，诸子环洞庭而坐，酒舫泛泛然，触波涛而往来者，乃作歌以长之。",
+      "last": "我持长瓢坐巴丘，酌饮四座以散愁。",
+      "body_sha256": "801816890b4d101a5b86ba2b38fa086a7bd6f31867dea738158fbb1338db7d72",
+      "html_sha256": "9ca15e62a820cb01a8bd0be375dbacd556e7b6113be9d3cbcfef97634084d973",
+      "revision": 1981961,
+      "aliases": [
+        "石鱼湖上醉歌并序"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "古意",
+      "author": "李颀",
+      "entry_no": 47,
+      "first": "男儿事长征，少小幽燕客。",
+      "last": "今为羌笛出塞声，使我三军泪如雨。",
+      "body_sha256": "f1d51699daa7433e03672d1671d3c4de6140fc8b46e443cdfe077b1646b87d51",
+      "html_sha256": "75374abf9d61a1043f935644bc888a8381af60ec0b11ef06bf02890dd592c31a",
+      "revision": 1981833,
+      "aliases": [
+        "古意",
+        "古意_(李颀)"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "送陈章甫",
+      "author": "李颀",
+      "entry_no": 48,
+      "first": "四月南风大麦黄，枣花未落桐阴长。",
+      "last": "闻道故林相识多，罢官昨日今如何。",
+      "body_sha256": "d2a637757a94d90e44daf875b3194fd7abcc9f8222a13eecefc27d54c23d7a16",
+      "html_sha256": "ba1a37a0035c717c61adacda35cc1914a898d8dadce59ae842aab1a92603baf9",
+      "revision": 1982285,
+      "aliases": [
+        "送陈章甫"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "琴歌",
+      "author": "李颀",
+      "entry_no": 49,
+      "first": "主人有酒欢今夕，请奏鸣琴广陵客。",
+      "last": "清淮奉使千馀里，敢告云山从此始。",
+      "body_sha256": "fd219c757d9525192c9492157623d6ef0ffd6c23810290bc383ff50401488892",
+      "html_sha256": "19d1bf6fb7053b4831e4ad6108deac4edaa94b93ba8e92cb0b822a3399b79a7e",
+      "revision": 1981900,
+      "aliases": [
+        "琴歌",
+        "琴歌_(李颀)"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "听董大弹胡笳兼寄语弄房给事",
+      "author": "李颀",
+      "entry_no": 50,
+      "first": "蔡女昔造胡笳声，一弹一十有八拍。",
+      "last": "高才脱略名与利，日夕望君抱琴至。",
+      "body_sha256": "bfc4c44c80ebbcf77562b7905b25e299fc52d0012817d72d2e73ccf0e932aad2",
+      "html_sha256": "c5a4d2759b65770bbd8a41d0f256578689e530974e0d2a7805fc2883e30176f0",
+      "revision": 1981899,
+      "aliases": [
+        "听董大弹胡笳兼寄语弄房给事",
+        "听董大弹胡笳声兼寄语弄房给事",
+        "听董庭兰弹琴兼寄房给事"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "听安万善吹觱篥歌",
+      "author": "李颀",
+      "entry_no": 51,
+      "first": "南山截竹为觱篥，此乐本自龟兹出。",
+      "last": "岁夜高堂列明烛，美酒一杯声一曲。",
+      "body_sha256": "52251ef6b36bde82320698a291c9e35e431c3d224d8659d667e94e76637c5eb1",
+      "html_sha256": "375e2d192defb42a4f4fb44b168536279953ef4c2f344b1648dbb0497bce666e",
+      "revision": 1982286,
+      "aliases": [
+        "听安万善吹觱篥歌"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "古从军行",
+      "author": "李颀",
+      "entry_no": 92,
+      "first": "白日登山望烽火，黄昏饮马傍交河。",
+      "last": "年年战骨埋荒外，空见蒲桃入汉家。",
+      "body_sha256": "2c49c2f438e07552fe8d55b93a723491e33e27094be9d6a9cb1adc266aa9e7bd",
+      "html_sha256": "3b81b68dce8eca8b0c603f99f717bfe24eaaa27aee5fbb0c1933a41495441275",
+      "revision": 1981876,
+      "aliases": [
+        "古从军行"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "金缕衣",
+      "author": "杜秋娘",
+      "entry_no": 97,
+      "first": "劝君莫惜金缕衣，",
+      "last": "莫待无花空折枝。",
+      "body_sha256": "c21f3b39d3f15d923b3981d735d3d87ca228430f90a9157ad62c744da0ad1ee7",
+      "html_sha256": "04068998f8145466fdb22cd666c74f08f3c6847545dda3bd5e6072332d41e896",
+      "revision": 1982639,
+      "aliases": [
+        "金缕衣"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "独不见",
+      "author": "沈佺期",
+      "entry_no": 98,
+      "first": "卢家少妇郁金堂，海燕双栖玳瑁梁。",
+      "last": "谁为含愁独不见，更教明月照流黄。",
+      "body_sha256": "119e5c54f6a67123a618f82bba57a8316ed6f4bdc1cb048b110ba2d348a887a0",
+      "html_sha256": "4e41341088b75963779549c674e7db775ba017047a26a7d7c382af27dd0b64c5",
+      "revision": 1982052,
+      "aliases": [
+        "独不见",
+        "独不见_(沈佺期)"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "云阳馆与韩绅宿别",
+      "author": "司空曙",
+      "entry_no": 119,
+      "first": "故人江海别，几度隔山川。",
+      "last": "更有明朝恨，离杯惜共传。",
+      "body_sha256": "9435977462c7c59071121765e69e8325beb0e35ba18d5386cfd6d9289755e4d0",
+      "html_sha256": "c298c675f62886a63707bef8f48eee341beef39c443e49afb96c077711283b3c",
+      "revision": 1498598,
+      "aliases": [
+        "云阳馆与韩绅宿别"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "喜外弟卢纶见宿",
+      "author": "司空曙",
+      "entry_no": 120,
+      "first": "静夜四无邻，荒居旧业贫。",
+      "last": "平生自有分，况是蔡家亲。",
+      "body_sha256": "d44c7688fa134b95a9537e6b21f2c4bc53ec3b3f2d0bfc2a6abde5d9db28a2f3",
+      "html_sha256": "cede65261691ece8da1b0cd049ba1ac78dd85d900cfd0d5b610da27de98ebd43",
+      "revision": 2267349,
+      "aliases": [
+        "喜外弟卢纶见宿"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "贼平后送人北归",
+      "author": "司空曙",
+      "entry_no": 121,
+      "first": "世乱同南去，时清独北还。",
+      "last": "寒禽与衰草，处处伴愁颜。",
+      "body_sha256": "1ac39226575b3a2c40500f340db2f339a43fec08f4f955832b1d75409a84b9c4",
+      "html_sha256": "881e0281528e9cb3563ba73fe38921636e86b5c56541f185936be4c0d972ddd3",
+      "revision": 1498578,
+      "aliases": [
+        "贼平后送人北归"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "题大庾岭北驿",
+      "author": "宋之问",
+      "entry_no": 123,
+      "first": "阳月南飞雁，传闻至此回。",
+      "last": "明朝望乡处，应见陇头梅。",
+      "body_sha256": "71e7bf8868d985ae1fcf94bed499792e28a49f01a34b923dffd76a760359fb61",
+      "html_sha256": "26e6a4ca52de8cea07ba1024620c84cc9d534c3757e51a183bd8f48b09b7aa84",
+      "revision": 482123,
+      "aliases": [
+        "题大庾岭北驿"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "春宫怨",
+      "author": "杜荀鹤",
+      "entry_no": 147,
+      "first": "早被婵娟误",
+      "last": "相忆采芙蓉",
+      "body_sha256": "a8dae24d2d104a5a8a16001f88153399d16e8739efd561cb59427239a6151f1e",
+      "html_sha256": "4cbbf3b6b640cd7f1115f5995525e800c4baaf5f24f08bd555bdf92966237431",
+      "revision": 1983786,
+      "aliases": [
+        "春宫怨"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "和晋陵路丞早春游望",
+      "author": "杜审言",
+      "entry_no": 148,
+      "first": "独有宦游人",
+      "last": "归思欲沾襟",
+      "body_sha256": "d0a0f4ccb01d43d317abf0ef06bbb5ebee27ca136580a1bed61b9881e90d8c7e",
+      "html_sha256": "ff4858ae668b2005346bdbdc2cfd9db3a197075a5193bd2b333321fe66aec888",
+      "revision": 4812901,
+      "aliases": [
+        "和晋陵路丞早春游望"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "杂诗·闻道黄龙戍",
+      "author": "沈佺期",
+      "entry_no": 149,
+      "first": "闻道黄龙戍，频年不解兵。",
+      "last": "谁能将旗鼓，一为取龙城？",
+      "body_sha256": "c0ba5e4419ef25052a650084f827daadf326eb2915d777ba7cc5b7c3d2894c4e",
+      "html_sha256": "f6101b0b9bdd25d5182e2f6462f14d88b3d0436827b83892e4dbe8cd58a5d842",
+      "revision": 1982043,
+      "aliases": [
+        "杂诗",
+        "杂诗_(沈佺期)"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "章台夜思",
+      "author": "韦庄",
+      "entry_no": 159,
+      "first": "清瑟怨遥夜，绕弦风雨哀。",
+      "last": "乡书不可寄，秋雁又南回。",
+      "body_sha256": "49fc0145ed803ee31d6c7d09d64e3287cd8bfc1d5035500ca0bb27a869051705",
+      "html_sha256": "add1ed5da3986a11e6630124fe1f9059d31e36d9c299d8715175eed612f6cfc6",
+      "revision": 2267716,
+      "aliases": [
+        "章台夜思"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "经邹鲁祭孔子而叹之",
+      "author": "李隆基",
+      "entry_no": 162,
+      "first": "夫子何为者",
+      "last": "当与梦时同",
+      "body_sha256": "3e9a0a9b7bd9f9fc86ef600e3f89163eaf910967c9eee174c822edd72d9e7afb",
+      "html_sha256": "9fbfdca8c5bb80e54cc7ec1ae0f1cb82d079ceb46adb057a18270573bb3a2e40",
+      "revision": 2331203,
+      "aliases": [
+        "经邹鲁祭孔子而叹之"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "灞上秋居",
+      "author": "马戴",
+      "entry_no": 163,
+      "first": "灞原风雨定，晚见雁行频。",
+      "last": "寄卧郊扉久，何年致此身？",
+      "body_sha256": "5d35c677ae0f7bc0185c2ab16cbfcd2fa4bcbd4ef0e2df4a31cdb0bb6f700c7e",
+      "html_sha256": "8048d49f56330e6bfe05b7573fc6ad439524b4c713a21ef27796fa7ea6fc839b",
+      "revision": 1983022,
+      "aliases": [
+        "灞上秋居"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "楚江怀古",
+      "author": "马戴",
+      "entry_no": 164,
+      "first": "露气寒光集，微阳下楚丘。",
+      "last": "云中君不见，竟夕自悲秋。",
+      "body_sha256": "e611b445c8e8b0109d71565454df29a481e735ab2bd6ed9b8dfa1f1f043d7d0b",
+      "html_sha256": "cb4518c85d443ac0fd2fa51e0be5bee7513a88f83355bda444d51d1cf5095116",
+      "revision": 2267702,
+      "aliases": [
+        "楚江怀古",
+        "楚江怀古_(马戴)"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "除夜有怀",
+      "author": "崔涂",
+      "entry_no": 165,
+      "first": "迢递三巴路，羁危万里身。",
+      "last": "那堪正飘泊，明日岁华新。",
+      "body_sha256": "306d46e745fbb20ab22cd529633e520ea83ce92fdb03478f483a39959551c4f6",
+      "html_sha256": "c8a923ab190bf89734791490dba484fa49d4a764bf2a581cadee6cdcd3a7af7d",
+      "revision": 2267706,
+      "aliases": [
+        "除夜有怀",
+        "除夜有怀_(崔涂)"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "孤雁",
+      "author": "崔涂",
+      "entry_no": 166,
+      "first": "几行归塞尽，片影独何之。",
+      "last": "未必逢矰缴，孤飞自可疑。",
+      "body_sha256": "22d0b83e4b0c92b0ab1e7f75d6f0b8330bef544ccfae7f7f1ce3dcf93e0562ed",
+      "html_sha256": "fa125e612552bdbadf24d351d0ecf1af3934697ed8505c1d222ef9afe6f06649",
+      "revision": 2267708,
+      "aliases": [
+        "孤雁"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "书边事",
+      "author": "张乔",
+      "entry_no": 169,
+      "first": "调角断清秋，征人倚戍楼。",
+      "last": "蕃情似此水，长愿向南流。",
+      "body_sha256": "004582433bda7db217f15b3a56067e207e3602003ad729acbcd4ffe270fc80a1",
+      "html_sha256": "70e03626585eeffbfdf867e87938c4996b12abd9f59d043455155a8364bca017",
+      "revision": 2267705,
+      "aliases": [
+        "书边事",
+        "书边事_(张乔)"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "没蕃故人",
+      "author": "张籍",
+      "entry_no": 170,
+      "first": "前年伐月支，城上没全师。",
+      "last": "欲祭疑君在，天涯哭此时。",
+      "body_sha256": "39685abf832bb61f484b5451d9a2d941094bf3cd4a12a07aebe5ff58be5ce481",
+      "html_sha256": "216c5f4d12eace46b45f5bc85c9ade8e27a8dd2fc18e7420cb5960cb4b2cbae2",
+      "revision": 2267353,
+      "aliases": [
+        "没蕃故人"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "寻陆鸿渐不遇",
+      "author": "皎然",
+      "entry_no": 174,
+      "first": "移家虽带郭，野径入桑麻。",
+      "last": "报道山中去，归时每日斜。",
+      "body_sha256": "8e58e06f883e7f868eb064af7ffc3cae8a3050f9225ffe37f317cb571893296e",
+      "html_sha256": "0227be6d82ae5b0fcca9f0ef5ed7e8ad9b200589f99387910f11b295309ddbb8",
+      "revision": 2267718,
+      "aliases": [
+        "寻陆鸿渐不遇"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "阙题",
+      "author": "刘眘虚",
+      "entry_no": 181,
+      "first": "道由白云尽，春与青溪长。",
+      "last": "幽映每白日，清辉照衣裳。",
+      "body_sha256": "36fbdfb904b2acf2ee02800d4539a74cecc3b0b6afdea7cfe0da9a8a6f298359",
+      "html_sha256": "7f95d461c8515fe03ad187db97dee1839c4bfcedf30d9486be4425a5cb5e1042",
+      "revision": 1982299,
+      "aliases": [
+        "阙题",
+        "阙题_(刘眘虚)"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "送僧归日本",
+      "author": "钱起",
+      "entry_no": 183,
+      "first": "上国随缘住，来途若梦行。",
+      "last": "惟怜一灯影，万里眼中明。",
+      "body_sha256": "9c8219955eb0c2897b9faf619293e1a93492eee49cc24d1b60dcec00d67e68cf",
+      "html_sha256": "aa85d37538daf10aa513e0ab5bdb9024bfe1524553c3a397942e65d38ef3396d",
+      "revision": 2267134,
+      "aliases": [
+        "送僧归日本"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "谷口书斋寄杨补阙",
+      "author": "钱起",
+      "entry_no": 184,
+      "first": "泉壑带茅茨，云霞生薜帷。",
+      "last": "家童扫萝迳，昨与故人期。",
+      "body_sha256": "d67bc11b3b3e2188795dbf67a657c43fcd47e56f78e1fb4085102f07c5cba2b1",
+      "html_sha256": "3abc12ef53a0bf296b69fa2f912c132cea2d99c281e5da88435807168932c572",
+      "revision": 486191,
+      "aliases": [
+        "谷口书斋寄杨补阙"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "江乡故人偶集客舍",
+      "author": "戴叔伦",
+      "entry_no": 186,
+      "first": "天秋月又满，城阙夜千重。",
+      "last": "羁旅长堪醉，相留畏晓钟。",
+      "body_sha256": "5db967c9ec1e8dc0679471bdc99f63b5c8e0b8525b6187f1f68ff57c2d77259b",
+      "html_sha256": "e0081c8d82020df2cb68df26738e0ab2fac4d00bd9eea65d56dc517789629d39",
+      "revision": 2267347,
+      "aliases": [
+        "江乡故人偶集客舍"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "送魏万之京",
+      "author": "李颀",
+      "entry_no": 208,
+      "first": "朝闻游子唱离歌，昨夜微霜初渡河。",
+      "last": "莫见长安行乐处，空令岁月易蹉跎。",
+      "body_sha256": "8449dc4d4ee870363a4d1e6d55f69a0b04b764aa3cd55c023cb21eb7d3cdb39d",
+      "html_sha256": "acbc0bb9094f866bb05ef476d2203fb46a990dac8e6c28819979817dc6767486",
+      "revision": 1982220,
+      "aliases": [
+        "送魏万之京"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "春思",
+      "author": "皇甫冉",
+      "entry_no": 223,
+      "first": "莺啼燕语报新年，马邑龙堆路几千。",
+      "last": "为问元戎窦车骑，何时反斾勒燕然。",
+      "body_sha256": "c2e12aee3dc33f23a427c5b226fc737116ccc3993c088b54ce09f41c63f88b45",
+      "html_sha256": "70af8217d03a788c12421aa328f761efd7c45577f85a8996884d30bca5d31ad5",
+      "revision": 1981971,
+      "aliases": [
+        "春思",
+        "春思_(皇甫冉)"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "望蓟门",
+      "author": "祖咏",
+      "entry_no": 225,
+      "first": "燕台一望客心惊，箫鼓喧喧汉将营。",
+      "last": "少小虽非投笔吏，论功还欲请长缨。",
+      "body_sha256": "2880f03d964f0eeca29239897cbab1886e8f2416658ff5475ef3bd684855b4bb",
+      "html_sha256": "7738386962516c22871dfa121736431a16b3ae6fef9812848323293bb6e9e262",
+      "revision": 1982851,
+      "aliases": [
+        "望蓟门"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "贫女",
+      "author": "秦韬玉",
+      "entry_no": 226,
+      "first": "蓬门未识绮罗香，拟托良媒益自伤。",
+      "last": "苦恨年年压金线，为他人作嫁衣裳。",
+      "body_sha256": "60da6cbf0b12082f479245e5f610e83b413328e30c8f5108cc834b5a48345aa6",
+      "html_sha256": "6ab1b6622af0040dff5e74cc22e5318fe19f5a52b6f2e1d84c99703fbca44df8",
+      "revision": 2329208,
+      "aliases": [
+        "贫女",
+        "贫女(秦韬玉)"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "九日登望仙台呈刘明府",
+      "author": "崔曙",
+      "entry_no": 228,
+      "first": "汉文皇帝有高台，此日登临曙色开。",
+      "last": "且欲近寻彭泽宰，陶然共醉菊花杯。",
+      "body_sha256": "6f7d8cc2b6a017da39caf67c8cdb72146f1c4626dab666a0df885a149636fb66",
+      "html_sha256": "15202036faffa5e170eed3c5a412cf793c65a86d3c1754cabb7199fdf080bef3",
+      "revision": 1981957,
+      "aliases": [
+        "九日登望仙台呈刘明府",
+        "九日登望仙台呈刘明府容"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "赠阙下裴舍人",
+      "author": "钱起",
+      "entry_no": 238,
+      "first": "二月黄莺飞上林，春城紫禁晓阴阴。",
+      "last": "献赋十年犹未遇，羞将白发对华簪。",
+      "body_sha256": "0cfb75506ffcc2ea4cb25fcbbcde58d0079eb1111dba4db6a5fa9cce16f2e0f7",
+      "html_sha256": "12eb53861397e0db373e96e0bf5eabce464e8f17615cf151caa00dc63fc23921",
+      "revision": 486192,
+      "aliases": [
+        "赠阙下裴舍人"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "宫词·十二楼中尽晓妆",
+      "author": "薛逢",
+      "entry_no": 239,
+      "first": "十二楼中尽晓妆，望仙楼上望君王。",
+      "last": "遥窥正殿帘开处，袍袴宫人扫御床。",
+      "body_sha256": "2702b3a98fe69ffe583920bfee6a2b5f26fd8e5097442c7ed92950ae76d3cbdd",
+      "html_sha256": "311dafcf00361efe452c48b517270489d6bf4e70064a85f1aba6465e86a9bf41",
+      "revision": 1982224,
+      "aliases": [
+        "宫词",
+        "宫词_(薛逢)"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "哥舒歌",
+      "author": "西鄙人",
+      "entry_no": 250,
+      "first": "北斗七星高，哥舒夜带刀。",
+      "last": "至今窥牧马，不敢过临洮。",
+      "body_sha256": "64eb01cf5d46792bfe3c354576af7e5d673d8098cd84338b92a08c1caa1e77ba",
+      "html_sha256": "89b58221d7d9807981c4ae07fbf8250fa5987257101c8475b9e7367d47f5bcfc",
+      "revision": 1986501,
+      "aliases": [
+        "哥舒歌"
+      ],
+      "decision": "reused"
+    },
+    {
+      "title": "听筝",
+      "author": "李端",
+      "entry_no": 254,
+      "first": "鸣筝金粟柱，素手玉房前。",
+      "last": "欲得周郎顾，时时误拂弦。",
+      "body_sha256": "cc51e7ac14286277f22105f8dd34581f12db4b2b74aa26d2a57888d44bc411e3",
+      "html_sha256": "2c88cbe219fc72040ead015b125db4c956ddd7500e4c1ff1c01bbec779ac9a5e",
+      "revision": 1981944,
+      "aliases": [
+        "听筝",
+        "听筝_(李端)"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "渡汉江",
+      "author": "李频",
+      "entry_no": 255,
+      "first": "岭外音书绝",
+      "last": "不敢问来人",
+      "body_sha256": "1f354a3a01d33ada72ce8c5672943fe6aceb1a27c9279ce5aa18fa562864e0f6",
+      "html_sha256": "a33d0e37418564974988467d2e6fcba42871dc7616aa3e1cb9366243820e47cd",
+      "revision": 1988928,
+      "aliases": [
+        "渡汉江",
+        "渡汉江_(李频)"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "春怨·打起黄莺儿",
+      "author": "金昌绪",
+      "entry_no": 259,
+      "first": "打起黄莺儿，莫教枝上啼。",
+      "last": "啼时惊妾梦，不得到辽西。",
+      "body_sha256": "f9e91eca2ed04f2762ca58048b5af6f946cf242b5ffaba0f843a42add6306499",
+      "html_sha256": "4f9037e28a7f7a38b5c371529d071662aa405b35ffd8a0749e660b29ab287a0b",
+      "revision": 1981953,
+      "aliases": [
+        "春怨",
+        "春怨_(金昌绪)",
+        "伊州歌"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "终南望余雪",
+      "author": "祖咏",
+      "entry_no": 262,
+      "first": "终南阴岭秀，积雪浮云端。",
+      "last": "林表明霁色，城中增暮寒。",
+      "body_sha256": "84919ab3beb4fdb9bed4453f844806115c8b4df5cc6a9d8bf8a4923d6f9d72e9",
+      "html_sha256": "49f4a409493b4afd51a1a5e3d91f82acec7d6728665d41b4c77dd1a8a1b6476f",
+      "revision": 1982642,
+      "aliases": [
+        "终南望余雪"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "何满子",
+      "author": "张祜",
+      "entry_no": 263,
+      "first": "故国三千里",
+      "last": "双泪落君前",
+      "body_sha256": "313c74846d93918ed03908fedc3accb73076c6439cef5abd7e430a21241a065d",
+      "html_sha256": "ff38f39fc6e99c8ae6261861ea9cb00e6f0f5f27e49acb981df20110a01002f8",
+      "revision": 1984495,
+      "aliases": [
+        "何满子",
+        "何满子_(张祜)"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "送崔九",
+      "author": "裴迪",
+      "entry_no": 265,
+      "first": "归山深浅去，",
+      "last": "暂游桃源里。",
+      "body_sha256": "305eef5464cf4b1759f15b9741bfec65696c0040587f8b35ce35501f37f45b34",
+      "html_sha256": "e143c6bc7106aae2dc79176ee2cf628f456f4d18c244cfe0dfb5ffbf97c29b96",
+      "revision": 1986871,
+      "aliases": [
+        "送崔九"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "玉台体",
+      "author": "权德舆",
+      "entry_no": 269,
+      "first": "昨夜裙带解，",
+      "last": "莫是稿砧归。",
+      "body_sha256": "07cea606b386ef880ec1572701b971788ced5d483593604e2469f59ac1fe41ba",
+      "html_sha256": "87ed1aefb9e93e4811b6c2aac5418b2d0317689c0f0b725d1e242abedbc6fb5a",
+      "revision": 485583,
+      "aliases": [
+        "玉台体"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "宫中词",
+      "author": "朱庆余",
+      "entry_no": 276,
+      "first": "寂寂花时闭院门，",
+      "last": "鹦鹉前头不敢言。",
+      "body_sha256": "a796601b3df6234f7c097f0a5ba95b73758f911850f0c7fca32be80709db274f",
+      "html_sha256": "388eef8e513486220f9fe58be164f408cf32310b02715f5dc2f275c9f9939cd3",
+      "revision": 1982846,
+      "aliases": [
+        "宫中词"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "近试上张水部",
+      "author": "朱庆余",
+      "entry_no": 277,
+      "first": "洞房昨夜停红烛，待晓堂前拜舅姑。",
+      "last": "妆罢低声问夫婿，画眉深浅入时无？",
+      "body_sha256": "2601a27ab6022a6d02a652b2258c14854483183464aff2a8b193bce89f1b8fb8",
+      "html_sha256": "c01b03ac194402c49245f229ce099aa9392c4f760a3167eac4733676e1d73d57",
+      "revision": 2083706,
+      "aliases": [
+        "近试上张水部"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "征人怨",
+      "author": "柳中庸",
+      "entry_no": 299,
+      "first": "岁岁金河复玉关，",
+      "last": "万里黄河绕黑山。",
+      "body_sha256": "58138ea1bd26f1067e1bf7adba5c2b92846cfdb83c0efe02cab3799ed25f158e",
+      "html_sha256": "a16ebbe41d9c0b29182b9a85d48f772034f11bbc69f07ed65b866616d901940e",
+      "revision": 1982995,
+      "aliases": [
+        "征人怨"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "金陵图",
+      "author": "韦庄",
+      "entry_no": 300,
+      "first": "江雨霏霏江草齐",
+      "last": "依旧烟笼十里堤",
+      "body_sha256": "970b8bdc88f252e81fd779e3b8f55686ed1e699ad64d58e1c0d816812967ef59",
+      "html_sha256": "4b7001808585f3f8664a5865fc1a8774551cde7a5ea6a1455a9b492aba924c0e",
+      "revision": 2310067,
+      "aliases": [
+        "金陵图",
+        "台城"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "桃花谿",
+      "author": "张旭",
+      "entry_no": 302,
+      "first": "隐隐飞桥隔野烟，石矶西畔问渔船。",
+      "last": "桃花尽日随流水，洞在清谿何处边。",
+      "body_sha256": "32f7ade215e9fdfd7cdbf2bda670e941b581f513ebe9395c9328599fae0d269b",
+      "html_sha256": "49b77c262eec4bc98b66677a6b9e2b51d77930156f6c04db15d903ef9ef5d144",
+      "revision": 229374,
+      "aliases": [
+        "桃花谿",
+        "桃花溪"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "寄人",
+      "author": "张泌",
+      "entry_no": 303,
+      "first": "别梦依依到谢家，小廊回合曲阑斜。",
+      "last": "多情只有春庭月，犹为离人照落花。",
+      "body_sha256": "e9f4dbeb484625b5e0e0dc8e6b8cd0003cc7affb6cfccfcc90bf4f7d05cbece4",
+      "html_sha256": "d4dac44bc9b3253435e409a951a03b44aaa08c5a36cc6e5966704bb0a48ff626",
+      "revision": 1036058,
+      "aliases": [
+        "寄人",
+        "寄人_(张泌)"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "题金陵渡",
+      "author": "张祜",
+      "entry_no": 304,
+      "first": "金陵津渡小山楼，",
+      "last": "两三星火是瓜洲。",
+      "body_sha256": "7bd21b049f9d993bced173ecd781036c50af502ceb71109da87ef26b74c1b603",
+      "html_sha256": "27b08288dd064d95bb981e01fb2d63a3c2d9ca5340b4dc4f0fe4a74d61ddc267",
+      "revision": 2548897,
+      "aliases": [
+        "题金陵渡"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "赠内人",
+      "author": "张祜",
+      "entry_no": 305,
+      "first": "禁门宫树月痕过，媚眼惟看宿鹭窠。",
+      "last": "斜拔玉钗灯影畔，剔开红焰救飞蛾。",
+      "body_sha256": "97aee81d2d9500476f20ba44881856f74cfb6128ea738a73daa1e80d4ea85015",
+      "html_sha256": "c73f19924f69fd1e29766114a97403c8e33fe62627ce55e85e1dfe1cb28c7470",
+      "revision": 1983704,
+      "aliases": [
+        "赠内人"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "集灵台之一",
+      "author": "张祜",
+      "entry_no": 306,
+      "first": "日光斜照集灵台，红树花迎晓露开。",
+      "last": "昨夜上皇新授箓，太真含笑入帘来。",
+      "body_sha256": "55ebe18e74c53d9e6e01ea5fabcdfe5495c91e73208a1d37cd49814de62f68ff",
+      "html_sha256": "f55025a714c713779a8dd16d3ebe8b146850f52b9ee40e0093a23cc6ceec2a5e",
+      "revision": 1982344,
+      "aliases": [
+        "集灵台之一"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "集灵台之二",
+      "author": "张祜",
+      "entry_no": 307,
+      "first": "虢国夫人承主恩，",
+      "last": "淡扫蛾眉朝至尊。",
+      "body_sha256": "20a5ed917d334d2de952e1ee2ef7624c8a26fb00bef965b8a6d8c8b5d2ecd43a",
+      "html_sha256": "96a4c2928528e89724bb238f60e7c8953becd99dd16777245ddb870351409732",
+      "revision": 1982196,
+      "aliases": [
+        "集灵台之二"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "陇西行",
+      "author": "陈陶",
+      "entry_no": 309,
+      "first": "誓扫匈奴不顾身，五千貂锦丧胡尘。",
+      "last": "可怜无定河边骨，犹是深闺梦里人。",
+      "body_sha256": "02b81c28b2790524d23a285b81527523d5f67b69dbd525b8b3c3421c1d0d698c",
+      "html_sha256": "0cafe027a10fa94319a06487bef2e210167cfc6a026dad08a4f18603308bf805",
+      "revision": 1992304,
+      "aliases": [
+        "陇西行",
+        "陇西行_(陈陶)"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "杂诗·尽寒食雨草萋萋",
+      "author": "佚名",
+      "entry_no": 310,
+      "first": "尽寒食雨草萋萋，著麦苗风柳映堤。",
+      "last": "等是有家归未得，杜鹃休向耳边啼。",
+      "body_sha256": "8252408ed7aff15bc36d6f1edcec3bfb1b8dc96d6c13803fd9899dde6ab727e1",
+      "html_sha256": "fd08f275c1e6b2986b4c10b51caed428a3b4d6733d46efb237f4639391a064a5",
+      "revision": 1992300,
+      "aliases": [
+        "杂诗",
+        "杂诗_(无名氏)"
+      ],
+      "decision": "reused"
+    },
+    {
+      "title": "月夜",
+      "author": "刘方平",
+      "entry_no": 313,
+      "first": "更深月色半人家，",
+      "last": "虫声新透绿窗沙。",
+      "body_sha256": "278ca86a3deb8713296ed6f9966e09c979bad8782a2edaff984a21edd0ea9203",
+      "html_sha256": "96321dcc6e18fe6d27dc884ecfa94c98efe98db30704f3e6a39b81e558e4e1ca",
+      "revision": 1982345,
+      "aliases": [
+        "月夜",
+        "月夜_(刘方平)"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "春怨·纱窗日落渐黄昏",
+      "author": "刘方平",
+      "entry_no": 314,
+      "first": "纱窗日落渐黄昏，金屋无人见泪痕。",
+      "last": "寂寞空庭春欲晚，梨花满地不开门。",
+      "body_sha256": "831663028a64fb3218291d5757f83d386e89c384b0c49e07432ee1feac451d12",
+      "html_sha256": "05bca9b00628ff89932f28c84a976c7f4d3c368597b7630d30792f4bae88917b",
+      "revision": 1981956,
+      "aliases": [
+        "春怨",
+        "春怨_(刘方平)"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "马嵬坡",
+      "author": "郑畋",
+      "entry_no": 317,
+      "first": "玄宗回马杨妃死，",
+      "last": "景阳宫井又何人？",
+      "body_sha256": "7c164eaf0bdc4e5e22c3ef530b373e6f3aaca85db4a283bda5faeea7e947f0d8",
+      "html_sha256": "eae161bcdd6508c258ffd9dd72e432830658635644bb006108d55c9c4a78df92",
+      "revision": 1984197,
+      "aliases": [
+        "马嵬坡",
+        "马嵬坡_(郑畋)"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "已凉",
+      "author": "韩偓",
+      "entry_no": 319,
+      "first": "碧阑干外绣帘垂，猩色屏风画折枝。",
+      "last": "八尺龙须方锦褥，已凉天气未寒时。",
+      "body_sha256": "c7215f9e21fa58f32abbe95dd37e84a2b275de5dfa227a023af1415dc0db7e55",
+      "html_sha256": "6eb225db0d503048b29ad8dc2386aff03dbf08a7bf2ed973a71bcd4b6ca8f1d4",
+      "revision": 1982195,
+      "aliases": [
+        "已凉"
+      ],
+      "decision": "selected"
+    },
+    {
+      "title": "宫词·玉楼天半起笙歌",
+      "author": "顾况",
+      "entry_no": 320,
+      "first": "玉楼天半起笙歌，风送宫嫔笑语和。",
+      "last": "月殿影开闻夜漏，水晶帘卷近银河。",
+      "body_sha256": "299979dc943329c5582a169dc466f8f1f6968ee590afa19ad5f1ae6a21f66b5c",
+      "html_sha256": "c45a6167a5ac5de311352c00bb0f93b7a4cc8b78f84a04f374cb9f9c68af552b",
+      "revision": 1990621,
+      "aliases": [
+        "宫词",
+        "宫词_(玉楼天半起笙歌)"
+      ],
+      "decision": "selected"
+    }
+  ],
+  "identity_checks": [
+    {
+      "name": "元结",
+      "aliases": [],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。",
+      "biography": "唐代诗人。本批《贼退示官吏》关怀战乱中百姓的处境，《石鱼湖上醉歌》连同原序保留。",
+      "source": {
+        "page": "元结·人物资料（维基文库）",
+        "revision": 8731460,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=8731460",
+        "locator": "Author:元結·作者说明",
+        "html_sha256": "742c30d7ab5a15ec741a3ba3c0c942415c2b213a9f7a0c2dc9dff8e9f4aca98f"
+      }
+    },
+    {
+      "name": "丘为",
+      "aliases": [],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。仅据选本和作品署名建立基础档案，详细生平待核。",
+      "biography": "唐代诗人。《寻西山隐者不遇》入选《唐诗三百首》，本批据该署名建立人物草稿，详细生平待核。",
+      "source": {
+        "page": "寻西山隐者不遇",
+        "revision": 1982048,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1982048",
+        "locator": "寻西山隐者不遇·作者署名",
+        "html_sha256": "6786820dd96a21899df1f835aa540f21ce09c11205e085cb4c34ea3187b0d6bf",
+        "body_sha256": "1e4367317bdd19ca5ea3648e5905ceb0c298cf9be85519acb36f69bf46c1fb99",
+        "source_header": "寻西山隐者不遇〈一作山行寻隐者不遇〉\n作者：丘为\n\n\n\n\n\n\n\n↑ 全唐诗·卷129姊妹计划: 数据项",
+        "variants": [
+          "一作“下”",
+          "〈一本无此二句〉",
+          "一作“夫”"
+        ],
+        "anthology_revision": 7911040,
+        "anthology_entry_no": 20,
+        "anthology_author": "丘为",
+        "anthology_title": "寻西山隐者不遇"
+      }
+    },
+    {
+      "name": "綦毋潜",
+      "aliases": [],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。",
+      "biography": "唐代诗人，字季通。曾任右拾遗、著作郎，诗作以山水隐逸题材见长。",
+      "source": {
+        "page": "綦毋潜·人物资料（维基文库）",
+        "revision": 8388238,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=8388238",
+        "locator": "Author:綦毋潜·作者说明",
+        "html_sha256": "8450ae95a0bdea1c4d935dadd6a2b36336263d65f8f701a7c041fd22ac4c5c7a"
+      }
+    },
+    {
+      "name": "李颀",
+      "aliases": [],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。",
+      "biography": "唐代诗人。本批选入边塞、赠别与音乐题材作品，包括《古从军行》《送陈章甫》《琴歌》。",
+      "source": {
+        "page": "李颀·人物资料（维基文库）",
+        "revision": 444041,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=444041",
+        "locator": "Author:李頎·作者说明",
+        "html_sha256": "e4fb533a131dce9c7ea84e2fe46c6a1c393d1e21308e666cad2cfdb20627f4a9"
+      }
+    },
+    {
+      "name": "杜秋娘",
+      "aliases": [],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。",
+      "biography": "唐代人物，《金缕衣》的传统署名者。此诗的传唱与创作归属不能等同，作者归属保留待考，未据选本署名断定唯一作者。",
+      "source": {
+        "page": "杜秋娘·人物资料（维基文库）",
+        "revision": 1541951,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1541951",
+        "locator": "Author:杜秋娘·作者说明",
+        "html_sha256": "22233953b7568eddf9d538f103af6b6e18ffa008998ddc63101e9dd18845fdb7"
+      }
+    },
+    {
+      "name": "沈佺期",
+      "aliases": [],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。",
+      "biography": "唐代诗人，字云卿，与宋之问并称“沈宋”，是近体诗格律发展中的代表作家。",
+      "source": {
+        "page": "沈佺期·人物资料（维基文库）",
+        "revision": 1565974,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1565974",
+        "locator": "Author:沈佺期·作者说明",
+        "html_sha256": "cabb495a765e56be346e9bc0d70896db29454d0d894c970c297b3af4416c5240"
+      }
+    },
+    {
+      "name": "司空曙",
+      "aliases": [],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。",
+      "biography": "唐代诗人，字文明，亦作文初。本批收录宿别、亲友相访与乱后送别题材的三首律诗。",
+      "source": {
+        "page": "司空曙·人物资料（维基文库）",
+        "revision": 450667,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=450667",
+        "locator": "Author:司空曙·作者说明",
+        "html_sha256": "c88c9dd2e9360f9a6ef91c05a45f72162c30b46a1c245c4a175e88d82fa4d531"
+      }
+    },
+    {
+      "name": "宋之问",
+      "aliases": [
+        "少连"
+      ],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。",
+      "biography": "唐代诗人，字延清，一名少连，与沈佺期并称“沈宋”。本批收录《题大庾岭北驿》。",
+      "source": {
+        "page": "宋之问·人物资料（维基文库）",
+        "revision": 2381546,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2381546",
+        "locator": "Author:宋之問·作者说明",
+        "html_sha256": "25a4bf7b4002dbcd23657e99bbd3fbac0a138fa250f4f50aa049d611b12a130b"
+      }
+    },
+    {
+      "name": "杜荀鹤",
+      "aliases": [],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。",
+      "biography": "晚唐诗人。本批收录《春宫怨》，以宫女处境寄寓对身世的感叹。",
+      "source": {
+        "page": "杜荀鹤·人物资料（维基文库）",
+        "revision": 1533096,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1533096",
+        "locator": "Author:杜荀鶴·作者说明",
+        "html_sha256": "9be95ea149a57e69a41e5fcc9f4cf8baf364c1e683125fab19555db789307046"
+      }
+    },
+    {
+      "name": "杜审言",
+      "aliases": [],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。",
+      "biography": "唐代诗人。本批收录《和晋陵路丞早春游望》，诗页题作“和晋陵陆丞早春游望”，两个题名同指本篇。",
+      "source": {
+        "page": "杜审言·人物资料（维基文库）",
+        "revision": 2630653,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2630653",
+        "locator": "Author:杜审言·作者说明",
+        "html_sha256": "96156c42ef04d804db652027410a7adf1adb0944a3e62ef8003f41b8d28a9630"
+      }
+    },
+    {
+      "name": "韦庄",
+      "aliases": [],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。",
+      "biography": "唐末五代作家，字端己，曾仕前蜀。本批收录《章台夜思》和《金陵图》（别题《台城》）。",
+      "source": {
+        "page": "韦庄·人物资料（维基文库）",
+        "revision": 2502872,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2502872",
+        "locator": "Author:韋莊·作者说明",
+        "html_sha256": "01d304701469fd949b233218c5b2ec3cb8228a87982a72f2f09da983d9bd9773"
+      }
+    },
+    {
+      "name": "李隆基",
+      "aliases": [
+        "唐玄宗"
+      ],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。",
+      "biography": "唐朝皇帝，庙号玄宗。本批以李隆基为规范姓名、唐玄宗为别名，收录《经邹鲁祭孔子而叹之》。",
+      "source": {
+        "page": "李隆基·人物资料（维基文库）",
+        "revision": 8734999,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=8734999",
+        "locator": "Author:李隆基·作者说明",
+        "html_sha256": "c27749fe3344563d6b467be8a890d11e8b74bdf18bf770ad84381e04f6931250"
+      }
+    },
+    {
+      "name": "马戴",
+      "aliases": [],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。",
+      "biography": "唐代诗人。本批收录《灞上秋居》《楚江怀古》，其景物与羁旅情绪相互映照。",
+      "source": {
+        "page": "马戴·人物资料（维基文库）",
+        "revision": 1408811,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1408811",
+        "locator": "Author:馬戴·作者说明",
+        "html_sha256": "8d099a0232f4d660b11b0e39b547e51b7f4c2bf5d4f43a8f14f98b0a3cc7b547"
+      }
+    },
+    {
+      "name": "崔涂",
+      "aliases": [],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。",
+      "biography": "唐代诗人，字礼山。本批收录《除夜有怀》《孤雁》，均写漂泊与孤独的感受。",
+      "source": {
+        "page": "崔涂·人物资料（维基文库）",
+        "revision": 2060986,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2060986",
+        "locator": "Author:崔塗·作者说明",
+        "html_sha256": "69d577d715a924a28cca7d0d14a71393104f96c95f8f34c868abdd6f3bcf91ca"
+      }
+    },
+    {
+      "name": "张乔",
+      "aliases": [],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。",
+      "biography": "唐代诗人，池州人。本批收录《书边事》，以边地见闻展开感怀。",
+      "source": {
+        "page": "张乔·人物资料（维基文库）",
+        "revision": 8734845,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=8734845",
+        "locator": "Author:張喬·作者说明",
+        "html_sha256": "1661141f9a368fd8068a491afae3c6fa846efc27d64d656655397248233867f3"
+      }
+    },
+    {
+      "name": "张籍",
+      "aliases": [],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。",
+      "biography": "唐代诗人，字文昌，曾任国子司业。本批收录怀念失陷军中友人的《没蕃故人》。",
+      "source": {
+        "page": "张籍·人物资料（维基文库）",
+        "revision": 2551864,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2551864",
+        "locator": "Author:張籍·作者说明",
+        "html_sha256": "f49ed21db601c18103d10ea383f87e62fe95f3d754c98062825e917d30cd3804"
+      }
+    },
+    {
+      "name": "皎然",
+      "aliases": [
+        "僧皎然"
+      ],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。",
+      "biography": "唐代诗僧。《寻陆鸿渐不遇》的诗页署“僧皎然”，本批据该作品建立人物草稿，详细生平待核。",
+      "source": {
+        "page": "皎然·人物资料（维基文库）",
+        "revision": 1535225,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1535225",
+        "locator": "Author:皎然·作者说明",
+        "html_sha256": "766d2880dbe8e281c35ce4f4d8273b4c98c01f6d46fbefb5c957b81324dc1408"
+      }
+    },
+    {
+      "name": "刘眘虚",
+      "aliases": [
+        "刘慎虚"
+      ],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。仅据选本和作品署名建立基础档案，详细生平待核。",
+      "biography": "唐代诗人，姓名亦作刘慎虚。《阙题》入选《唐诗三百首》，本批保留选本规范名，不另建异名人物。",
+      "source": {
+        "page": "阙题_(刘眘虚)",
+        "revision": 1982299,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1982299",
+        "locator": "阙题_(刘眘虚)·作者署名",
+        "html_sha256": "7f95d461c8515fe03ad187db97dee1839c4bfcedf30d9486be4425a5cb5e1042",
+        "body_sha256": "36fbdfb904b2acf2ee02800d4539a74cecc3b0b6afdea7cfe0da9a8a6f298359",
+        "source_header": "阙题\n作者：刘眘虚\n\n\n\n\n\n\n\n↑ 全唐诗·卷256姊妹计划: 数据项",
+        "variants": [],
+        "anthology_revision": 7911040,
+        "anthology_entry_no": 181,
+        "anthology_author": "刘眘虚",
+        "anthology_title": "阙题"
+      }
+    },
+    {
+      "name": "钱起",
+      "aliases": [],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。",
+      "biography": "唐代诗人，吴兴人，曾任考功郎中。本批收录送别、山居与寄赠题材的三首诗。",
+      "source": {
+        "page": "钱起·人物资料（维基文库）",
+        "revision": 2362503,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2362503",
+        "locator": "Author:錢起·作者说明",
+        "html_sha256": "b917fcdb1b415722ff417a889bb1b8b59e636eaf9df1319b7190440e1a4550db"
+      }
+    },
+    {
+      "name": "戴叔伦",
+      "aliases": [],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。",
+      "biography": "唐代诗人，字幼公，润州金坛人，曾任抚州刺史。本批收录《江乡故人偶集客舍》。",
+      "source": {
+        "page": "戴叔伦·人物资料（维基文库）",
+        "revision": 8734874,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=8734874",
+        "locator": "Author:戴叔倫·作者说明",
+        "html_sha256": "37df29c4e5e64b0905cb700e45cc6b31b0b555d6ecf4554cc9fd404ae9d0ed62"
+      }
+    },
+    {
+      "name": "皇甫冉",
+      "aliases": [],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。",
+      "biography": "唐代诗人，字茂政，曾任右补阙。《春思》依选本署皇甫冉，诗页另记“一作刘长卿诗”，此归属差异保留待考。",
+      "source": {
+        "page": "皇甫冉·人物资料（维基文库）",
+        "revision": 2417416,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2417416",
+        "locator": "Author:皇甫冉·作者说明",
+        "html_sha256": "b2a729b1bf18082d8d7227d050996f771d5ab4bbb60f36d0757da28cf4435302"
+      }
+    },
+    {
+      "name": "祖咏",
+      "aliases": [],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。",
+      "biography": "唐代诗人，洛阳人。本批收录《望蓟门》《终南望余雪》，原题“馀雪”作为别题保留。",
+      "source": {
+        "page": "祖咏·人物资料（维基文库）",
+        "revision": 2305462,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2305462",
+        "locator": "Author:祖詠·作者说明",
+        "html_sha256": "b679796f9ee95d8741af2ee54724a19c83c9c1deb94a81f5d00388350c1623ef"
+      }
+    },
+    {
+      "name": "秦韬玉",
+      "aliases": [],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。",
+      "biography": "唐代诗人。《贫女》入选《唐诗三百首》，本批据所载署名建立人物草稿，详细生平待核。",
+      "source": {
+        "page": "秦韬玉·人物资料（维基文库）",
+        "revision": 2329211,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2329211",
+        "locator": "Author:秦韜玉·作者说明",
+        "html_sha256": "72c30bbf1fc038d14a326bd6beb17ffcb16d2b46b1459db96a2207eb4715800e"
+      }
+    },
+    {
+      "name": "崔曙",
+      "aliases": [],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。",
+      "biography": "唐代诗人，博陵人。本批收录《九日登望仙台呈刘明府》，诗页完整题名另有“容”字。",
+      "source": {
+        "page": "崔曙·人物资料（维基文库）",
+        "revision": 8734809,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=8734809",
+        "locator": "Author:崔曙·作者说明",
+        "html_sha256": "ee008c129ca09040b423d6eb849767d80fbaa5757b769c98df776194a0ecfc61"
+      }
+    },
+    {
+      "name": "薛逢",
+      "aliases": [],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。",
+      "biography": "唐代诗人，字陶臣，河东人。本批收录“十二楼中尽晓妆”一首《宫词》。",
+      "source": {
+        "page": "薛逢·人物资料（维基文库）",
+        "revision": 1532473,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1532473",
+        "locator": "Author:薛逢·作者说明",
+        "html_sha256": "bceb965cf67e7fb22266afbd902a1f5aa76f34025d3fd2d370d8c031f8ba66c0"
+      }
+    },
+    {
+      "name": "李端",
+      "aliases": [],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。",
+      "biography": "唐代诗人。本批收录《听筝》，通过听者与弹筝人的细节传达情意。",
+      "source": {
+        "page": "李端·人物资料（维基文库）",
+        "revision": 1308605,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1308605",
+        "locator": "Author:李端·作者说明",
+        "html_sha256": "353a5064912da3eed3e98eeb516657499297011fb0ace54440db6b6ba4f3cdaa"
+      }
+    },
+    {
+      "name": "李频",
+      "aliases": [],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。仅据选本和作品署名建立基础档案，详细生平待核。",
+      "biography": "唐代诗人，选本署为《渡汉江》作者。此诗另有宋之问署名传本，作品归属保留待考。",
+      "source": {
+        "page": "渡汉江_(李频)",
+        "revision": 1988928,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1988928",
+        "locator": "渡汉江_(李频)·作者署名",
+        "html_sha256": "a33d0e37418564974988467d2e6fcba42871dc7616aa3e1cb9366243820e47cd",
+        "body_sha256": "1f354a3a01d33ada72ce8c5672943fe6aceb1a27c9279ce5aa18fa562864e0f6",
+        "source_header": "渡汉江\n作者：李频\n\n\n\n\n\n\n\n\n\n\n本作品收录于：《唐诗三百首》\n姊妹计划: 数据项",
+        "variants": [],
+        "anthology_revision": 7911040,
+        "anthology_entry_no": 255,
+        "anthology_author": "李频",
+        "anthology_title": "渡汉江"
+      }
+    },
+    {
+      "name": "金昌绪",
+      "aliases": [],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。",
+      "biography": "唐代诗人，生平资料不详。本批收录“打起黄莺儿”一首《春怨》，亦题《伊州歌》。",
+      "source": {
+        "page": "金昌绪·人物资料（维基文库）",
+        "revision": 2135567,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2135567",
+        "locator": "Author:金昌緒·作者说明",
+        "html_sha256": "f97e38a206dcbd38d8837402c9edd1885c63a2e117d80002d8d50d321428b016"
+      }
+    },
+    {
+      "name": "张祜",
+      "aliases": [],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。",
+      "biography": "唐代诗人，字承吉。本批收录《何满子》《题金陵渡》《赠内人》及《集灵台》二首。",
+      "source": {
+        "page": "张祜·人物资料（维基文库）",
+        "revision": 63979,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=63979",
+        "locator": "Author:張祜·作者说明",
+        "html_sha256": "dfd2b661df4f47c077b52a51f4d511ca4e17330a9efb3e4d70efb9851551d275"
+      }
+    },
+    {
+      "name": "裴迪",
+      "aliases": [],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。",
+      "biography": "唐代诗人，与王维有诗歌唱和。本批收录《送崔九》。",
+      "source": {
+        "page": "裴迪·人物资料（维基文库）",
+        "revision": 1314269,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1314269",
+        "locator": "Author:裴迪·作者说明",
+        "html_sha256": "377e4cd9b91406f45e867231a54f5bded697727f6bec0bbc91e41f09cb7d9bc5"
+      }
+    },
+    {
+      "name": "权德舆",
+      "aliases": [],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。",
+      "biography": "唐代作家。本批收录《玉台体》，以日常细节表现等待归人的心绪。",
+      "source": {
+        "page": "权德舆·人物资料（维基文库）",
+        "revision": 8734961,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=8734961",
+        "locator": "Author:權德輿·作者说明",
+        "html_sha256": "d179639ae9907e357350de95e2e2484b02e6a3b276de4d6715e2c0b88a837a38"
+      }
+    },
+    {
+      "name": "朱庆余",
+      "aliases": [
+        "朱庆馀"
+      ],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。",
+      "biography": "唐代诗人，姓名亦写作朱庆馀。本批收录《宫中词》《近试上张水部》，不因“余”“馀”字形另造人物。",
+      "source": {
+        "page": "朱庆余·人物资料（维基文库）",
+        "revision": 1536980,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1536980",
+        "locator": "Author:朱庆余·作者说明",
+        "html_sha256": "4e5509743f3620a7e0359c494d40e7d3186577d676da38b7858e15114b5d7bc9"
+      }
+    },
+    {
+      "name": "柳中庸",
+      "aliases": [],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。",
+      "biography": "唐代诗人。《征人怨》入选《唐诗三百首》，本批据该署名建立人物草稿，详细生平待核。",
+      "source": {
+        "page": "柳中庸·人物资料（维基文库）",
+        "revision": 2329212,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2329212",
+        "locator": "Author:柳中庸·作者说明",
+        "html_sha256": "26d026e87727c91d9facdc1544f9303c75ccd584a0a8f3b1d2f18267ac9fb2eb"
+      }
+    },
+    {
+      "name": "张旭",
+      "aliases": [],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。",
+      "biography": "唐代诗人。本批收录《桃花谿》；生卒存在异说，本批不填写未核定确年。",
+      "source": {
+        "page": "张旭·人物资料（维基文库）",
+        "revision": 1537138,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1537138",
+        "locator": "Author:張旭·作者说明",
+        "html_sha256": "799c57d53b612ae70bd0fd0e319a8f0c12706937b30884425b80a6a23871a7a7"
+      }
+    },
+    {
+      "name": "张泌",
+      "aliases": [],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。仅据选本和作品署名建立基础档案，详细生平待核。",
+      "biography": "《唐诗三百首》所收《寄人》的署名者。相关人物资料存在唐末诗人与南唐同名人物混淆，本批仅依作品建档，不采用“930年生、句容县尉”等未经身份核定的履历。",
+      "source": {
+        "page": "寄人_(张泌)",
+        "revision": 1036058,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1036058",
+        "locator": "寄人_(张泌)·作者署名",
+        "html_sha256": "d4dac44bc9b3253435e409a951a03b44aaa08c5a36cc6e5966704bb0a48ff626",
+        "body_sha256": "e9f4dbeb484625b5e0e0dc8e6b8cd0003cc7affb6cfccfcc90bf4f7d05cbece4",
+        "source_header": "寄人\n作者：张泌\n\n\n\n\n\n\n\n\n\n\n本作品收录于：《唐诗三百首》\n姊妹计划: 数据项",
+        "variants": [],
+        "anthology_revision": 7911040,
+        "anthology_entry_no": 303,
+        "anthology_author": "张泌",
+        "anthology_title": "寄人"
+      }
+    },
+    {
+      "name": "陈陶",
+      "aliases": [],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。",
+      "biography": "唐代诗人。本批收录《陇西行》中“誓扫匈奴不顾身”一首，感叹战争造成的生离死别。",
+      "source": {
+        "page": "陈陶·人物资料（维基文库）",
+        "revision": 2135554,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2135554",
+        "locator": "Author:陳陶·作者说明",
+        "html_sha256": "19dbb5900286a98888b8dc563b19cc39ed8b02ad4e88799376b42faead7cf5ee"
+      }
+    },
+    {
+      "name": "刘方平",
+      "aliases": [],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。",
+      "biography": "唐代诗人，洛阳人。本批收录《月夜》与“纱窗日落渐黄昏”一首《春怨》。",
+      "source": {
+        "page": "刘方平·人物资料（维基文库）",
+        "revision": 2631018,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2631018",
+        "locator": "Author:劉方平·作者说明",
+        "html_sha256": "1cb71b9b2ccea55a51d0b8c78743ae483dea5a4b2015cbe26177b9f392ebb2d2"
+      }
+    },
+    {
+      "name": "郑畋",
+      "aliases": [],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。",
+      "biography": "唐代作家，字台文，曾任宰相。本批收录咏史诗《马嵬坡》。",
+      "source": {
+        "page": "郑畋·人物资料（维基文库）",
+        "revision": 2402936,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2402936",
+        "locator": "Author:鄭畋·作者说明",
+        "html_sha256": "72172ad90118ddf2fb7c4dc01cc2b1a7f8357412a026695a3d804ba57de4e87e"
+      }
+    },
+    {
+      "name": "韩偓",
+      "aliases": [],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。",
+      "biography": "唐末诗人，字致光，京兆万年人，曾任翰林学士，后南居。本批收录《已凉》。",
+      "source": {
+        "page": "韩偓·人物资料（维基文库）",
+        "revision": 2376495,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2376495",
+        "locator": "Author:韓偓·作者说明",
+        "html_sha256": "f7d7195f5278dc4c51221534a24cad3c9c347a0dbbd04b8ae8c66b4daf7300c7"
+      }
+    },
+    {
+      "name": "顾况",
+      "aliases": [],
+      "source_note": "人物介绍独立整理；未核定生卒不录确年。",
+      "biography": "唐代诗人。本批收录《宫词五首》中的“玉楼天半起笙歌”一首，单篇题作《宫词》。",
+      "source": {
+        "page": "顾况·人物资料（维基文库）",
+        "revision": 2551509,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2551509",
+        "locator": "Author:顧況·作者说明",
+        "html_sha256": "a1b28d38a9172d2143e6fc323a9b4fa0f9b3beb4f9199f35c730680cd0fdf61c"
+      }
+    }
+  ],
+  "duplicate_checks": [
+    "normalized complete text equality",
+    "bidirectional containment of at least 20 characters",
+    "same-author title and aliases",
+    "length ratio above 0.88 and similarity at least 0.94"
+  ],
+  "dry_run": {
+    "status": "passed_and_rolled_back",
+    "added_authors": 40,
+    "added_works": 62,
+    "reused_works": 2,
+    "existing_rows_preserved": true
+  },
+  "identity_exclusions": [
+    {
+      "name": "张泌",
+      "excluded_author_page": "https://zh.wikisource.org/w/index.php?oldid=1523569",
+      "reason": "作者页记930年生、南唐句容县尉，未核明与选本诗人的同一性，不采用该履历。"
+    }
+  ],
+  "text_selection_notes": [
+    "元结两首原序位于题头，保留原序并独立分段。",
+    "金陵图链接页合录二首，仅取江雨霏霏江草齐一首；台城作为别题。",
+    "集灵台两首、陇西行和顾况宫词按选本单首定位，不导入整个组诗。",
+    "题头编者案语与正文原序区分；一作、一本无等校勘注保存在variants而非正文。",
+    "保留底本原有标点；无标点诗页不自行补写标点。"
+  ]
+}

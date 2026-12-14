@@ -1,0 +1,58 @@
+{
+  "work_id": "REF-01dcb111596ebc55474b",
+  "version_id": "REF-01dcb111596ebc55474b:v1",
+  "title": "山中立夏用坐客韵",
+  "canonical_body_sha256": "64acc02d3049affa2c268ee48ade45048134ab5113b523eb88935374b2fd9adf",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "ced71f5c72b31eae5a7631d183a092c32e6d1d723bb0997f63e41bf29e14cc36",
+    "generated_at": "2026-10-25T09:17:50.191874+00:00",
+    "raw_result_sha256": "17c9f82f0379b0680d9c7db7d5de57e37df284c9e9247cd0e53069efd4caad2d",
+    "batch_run": "batch-00032-ced71f5c72b3-r6sspf6f",
+    "original_sources": [
+      {
+        "title": "山中立夏用坐客韵·原文底本",
+        "url": "https://haitang.app/works/11566",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "回到这泉流山石的天地，与溪边的老翁一同度过时光。",
+    "夏日的气息已深入重重潭水底下，而春天的光彩仍留在万物之中。",
+    "尽情吟诗，直到云色昏黑；清淡地饮酒，比有红裙歌女陪侍的宴饮更令人快意。",
+    "一阵悦耳的琴弦声传来，仿佛化作吹向人间、解除烦闷的清风。"
+  ],
+  "annotations": [
+    {
+      "term": "泉石国",
+      "content": "泉流山石构成的天地，指清幽的山居环境。"
+    },
+    {
+      "term": "溪翁",
+      "content": "溪边的老者，诗中相伴度日的人。"
+    },
+    {
+      "term": "穷吟",
+      "content": "尽情吟咏，吟诗不止。"
+    },
+    {
+      "term": "裙红",
+      "content": "以红裙借指宴席上侍酒歌舞的女子。"
+    },
+    {
+      "term": "解愠风",
+      "content": "解除烦忧的风，借用南风能够解民愠的传统意象。"
+    }
+  ],
+  "background": "题目表明此诗写于山中立夏时节，并采用在座客人诗作的韵脚唱和。诗中有溪翁相伴、吟诗饮酒和聆听弦声，展现节令交替中的山居聚会。材料不足以确定具体年份、山居地点及坐客身份。",
+  "appreciation": "“泉石国”将山居写成自足的天地，“共溪翁”又让清幽之中有了人情。颔联用“夏气”与“春光”对举，敏锐捕捉立夏时新旧节候相接、万物尚含春意的状态。颈联由观物转入活动，吟至云黑表明兴致绵长，“淡饮胜裙红”则直接表达对清简交游的珍重。末联从弦声引出“解愠风”，把耳边的悦耳之音扩展为能安慰人间的清风，使山中自得增添了一层关怀世人的意味。"
+}

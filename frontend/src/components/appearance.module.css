@@ -1,0 +1,155 @@
+.appearance {
+  position: relative;
+  flex-shrink: 0;
+}
+.appearance > summary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--ink);
+  font-size: 13px;
+  list-style: none;
+}
+.appearance > summary::-webkit-details-marker {
+  display: none;
+}
+.appearance > summary:hover,
+.appearance[open] > summary {
+  background: var(--soft);
+  color: var(--green);
+}
+.panel {
+  position: absolute;
+  z-index: 20;
+  right: 0;
+  top: calc(100% + 12px);
+  width: 330px;
+  max-width: calc(100vw - 32px);
+  padding: 20px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgb(0 0 0 / 12%);
+}
+.panelHeading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.panelHeading strong {
+  font-size: 16px;
+  font-weight: 600;
+}
+.panelHeading button {
+  border: 0;
+  padding: 4px 8px;
+  background: transparent;
+  font-size: 13px;
+}
+.panel fieldset {
+  padding: 0;
+  margin: 0 0 20px;
+  border: 0;
+}
+.panel legend {
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+.modes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+.modes label,
+.palettes label {
+  position: relative;
+  cursor: pointer;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-size: 13px;
+  background: var(--surface);
+}
+.modes label {
+  flex-direction: column;
+  justify-content: center;
+  padding: 12px 2px;
+}
+.modes input,
+.palettes input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+.modes label:has(input:checked),
+.palettes label:has(input:checked) {
+  background: var(--soft);
+  border-color: var(--green);
+  color: var(--green);
+}
+.modes label:has(input:focus-visible),
+.palettes label:has(input:focus-visible) {
+  outline: 2px solid var(--green);
+  outline-offset: 3px;
+}
+.palettes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.palettes label {
+  padding: 10px 12px;
+}
+.palettes label > svg {
+  margin-left: auto;
+}
+.swatch {
+  width: 24px;
+  height: 30px;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #f3f4ed 50%, #346b56 50%);
+  flex-shrink: 0;
+}
+.swatch[data-palette="ocean"] {
+  background: linear-gradient(135deg, #edf2f5 50%, #316a89 50%);
+}
+.swatch[data-palette="berry"] {
+  background: linear-gradient(135deg, #f6efea 50%, #995444 50%);
+}
+.swatch[data-palette="graphite"] {
+  background: linear-gradient(135deg, #f0efed 50%, #515e55 50%);
+}
+.panel p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 0;
+}
+@media (max-width: 600px) {
+  .panel {
+    position: fixed;
+    top: 72px;
+    right: 16px;
+    max-height: calc(100dvh - 88px);
+    overflow-y: auto;
+  }
+  .appearance > summary {
+    width: 44px;
+    padding: 8px;
+  }
+  .appearance > summary > span {
+    display: none;
+  }
+}

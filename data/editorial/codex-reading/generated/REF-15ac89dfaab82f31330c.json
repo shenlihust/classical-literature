@@ -1,0 +1,66 @@
+{
+  "work_id": "REF-15ac89dfaab82f31330c",
+  "version_id": "REF-15ac89dfaab82f31330c:v1",
+  "title": "隋宫",
+  "canonical_body_sha256": "c91d70ef3fbf4771b36b1468f093460d27a439cb587a8e0bd764eee0fc1e4ef5",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "e92490ec6ddb1f20c27d38e1c52373323484aa7ab26ed94e879a00dcce47b2ef",
+    "generated_at": "2026-10-25T09:42:19.616113+00:00",
+    "raw_result_sha256": "01faf3781dc8ffd23dcbcd155ca7fe3d7a9fbb66645dbc9aaa3ee3487a60bfd1",
+    "batch_run": "batch-00050-e92490ec6ddb-5d5e0amy",
+    "original_sources": [
+      {
+        "title": "隋宫·原文底本",
+        "url": "https://haitang.app/works/10622",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "长安的宫殿空锁在烟霞之中，隋炀帝却想把江都作为帝王的家。",
+    "如果不是帝王的玉玺归了有帝王之相的唐高祖，他那挂着锦帆的游船，恐怕还要一直驶到天边。",
+    "如今腐草之间已不见当年供游赏的萤火，河边低垂的杨柳上，却长久栖息着黄昏的乌鸦。",
+    "他若在地下遇见陈后主，哪里还好意思再向他问起《玉树后庭花》呢？"
+  ],
+  "annotations": [
+    {
+      "term": "紫泉",
+      "content": "借指长安宫苑所在之地。"
+    },
+    {
+      "term": "芜城",
+      "content": "这里指江都，即今扬州一带。"
+    },
+    {
+      "term": "日角",
+      "content": "旧时相术所说的帝王之相，这里借指唐高祖李渊。"
+    },
+    {
+      "term": "锦帆",
+      "content": "华美的船帆，借指隋炀帝出游的豪华船队。"
+    },
+    {
+      "term": "腐草",
+      "content": "腐败的草。古人有腐草化萤之说，诗中借此联系隋炀帝聚萤游赏的旧事。"
+    },
+    {
+      "term": "陈后主",
+      "content": "南朝陈的末代君主陈叔宝，诗中用他与隋炀帝相映照。"
+    },
+    {
+      "term": "后庭花",
+      "content": "《玉树后庭花》的简称，与陈后主的宫廷享乐相联系，后来常被视作亡国之音。"
+    }
+  ],
+  "background": "《隋宫》是一首咏史诗，以隋炀帝弃置长安宫殿、眷恋江都游赏为中心，连缀锦帆、萤火、垂杨等意象，并以陈后主作结。诗借亡国君主的相似命运展开讽刺。所给材料没有交代具体作年，也不足以认定它针对某一现实事件而作。",
+  "appreciation": "首联以宫殿“锁烟霞”对照“欲取芜城”，一个“锁”字写出帝都空置，也显出君主欲望的偏移。颔联用假设推演：若非改朝换代，锦帆还将远游，讽刺其享乐没有止境。颈联把繁华旧事化为今日荒景，萤火消歇，暮鸦仍栖，衰败感由此落实。尾联忽设地下相逢，以反问逼出历史讽刺：曾见前朝覆亡的人，最终仍重蹈覆辙，语气含蓄而锋利。"
+}

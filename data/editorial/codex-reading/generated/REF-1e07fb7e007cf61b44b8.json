@@ -1,0 +1,63 @@
+{
+  "work_id": "REF-1e07fb7e007cf61b44b8",
+  "version_id": "REF-1e07fb7e007cf61b44b8:v1",
+  "title": "道德经（第七十七章）",
+  "canonical_body_sha256": "4e6459250d37edf603c0e7ab28a1583fd2671459c484bee3b8e5f17d5c2b0189",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "8d1c05375baf249d0b6338b1c55de71e8d952bd017844c07d9b80226efbbbbab",
+    "generated_at": "2026-10-25T09:58:29.195881+00:00",
+    "raw_result_sha256": "dc677e4b443b1e319ee9005fc5bc221e0c963167ecbaf700da4bf7beefa6ba93",
+    "batch_run": "batch-00059-8d1c05375baf-cfuybada",
+    "original_sources": [
+      {
+        "title": "道德经（第七十七章）·原文底本",
+        "url": "https://haitang.app/works/633727",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "自然运行的道理，大概像拉开弓弦吧？高的地方把它压低，低的地方把它抬高；有余的加以减损，不足的加以补充。自然的道理，是减损有余来补充不足。世俗社会的做法却不是这样，而是削减本来就不足者所有的，拿来供奉已经有余的人。谁能够拿出自己有余的东西来供给天下呢？只有遵循道的人。因此，圣人有所作为，却不凭借所做的事自恃；成就了功业，却不据为己有，因为他不想显露自己的贤能。"
+  ],
+  "annotations": [
+    {
+      "term": "张弓",
+      "content": "拉开弓弦，以弓的上下调节比喻损益平衡。"
+    },
+    {
+      "term": "损",
+      "content": "减去、削减。"
+    },
+    {
+      "term": "奉",
+      "content": "供给、奉献。"
+    },
+    {
+      "term": "有道者",
+      "content": "领会并遵循“道”的人。"
+    },
+    {
+      "term": "不恃",
+      "content": "不凭借自己的作为自负或索取。"
+    },
+    {
+      "term": "不处",
+      "content": "不居功，不占据功劳。"
+    },
+    {
+      "term": "见贤",
+      "content": "显露自己的贤能；“见”通“现”。"
+    }
+  ],
+  "background": "本章以张弓为喻，讨论有余与不足如何调节，并将自然的运行原则同世俗的分配方式相对照。结尾转向圣人的作为与态度，把“补不足”的主张落实到不自恃、不居功。提供的篇章没有具体人物和事件，不能据此确定其针对的某项政事或写作时间。",
+  "appreciation": "开篇以疑问引出张弓，接连用“高”“下”“有余”“不足”组成对举，把抽象的调节原则变成直观动作。随后重申“损有余而补不足”，再以“人之道，则不然”陡转，揭出世俗反向聚敛的现象。设问“孰能”使论述从批评推进到实践主体，答案落在“有道者”。末句以不恃、不处、不求显贤收束，表明奉献天下还须摆脱对功名的占有欲，论证简短而环环相扣。"
+}

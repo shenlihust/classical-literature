@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-0afba2695c9e61693807",
+  "version_id": "REF-0afba2695c9e61693807:v1",
+  "title": "桃源忆故人",
+  "canonical_body_sha256": "be7271b87cd70f06f7d68b6c31ade67b4c38d78e671b47cd088e7d8525eeed82",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "e358cb9c92b43170f604036d5c7e2939752ed6799f5ba9be3442fed7e16c2778",
+    "generated_at": "2026-10-25T09:34:27.017280+00:00",
+    "raw_result_sha256": "89632864c503d9b056c4cd7001ce7ec9fecd48153b4f649f35c29790361df670",
+    "batch_run": "batch-00042-e358cb9c92b4-ojs1bic6",
+    "original_sources": [
+      {
+        "title": "桃源忆故人·原文底本",
+        "url": "https://haitang.app/works/577679",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "碧蓝的天空像经露水洗过，春日的面貌清净明澈。淡淡的月亮在拂晓收起最后一圈光晕。笼罩花上的浓密烟霭已经飘散，花丛底下传来黄莺娇嫩的啼声。",
+    "如同楚峡行云归去，欢会已散，人恹恹地困倦着。两弯远山似的眉头，又添了新愁。她暗暗弹去沾着脂粉的泪珠，只怕有人前来问起。"
+  ],
+  "annotations": [
+    {
+      "term": "残晕",
+      "content": "拂晓时月亮尚未消尽的光晕。"
+    },
+    {
+      "term": "密烟",
+      "content": "浓密的烟霭，指笼罩花木的晨雾。"
+    },
+    {
+      "term": "云归楚峡",
+      "content": "借楚峡云雨的典故，暗示男女欢会结束、离别之后的情境。"
+    },
+    {
+      "term": "厌厌",
+      "content": "精神不振、疲倦困顿的样子，同“恹恹”。"
+    },
+    {
+      "term": "两点遥山",
+      "content": "以远山比喻女子的双眉。"
+    },
+    {
+      "term": "红粉",
+      "content": "女子面上的脂粉，此处写泪水沾带脂粉。"
+    }
+  ],
+  "background": "这首《桃源忆故人》写春日清晓景色与女子隐秘的离愁。上片铺陈天、月、花、莺，下片用楚峡行云的典故转入人物情态，属于以闺情寄托相思的词作。题目和正文没有交代具体交往对象，也不足以确定写作时间与地点。",
+  "appreciation": "上片依次写碧天、淡月、花烟、莺声，视觉由高处落到花底，再以“嫩”字引入听觉，清晓春景显得洁净而柔美。下片却以“厌厌困”转出人物的疲惫，景物的明净反衬内心的沉郁。“两点遥山”将眉形与新恨叠合，使愁绪获得可见的形态。末两句不正面倾诉离情，只写暗中拭泪、惧人询问，情感由外景逐层收进难以启齿的心事。"
+}

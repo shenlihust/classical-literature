@@ -1,0 +1,1993 @@
+{
+  "checked_on": "2026-10-28",
+  "target": {
+    "host": "127.0.0.1",
+    "port": 5433,
+    "database": "classical_literature",
+    "schema": "public"
+  },
+  "before_counts": {
+    "author_profile": 155,
+    "person": 157,
+    "work": 3434,
+    "work_version": 3434
+  },
+  "new_authors": [
+    "赵佶",
+    "钱惟演",
+    "张先",
+    "韩缜",
+    "宋祁",
+    "冯延巳",
+    "王安国",
+    "晁元礼",
+    "赵令畤",
+    "晁补之",
+    "晁冲之",
+    "舒亶",
+    "朱服",
+    "毛滂",
+    "陈克",
+    "李元膺",
+    "时彦",
+    "张元干",
+    "叶梦得",
+    "汪藻",
+    "刘一止",
+    "韩疁",
+    "李邴",
+    "蔡伸",
+    "周紫芝",
+    "李甲",
+    "万俟咏",
+    "徐伸",
+    "田为",
+    "曹组",
+    "李玉",
+    "廖世美",
+    "吕本中",
+    "孔夷",
+    "张抡",
+    "程垓",
+    "韩元吉",
+    "袁去华",
+    "陆淞",
+    "陈亮",
+    "章良能",
+    "刘过",
+    "严仁",
+    "俞国宝",
+    "张镃",
+    "史达祖",
+    "卢祖皋",
+    "潘牥",
+    "陆叡",
+    "吴文英",
+    "黄孝迈",
+    "潘希白",
+    "黄公绍",
+    "朱嗣发",
+    "刘辰翁",
+    "周密",
+    "蒋捷",
+    "张炎",
+    "王沂孙",
+    "彭元逊",
+    "姚云文",
+    "仲殊"
+  ],
+  "decisions": [
+    {
+      "title": "宴山亭·北行见杏花",
+      "state": "selected",
+      "work_id": "CI2-a2762e8d8198035482e3"
+    },
+    {
+      "title": "木兰花·城上风光莺语乱",
+      "state": "selected",
+      "work_id": "CI2-ad7182f60c022c536248"
+    },
+    {
+      "title": "千秋岁·数声𫛸𫛞",
+      "state": "selected",
+      "work_id": "CI2-b3ca702e7a601065e7f8"
+    },
+    {
+      "title": "菩萨蛮·哀筝一弄《湘江曲》",
+      "state": "selected",
+      "work_id": "CI2-2d403a8647c8e84945c3"
+    },
+    {
+      "title": "醉垂鞭·双蝶绣罗裙",
+      "state": "selected",
+      "work_id": "CI2-3b388168298bb91fcd05"
+    },
+    {
+      "title": "一丛花·伤高怀远几时穷",
+      "state": "selected",
+      "work_id": "CI2-895aa0f80f078b639c51"
+    },
+    {
+      "title": "天仙子·《水调》数声持酒听",
+      "state": "selected",
+      "work_id": "CI2-4ad89da2f9ca70178a01"
+    },
+    {
+      "title": "青门引·乍暖还轻冷",
+      "state": "selected",
+      "work_id": "CI2-fef035c1035a081f1a88"
+    },
+    {
+      "title": "凤箫吟·锁离愁连绵无际",
+      "state": "selected",
+      "work_id": "CI2-16604e9560b09743eaab"
+    },
+    {
+      "title": "木兰花·东城渐觉风光好",
+      "state": "selected",
+      "work_id": "CI2-d66048a4bdb9d8a44ea8"
+    },
+    {
+      "title": "蝶恋花·谁道闲情抛弃久",
+      "state": "selected",
+      "work_id": "CI2-78f86936f8b4149ab377"
+    },
+    {
+      "title": "清平乐·留春不住",
+      "state": "selected",
+      "work_id": "CI2-126bb666df8a2dc2cb8b"
+    },
+    {
+      "title": "绿头鸭·晚云收",
+      "state": "selected",
+      "work_id": "CI2-46f538eaf4e2bbe5f22c"
+    },
+    {
+      "title": "蝶恋花·欲减罗衣寒未去",
+      "state": "selected",
+      "work_id": "CI2-4339abad8b8ae8af2f72"
+    },
+    {
+      "title": "蝶恋花·卷絮风头寒欲尽",
+      "state": "selected",
+      "work_id": "CI2-b0120c0e2282c3e5a709"
+    },
+    {
+      "title": "清平乐·春风依旧",
+      "state": "selected",
+      "work_id": "CI2-063b84cd54d7ef5201e1"
+    },
+    {
+      "title": "水龙吟·问春何苦匆匆",
+      "state": "selected",
+      "work_id": "CI2-c57c8033122e8a506f61"
+    },
+    {
+      "title": "忆少年·无穷官柳",
+      "state": "selected",
+      "work_id": "CI2-73077d2085b3d36cb520"
+    },
+    {
+      "title": "洞仙歌·青烟幂处",
+      "state": "selected",
+      "work_id": "CI2-e295ce5d707f4c55b3a9"
+    },
+    {
+      "title": "临江仙·忆昔西池池上饮",
+      "state": "selected",
+      "work_id": "CI2-59910ff98f99a22c8b45"
+    },
+    {
+      "title": "虞美人·芙蓉落尽天涵水",
+      "state": "selected",
+      "work_id": "CI2-82c2d5a0da2a0a8c15da"
+    },
+    {
+      "title": "渔家傲·小雨纤纤风细细",
+      "state": "selected",
+      "work_id": "CI2-bbad957bf7dcdd361a16"
+    },
+    {
+      "title": "惜分飞·泪湿阑干花著露",
+      "state": "selected",
+      "work_id": "CI2-9b57fb11502c31dd4de3"
+    },
+    {
+      "title": "菩萨蛮·赤阑桥尽香街直",
+      "state": "selected",
+      "work_id": "CI2-0838828401d002e54121"
+    },
+    {
+      "title": "菩萨蛮·绿芜墙绕青苔院",
+      "state": "selected",
+      "work_id": "CI2-7be515c41a847690f321"
+    },
+    {
+      "title": "洞仙歌·雪云散尽",
+      "state": "selected",
+      "work_id": "CI2-bb9b3cd85637596f5197"
+    },
+    {
+      "title": "青门饮·胡马嘶风",
+      "state": "selected",
+      "work_id": "CI2-78b88defb1b281fdeee2"
+    },
+    {
+      "title": "石州慢·寒水依痕",
+      "state": "selected",
+      "work_id": "CI2-25aa78826b1cbdf4faa9"
+    },
+    {
+      "title": "兰陵王·卷珠箔",
+      "state": "selected",
+      "work_id": "CI2-34ebf0077bc5aee2f86a"
+    },
+    {
+      "title": "贺新郎·睡起流莺语",
+      "state": "selected",
+      "work_id": "CI2-fe906c3ab8f9c34ae074"
+    },
+    {
+      "title": "虞美人·落花已作风前舞",
+      "state": "selected",
+      "work_id": "CI2-1fed7dfc1ad27b0e68dc"
+    },
+    {
+      "title": "点绛唇·新月娟娟",
+      "state": "selected",
+      "work_id": "CI2-edb3f89708993cf4b0bc"
+    },
+    {
+      "title": "喜迁莺·晓光催角",
+      "state": "selected",
+      "work_id": "CI2-c497a2f09e3f02896af8"
+    },
+    {
+      "title": "高阳台·频听银签",
+      "state": "selected",
+      "work_id": "CI2-41b5b1f8b43eba7eda1f"
+    },
+    {
+      "title": "汉宫春·潇洒江梅",
+      "state": "selected",
+      "work_id": "CI2-692e01d9417214af2212"
+    },
+    {
+      "title": "苏武慢·雁落平沙",
+      "state": "selected",
+      "work_id": "CI2-f707007811896d96c4cb"
+    },
+    {
+      "title": "柳梢青·数声𫛸𫛞",
+      "state": "selected",
+      "work_id": "CI2-736a9743bd8a019cae0b"
+    },
+    {
+      "title": "鹧鸪天·一点残釭欲尽时",
+      "state": "selected",
+      "work_id": "CI2-bee49679853f4e067512"
+    },
+    {
+      "title": "踏莎行·情似游丝",
+      "state": "selected",
+      "work_id": "CI2-4e6b90a7da252282b485"
+    },
+    {
+      "title": "帝台春·芳草碧色",
+      "state": "selected",
+      "work_id": "CI2-1be8fbc5f5943cbdfee5"
+    },
+    {
+      "title": "忆王孙·萋萋芳草忆王孙",
+      "state": "selected",
+      "work_id": "CI2-94063916570d4e399abc"
+    },
+    {
+      "title": "三台·见梨花初带夜月",
+      "state": "selected",
+      "work_id": "CI2-8814f59934652b70e5dc"
+    },
+    {
+      "title": "二郎神·闷来弹鹊",
+      "state": "selected",
+      "work_id": "CI2-bc491f7851be0db1ebe3"
+    },
+    {
+      "title": "江神子慢·玉台挂秋月",
+      "state": "selected",
+      "work_id": "CI2-437b29656fd27cbf60cf"
+    },
+    {
+      "title": "蓦山溪·梅",
+      "state": "selected",
+      "work_id": "CI2-e185744714952133de16"
+    },
+    {
+      "title": "贺新郎·篆缕消金鼎",
+      "state": "selected",
+      "work_id": "CI2-d8f9f77c1d1e822d5a59"
+    },
+    {
+      "title": "烛影摇红·霭霭春空",
+      "state": "selected",
+      "work_id": "CI2-47e0d1d617ea2358114d"
+    },
+    {
+      "title": "薄幸·青楼春晚",
+      "state": "selected",
+      "work_id": "CI2-3c16f919418544e464c9"
+    },
+    {
+      "title": "南浦·风悲画角",
+      "state": "selected",
+      "work_id": "CI2-1ee811378fd8d2a1f25e"
+    },
+    {
+      "title": "烛影摇红·双阙中天",
+      "state": "selected",
+      "work_id": "CI2-7872d4077e378bd01ba3"
+    },
+    {
+      "title": "水龙吟·夜来风雨匆匆",
+      "state": "selected",
+      "work_id": "CI2-0496ab6d27cc73d20ecd"
+    },
+    {
+      "title": "六州歌头·东风著意",
+      "state": "selected",
+      "work_id": "CI2-10645a9cb63f58ca6801"
+    },
+    {
+      "title": "好事近·凝碧旧池头",
+      "state": "selected",
+      "work_id": "CI2-4c4054ab4d73edbb547a"
+    },
+    {
+      "title": "瑞鹤仙·郊原初过雨",
+      "state": "selected",
+      "work_id": "CI2-4d644b3808e1a4a44bf8"
+    },
+    {
+      "title": "剑器近·夜来雨",
+      "state": "selected",
+      "work_id": "CI2-0c5fd56c4ee0470e51dd"
+    },
+    {
+      "title": "安公子·弱柳千丝缕",
+      "state": "selected",
+      "work_id": "CI2-6ca82036caf38d59031a"
+    },
+    {
+      "title": "瑞鹤仙·脸霞红印枕",
+      "state": "selected",
+      "work_id": "CI2-7930c26426f05fb87acd"
+    },
+    {
+      "title": "水龙吟·闹花深处楼台",
+      "state": "selected",
+      "work_id": "CI2-b510fc7918fe2e2485a8"
+    },
+    {
+      "title": "小重山·柳暗花明春事深",
+      "state": "selected",
+      "work_id": "CI2-734e0d99111b1b15028e"
+    },
+    {
+      "title": "唐多令·芦叶满汀洲",
+      "state": "selected",
+      "work_id": "CI2-714aca045354d99ed2e2"
+    },
+    {
+      "title": "木兰花·春风只在园西畔",
+      "state": "selected",
+      "work_id": "CI2-72722dc047febe9e8eb1"
+    },
+    {
+      "title": "风入松·一春长费买花钱",
+      "state": "selected",
+      "work_id": "CI2-b44d59f022d1cb6901b0"
+    },
+    {
+      "title": "满庭芳·月洗高梧",
+      "state": "selected",
+      "work_id": "CI2-bfbf03e9684cf136ee59"
+    },
+    {
+      "title": "宴山亭·幽梦初回",
+      "state": "selected",
+      "work_id": "CI2-c44e9c49d011d05f623d"
+    },
+    {
+      "title": "绮罗香·做冷欺花",
+      "state": "selected",
+      "work_id": "CI2-c945a322aec5355b0e74"
+    },
+    {
+      "title": "双双燕·过春社了",
+      "state": "selected",
+      "work_id": "CI2-7dfe2f3f0b734ca882a4"
+    },
+    {
+      "title": "东风第一枝·巧沁兰心",
+      "state": "selected",
+      "work_id": "CI2-76fda4ceb6afecd07208"
+    },
+    {
+      "title": "喜迁莺·月波疑滴",
+      "state": "selected",
+      "work_id": "CI2-8f53e2adbab420cae381"
+    },
+    {
+      "title": "三姝媚·烟光摇缥瓦",
+      "state": "selected",
+      "work_id": "CI2-1d3947985fc07d07a0d1"
+    },
+    {
+      "title": "秋霁·江水苍苍",
+      "state": "selected",
+      "work_id": "CI2-5f9e16178ce2efc87c28"
+    },
+    {
+      "title": "夜合花·柳锁莺魂",
+      "state": "selected",
+      "work_id": "CI2-cde11176d9cf6ab745b3"
+    },
+    {
+      "title": "玉蝴蝶·晚雨未摧宫树",
+      "state": "selected",
+      "work_id": "CI2-c49fa660a85aab1eedae"
+    },
+    {
+      "title": "八归·秋江带雨",
+      "state": "selected",
+      "work_id": "CI2-9b67ab834141d3222ecc"
+    },
+    {
+      "title": "江城子·画楼帘幕卷新晴",
+      "state": "selected",
+      "work_id": "CI2-a4af9774f582ac31c34f"
+    },
+    {
+      "title": "宴清都·春讯飞琼管",
+      "state": "selected",
+      "work_id": "CI2-c117639beb7cc87590bc"
+    },
+    {
+      "title": "南乡子·生怕倚阑干",
+      "state": "selected",
+      "work_id": "CI2-53d55071f8a1f0e94d44"
+    },
+    {
+      "title": "瑞鹤仙·湿云黏雁影",
+      "state": "selected",
+      "work_id": "CI2-9a957f957b64878a24f9"
+    },
+    {
+      "title": "渡江云·羞红鬓浅恨",
+      "state": "selected",
+      "work_id": "CI2-6e255dbf8c2444703789"
+    },
+    {
+      "title": "夜合花·柳暝河桥",
+      "state": "selected",
+      "work_id": "CI2-9f4b3f5ed0de7c3a6123"
+    },
+    {
+      "title": "霜叶飞·断烟离绪",
+      "state": "selected",
+      "work_id": "CI2-52f687f08d9f16c7d260"
+    },
+    {
+      "title": "宴清都·绣幄鸳鸯柱",
+      "state": "selected",
+      "work_id": "CI2-1aee2ee39776d5fc37ec"
+    },
+    {
+      "title": "齐天乐·烟波桃叶西陵路",
+      "state": "selected",
+      "work_id": "CI2-63722829d2053c766293"
+    },
+    {
+      "title": "花犯·小娉婷清铅素靥",
+      "state": "selected",
+      "work_id": "CI2-e7fd45d371b2f59b3b36"
+    },
+    {
+      "title": "浣溪沙·门隔花深旧梦游",
+      "state": "selected",
+      "work_id": "CI2-4fcef61ba447612a76be"
+    },
+    {
+      "title": "浣溪沙·波面铜花冷不收",
+      "state": "selected",
+      "work_id": "CI2-1fa473eb835b393cd20b"
+    },
+    {
+      "title": "点绛唇·卷尽愁云",
+      "state": "selected",
+      "work_id": "CI2-0848c65532110939690a"
+    },
+    {
+      "title": "祝英台近·采幽香",
+      "state": "selected",
+      "work_id": "CI2-d2f1f1db2e59ade8c2d2"
+    },
+    {
+      "title": "祝英台近·剪红情",
+      "state": "selected",
+      "work_id": "CI2-a83327ba9e517a126a4a"
+    },
+    {
+      "title": "澡兰香·盘丝系腕",
+      "state": "selected",
+      "work_id": "CI2-fa542f7cf8f8448c4bf0"
+    },
+    {
+      "title": "风入松·听风听雨过清明",
+      "state": "selected",
+      "work_id": "CI2-08a5714ec2ce3d36447c"
+    },
+    {
+      "title": "莺啼序·残寒正欺病酒",
+      "state": "selected",
+      "work_id": "CI2-0571680a8ef8088885ef"
+    },
+    {
+      "title": "惜黄花慢·送客吴皋",
+      "state": "selected",
+      "work_id": "CI2-67f699769daf961e09e7"
+    },
+    {
+      "title": "高阳台·宫粉雕痕",
+      "state": "selected",
+      "work_id": "CI2-78e1e60ddcfdf30de3b3"
+    },
+    {
+      "title": "高阳台·修竹凝妆",
+      "state": "selected",
+      "work_id": "CI2-62d07d721dc684e3a922"
+    },
+    {
+      "title": "三姝媚·湖山经醉惯",
+      "state": "selected",
+      "work_id": "CI2-d683d03c471d776b6b34"
+    },
+    {
+      "title": "八声甘州·渺空烟四远",
+      "state": "selected",
+      "work_id": "CI2-62ed3da46f3ffda0c4d1"
+    },
+    {
+      "title": "踏莎行·润玉笼绡",
+      "state": "selected",
+      "work_id": "CI2-b4e3e13282719390cce4"
+    },
+    {
+      "title": "瑞鹤仙·晴丝牵绪乱",
+      "state": "selected",
+      "work_id": "CI2-d4739ee13f450fb69d28"
+    },
+    {
+      "title": "鹧鸪天·池上红衣伴倚阑",
+      "state": "selected",
+      "work_id": "CI2-ad8eddccd1ab9843f016"
+    },
+    {
+      "title": "夜游宫·人去西楼雁杳",
+      "state": "selected",
+      "work_id": "CI2-63ed00bc34a1f60b741c"
+    },
+    {
+      "title": "贺新郎·乔木生云气",
+      "state": "selected",
+      "work_id": "CI2-f261093910329f8d2137"
+    },
+    {
+      "title": "唐多令·何处合成愁",
+      "state": "selected",
+      "work_id": "CI2-b71a39ad4981cd140d95"
+    },
+    {
+      "title": "湘春夜月·近清明",
+      "state": "selected",
+      "work_id": "CI2-4ef050c1697e1a2156d9"
+    },
+    {
+      "title": "大有·戏马台前",
+      "state": "selected",
+      "work_id": "CI2-c23b71159e87bf24935a"
+    },
+    {
+      "title": "青玉案·年年社日停针线",
+      "state": "selected",
+      "work_id": "CI2-c8daa72da75e768ceb3a"
+    },
+    {
+      "title": "摸鱼儿·对西风",
+      "state": "selected",
+      "work_id": "CI2-9277b7510c2b53f03a85"
+    },
+    {
+      "title": "兰陵王·送春去",
+      "state": "selected",
+      "work_id": "CI2-6961022819e9c310ef07"
+    },
+    {
+      "title": "宝鼎现·红妆春骑",
+      "state": "selected",
+      "work_id": "CI2-edd7b072a91496e90f6b"
+    },
+    {
+      "title": "永遇乐·璧月初晴",
+      "state": "selected",
+      "work_id": "CI2-7b877f54f38b87d21a0d"
+    },
+    {
+      "title": "摸鱼儿·怎知他",
+      "state": "selected",
+      "work_id": "CI2-6996f6f3c8dc3106e51f"
+    },
+    {
+      "title": "高阳台·照野旌旗",
+      "state": "selected",
+      "work_id": "CI2-2d645921c54d7f7950ba"
+    },
+    {
+      "title": "瑶华·朱钿宝玦",
+      "state": "selected",
+      "work_id": "CI2-5f28b940b6a1210033df"
+    },
+    {
+      "title": "玉京秋·烟水阔",
+      "state": "selected",
+      "work_id": "CI2-225352463374d3acb796"
+    },
+    {
+      "title": "曲游春·禁苑东风外",
+      "state": "selected",
+      "work_id": "CI2-5a5d199953d51af6196c"
+    },
+    {
+      "title": "花犯·楚江湄",
+      "state": "selected",
+      "work_id": "CI2-db86bb2842faef3446ef"
+    },
+    {
+      "title": "瑞鹤仙·绀烟迷雁迹",
+      "state": "selected",
+      "work_id": "CI2-18af17f219f23b0de38d"
+    },
+    {
+      "title": "贺新郎·梦冷黄金屋",
+      "state": "selected",
+      "work_id": "CI2-91f1549bb8d575fc7d31"
+    },
+    {
+      "title": "女冠子·蕙花香也",
+      "state": "selected",
+      "work_id": "CI2-26d31d6c772845fc7106"
+    },
+    {
+      "title": "高阳台·接叶巢莺",
+      "state": "selected",
+      "work_id": "CI2-5f2775b422359f199e5f"
+    },
+    {
+      "title": "渡江云·山空天入海",
+      "state": "selected",
+      "work_id": "CI2-973690f57241a2163bb0"
+    },
+    {
+      "title": "八声甘州·记玉关",
+      "state": "selected",
+      "work_id": "CI2-f349ff67a1891ecc1823"
+    },
+    {
+      "title": "解连环·楚江空晚",
+      "state": "selected",
+      "work_id": "CI2-901cee8739142d6c5c92"
+    },
+    {
+      "title": "疏影·碧圆自洁",
+      "state": "selected",
+      "work_id": "CI2-bf1cb7f498a9dd1c5dd8"
+    },
+    {
+      "title": "月下笛·万里孤云",
+      "state": "selected",
+      "work_id": "CI2-933922a107c1b8525224"
+    },
+    {
+      "title": "天香·孤峤蟠烟",
+      "state": "selected",
+      "work_id": "CI2-8d2acc47f63bf65d4808"
+    },
+    {
+      "title": "眉妩·渐新痕悬柳",
+      "state": "selected",
+      "work_id": "CI2-5bcfd3392f9d4a9c3e54"
+    },
+    {
+      "title": "齐天乐·一襟余恨宫魂断",
+      "state": "selected",
+      "work_id": "CI2-317be0b4df030b309759"
+    },
+    {
+      "title": "长亭怨慢·泛孤艇东皋过遍",
+      "state": "selected",
+      "work_id": "CI2-7824003110561cd7a87d"
+    },
+    {
+      "title": "高阳台·残雪庭阴",
+      "state": "selected",
+      "work_id": "CI2-9a2cca773bc215e9ca94"
+    },
+    {
+      "title": "法曲献仙音·层绿峨峨",
+      "state": "selected",
+      "work_id": "CI2-ea00f391cdcf2e8c29fb"
+    },
+    {
+      "title": "疏影·江空不渡",
+      "state": "selected",
+      "work_id": "CI2-d3bfbc8380db00b5b9f0"
+    },
+    {
+      "title": "六丑·似东风老大",
+      "state": "selected",
+      "work_id": "CI2-cf8f08e5973a855c281a"
+    },
+    {
+      "title": "紫萸香慢·近重阳",
+      "state": "selected",
+      "work_id": "CI2-f715a0c7305493287667"
+    },
+    {
+      "title": "金明池·天阔云高",
+      "state": "selected",
+      "work_id": "CI2-ca3db3d5450119ad4c3d"
+    }
+  ],
+  "source_revision": 11128508,
+  "outline_entries_checked": 283,
+  "omitted_prefaces": [
+    "洞仙歌·雪云散尽",
+    "唐多令·芦叶满汀洲",
+    "惜黄花慢·送客吴皋",
+    "永遇乐·璧月初晴",
+    "曲游春·禁苑东风外",
+    "八声甘州·记玉关",
+    "月下笛·万里孤云"
+  ],
+  "basic_profiles": [
+    "李元膺",
+    "时彦",
+    "刘一止",
+    "韩疁",
+    "李甲",
+    "万俟咏",
+    "徐伸",
+    "田为",
+    "李玉",
+    "廖世美",
+    "孔夷",
+    "张抡",
+    "袁去华",
+    "陆淞",
+    "俞国宝",
+    "黄孝迈",
+    "潘希白",
+    "黄公绍",
+    "朱嗣发",
+    "彭元逊",
+    "姚云文"
+  ],
+  "works": [
+    {
+      "entry_no": 1,
+      "author": "赵佶",
+      "title": "宴山亭·北行见杏花",
+      "opening": "裁翦冰绡，轻叠数重，淡著燕脂匀注。新样靓妆，艳溢香融，羞杀蕊珠宫女。易得凋零，更多少、无情风雨。愁苦。问院落凄凉，几番春暮？　　凭寄离恨重重，者双燕何曾，会人言语？天遥地远，万水千山，知他故宫何处？怎不思量？除梦里、有时曾去。无据。和梦也、新来不做。",
+      "ending": "裁翦冰绡，轻叠数重，淡著燕脂匀注。新样靓妆，艳溢香融，羞杀蕊珠宫女。易得凋零，更多少、无情风雨。愁苦。问院落凄凉，几番春暮？　　凭寄离恨重重，者双燕何曾，会人言语？天遥地远，万水千山，知他故宫何处？怎不思量？除梦里、有时曾去。无据。和梦也、新来不做。",
+      "sha256": "13e8a133e1c43162e1a84f3aed494d8fa5a47ff8748992ca681097e370afaf24",
+      "source_locator": "第1条；宴山亭·北行見杏花 （ 趙佶 ）"
+    },
+    {
+      "entry_no": 2,
+      "author": "钱惟演",
+      "title": "木兰花·城上风光莺语乱",
+      "opening": "城上风光莺语乱。城下烟波春拍岸。绿杨芳草几时休？泪眼愁肠先已断。　　情怀渐觉成衰晚。鸾镜朱颜惊暗换。昔年多病厌芳尊，今日芳尊惟恐浅。",
+      "ending": "城上风光莺语乱。城下烟波春拍岸。绿杨芳草几时休？泪眼愁肠先已断。　　情怀渐觉成衰晚。鸾镜朱颜惊暗换。昔年多病厌芳尊，今日芳尊惟恐浅。",
+      "sha256": "bb053ff29e3f1d54bb78890404c086479ddeec8522042e094e0110080b9ba81f",
+      "source_locator": "第2条；木蘭花 （ 錢惟演 ）"
+    },
+    {
+      "entry_no": 5,
+      "author": "张先",
+      "title": "千秋岁·数声𫛸𫛞",
+      "opening": "数声𫛸𫛞，又报芳菲歇。",
+      "ending": "夜过也，东窗未白凝残月。",
+      "sha256": "3ebf71e934776cdf459af9bc6539e4e203cc769b5598de64407bfcdd01ccd93a",
+      "source_locator": "第5条；千秋歲 （ 張先 ）"
+    },
+    {
+      "entry_no": 6,
+      "author": "张先",
+      "title": "菩萨蛮·哀筝一弄《湘江曲》",
+      "opening": "哀筝一弄《湘江曲》，声声写尽湘波绿。",
+      "ending": "弹到断肠时，春山眉黛低。",
+      "sha256": "be7c27cadd67191e2fb2c87639beff8a5ee4dbe1c1dcc09b99f47b2c9e538e58",
+      "source_locator": "第6条；菩薩蠻 （ 張先 ）"
+    },
+    {
+      "entry_no": 7,
+      "author": "张先",
+      "title": "醉垂鞭·双蝶绣罗裙",
+      "opening": "双蝶绣罗裙，东池宴初相见。",
+      "ending": "昨日乱山昏，来时衣上云。",
+      "sha256": "5551c2f85c23c8ea716891097cff6eaaefd6d2bb24110026168ed6c47c94de4f",
+      "source_locator": "第7条；醉垂鞭 （ 張先 ）"
+    },
+    {
+      "entry_no": 8,
+      "author": "张先",
+      "title": "一丛花·伤高怀远几时穷",
+      "opening": "伤高怀远几时穷？无物似情浓。",
+      "ending": "沉恨细思，不如桃杏，犹解嫁东风。",
+      "sha256": "8149f6fec8f6e9ad589a5756e641bc3a6658a4d65c1297132cb2f23e95f47e68",
+      "source_locator": "第8条；一叢花 （ 張先 ）"
+    },
+    {
+      "entry_no": 9,
+      "author": "张先",
+      "title": "天仙子·《水调》数声持酒听",
+      "opening": "（时为嘉禾小倅，以病眠，不赴府会）",
+      "ending": "重重帘幕密遮灯，风不定，人初静，明日落红应满径。",
+      "sha256": "e49a5ccadb709ef8f7c85e51e5c7a923a525bfda6257d6de780185983e4572e8",
+      "source_locator": "第9条；天仙子 （ 張先 ）"
+    },
+    {
+      "entry_no": 10,
+      "author": "张先",
+      "title": "青门引·乍暖还轻冷",
+      "opening": "乍暖还轻冷，风雨晚来方定。",
+      "ending": "那堪更被明月，隔墙送过秋千影。",
+      "sha256": "ad51dfa92bd4e019659c37e2bd268daad1b09555a9f7cfbb2a614549e09d7af9",
+      "source_locator": "第10条；青門引 （ 張先 ）"
+    },
+    {
+      "entry_no": 21,
+      "author": "韩缜",
+      "title": "凤箫吟·锁离愁连绵无际",
+      "opening": "锁离愁连绵无际，来时陌上初熏，绣帏人念远，暗垂珠露，泣送征轮。",
+      "ending": "遍绿野，嬉游醉眼，莫负青春。",
+      "sha256": "524a90205e7a279646eaa3fe5fe2a8e52777fa9445f3f7c2fbdc56239e45c1d7",
+      "source_locator": "第21条；鳳簫吟 （ 韓縝 ）"
+    },
+    {
+      "entry_no": 22,
+      "author": "宋祁",
+      "title": "木兰花·东城渐觉风光好",
+      "opening": "东城渐觉风光好，縠皱波纹迎客棹。",
+      "ending": "为君持酒劝斜阳，且向花间留晚照。",
+      "sha256": "bce161b17efe0d6762bbc2fbe0973dbfc368370a633b5d6021b6826c60f1a57d",
+      "source_locator": "第22条；木蘭花 （ 宋祁 ）"
+    },
+    {
+      "entry_no": 27,
+      "author": "冯延巳",
+      "title": "蝶恋花·谁道闲情抛弃久",
+      "opening": "谁道闲情抛弃久？",
+      "ending": "独立小桥风满袖，平林新月人归后。",
+      "sha256": "9509dae4caa066fb649b72de4443df0cef4306d83be8dfbe32935a028b170d73",
+      "source_locator": "第27条；蝶戀花 （ 馮延已 ）"
+    },
+    {
+      "entry_no": 47,
+      "author": "王安国",
+      "title": "清平乐·留春不住",
+      "opening": "留春不住，费尽莺儿语。",
+      "ending": "不肯画堂朱户，春风自在杨花。",
+      "sha256": "f45e816fb17fc826ed4668ec9718aba985cb43e69e78d3cdd2471163d2345559",
+      "source_locator": "第47条；清平樂 （ 王安國 ）"
+    },
+    {
+      "entry_no": 80,
+      "author": "晁元礼",
+      "title": "绿头鸭·晚云收",
+      "opening": "晚云收，淡天一片琉璃。",
+      "ending": "人强健，清樽素影，长愿相随。",
+      "sha256": "0b15cfacc7a91bac95756e74c8932994d43a394904483f4aaa3754f8f750220f",
+      "source_locator": "第80条；綠頭鴨 （ 晁元禮 ）"
+    },
+    {
+      "entry_no": 81,
+      "author": "赵令畤",
+      "title": "蝶恋花·欲减罗衣寒未去",
+      "opening": "欲减罗衣寒未去，不卷珠帘，人在深深处。",
+      "ending": "飞燕又将归信误，小屏风上西江路。",
+      "sha256": "1081fa99ef9410f85cab879422f815d01bbbbeb2049ccd8599bd8622337dedcf",
+      "source_locator": "第81条；蝶戀花 （ 趙令畤 ）"
+    },
+    {
+      "entry_no": 82,
+      "author": "赵令畤",
+      "title": "蝶恋花·卷絮风头寒欲尽",
+      "opening": "卷絮风头寒欲尽，坠粉飘香，日日红成阵。",
+      "ending": "恼乱横波秋一寸，斜阳只与黄昏近。",
+      "sha256": "843344e27d3aa0e1066162610155027a4d6c4e5e5faa5b4d9797c57d23e99529",
+      "source_locator": "第82条；蝶戀花 （ 趙令畤 ）"
+    },
+    {
+      "entry_no": 83,
+      "author": "赵令畤",
+      "title": "清平乐·春风依旧",
+      "opening": "春风依旧，著意随堤柳。",
+      "ending": "断送一生憔悴，只消几个黄昏？",
+      "sha256": "57bb4780d6b5fda62d406aa12badd0a60d6c6bdd4a1b4acb8b6d73a5992f4ad8",
+      "source_locator": "第83条；清平樂 （ 趙令畤 ）"
+    },
+    {
+      "entry_no": 84,
+      "author": "晁补之",
+      "title": "水龙吟·问春何苦匆匆",
+      "opening": "（次韵林圣予《惜春》）",
+      "ending": "最多情犹有，樽前青眼，相逢依旧。",
+      "sha256": "bca4539e5f10829f84bcb3bc945f41f0e23c70cfa031b6c8b7bf3e4917f4aeac",
+      "source_locator": "第84条；水龍吟 （ 晁補之 ）"
+    },
+    {
+      "entry_no": 85,
+      "author": "晁补之",
+      "title": "忆少年·无穷官柳",
+      "opening": "（别历下）",
+      "ending": "刘郎鬓如此，况桃花颜色。",
+      "sha256": "cc4b85402d44204f0498f77fdbcf8860aea8ea97e30e0f6368b3f4dc29302e13",
+      "source_locator": "第85条；憶少年 （ 晁補之 ）"
+    },
+    {
+      "entry_no": 86,
+      "author": "晁补之",
+      "title": "洞仙歌·青烟幂处",
+      "opening": "（泗州中秋作）",
+      "ending": "更携取胡床上南楼，看玉做人间，素秋千顷。",
+      "sha256": "7b0d8d2a0845923357f7f067f7269c5b36d62304b0d0fd3a1a2ce5f662de7de1",
+      "source_locator": "第86条；洞仙歌 （ 晁補之 ）"
+    },
+    {
+      "entry_no": 87,
+      "author": "晁冲之",
+      "title": "临江仙·忆昔西池池上饮",
+      "opening": "忆昔西池池上饮，年年多少欢娱。",
+      "ending": "情知春去后，管得落花无。",
+      "sha256": "08af8511ffd1ae98cc095cfe3210f7f319a75a3b4c37db7fe3dbb57fb0924504",
+      "source_locator": "第87条；臨江仙 （ 晁沖之 ）"
+    },
+    {
+      "entry_no": 88,
+      "author": "舒亶",
+      "title": "虞美人·芙蓉落尽天涵水",
+      "opening": "芙蓉落尽天涵水，日暮沧波起。",
+      "ending": "故人早晚上高台，寄我江南春色一枝梅。",
+      "sha256": "8211f83880bd9a782afff6d007232aad0ac612a4aee46e14d89e1fb04d3e5f7d",
+      "source_locator": "第88条；虞美人 （ 舒亶 ）"
+    },
+    {
+      "entry_no": 89,
+      "author": "朱服",
+      "title": "渔家傲·小雨纤纤风细细",
+      "opening": "小雨纤纤风细细，万家杨柳青烟里。",
+      "ending": "寄语东阳沽酒市，拚一醉，而今乐事他年泪。",
+      "sha256": "809138fba9d8aa14f8dcef411a7a2d5b89526af6d31fd6cac349dfe8b5df5735",
+      "source_locator": "第89条；漁家傲 （ 朱服 ）"
+    },
+    {
+      "entry_no": 90,
+      "author": "毛滂",
+      "title": "惜分飞·泪湿阑干花著露",
+      "opening": "（富阳僧舍作别语赠妓琼芳）",
+      "ending": "今夜山深处，断魂分付潮回去。",
+      "sha256": "72e020c498027dc4882803f3d6463e38ee0141281853b813859900f84a7bdc0e",
+      "source_locator": "第90条；惜分飛 （ 毛滂 ）"
+    },
+    {
+      "entry_no": 91,
+      "author": "陈克",
+      "title": "菩萨蛮·赤阑桥尽香街直",
+      "opening": "赤阑桥尽香街直，笼街细柳娇无力。",
+      "ending": "醉眼不逢人，午香吹暗尘。",
+      "sha256": "b14fd72c3fc73d49f45bbc6c4bbaab3ff057e3fc1570c493d261578bd142d34f",
+      "source_locator": "第91条；菩薩蠻 （ 陳克 ）"
+    },
+    {
+      "entry_no": 92,
+      "author": "陈克",
+      "title": "菩萨蛮·绿芜墙绕青苔院",
+      "opening": "绿芜墙绕青苔院，中庭日淡芭蕉卷。",
+      "ending": "几处簸钱声，绿窗春睡轻。",
+      "sha256": "4cba06f8feb4815a34e701d6481af9e98edb00c90cf627d50d8ecda6ac54347f",
+      "source_locator": "第92条；菩薩蠻 （ 陳克 ）"
+    },
+    {
+      "entry_no": 93,
+      "author": "李元膺",
+      "title": "洞仙歌·雪云散尽",
+      "opening": "雪云散尽，放晓晴庭院。",
+      "ending": "早占取、韶光共追游，但莫管春寒，醉红自暖。",
+      "sha256": "9fc911acf610c6fcb696fafcd4c89b5418470c0dbb363f26a3040e3e83bb6c25",
+      "source_locator": "第93条；洞仙歌 （ 李元膺 ）"
+    },
+    {
+      "entry_no": 94,
+      "author": "时彦",
+      "title": "青门饮·胡马嘶风",
+      "opening": "胡马嘶风，汉旗翻雪，彤云又吐，一竿残照。",
+      "ending": "甚时跃马归来，认得迎门轻笑。",
+      "sha256": "cae1ec4950cdb5b2db3d3fc4fa1c6fd45fb5a39bc3ab29a560d43f7c20e758df",
+      "source_locator": "第94条；青門飲 （ 時彥 ）"
+    },
+    {
+      "entry_no": 130,
+      "author": "张元干",
+      "title": "石州慢·寒水依痕",
+      "opening": "寒水依痕，春意渐回，沙际烟阔。",
+      "ending": "到得再相逢，恰经年离别。",
+      "sha256": "853f92bf1de2411e5aef19cf8d0715f559d458c877d43d192cf749e35a83f911",
+      "source_locator": "第130条；石州慢 （ 張元幹 ）"
+    },
+    {
+      "entry_no": 131,
+      "author": "张元干",
+      "title": "兰陵王·卷珠箔",
+      "opening": "卷珠箔，朝雨轻阴乍阁。",
+      "ending": "相思除是，向醉里、暂忘却。",
+      "sha256": "febe729c82b4e5d85d865882889f70199981ad407544d4b071d4f271e21e74cd",
+      "source_locator": "第131条；蘭陵王 （ 張元幹 ）"
+    },
+    {
+      "entry_no": 132,
+      "author": "叶梦得",
+      "title": "贺新郎·睡起流莺语",
+      "opening": "睡起流莺语，掩苍苔，房栊向晚，乱红无数。",
+      "ending": "谁为我，唱《金缕》。",
+      "sha256": "6815dfef016750afec8a8383a4b35737833b913dbdc5fe1fe0d994ae49d003f2",
+      "source_locator": "第132条；賀新郎 （ 葉夢得 ）"
+    },
+    {
+      "entry_no": 133,
+      "author": "叶梦得",
+      "title": "虞美人·落花已作风前舞",
+      "opening": "（雨后同干誉、才卿置酒来禽花下作）",
+      "ending": "美人不用敛蛾眉，我亦多情无奈酒阑时。",
+      "sha256": "fc021bb1012b0b2e5be4ff20452de2b4a43fb2040504fa022b2a727c132acfea",
+      "source_locator": "第133条；虞美人 （ 葉夢得 ）"
+    },
+    {
+      "entry_no": 134,
+      "author": "汪藻",
+      "title": "点绛唇·新月娟娟",
+      "opening": "新月娟娟，夜寒江静山衔斗。",
+      "ending": "乱鸦啼后，归兴浓如酒。",
+      "sha256": "5176bd3c05bf7e5ec9357356a66f03d0b6584011b23cf8853879fd4b815a680a",
+      "source_locator": "第134条；點絳唇 （ 汪藻 ）"
+    },
+    {
+      "entry_no": 135,
+      "author": "刘一止",
+      "title": "喜迁莺·晓光催角",
+      "opening": "（晓行）",
+      "ending": "者情味、望一成消减，新来还恶。",
+      "sha256": "0bd6da456f6ff82d9e2b00917b26f1c6e30b564790bec5120ca06d6146e1859d",
+      "source_locator": "第135条；喜遷鶯 （ 劉一止 ）"
+    },
+    {
+      "entry_no": 136,
+      "author": "韩疁",
+      "title": "高阳台·频听银签",
+      "opening": "（除夜）",
+      "ending": "恣登临、残雪楼台，迟日园林。",
+      "sha256": "44dd4acb001b4ec6166d109fd19fb47151090c7f34b4d419a783b368f63aa079",
+      "source_locator": "第136条；高陽臺 （ 韓疁 ）"
+    },
+    {
+      "entry_no": 137,
+      "author": "李邴",
+      "title": "汉宫春·潇洒江梅",
+      "opening": "潇洒江梅，向竹梢疏处，横两三枝。",
+      "ending": "空自忆、清香未减，风流不在人知。",
+      "sha256": "1fe6eeccbcd96ceabeeda3b74c302133950ed11ed8e80309d2d368613c6010f7",
+      "source_locator": "第137条；漢宮春 （ 李邴 ）"
+    },
+    {
+      "entry_no": 140,
+      "author": "蔡伸",
+      "title": "苏武慢·雁落平沙",
+      "opening": "雁落平沙，烟笼寒水，古垒鸣笳声断。",
+      "ending": "尽迟留、凭仗西风，吹干泪眼。",
+      "sha256": "ae389fce9fe4b076137bc960a4c19dd86279ae5031655d482d0d557c7e5e0a7e",
+      "source_locator": "第140条；蘇武慢 （ 蔡伸 ）"
+    },
+    {
+      "entry_no": 141,
+      "author": "蔡伸",
+      "title": "柳梢青·数声𫛸𫛞",
+      "opening": "数声𫛸𫛞，可怜又是、春归时节。",
+      "ending": "丁香露泣残枝，算未比、愁肠寸结，自是休文，多情多感，不干风月。",
+      "sha256": "8dcc9b4ca38db4b811a451725a0464cf47d3c6a3975cfa6f1a511fed1a87b8e4",
+      "source_locator": "第141条；柳梢青 （ 蔡伸 ）"
+    },
+    {
+      "entry_no": 142,
+      "author": "周紫芝",
+      "title": "鹧鸪天·一点残釭欲尽时",
+      "opening": "一点残釭欲尽时，乍凉秋气满屏帏。",
+      "ending": "如今风雨西楼夜，不听清歌也泪垂。",
+      "sha256": "31a88f0606dfbe7aa5d8fa7f07e3d58130db4a71474308167e7e0472bdb89a90",
+      "source_locator": "第142条；鷓鴣天 （ 周紫芝 ）"
+    },
+    {
+      "entry_no": 143,
+      "author": "周紫芝",
+      "title": "踏莎行·情似游丝",
+      "opening": "情似游丝，人如飞絮，泪珠阁定空相觑。",
+      "ending": "明朝且做莫思量，如何过得今宵去！",
+      "sha256": "e844ba4099398885b854bec77e80ae695c2c3cfd019d41ef4cad7d12ab06497c",
+      "source_locator": "第143条；踏莎行 （ 周紫芝 ）"
+    },
+    {
+      "entry_no": 144,
+      "author": "李甲",
+      "title": "帝台春·芳草碧色",
+      "opening": "芳草碧色，萋萋遍南陌。",
+      "ending": "又还问鳞鸿，试重寻消息。",
+      "sha256": "02969223d9a6c70d50fa837b32a17bc5739dd5da9abff78e5844bd825a360f16",
+      "source_locator": "第144条；帝臺春 （ 李甲 ）"
+    },
+    {
+      "entry_no": 145,
+      "author": "李甲",
+      "title": "忆王孙·萋萋芳草忆王孙",
+      "opening": "萋萋芳草忆王孙，柳外楼高空断魂，杜宇声声不忍闻。",
+      "ending": "欲黄昏，雨打梨花深闭门。",
+      "sha256": "82099257ef618187f03f8a3a2c463d1b05c4c265bcb69a5d2e877d702b745341",
+      "source_locator": "第145条；憶王孫 （ 李甲 ）"
+    },
+    {
+      "entry_no": 146,
+      "author": "万俟咏",
+      "title": "三台·见梨花初带夜月",
+      "opening": "（清明应制）",
+      "ending": "敛兵卫、阊阖门开，住传宣、又还休务。",
+      "sha256": "e08fef08f1da8eaa573b4c2acaf4fba11cb8914dad1ff7a00286e7af6fe7c8fd",
+      "source_locator": "第146条；三臺 （ 万俟詠 ）"
+    },
+    {
+      "entry_no": 147,
+      "author": "徐伸",
+      "title": "二郎神·闷来弹鹊",
+      "opening": "闷来弹鹊，又搅碎、一帘花影。",
+      "ending": "空伫立，尽日阑干，倚遍昼长人静。",
+      "sha256": "e29ab459893bba386440638a89857956483a42dc74ad734c5945d9f47f9cb675",
+      "source_locator": "第147条；二郎神 （ 徐伸 ）"
+    },
+    {
+      "entry_no": 148,
+      "author": "田为",
+      "title": "江神子慢·玉台挂秋月",
+      "opening": "玉台挂秋月，铅素浅、梅花傅香雪。",
+      "ending": "恨伊不似余香，惹鸳鸯结。",
+      "sha256": "f7e5cec9a0a19e0faff5bfdde3260fc7b8c21fe1e59abb79af6c246f95b361ed",
+      "source_locator": "第148条；江神子慢 （ 田為 ）"
+    },
+    {
+      "entry_no": 149,
+      "author": "曹组",
+      "title": "蓦山溪·梅",
+      "opening": "洗妆真态，不作铅华御。",
+      "ending": "孤芳一世，供断有情愁，消瘦损，东阳也，试问花知否？",
+      "sha256": "913f5fc6fa1184b61641256c2fa990d6cc97a99af5c9081420bd7c6efc02b440",
+      "source_locator": "第149条；驀山溪·梅 （ 曹組 ）"
+    },
+    {
+      "entry_no": 150,
+      "author": "李玉",
+      "title": "贺新郎·篆缕消金鼎",
+      "opening": "篆缕消金鼎，醉沉沉、庭阴转午，画堂人静。",
+      "ending": "谁伴我，对鸾镜。",
+      "sha256": "6a1f191d76e470d1931d6b5704e5e4050270a05752fc62e136397e9335bc4703",
+      "source_locator": "第150条；賀新郎 （ 李玉 ）"
+    },
+    {
+      "entry_no": 151,
+      "author": "廖世美",
+      "title": "烛影摇红·霭霭春空",
+      "opening": "（题安陆浮云楼）",
+      "ending": "数峰江上，芳草天涯，参差烟树。",
+      "sha256": "b0a679c27cebc65fa1a0cd5f9b4b0eff45aa0aab2e8f807cd53d6081d8944361",
+      "source_locator": "第151条；燭影搖紅 （ 廖世美 ）"
+    },
+    {
+      "entry_no": 152,
+      "author": "吕本中",
+      "title": "薄幸·青楼春晚",
+      "opening": "青楼春晚，昼寂寂、梳匀又懒。",
+      "ending": "腰肢渐小，心与杨花共远。",
+      "sha256": "dc3c2f7e9e0b0e76467cda35332bd3b798c9733c69d70ad524614939f0948752",
+      "source_locator": "第152条；薄倖 （ 呂濱老 ）"
+    },
+    {
+      "entry_no": 153,
+      "author": "孔夷",
+      "title": "南浦·风悲画角",
+      "opening": "风悲画角，听《单于》、三弄落谯门。",
+      "ending": "算翠屏应是，两眉余恨倚黄昏。",
+      "sha256": "ce3d60f7aefa8c995ea9ccf6413e3b1bb911849d37892fd93adfd2f47d1030ef",
+      "source_locator": "第153条；南浦 （ 孔夷 ）"
+    },
+    {
+      "entry_no": 155,
+      "author": "张抡",
+      "title": "烛影摇红·双阙中天",
+      "opening": "（上元有怀）",
+      "ending": "满怀幽恨，数点寒灯，几声归雁。",
+      "sha256": "1faeabaed953f898cb332e374071be7b70309a74665a5746499d4fb4ca926d26",
+      "source_locator": "第155条；燭影搖紅 （ 張掄 ）"
+    },
+    {
+      "entry_no": 156,
+      "author": "程垓",
+      "title": "水龙吟·夜来风雨匆匆",
+      "opening": "夜来风雨匆匆，故园定是花无几。",
+      "ending": "待繁红乱处，留云借月，也须拚醉。",
+      "sha256": "df0e3fea1ab78d78c9c0f63b7453c2e56a30223c02b7e949c01b36957f9e3a82",
+      "source_locator": "第156条；水龍吟 （ 程垓 ）"
+    },
+    {
+      "entry_no": 159,
+      "author": "韩元吉",
+      "title": "六州歌头·东风著意",
+      "opening": "东风著意，先上小桃枝。",
+      "ending": "但茫茫暮霭，目断武陵溪，往事难追。",
+      "sha256": "710d354df6678c43e2821622cf8fcb5ef183635305fca4989bd594f7fbbbd3ca",
+      "source_locator": "第159条；六州歌頭 （ 韓元吉 ）"
+    },
+    {
+      "entry_no": 160,
+      "author": "韩元吉",
+      "title": "好事近·凝碧旧池头",
+      "opening": "凝碧旧池头，一听管弦凄切。",
+      "ending": "惟有御沟声断，似知人呜咽。",
+      "sha256": "84a5d15e5e140d494337dfc1c16be5794f16d467ebd6c5fd21c92446f11ef201",
+      "source_locator": "第160条；好事近 （ 韓元吉 ）"
+    },
+    {
+      "entry_no": 161,
+      "author": "袁去华",
+      "title": "瑞鹤仙·郊原初过雨",
+      "opening": "郊原初过雨，见数叶零乱，风定犹舞。",
+      "ending": "念沉沉小阁幽窗，有时梦去。",
+      "sha256": "c08f7ce020d595217483a81f2e1963b23331106ce736323f16ee8387f5a3a5d0",
+      "source_locator": "第161条；瑞鶴仙 （ 袁去華 ）"
+    },
+    {
+      "entry_no": 162,
+      "author": "袁去华",
+      "title": "剑器近·夜来雨",
+      "opening": "夜来雨，赖倩得东风吹住。",
+      "ending": "断肠落日千山暮。",
+      "sha256": "b75b872cd7c64126db5dae87419a133435c466a27fb4edfb0211f7fa68f14b08",
+      "source_locator": "第162条；劍器近 （ 袁去華 ）"
+    },
+    {
+      "entry_no": 163,
+      "author": "袁去华",
+      "title": "安公子·弱柳千丝缕",
+      "opening": "弱柳千丝缕，嫩黄匀遍鸦啼处。",
+      "ending": "唤觉来厌厌，残照依然花坞。",
+      "sha256": "11d8efc72c7431f1e2ade9d52b5799412d21e26bd6a5bc6e01e3ec223171ac10",
+      "source_locator": "第163条；安公子 （ 袁去華 ）"
+    },
+    {
+      "entry_no": 164,
+      "author": "陆淞",
+      "title": "瑞鹤仙·脸霞红印枕",
+      "opening": "脸霞红印枕，睡觉来、冠儿还是不整。",
+      "ending": "问因循过了青春，怎生意稳。",
+      "sha256": "b9c0557733f58b132d54c95fb9fe02c22590b9a2588c07029f1b14768444da84",
+      "source_locator": "第164条；瑞鶴仙 （ 陸淞 ）"
+    },
+    {
+      "entry_no": 166,
+      "author": "陈亮",
+      "title": "水龙吟·闹花深处楼台",
+      "opening": "闹花深处楼台，画帘半卷东风软。",
+      "ending": "正消魂又是，疏烟淡月，子规声断。",
+      "sha256": "720d8acab26b2ab996f0fbec38c19c4af8e65694899b9da99dd503ab15e34273",
+      "source_locator": "第166条；水龍吟 （ 陳亮 ）"
+    },
+    {
+      "entry_no": 199,
+      "author": "章良能",
+      "title": "小重山·柳暗花明春事深",
+      "opening": "柳暗花明春事深，小阑红芍药，已抽簪。",
+      "ending": "旧游无处不堪寻，无寻处，惟有少年心。",
+      "sha256": "b49322cb3266ecaf31832c746496ed3b8743dd690101f333b1edf9882dcfbe2f",
+      "source_locator": "第199条；小重山 （ 章良能 ）"
+    },
+    {
+      "entry_no": 200,
+      "author": "刘过",
+      "title": "唐多令·芦叶满汀洲",
+      "opening": "芦叶满汀洲，塞沙带浅流。",
+      "ending": "欲买桂花同载酒，终不似，少年游。",
+      "sha256": "0c8e0aed4c71b3e50ff41bfa2e1b93dc172c9888a8ce2a90f3028514a74b4d24",
+      "source_locator": "第200条；唐多令 （ 劉過 ）"
+    },
+    {
+      "entry_no": 201,
+      "author": "严仁",
+      "title": "木兰花·春风只在园西畔",
+      "opening": "春风只在园西畔，荠菜花繁蝴蝶乱。",
+      "ending": "宝奁如月不欺人，明日归来君试看。",
+      "sha256": "71e23c1a8f145ef04b6da70e48c26752ffc3dedca74edd8f67ef318b7bb931a1",
+      "source_locator": "第201条；木蘭花 （ 嚴仁 ）"
+    },
+    {
+      "entry_no": 202,
+      "author": "俞国宝",
+      "title": "风入松·一春长费买花钱",
+      "opening": "一春长费买花钱，日日醉湖边。",
+      "ending": "明日重扶残醉，来寻陌上花钿。",
+      "sha256": "2cb9b69a21db0e0c20f7f0532594be911e3fe6c862d4d435acb8276a92b65369",
+      "source_locator": "第202条；風入松 （ 俞國寶 ）"
+    },
+    {
+      "entry_no": 203,
+      "author": "张镃",
+      "title": "满庭芳·月洗高梧",
+      "opening": "（促织儿）",
+      "ending": "今休说，从渠床下，凉夜伴孤吟。",
+      "sha256": "5a0de412f1b97d835c63bc514d66bb0dbd30936de625db3af541240998512876",
+      "source_locator": "第203条；滿庭芳 （ 張鎡 ）"
+    },
+    {
+      "entry_no": 204,
+      "author": "张镃",
+      "title": "宴山亭·幽梦初回",
+      "opening": "幽梦初回，重阴未开，晓色催成疏雨。",
+      "ending": "留住，直到老不教归去。",
+      "sha256": "b81b243b615e029f9976eaee5e95f7540c613a7792065120760dd0317cef5f55",
+      "source_locator": "第204条；宴山亭 （ 張鎡 ）"
+    },
+    {
+      "entry_no": 205,
+      "author": "史达祖",
+      "title": "绮罗香·做冷欺花",
+      "opening": "（咏春雨）",
+      "ending": "记当日门掩梨花，翦灯深夜语。",
+      "sha256": "2899c441842020266933ad39249cd2bf4355a4c78f3514ea283d3145befc1a6a",
+      "source_locator": "第205条；綺羅香 （ 史達祖 ）"
+    },
+    {
+      "entry_no": 206,
+      "author": "史达祖",
+      "title": "双双燕·过春社了",
+      "opening": "（咏燕）",
+      "ending": "愁损翠黛双蛾，日日画阑独凭。",
+      "sha256": "251d8af87f9b47c8c15dd6571f04afd3bea3a7a109a5057a05ccf08f663f8be2",
+      "source_locator": "第206条；雙雙燕 （ 史達祖 ）"
+    },
+    {
+      "entry_no": 207,
+      "author": "史达祖",
+      "title": "东风第一枝·巧沁兰心",
+      "opening": "（春雪）",
+      "ending": "怕凤靴挑菜归来，万一灞桥相见。",
+      "sha256": "1b3e0d108977a9232948e0de7e4ffe11be880d597d729ffa5854432afbdd2132",
+      "source_locator": "第207条；東風第一枝 （ 史達祖 ）"
+    },
+    {
+      "entry_no": 208,
+      "author": "史达祖",
+      "title": "喜迁莺·月波疑滴",
+      "opening": "月波疑滴，望玉壶天近，了无尘隔。",
+      "ending": "怕万一，误玉人夜寒帘隙。",
+      "sha256": "02ce310917bfde5fa008078e750af0e0570483adf15a3f9f53a7cde8de596090",
+      "source_locator": "第208条；喜遷鶯 （ 史達祖 ）"
+    },
+    {
+      "entry_no": 209,
+      "author": "史达祖",
+      "title": "三姝媚·烟光摇缥瓦",
+      "opening": "烟光摇缥瓦，望晴檐多风，柳花如酒。",
+      "ending": "记取崔徽模样，归来暗写。",
+      "sha256": "3ea9dcc6fb5a50a89c26020b3e98526c798ef9139adcdb1b9feed8e0851f44da",
+      "source_locator": "第209条；三姝媚 （ 史達祖 ）"
+    },
+    {
+      "entry_no": 210,
+      "author": "史达祖",
+      "title": "秋霁·江水苍苍",
+      "opening": "江水苍苍，望倦柳愁荷，共感秋色。",
+      "ending": "年少俊游浑断得，但可怜处，无奈苒苒魂惊，采香南浦，翦梅烟驿。",
+      "sha256": "f8f336c750e2b2e67e28c160f7d35fbccecf53e778c09aaaf6b0f9c8e45256ee",
+      "source_locator": "第210条；秋霽 （ 史達祖 ）"
+    },
+    {
+      "entry_no": 211,
+      "author": "史达祖",
+      "title": "夜合花·柳锁莺魂",
+      "opening": "柳锁莺魂，花翻蝶梦，自知愁染潘郎。",
+      "ending": "把闲言语，花房夜久，各自思量。",
+      "sha256": "0fcb792a4196140a238ce3c782593b5e825d7b86a5d5a40e03ac3bfdfca01d94",
+      "source_locator": "第211条；夜合花 （ 史達祖 ）"
+    },
+    {
+      "entry_no": 212,
+      "author": "史达祖",
+      "title": "玉蝴蝶·晚雨未摧宫树",
+      "opening": "晚雨未摧宫树，可怜闲叶，犹抱凉蝉。",
+      "ending": "隔苍烟、楚香罗袖，谁伴婵娟。",
+      "sha256": "a5494f3b303efb8ef238cb9a5a27a9e06359385cc3b7117ae7e09ac7a571f085",
+      "source_locator": "第212条；玉蝴蝶 （ 史達祖 ）"
+    },
+    {
+      "entry_no": 213,
+      "author": "史达祖",
+      "title": "八归·秋江带雨",
+      "opening": "秋江带雨，寒沙萦水，人瞰画阁愁独。",
+      "ending": "应难奈故人天际，望彻淮山，相思无雁足。",
+      "sha256": "14a5b3beeb7d7d1101cc7e9b192fa3d81c47f64c6ce41d0b88270a3afd8ca2e1",
+      "source_locator": "第213条；八歸 （ 史達祖 ）"
+    },
+    {
+      "entry_no": 218,
+      "author": "卢祖皋",
+      "title": "江城子·画楼帘幕卷新晴",
+      "opening": "画楼帘幕卷新晴，掩银屏，晓寒轻。",
+      "ending": "载酒买花年少事，浑不似、旧心情。",
+      "sha256": "16c1caf6f68fc839317008eb5e4e048eda679f02876bdd5a389b6cc557971a1f",
+      "source_locator": "第218条；江城子 （ 盧祖皋 ）"
+    },
+    {
+      "entry_no": 219,
+      "author": "卢祖皋",
+      "title": "宴清都·春讯飞琼管",
+      "opening": "春讯飞琼管，风日薄，度墙啼鸟声乱。",
+      "ending": "更那堪衰草连天，飞梅弄晚。",
+      "sha256": "e2154704eeafa82a26bf0d06eb4b31a967463daa19a6e5f1c2bf8dbbdfa05875",
+      "source_locator": "第219条；宴清都 （ 盧祖皋 ）"
+    },
+    {
+      "entry_no": 220,
+      "author": "潘牥",
+      "title": "南乡子·生怕倚阑干",
+      "opening": "（题南剑州妓馆）",
+      "ending": "月又渐低霜又下，更阑，折得梅花独自看。",
+      "sha256": "b7425ffa178464f192a4ce8badcaf1f702bfb06507053a6759544a73f266b9c5",
+      "source_locator": "第220条；南鄉子 （ 潘牥 ）"
+    },
+    {
+      "entry_no": 221,
+      "author": "陆叡",
+      "title": "瑞鹤仙·湿云黏雁影",
+      "opening": "湿云黏雁影，望征路，愁迷离绪难整。",
+      "ending": "对菱花与说相思，看谁瘦损？",
+      "sha256": "5e720376000cfbb60451206a67213f2c4b66157ce57fd1b7d37fc9a39a284297",
+      "source_locator": "第221条；瑞鶴仙 （ 陸叡 ）"
+    },
+    {
+      "entry_no": 222,
+      "author": "吴文英",
+      "title": "渡江云·羞红鬓浅恨",
+      "opening": "（西湖清明）",
+      "ending": "山黛暝，尘波澹绿无痕。",
+      "sha256": "95f091ae250137c80bfef1ea6308fe2545bb26b256d313c67b80f7e425a945d3",
+      "source_locator": "第222条；渡江雲 （ 吳文英 ）"
+    },
+    {
+      "entry_no": 223,
+      "author": "吴文英",
+      "title": "夜合花·柳暝河桥",
+      "opening": "（白鹤江入京，泊葑门，有感）",
+      "ending": "故人楼上，凭谁指与，芳草斜阳？",
+      "sha256": "e85d33f37775955fc25fe3d7497f278aa03e8c503bc60b461b9070b3847ad832",
+      "source_locator": "第223条；夜合花 （ 吳文英 ）"
+    },
+    {
+      "entry_no": 224,
+      "author": "吴文英",
+      "title": "霜叶飞·断烟离绪",
+      "opening": "（重九）",
+      "ending": "早白发、缘愁万缕，惊飙从卷乌纱去，漫细将、茱萸看，但约明年，翠微高处。",
+      "sha256": "d23c3654c2dbcbadd0ae54caec29771d7a8c6f0000b2faa28185bc4e11302219",
+      "source_locator": "第224条；霜葉飛 （ 吳文英 ）"
+    },
+    {
+      "entry_no": 225,
+      "author": "吴文英",
+      "title": "宴清都·绣幄鸳鸯柱",
+      "opening": "（连理海棠）",
+      "ending": "叙旧期、不负春盟，红朝翠暮。",
+      "sha256": "d9a35372dfe70c12b3cebc90bb7b1eb3c593a09c20c7781e9bef9de64df2e670",
+      "source_locator": "第225条；宴清都 （ 吳文英 ）"
+    },
+    {
+      "entry_no": 226,
+      "author": "吴文英",
+      "title": "齐天乐·烟波桃叶西陵路",
+      "opening": "烟波桃叶西陵路，十年断魂潮尾。",
+      "ending": "可惜秋宵，乱蛩疏雨里。",
+      "sha256": "a9fe60eba155636a8fb603b64bff9737a7050ae5bc6019067cf55fd6d31f4f5b",
+      "source_locator": "第226条；齊天樂 （ 吳文英 ）"
+    },
+    {
+      "entry_no": 227,
+      "author": "吴文英",
+      "title": "花犯·小娉婷清铅素靥",
+      "opening": "（郭希道送水仙索赋）",
+      "ending": "料唤赏、清华池馆，台杯须满引。",
+      "sha256": "38c25c3e5b50ac9c7527284694a164205444a0c4148b6b6547c4ef0da9bd75d2",
+      "source_locator": "第227条；花犯 （ 吳文英 ）"
+    },
+    {
+      "entry_no": 228,
+      "author": "吴文英",
+      "title": "浣溪沙·门隔花深旧梦游",
+      "opening": "门隔花深旧梦游，夕阳无语燕归愁，玉纤香动小帘钩。",
+      "ending": "落絮无声春堕泪，行云有影月含羞，东风临夜冷于秋。",
+      "sha256": "a2e2e0a1fd9e46a14ed5771e6227b06168b1d1ac39d8692f0cc14ab4962591c7",
+      "source_locator": "第228条；浣溪沙 （ 吳文英 ）"
+    },
+    {
+      "entry_no": 229,
+      "author": "吴文英",
+      "title": "浣溪沙·波面铜花冷不收",
+      "opening": "波面铜花冷不收，玉人垂钓理纤钩，月明池阁夜来秋。",
+      "ending": "江燕话归成晓别，水花红减似春休，西风梧井叶先愁。",
+      "sha256": "f14f7aaa9e335c6a968021fdaf9f677c1877de02db0c585cda42e5daae49b3b1",
+      "source_locator": "第229条；浣溪沙 （ 吳文英 ）"
+    },
+    {
+      "entry_no": 230,
+      "author": "吴文英",
+      "title": "点绛唇·卷尽愁云",
+      "opening": "（试灯夜初晴）",
+      "ending": "情如水，小楼熏被，春梦笙歌里。",
+      "sha256": "37c0db51cc0164d1edce07a6733735f0b9c9c06688c40da01c4cf00ef0306e9c",
+      "source_locator": "第230条；點絳唇 （ 吳文英 ）"
+    },
+    {
+      "entry_no": 231,
+      "author": "吴文英",
+      "title": "祝英台近·采幽香",
+      "opening": "（春日客龟溪游废园）",
+      "ending": "有情花影阑干，莺声门径，解留我霎时凝伫。",
+      "sha256": "62ece69fcc625bc65800807e21dab89937b54599779c650d16606617f73618ad",
+      "source_locator": "第231条；祝英臺近 （ 吳文英 ）"
+    },
+    {
+      "entry_no": 232,
+      "author": "吴文英",
+      "title": "祝英台近·剪红情",
+      "opening": "（除夜立春）",
+      "ending": "可怜千点吴霜，寒消不尽，又相对落梅如雨。",
+      "sha256": "0714fe1e6df35346a18270601aa253af6e267d563fb9f6bbce64a6860e5b509d",
+      "source_locator": "第232条；祝英臺近 （ 吳文英 ）"
+    },
+    {
+      "entry_no": 233,
+      "author": "吴文英",
+      "title": "澡兰香·盘丝系腕",
+      "opening": "（淮安重午）",
+      "ending": "但怅望一缕新蟾，随人天角。",
+      "sha256": "ded193ee5af929bfd889f0c3c40d31c286807c441859a0ab52085ffb01fa2c05",
+      "source_locator": "第233条；澡蘭香 （ 吳文英 ）"
+    },
+    {
+      "entry_no": 234,
+      "author": "吴文英",
+      "title": "风入松·听风听雨过清明",
+      "opening": "听风听雨过清明，愁草瘗花铭。",
+      "ending": "惆怅双鸳不到，幽阶一夜苔生。",
+      "sha256": "5340ae77ab3db03d8006524afec79e37a74978c16cc4ff108c5b925219de3846",
+      "source_locator": "第234条；風入松 （ 吳文英 ）"
+    },
+    {
+      "entry_no": 235,
+      "author": "吴文英",
+      "title": "莺啼序·残寒正欺病酒",
+      "opening": "（春晚感怀）",
+      "ending": "伤心千里江南，怨曲重招，断魂在否？",
+      "sha256": "05b3aeb2fb3ab9354f885d3c423fed98fe3e21053cbcc73375b621371c225105",
+      "source_locator": "第235条；鶯啼序 （ 吳文英 ）"
+    },
+    {
+      "entry_no": 236,
+      "author": "吴文英",
+      "title": "惜黄花慢·送客吴皋",
+      "opening": "送客吴皋，正试霜夜冷，枫落长桥。",
+      "ending": "梦翠翘，怨鸿料过南谯。",
+      "sha256": "05d52be09433a9f12acd8eae2f880e75212e60664762b83d0bfd2f86c881985d",
+      "source_locator": "第236条；惜黃花慢 （ 吳文英 ）"
+    },
+    {
+      "entry_no": 237,
+      "author": "吴文英",
+      "title": "高阳台·宫粉雕痕",
+      "opening": "宫粉雕痕，仙云堕影，无人野水荒湾。",
+      "ending": "最愁人、啼鸟晴明，叶底清圆。",
+      "sha256": "c690a898069b3f6b0859fef9cf53b186038aa7297510407d4061b0037475a651",
+      "source_locator": "第237条；高陽臺 （ 吳文英 ）"
+    },
+    {
+      "entry_no": 238,
+      "author": "吴文英",
+      "title": "高阳台·修竹凝妆",
+      "opening": "（丰乐楼分韵得如字）",
+      "ending": "莫重来、吹尽香绵，泪满平芜。",
+      "sha256": "6a69ce9d85ef916fd1f36e9123c3468922fde0c031c5bb134115b53d5f55ee63",
+      "source_locator": "第238条；高陽臺 （ 吳文英 ）"
+    },
+    {
+      "entry_no": 239,
+      "author": "吴文英",
+      "title": "三姝媚·湖山经醉惯",
+      "opening": "（过都城旧居有感）",
+      "ending": "伫久河桥欲去，斜阳泪满。",
+      "sha256": "abf5cc34dc8896828b56fa54e79e8dc045449e3d4ffebd3743eaf61eda10067b",
+      "source_locator": "第239条；三姝媚 （ 吳文英 ）"
+    },
+    {
+      "entry_no": 240,
+      "author": "吴文英",
+      "title": "八声甘州·渺空烟四远",
+      "opening": "（灵岩陪庾幕诸公游）",
+      "ending": "连呼酒，上琴台去，秋与云平。",
+      "sha256": "e71bee2d34882a2db28384273fbcd55876352ad35e12e50ee16aba268c218b7d",
+      "source_locator": "第240条；八聲甘州 （ 吳文英 ）"
+    },
+    {
+      "entry_no": 241,
+      "author": "吴文英",
+      "title": "踏莎行·润玉笼绡",
+      "opening": "润玉笼绡，檀樱倚扇，绣圈犹带脂香浅。",
+      "ending": "隔江人在雨声中，晚风菰叶生秋怨。",
+      "sha256": "5fd40b8dad20714e1cc7d12871a4e12285b8d89de6f21b0bcf498fb0da4d572a",
+      "source_locator": "第241条；踏莎行 （ 吳文英 ）"
+    },
+    {
+      "entry_no": 242,
+      "author": "吴文英",
+      "title": "瑞鹤仙·晴丝牵绪乱",
+      "opening": "晴丝牵绪乱，对沧江斜日，花飞人远。",
+      "ending": "寄残云剩雨蓬莱，也应梦见。",
+      "sha256": "2a2c6ae4618d734712789ea175dcec811a228151a39dd37d997bb429a1e74be9",
+      "source_locator": "第242条；瑞鶴仙 （ 吳文英 ）"
+    },
+    {
+      "entry_no": 243,
+      "author": "吴文英",
+      "title": "鹧鸪天·池上红衣伴倚阑",
+      "opening": "（化度寺作）",
+      "ending": "吴鸿好为传归信，杨柳阊门屋数间。",
+      "sha256": "27fab9d0f13b6088537d4788a24201a9037dce89e8727512cfe81775dc78da26",
+      "source_locator": "第243条；鷓鴣天 （ 吳文英 ）"
+    },
+    {
+      "entry_no": 244,
+      "author": "吴文英",
+      "title": "夜游宫·人去西楼雁杳",
+      "opening": "人去西楼雁杳，叙别梦，扬州一觉。",
+      "ending": "说与萧娘未知道，向长安，对秋灯，几人老？",
+      "sha256": "f56fc5f943aadd57afb3d2f299e7a303e1f1e2935f3bb56e5d6945e7cb0f0c6b",
+      "source_locator": "第244条；夜游宮 （ 吳文英 ）"
+    },
+    {
+      "entry_no": 245,
+      "author": "吴文英",
+      "title": "贺新郎·乔木生云气",
+      "opening": "（陪履斋先生沧浪看梅）",
+      "ending": "怀此恨，寄残醉。",
+      "sha256": "7392d16fdeb8b5779d5a9b606b05e933db334673f4386565ec58bf8a5abae6da",
+      "source_locator": "第245条；賀新郎 （ 吳文英 ）"
+    },
+    {
+      "entry_no": 246,
+      "author": "吴文英",
+      "title": "唐多令·何处合成愁",
+      "opening": "何处合成愁？",
+      "ending": "垂柳不萦裙带住，漫长是、系行舟。",
+      "sha256": "8a33306df96e30daedff54cf470f9571681c33cec622c94ff8c85f6752777360",
+      "source_locator": "第246条；唐多令 （ 吳文英 ）"
+    },
+    {
+      "entry_no": 247,
+      "author": "黄孝迈",
+      "title": "湘春夜月·近清明",
+      "opening": "近清明，翠禽枝上消魂。",
+      "ending": "者次第、算人间没个并刀，翦断心上愁痕。",
+      "sha256": "ed36d7ae99e4ce7b4834a1d654de13cbb0c8bfe7f69478edd7009dc26c59ae3f",
+      "source_locator": "第247条；湘春夜月 （ 黃孝邁 ）"
+    },
+    {
+      "entry_no": 248,
+      "author": "潘希白",
+      "title": "大有·戏马台前",
+      "opening": "（九日）",
+      "ending": "几回忆、故国莼鲈，霜前雁后。",
+      "sha256": "6ad1fec9da6f6c5834aff1b7c77f8ae00627daa01315dce479dc72c719e39454",
+      "source_locator": "第248条；大有 （ 潘希白 ）"
+    },
+    {
+      "entry_no": 249,
+      "author": "黄公绍",
+      "title": "青玉案·年年社日停针线",
+      "opening": "年年社日停针线，怎忍见、双飞燕？",
+      "ending": "落日解鞍芳草岸，花无人戴，酒无人劝，醉也无人管。",
+      "sha256": "b0670607a244df14a76906a3f67883e235abc5a9175302793acc5d515a81241e",
+      "source_locator": "第249条；青玉案 （ 黃公紹 ）"
+    },
+    {
+      "entry_no": 250,
+      "author": "朱嗣发",
+      "title": "摸鱼儿·对西风",
+      "opening": "对西风、鬓摇烟碧，参差前事流水。",
+      "ending": "一时左计，悔不早荆钗，暮天修竹，头白倚寒翠。",
+      "sha256": "c430fe50e864564ca9090f96aa5c7be560f70fcf54f367f9f966233214dd2bb4",
+      "source_locator": "第250条；摸魚兒 （ 朱嗣發 ）"
+    },
+    {
+      "entry_no": 251,
+      "author": "刘辰翁",
+      "title": "兰陵王·送春去",
+      "opening": "（丙子送春）",
+      "ending": "人生流落，顾孺子，共夜语。",
+      "sha256": "71f3ad3d7c034e91d6c904fca68da132ce56eb472cf7f501ff6147495b2ffc0e",
+      "source_locator": "第251条；蘭陵王 （ 劉辰翁 ）"
+    },
+    {
+      "entry_no": 252,
+      "author": "刘辰翁",
+      "title": "宝鼎现·红妆春骑",
+      "opening": "红妆春骑，踏月影竿旗穿市。",
+      "ending": "便当日亲见《霓裳》，天上人间梦里。",
+      "sha256": "9c77930c58632780dcac915b0931035065398f45801a9ac273806618c352b522",
+      "source_locator": "第252条；寶鼎現 （ 劉辰翁 ）"
+    },
+    {
+      "entry_no": 253,
+      "author": "刘辰翁",
+      "title": "永遇乐·璧月初晴",
+      "opening": "璧月初晴，黛云远淡，春事谁主？",
+      "ending": "空相对残釭无寐，满村社鼓。",
+      "sha256": "dce0b007e981002e3b121571ef075e82a97188bafda2b1b280cc835bb6da49ad",
+      "source_locator": "第253条；永遇樂 （ 劉辰翁 ）"
+    },
+    {
+      "entry_no": 254,
+      "author": "刘辰翁",
+      "title": "摸鱼儿·怎知他",
+      "opening": "（酒边留同年徐云屋）",
+      "ending": "临分把手，叹一笑论文，清狂顾曲，此会几时又？",
+      "sha256": "4f77427fa9d07e6340aee3449e0141acf0372d908cea9556b40204fccc6f4c0e",
+      "source_locator": "第254条；摸魚兒 （ 劉辰翁 ）"
+    },
+    {
+      "entry_no": 255,
+      "author": "周密",
+      "title": "高阳台·照野旌旗",
+      "opening": "（送陈君衡被召）",
+      "ending": "最关情、折尽梅花，难寄相思。",
+      "sha256": "070ad8e9986223ca8d2dd751dfdf615dc13d301042eb22a5e2e488aedd4b90be",
+      "source_locator": "第255条；高陽臺 （ 周密 ）"
+    },
+    {
+      "entry_no": 256,
+      "author": "周密",
+      "title": "瑶华·朱钿宝玦",
+      "opening": "朱钿宝玦，天上飞琼，比人间春别。",
+      "ending": "记少年一梦扬州，二十四桥明月。",
+      "sha256": "f0c1d14835aa57bd7b182368015574f101cbb5adda849d9a31adb99909aec3c2",
+      "source_locator": "第256条；瑤華 （ 周密 ）"
+    },
+    {
+      "entry_no": 257,
+      "author": "周密",
+      "title": "玉京秋·烟水阔",
+      "opening": "（长安独客，又见西风，素月、丹枫，凄然其为秋也，因调夹钟羽一解。）",
+      "ending": "楚箫咽，谁寄西楼淡月。",
+      "sha256": "e8f850f49582c1dfcbbe2fa2abc5d3ce3faa65a66698fda78994d2b961158044",
+      "source_locator": "第257条；玉京秋 （ 周密 ）"
+    },
+    {
+      "entry_no": 258,
+      "author": "周密",
+      "title": "曲游春·禁苑东风外",
+      "opening": "禁苑东风外，扬暖丝情絮，春思如织。",
+      "ending": "正满湖碎月摇花，怎生去得？",
+      "sha256": "3e51ffe5a19f057a53dd630d444a7b6f5f016b5803ec4f6783f3a841f4894e54",
+      "source_locator": "第258条；曲游春 （ 周密 ）"
+    },
+    {
+      "entry_no": 259,
+      "author": "周密",
+      "title": "花犯·楚江湄",
+      "opening": "（水仙花）",
+      "ending": "幽梦觉、涓涓清露，一枝灯影里。",
+      "sha256": "c48743e1bc216722847355e2ad3d968cdb5f5d2dc9e874f62299f8c5946f06d4",
+      "source_locator": "第259条；花犯 （ 周密 ）"
+    },
+    {
+      "entry_no": 260,
+      "author": "蒋捷",
+      "title": "瑞鹤仙·绀烟迷雁迹",
+      "opening": "（乡城见月）",
+      "ending": "怕人间换谱《伊》《凉》，素娥未识。",
+      "sha256": "a4160aeeb2b72d4504b836adb2b2722544799d843e8bfc0dfd779d0d2490fb2f",
+      "source_locator": "第260条；瑞鶴仙 （ 蔣捷 ）"
+    },
+    {
+      "entry_no": 261,
+      "author": "蒋捷",
+      "title": "贺新郎·梦冷黄金屋",
+      "opening": "梦冷黄金屋，叹秦筝斜鸿阵里，素弦尘扑。",
+      "ending": "空掩袖，倚寒竹。",
+      "sha256": "917ec0887744cd9aea4f7bca5ef6f1fa83d612f05779cbe9fe7d9282d0bf7104",
+      "source_locator": "第261条；賀新郎 （ 蔣捷 ）"
+    },
+    {
+      "entry_no": 262,
+      "author": "蒋捷",
+      "title": "女冠子·蕙花香也",
+      "opening": "（元夕）",
+      "ending": "笑绿鬟邻女，倚窗犹唱，夕阳西下。",
+      "sha256": "d2bd7b198ed3a0c25a902a0f82502eb6c4376125d4ee320da219c84cdfe57a17",
+      "source_locator": "第262条；女冠子 （ 蔣捷 ）"
+    },
+    {
+      "entry_no": 263,
+      "author": "张炎",
+      "title": "高阳台·接叶巢莺",
+      "opening": "（西湖春感）",
+      "ending": "莫开帘，怕见飞花，怕听啼鹃。",
+      "sha256": "8868d3362f73becf54fdee84cdd7adebdcb2dfe7a6bf43d22688dec14c6111b2",
+      "source_locator": "第263条；高陽臺 （ 張炎 ）"
+    },
+    {
+      "entry_no": 264,
+      "author": "张炎",
+      "title": "渡江云·山空天入海",
+      "opening": "（久客山阴，王菊存问予近作，书以寄之。）",
+      "ending": "书纵远，如何梦也都无。",
+      "sha256": "df90811a3e3d3459174f7281249e9ac7585e62721f086800fee556cb18b10268",
+      "source_locator": "第264条；渡江雲 （ 張炎 ）"
+    },
+    {
+      "entry_no": 265,
+      "author": "张炎",
+      "title": "八声甘州·记玉关",
+      "opening": "记玉关、踏雪事清游，寒气脆貂裘。",
+      "ending": "空怀感，有斜阳处，却怕登楼。",
+      "sha256": "e7f1f10d3092d8a0116302e91a614c7e365f3a23313015d6e1207eb1851e8240",
+      "source_locator": "第265条；八聲甘州 （ 張炎 ）"
+    },
+    {
+      "entry_no": 266,
+      "author": "张炎",
+      "title": "解连环·楚江空晚",
+      "opening": "（孤雁）",
+      "ending": "未羞他、双燕归来，画帘半卷。",
+      "sha256": "2c1d77cad79017a94dbc6f297d23a6c154c03c8146e72a45df0208c8a8928b24",
+      "source_locator": "第266条；解連環 （ 張炎 ）"
+    },
+    {
+      "entry_no": 267,
+      "author": "张炎",
+      "title": "疏影·碧圆自洁",
+      "opening": "（咏荷叶）",
+      "ending": "喜净看、匹练飞光，倒泻半湖明月。",
+      "sha256": "fbc001e5d257da3bbfaa08a60e60eb2c312c5a6665f84e96c2a8f005878ea544",
+      "source_locator": "第267条；疏影 （ 張炎 ）"
+    },
+    {
+      "entry_no": 268,
+      "author": "张炎",
+      "title": "月下笛·万里孤云",
+      "opening": "万里孤云，清游渐远，故人何处？",
+      "ending": "恐翠袖天寒，犹倚梅花那树。",
+      "sha256": "630dc60f848642088b99a0ef862b4a9c2583c7d6f084357c6baf3e9f8b5b6d20",
+      "source_locator": "第268条；月下笛 （ 張炎 ）"
+    },
+    {
+      "entry_no": 269,
+      "author": "王沂孙",
+      "title": "天香·孤峤蟠烟",
+      "opening": "（龙涎香）",
+      "ending": "漫惜余薰，空篝素被。",
+      "sha256": "2d048cdb406a02cd9dd5e27d6f6e619571ccfa268f72b7a8e2e1066826979657",
+      "source_locator": "第269条；天香 （ 王沂孫 ）"
+    },
+    {
+      "entry_no": 270,
+      "author": "王沂孙",
+      "title": "眉妩·渐新痕悬柳",
+      "opening": "（新月）",
+      "ending": "看云外山河，还老桂花旧影。",
+      "sha256": "fb286acd7792da06b60742d173ec4b12cbe73c48e709aaed3e95ba15245836bc",
+      "source_locator": "第270条；眉嫵 （ 王沂孫 ）"
+    },
+    {
+      "entry_no": 271,
+      "author": "王沂孙",
+      "title": "齐天乐·一襟余恨宫魂断",
+      "opening": "（蝉）",
+      "ending": "漫想薰风，柳丝千万缕。",
+      "sha256": "0c7f172e55da2769c3b54c6263954a140435f780ec102192df2692f30e30ddb2",
+      "source_locator": "第271条；齊天樂 （ 王沂孫 ）"
+    },
+    {
+      "entry_no": 272,
+      "author": "王沂孙",
+      "title": "长亭怨慢·泛孤艇东皋过遍",
+      "opening": "（重过中庵故园）",
+      "ending": "但数点红英，犹识西园凄婉。",
+      "sha256": "4d174d6af124bb3627aed5904695e6e69cab33232f9b45375224e7bded60c2ee",
+      "source_locator": "第272条；長亭怨慢 （ 王沂孫 ）"
+    },
+    {
+      "entry_no": 273,
+      "author": "王沂孙",
+      "title": "高阳台·残雪庭阴",
+      "opening": "（和周草窗寄越中诸友韵）",
+      "ending": "更消他，几度东风，几度飞花。",
+      "sha256": "2e2b3fcde2b65c62906c166f3f7d02dfaa63a25cfd2070acec6e8a140ef59e3e",
+      "source_locator": "第273条；高陽臺 （ 王沂孫 ）"
+    },
+    {
+      "entry_no": 274,
+      "author": "王沂孙",
+      "title": "法曲献仙音·层绿峨峨",
+      "opening": "（聚景亭梅次草窗韵）",
+      "ending": "但殷勤折取，自遣一襟幽怨。",
+      "sha256": "95109777d85d379952df4df9d873485ba9bbffd99478db01768b786ce1f5e234",
+      "source_locator": "第274条；法曲獻仙音 （ 王沂孫 ）"
+    },
+    {
+      "entry_no": 275,
+      "author": "彭元逊",
+      "title": "疏影·江空不渡",
+      "opening": "（寻梅不见）",
+      "ending": "有白鸥、淡月微波，寄语逍遥容与。",
+      "sha256": "d5952db1dd66f73a4fd0cd663d8a0b0b1afd95936b643385492c7787b6e71823",
+      "source_locator": "第275条；疏影 （ 彭元遜 ）"
+    },
+    {
+      "entry_no": 276,
+      "author": "彭元逊",
+      "title": "六丑·似东风老大",
+      "opening": "（杨花）",
+      "ending": "何人念、流落无几，点点抟作雪绵松润，为君裛泪。",
+      "sha256": "24cec13a86626d95b5987e5e11ffdba607d7af75d59de9afbef8e189b1ec3c4a",
+      "source_locator": "第276条；六丑 （ 彭元遜 ）"
+    },
+    {
+      "entry_no": 277,
+      "author": "姚云文",
+      "title": "紫萸香慢·近重阳",
+      "opening": "近重阳、偏多风雨，绝怜此日暄明。",
+      "ending": "尽乌纱便随风去，要天知道，华发如此星星，歌罢涕零。",
+      "sha256": "89dfe5612aecb9fc8ac0ae87ad831eb977235ecd68acb5551fdb714cc38e70e6",
+      "source_locator": "第277条；紫萸香慢 （ 姚雲文 ）"
+    },
+    {
+      "entry_no": 278,
+      "author": "仲殊",
+      "title": "金明池·天阔云高",
+      "opening": "天阔云高，溪横水远，晚日寒生轻晕。",
+      "ending": "纵留得莺花，东风不住，也则眼前愁闷。",
+      "sha256": "8da21118720563636447e0e372569a13b8fdd1d4dd48e6f216e6312e526a446b",
+      "source_locator": "第278条；金明池 （ 僧揮 ）"
+    }
+  ]
+}

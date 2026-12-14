@@ -1,0 +1,56 @@
+{
+  "work_id": "SCH-48474617342b926d1d73",
+  "version_id": "SCH-48474617342b926d1d73:v1",
+  "title": "怨情",
+  "canonical_body_sha256": "a031f2502129460576ddbeaa3cafc0b5cf672ba56bc4d6ea5e3ca6f58968ca07",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "bf3713e5859b863d55226e357efd80b01e58fdbe5215b57a874b05e7eb7f3413",
+    "generated_at": "2026-10-25T08:39:49.787791+00:00",
+    "raw_result_sha256": "79468725c937d6182f0468c370fa47e8c8226b5cacee01fc72b2db32e84185eb",
+    "batch_run": "batch-00003-bf3713e5859b-o_tx0qni",
+    "original_sources": [
+      {
+        "title": "怨情·原文底本",
+        "url": "https://haitang.app/works/10450",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "美人卷起珠帘，久久坐在幽深的室内，皱起细长秀美的眉毛。",
+    "只看见她脸上的泪痕湿润，却不知道她心里在怨着谁。"
+  ],
+  "annotations": [
+    {
+      "term": "珠帘",
+      "content": "用珠子串成或以珠装饰的帘子，点出人物所处的室内环境。"
+    },
+    {
+      "term": "深坐",
+      "content": "长久地坐着，也带出居处幽深之感。"
+    },
+    {
+      "term": "颦",
+      "content": "皱眉。"
+    },
+    {
+      "term": "蛾眉",
+      "content": "细长弯曲的美丽眉毛。"
+    },
+    {
+      "term": "恨",
+      "content": "怨怅、遗憾，此处指人物内心难以言明的幽怨。"
+    }
+  ],
+  "background": "这首五言绝句以闺中女子为描写对象，用卷帘、独坐、皱眉与泪痕呈现幽怨。题目直接点出情绪，正文却不交代怨情的起因，也没有说明人物身份和彼此关系。所给材料只能支持对这一抒情场景的理解，不能据此编定具体本事或写作年月。",
+  "appreciation": "诗从“卷珠帘”的动作写起，视线随之进入人物的独处空间；“深坐”让短暂动作沉入长久静默，“颦蛾眉”再把愁绪落实到面容。后两句用“但见”与“不知”划出观察的边界：泪痕可以看见，内心的对象和缘由却无法探知。题为“怨情”，全诗却没有让女子直接诉怨，而以神态和泪水含蓄表现。末句保留疑问，使情感停在欲言未言之处，也为读者留下体会幽怨的余地。"
+}

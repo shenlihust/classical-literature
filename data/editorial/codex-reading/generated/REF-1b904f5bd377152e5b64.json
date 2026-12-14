@@ -1,0 +1,66 @@
+{
+  "work_id": "REF-1b904f5bd377152e5b64",
+  "version_id": "REF-1b904f5bd377152e5b64:v1",
+  "title": "题西平王旧赐屏风",
+  "canonical_body_sha256": "5133a1bb72287ec962de41326a3bc8536979276f6c48a097e6be7c7f86bd7b1f",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "c9c9135bfd8b6a9b085c94ad215b7f4406a9a051a0600972510e91acd1060bd1",
+    "generated_at": "2026-10-25T09:51:48.636235+00:00",
+    "raw_result_sha256": "71367756024cd37c8898f6d5771c9d96d1ea333b8695e64f05c6e903d3786a7b",
+    "batch_run": "batch-00056-c9c9135bfd8b-igmcndjf",
+    "original_sources": [
+      {
+        "title": "题西平王旧赐屏风·原文底本",
+        "url": "https://haitang.app/works/106006",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "这架屏风曾从金门玉阶的宫廷中赐来，屏上百花鲜润，仿佛与尘世隔绝。",
+    "披香殿下，樱桃已经成熟；结绮楼前，芍药正在盛开。",
+    "画着朱鹭的旗帜已随新的仪仗而去，黄鹂却还在旧日池台间沾着露水。",
+    "世间偏偏有这向东流去的水，一旦把君恩的波流送走，就再也不回来了。"
+  ],
+  "annotations": [
+    {
+      "term": "金扉玉砌",
+      "content": "华贵的宫门与玉石台阶，借指宫廷。"
+    },
+    {
+      "term": "鲜湿",
+      "content": "鲜艳润泽，形容屏上花卉如同含露。"
+    },
+    {
+      "term": "披香殿",
+      "content": "宫殿名，诗中用于营造昔日宫廷繁华的景象。"
+    },
+    {
+      "term": "朱鹭",
+      "content": "这里指绘有朱鹭图案的旗帜，属于仪仗之物。"
+    },
+    {
+      "term": "卤簿",
+      "content": "帝王或显贵出行时的仪仗队列。"
+    },
+    {
+      "term": "刚",
+      "content": "偏偏，恰恰。"
+    },
+    {
+      "term": "恩波",
+      "content": "把君王的恩宠比作润泽人的水波。"
+    }
+  ],
+  "background": "题目表明这是一首题写西平王旧日受赐屏风的诗。作品由屏风所关联的宫廷气象写到新仪仗、旧池台，再以流水感叹恩宠不返，兼有咏物与怀旧意味。所给材料不足以确指西平王身份、赐屏经过及具体作年。",
+  "appreciation": "“曾向”一开篇便把屏风放进往昔的时间中，金扉玉砌与鲜湿百花写出受赐之物的华贵。中间两联从宫殿花木展开，再以“新卤簿”对“旧池台”，让仪仗的更替与景物的留存互相映照。鲜活春色未能留住旧日恩荣，反而加深兴衰之感。末联将“恩波”与东流水相连，用水去不返表现君恩难追，使题物之作落在深沉的世事感慨上。"
+}

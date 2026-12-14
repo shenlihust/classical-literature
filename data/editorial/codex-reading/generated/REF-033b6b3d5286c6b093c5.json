@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-033b6b3d5286c6b093c5",
+  "version_id": "REF-033b6b3d5286c6b093c5:v1",
+  "title": "夜下征虏亭",
+  "canonical_body_sha256": "78f8c31091207718b63d0dee76493111cbceef45d5a6b851206d600ad4741b92",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "b38015d01a3db7bf3a870dca114104b1449378bf06235fe51851fc5994562e94",
+    "generated_at": "2026-10-25T09:21:17.819051+00:00",
+    "raw_result_sha256": "a6173999239c4dea359d4a75b06a7f7a7c1ae5eff8554d061929bd9fadf4aa52",
+    "batch_run": "batch-00033-b38015d01a3d-p0cbqzk7",
+    "original_sources": [
+      {
+        "title": "夜下征虏亭·原文底本",
+        "url": "https://haitang.app/works/635335",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "船顺流而下，向广陵驶去，明亮的月光照着征虏亭。",
+    "山花像少女描画得绚丽的面颊，江上的点点灯火像飞动的萤火虫。"
+  ],
+  "annotations": [
+    {
+      "term": "下",
+      "content": "乘船顺水而行。"
+    },
+    {
+      "term": "广陵",
+      "content": "古地名，指今扬州一带。"
+    },
+    {
+      "term": "征虏亭",
+      "content": "诗中月下经过的亭名，位于古代建康一带。"
+    },
+    {
+      "term": "绣颊",
+      "content": "妆饰美丽的面颊，用来比喻山花的绚丽。"
+    },
+    {
+      "term": "江火",
+      "content": "江上船只等处的灯火。"
+    }
+  ],
+  "background": "这首五言绝句写夜间乘船经过征虏亭、顺流前往广陵时的所见。月光、山花与江火构成水上夜行图，诗中未交代同行者、出行缘由和具体年月，相关背景不宜据题目进一步推定。",
+  "appreciation": "首句交代舟行方向，次句以“月明”照出经过的征虏亭，行程与夜色同时展开。后两句接连设喻：山花比作“绣颊”，静景因人的容貌而鲜活；江火比作“流萤”，灯光因舟行与水波显得轻灵流动。山与江、花与火彼此映照，夜景并不幽暗沉重，而呈现明丽的色泽与活泼的动感。全诗不直接抒情，兴致自见于观察和比喻。"
+}

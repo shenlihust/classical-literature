@@ -1,0 +1,72 @@
+{
+  "work_id": "SCH-a3d25b62ae39bfc1b841",
+  "version_id": "SCH-a3d25b62ae39bfc1b841:v1",
+  "title": "芣苢",
+  "canonical_body_sha256": "6bdc22fc96e250275f47df98cded737ab5036bb1dc6c09ee9c06a526827b16a5",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "889a20a029192dd84f9624429368aa6c6cd35a99e1c283be8877d5f2b7c079f9",
+    "generated_at": "2026-10-25T08:57:09.078249+00:00",
+    "raw_result_sha256": "5b419ccbfcbd94665fdca1c5838f56d2c8ee04b7092b772b2f97dcaf9b52f75e",
+    "batch_run": "batch-00016-889a20a02919-lsjs8w48",
+    "original_sources": [
+      {
+        "title": "芣苢·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems_highschool.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "采呀采那车前草，大家动手采起来。",
+    "采呀采那车前草，把它采来收在手里。",
+    "采呀采那车前草，一棵一棵拾取起来。",
+    "采呀采那车前草，顺着茎把籽实一把把捋下来。",
+    "采呀采那车前草，提起衣襟把它兜起来。",
+    "采呀采那车前草，把衣襟掖在腰带间，兜着满满的收获。"
+  ],
+  "annotations": [
+    {
+      "term": "采采",
+      "content": "反复吟唱采集动作，形成劳动歌唱的节奏。"
+    },
+    {
+      "term": "芣苢",
+      "content": "车前草，一种野生草本植物；读fú yǐ。"
+    },
+    {
+      "term": "薄言",
+      "content": "句中的语助成分，用来调节语气和节奏。"
+    },
+    {
+      "term": "有",
+      "content": "取得、收有，指采下后收在手中。"
+    },
+    {
+      "term": "掇",
+      "content": "拾取、摘取；读duō。"
+    },
+    {
+      "term": "捋",
+      "content": "用手顺着茎成把地取下籽实；读luō。"
+    },
+    {
+      "term": "袺",
+      "content": "提起衣襟兜东西；读jié。"
+    },
+    {
+      "term": "襭",
+      "content": "把衣襟掖在腰带间，用来兜东西；读xié。"
+    }
+  ],
+  "background": "这是一首以采集芣苢为内容的古代歌谣，属于《诗经》中的作品。全文反复咏唱同一对象，依次写采摘、拾取、捋取和用衣襟盛装，具有便于集体歌唱的形式。正文未说明采集者身份、采集用途及具体时地，不宜据此编定某一种生活仪式。",
+  "appreciation": "全诗几乎不作景物描绘，也不直接说喜悦，却凭动作更替形成生动过程。“采”“有”先点出采集与取得，“掇”“捋”让手上的动作逐渐具体，“袺”“襭”则显示收获增多，已须借衣襟盛装。每段不变的“采采芣苢，薄言”构成稳定节拍，变化的单字又推动内容向前。读来仿佛歌声随着双手的劳动反复响起，轻快节奏与越来越充实的收获共同传达出劳动中的满足。"
+}

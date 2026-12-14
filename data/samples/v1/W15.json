@@ -1,0 +1,727 @@
+{
+  "id": "W15",
+  "title": "渔家傲·秋思",
+  "author_ids": [
+    "P04"
+  ],
+  "kind": "ci",
+  "form": "词",
+  "tune": "渔家傲",
+  "status": "draft",
+  "revision": 2,
+  "script": "Hans",
+  "composition_date": null,
+  "version": {
+    "id": "W15-v1",
+    "primary_source_id": "SW15",
+    "supporting_source_ids": [],
+    "display_text": "塞下秋来风景异，衡阳雁去无留意。四面边声连角起，千嶂里，长烟落日孤城闭。\n浊酒一杯家万里，燕然未勒归无计。羌管悠悠霜满地，人不寐，将军白发征夫泪。",
+    "transform_note": "简体转写，标点和段落按阅读结构整理。按范仲淹条目十句分上下阕；秋思为展示题名的一部分，词牌单独记录。补入现代标点。",
+    "review_status": "needs_editor_review"
+  },
+  "segments": [
+    {
+      "id": "W15-v1-title",
+      "version_id": "W15-v1",
+      "parent_id": null,
+      "kind": "title",
+      "ordinal": 0,
+      "text": "渔家傲·秋思"
+    },
+    {
+      "id": "W15-v1-p1",
+      "version_id": "W15-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 1,
+      "text": "塞下秋来风景异，衡阳雁去无留意。四面边声连角起，千嶂里，长烟落日孤城闭。"
+    },
+    {
+      "id": "W15-v1-p1-s1",
+      "version_id": "W15-v1",
+      "parent_id": "W15-v1-p1",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "塞下秋来风景异，衡阳雁去无留意。"
+    },
+    {
+      "id": "W15-v1-p1-s2",
+      "version_id": "W15-v1",
+      "parent_id": "W15-v1-p1",
+      "kind": "sentence",
+      "ordinal": 2,
+      "text": "四面边声连角起，千嶂里，长烟落日孤城闭。"
+    },
+    {
+      "id": "W15-v1-p2",
+      "version_id": "W15-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 2,
+      "text": "浊酒一杯家万里，燕然未勒归无计。羌管悠悠霜满地，人不寐，将军白发征夫泪。"
+    },
+    {
+      "id": "W15-v1-p2-s1",
+      "version_id": "W15-v1",
+      "parent_id": "W15-v1-p2",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "浊酒一杯家万里，燕然未勒归无计。"
+    },
+    {
+      "id": "W15-v1-p2-s2",
+      "version_id": "W15-v1",
+      "parent_id": "W15-v1-p2",
+      "kind": "sentence",
+      "ordinal": 2,
+      "text": "羌管悠悠霜满地，人不寐，将军白发征夫泪。"
+    }
+  ],
+  "pronunciations": [
+    {
+      "segment_id": "W15-v1-title",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "ai_authored",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "渔",
+          "reading": "yú"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "家",
+          "reading": "jiā"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "傲",
+          "reading": "ào"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "秋",
+          "reading": "qiū"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "思",
+          "reading": "sī"
+        }
+      ]
+    },
+    {
+      "segment_id": "W15-v1-p1-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "塞",
+          "reading": "sài"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "下",
+          "reading": "xià"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "秋",
+          "reading": "qiū"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "来",
+          "reading": "lái"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "风",
+          "reading": "fēng"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "景",
+          "reading": "jǐng"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "异",
+          "reading": "yì"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "衡",
+          "reading": "héng"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "阳",
+          "reading": "yáng"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "雁",
+          "reading": "yàn"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "去",
+          "reading": "qù"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "无",
+          "reading": "wú"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "留",
+          "reading": "liú"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "意",
+          "reading": "yì"
+        }
+      ]
+    },
+    {
+      "segment_id": "W15-v1-p1-s2",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "四",
+          "reading": "sì"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "面",
+          "reading": "miàn"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "边",
+          "reading": "biān"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "声",
+          "reading": "shēng"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "连",
+          "reading": "lián"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "角",
+          "reading": "jiǎo"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "起",
+          "reading": "qǐ"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "千",
+          "reading": "qiān"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "嶂",
+          "reading": "zhàng"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "里",
+          "reading": "lǐ"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "长",
+          "reading": "cháng"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "烟",
+          "reading": "yān"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "落",
+          "reading": "luò"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "char": "日",
+          "reading": "rì"
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "char": "孤",
+          "reading": "gū"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "char": "城",
+          "reading": "chéng"
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "char": "闭",
+          "reading": "bì"
+        }
+      ]
+    },
+    {
+      "segment_id": "W15-v1-p2-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "浊",
+          "reading": "zhuó"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "酒",
+          "reading": "jiǔ"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "一",
+          "reading": "yī"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "杯",
+          "reading": "bēi"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "家",
+          "reading": "jiā"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "万",
+          "reading": "wàn"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "里",
+          "reading": "lǐ"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "燕",
+          "reading": "yān"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "然",
+          "reading": "rán"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "未",
+          "reading": "wèi"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "勒",
+          "reading": "lè"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "归",
+          "reading": "guī"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "无",
+          "reading": "wú"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "计",
+          "reading": "jì"
+        }
+      ]
+    },
+    {
+      "segment_id": "W15-v1-p2-s2",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "羌",
+          "reading": "qiāng"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "管",
+          "reading": "guǎn"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "悠",
+          "reading": "yōu"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "悠",
+          "reading": "yōu"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "霜",
+          "reading": "shuāng"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "满",
+          "reading": "mǎn"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "地",
+          "reading": "dì"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "人",
+          "reading": "rén"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "不",
+          "reading": "bù"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "寐",
+          "reading": "mèi"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "将",
+          "reading": "jiāng"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "军",
+          "reading": "jūn"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "白",
+          "reading": "bái"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "char": "发",
+          "reading": "fà"
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "char": "征",
+          "reading": "zhēng"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "char": "夫",
+          "reading": "fū"
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "char": "泪",
+          "reading": "lèi"
+        }
+      ]
+    }
+  ],
+  "teaching": [
+    {
+      "id": "W15-v1-tr1",
+      "kind": "translation",
+      "content": "边塞秋天来临，景象与内地不同，南飞衡阳的大雁毫不留恋地离去。四面边地的声响与军中号角一同响起，重重山岭之间，烟雾绵延，夕阳西落，孤城紧闭。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W15-v1-p1-s1",
+          "start": 0,
+          "end": 16
+        },
+        {
+          "segment_id": "W15-v1-p1-s2",
+          "start": 0,
+          "end": 20
+        }
+      ]
+    },
+    {
+      "id": "W15-v1-tr2",
+      "kind": "translation",
+      "content": "面对一杯浊酒，思念万里之外的家；功业尚未完成，还没有办法回乡。羌笛声悠长，寒霜铺满地面，人们不能入睡，将军已添白发，戍守的将士也流下思乡之泪。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W15-v1-p2-s1",
+          "start": 0,
+          "end": 16
+        },
+        {
+          "segment_id": "W15-v1-p2-s2",
+          "start": 0,
+          "end": 20
+        }
+      ]
+    },
+    {
+      "id": "W15-v1-note1",
+      "kind": "annotation",
+      "term": "塞下",
+      "content": "边塞地区，塞读sài。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W15-v1-p1-s1",
+          "start": 0,
+          "end": 2
+        }
+      ]
+    },
+    {
+      "id": "W15-v1-note2",
+      "kind": "annotation",
+      "term": "角",
+      "content": "军中号角，读jiǎo。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W15-v1-p1-s2",
+          "start": 5,
+          "end": 6
+        }
+      ]
+    },
+    {
+      "id": "W15-v1-note3",
+      "kind": "annotation",
+      "term": "嶂",
+      "content": "像屏障一样的山峰，读zhàng。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W15-v1-p1-s2",
+          "start": 9,
+          "end": 10
+        }
+      ]
+    },
+    {
+      "id": "W15-v1-note4",
+      "kind": "annotation",
+      "term": "燕然未勒",
+      "content": "借东汉窦宪燕然勒石的典故，表示边事未平、功业未成；燕读yān，勒读lè。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W15-v1-p2-s1",
+          "start": 8,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": "W15-v1-note5",
+      "kind": "annotation",
+      "term": "羌管",
+      "content": "羌笛。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W15-v1-p2-s2",
+          "start": 0,
+          "end": 2
+        }
+      ]
+    },
+    {
+      "id": "W15-v1-note6",
+      "kind": "annotation",
+      "term": "寐",
+      "content": "睡着，读mèi。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W15-v1-p2-s2",
+          "start": 10,
+          "end": 11
+        }
+      ]
+    },
+    {
+      "id": "W15-v1-guide",
+      "kind": "guide",
+      "content": "上阕集中写边城秋景，下阕写守边人的乡思与责任。不要把“无计”只读成个人无能，它与“燕然未勒”相连，写的是战事未了、难以归家的处境。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W15-v1-p1",
+          "start": 0,
+          "end": 36
+        },
+        {
+          "segment_id": "W15-v1-p2",
+          "start": 0,
+          "end": 36
+        }
+      ]
+    },
+    {
+      "id": "W15-v1-background",
+      "kind": "background",
+      "content": "《渔家傲·秋思》通常联系范仲淹1040年代经营西北边防的经历，具体作年不必固定为某一天。北宋与西夏的军事冲突，是词中孤城、征人和功业未成的现实背景。渔家傲是词牌，并不说明内容写渔民；这首词写的是边地秋景与军中感受。\n\n燕然未勒借东汉窦宪勒石燕然山记功的典故，表示战功未成。理解这层意思，才能看见思乡之外的责任压力：不是不想归，而是仍有未完成之事。",
+      "method": "ai_synthesized_from_chinese_references",
+      "status": "draft",
+      "source_ids": [
+        "EW15",
+        "EW15B"
+      ],
+      "anchors": [
+        {
+          "segment_id": "W15-v1-title",
+          "start": 0,
+          "end": 6
+        }
+      ]
+    },
+    {
+      "id": "W15-v1-appreciation",
+      "kind": "appreciation",
+      "content": "起句先说异，再让大雁、边声、号角、群山、长烟、落日和闭城逐项解释这种差异。景物越来越集中，最后落到孤城闭，开阔空间反而使城中人的孤立更加突出。大雁可以南去，守城的人却必须留下，这一对照在未明说之前已开始形成。\n\n下片以一杯浊酒对万里家山，眼前可握住的东西很少，心中牵挂的距离却极远。归无计并非没有路线，而与未勒的功业相连。情绪因此具有拉扯：家在召唤，职责却不允许轻易离开。\n\n羌管与霜把难眠之夜写得更深、更冷，结尾将军白发征夫泪把不同身份的人放在一起。将军与士卒各有责任和遭际，却共享长期戍守的消耗。英雄气概没有排除疲惫与眼泪，反而因为承认这些代价而更加真实。\n\n这首词不宜只归纳成豪迈报国，也不宜只读成消极思乡。它的力量来自两者不能轻易调和：守边者必须承担责任，同时仍是会老、会想家的人。沿着景物收拢到孤城，再从孤城进入不眠的人心，便能读出篇章的推进。",
+      "method": "ai_synthesized_from_chinese_references",
+      "status": "draft",
+      "source_ids": [
+        "EW15",
+        "EW15B"
+      ],
+      "anchors": [
+        {
+          "segment_id": "W15-v1-title",
+          "start": 0,
+          "end": 6
+        }
+      ]
+    }
+  ],
+  "proofreading": {
+    "status": "completed",
+    "reviewer_kind": "ai",
+    "reviewed_on": "2026-10-24",
+    "scope": [
+      "固定版本古代原文对照",
+      "全篇逐字拼音语境校读",
+      "逐段译文、注释和导读复核"
+    ],
+    "source_ids": [
+      "SW15"
+    ],
+    "notes": [
+      "按范仲淹条目十句分上下阕；秋思为展示题名的一部分，词牌单独记录。补入现代标点。",
+      "注音初稿来自pypinyin 0.55.0，语境覆盖见editorial/pinyin-context-overrides.json；未经过人工终审。"
+    ],
+    "publication_status": "unpublished"
+  }
+}

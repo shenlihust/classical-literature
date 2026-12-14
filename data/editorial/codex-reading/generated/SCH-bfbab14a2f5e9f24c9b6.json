@@ -1,0 +1,75 @@
+{
+  "work_id": "SCH-bfbab14a2f5e9f24c9b6",
+  "version_id": "SCH-bfbab14a2f5e9f24c9b6:v1",
+  "title": "孙权劝学",
+  "canonical_body_sha256": "2fc6b91043052a78c9b93eb0c57b211b1e8dbc5ce625ae4e1a98e1f7244b8be4",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "d04d5e51ef8a5e0fd6ee3cf3e30c2a3ddc3faf498f1806a835fc6a55ffa9215c",
+    "generated_at": "2026-10-25T09:02:20.455888+00:00",
+    "raw_result_sha256": "af800e408d81982f8b9491beac1aef99daec32792ce38bc69b2786420d4c8af8",
+    "batch_run": "batch-00020-d04d5e51ef8a-ispfumko",
+    "original_sources": [
+      {
+        "title": "孙权劝学·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "起初，孙权对吕蒙说：“你如今身居要职，掌管事务，不能不学习！”",
+    "吕蒙以军中事务繁多为理由推辞。",
+    "孙权说：“我难道想让你钻研儒家经典，做专掌经学的博士吗？只是应当广泛阅读，了解过去的事情罢了。",
+    "你说事务多，谁比得上我呢？",
+    "我经常读书，自己认为得到的益处很大。”",
+    "吕蒙于是开始学习。",
+    "等到鲁肃经过寻阳，同吕蒙议论事情时，非常吃惊地说：“你现在的才干谋略，已经不再是当年吴地的那个阿蒙了！”",
+    "吕蒙说：“读书人分别几天，就应当用新的眼光看待，老兄怎么这么晚才看清这一点呢！”",
+    "鲁肃于是拜见吕蒙的母亲，与吕蒙结为朋友，然后告别离去。"
+  ],
+  "annotations": [
+    {
+      "term": "当涂",
+      "content": "当权、处在重要职位上。"
+    },
+    {
+      "term": "孤",
+      "content": "古代王侯的自称，这里是孙权自称。"
+    },
+    {
+      "term": "治经",
+      "content": "研究儒家经典。"
+    },
+    {
+      "term": "博士",
+      "content": "古代专掌经学传授的官职，并非现代学位。"
+    },
+    {
+      "term": "涉猎",
+      "content": "广泛阅读，不必逐字深入钻研。"
+    },
+    {
+      "term": "见往事",
+      "content": "了解过去的历史事情。“见”指了解。"
+    },
+    {
+      "term": "刮目相待",
+      "content": "用新的眼光看待，改变原来的认识。"
+    },
+    {
+      "term": "大兄",
+      "content": "对年长同辈的敬称，这里指鲁肃。"
+    }
+  ],
+  "background": "本篇是以三国时期孙权、吕蒙、鲁肃为人物的史传叙事，围绕劝学及学习后的变化展开。孙权说明读书要求，鲁肃的惊叹和结友则从侧面表现吕蒙进步。所给材料未交代事件的具体年月，不宜补入细密的历史时间线。",
+  "appreciation": "文章把重点放在两场对话上。孙权先以“不可不学”指出职责要求，再用“岂欲”“但当”降低吕蒙对学习的畏难心理，最后以自己常读书回应“多务”的推辞，劝说层层推进。学习过程只用“乃始就学”带过，成果却由鲁肃的“大惊”显现，避免直接夸赞。吕蒙的回答既自信又带亲近的诙谐，末尾拜母结友则把口头认可落实为行动，使学习改变人的主题更加可信。"
+}

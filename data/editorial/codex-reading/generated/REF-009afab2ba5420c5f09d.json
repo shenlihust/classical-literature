@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-009afab2ba5420c5f09d",
+  "version_id": "REF-009afab2ba5420c5f09d:v1",
+  "title": "南歌子·湖景和前韵",
+  "canonical_body_sha256": "835ce8ec944f9c59ba7eed345ec4e1141f2f966ac000da72a0aa3b888efb266a",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "1dcb0c17653ce3d8c90dcb055c06aa936aea32676cb0eda294a1fb95687c2d4f",
+    "generated_at": "2026-10-25T09:18:28.145051+00:00",
+    "raw_result_sha256": "d5aa310ef1b8fc78ff2e4df895abc9bb4ff3e2b08a97a3a1e8b92100083a1196",
+    "batch_run": "batch-00031-1dcb0c17653c-a9480ufr",
+    "original_sources": [
+      {
+        "title": "南歌子·湖景和前韵·原文底本",
+        "url": "https://haitang.app/works/630581",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "古老湖岸旁的青色葑草被清除，新疏的水渠流动着碧绿清水。将会看到湖光映满万家楼阁；请记住，日后若有人扶着路旁之物来到这里，也会像走入西州那样，因追念故人而悲伤。",
+    "佳节正连着梅雨时节，我愿将余生寄托在一叶小舟上。只把菱角和鸡头米留下，再有那铺满千顷水面的明亮月色，也一并留给人们。"
+  ],
+  "annotations": [
+    {
+      "term": "青葑",
+      "content": "湖中青绿的葑草及其结成的草根浮土，容易壅塞水面。"
+    },
+    {
+      "term": "会看",
+      "content": "将会看到，带有对未来景象的期待。"
+    },
+    {
+      "term": "扶路",
+      "content": "扶着路旁之物行走，这里与西州典故相连，含醉后行路之意。"
+    },
+    {
+      "term": "西州",
+      "content": "用羊昙经过西州门追悼谢安的典故，寄寓日后见景怀人的感情。"
+    },
+    {
+      "term": "鸡头",
+      "content": "芡实的俗称，即鸡头米，是湖中所产的食物。"
+    },
+    {
+      "term": "一时",
+      "content": "一并、一起。"
+    }
+  ],
+  "background": "题目中的“湖景”“和前韵”表明这是一首依前作韵脚写湖景的词。正文写清除葑草、疏通水渠，想象湖光照耀城中楼阁，又以舟居、湖产与明月寄托去留之意。具体唱和对象、写作日期以及相关工程经过，所给材料不足以确定。",
+  "appreciation": "上片“开”“走”两个动词写出湖渠由壅塞而疏畅，“光满万家楼”则把水景推向全城，呈现明亮开阔的愿景。紧接着的西州典故忽添追念之悲，使眼前建设与日后怀人相连。下片从佳节梅雨转入“馀生寄叶舟”，流露飘然归去的心意。结尾列举菱角、鸡头和千顷月色，前者亲切可食，后者清旷无边；一个“留”字把眷恋化作赠予，既见洒脱，也见对湖山与人情的珍重。"
+}

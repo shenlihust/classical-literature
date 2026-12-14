@@ -1,0 +1,61 @@
+{
+  "work_id": "SCH-74337e0a562c23899cb9",
+  "version_id": "SCH-74337e0a562c23899cb9:v1",
+  "title": "浣溪沙·身向云山那畔行",
+  "canonical_body_sha256": "796af2f26654961953df1315b136054f280ad6a891fa0412391151ae2ecc247c",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "7961b007ce938f6ca0e45f317d80241873c5cfedc516d859a62a9fbdde9fdc62",
+    "generated_at": "2026-10-25T08:47:14.703079+00:00",
+    "raw_result_sha256": "f938b1c25cac1369071c20042a54959513bc2b6357e3de992cfaf18f46457373",
+    "batch_run": "batch-00009-7961b007ce93-_49mx_ns",
+    "original_sources": [
+      {
+        "title": "浣溪沙·身向云山那畔行·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "我向着云雾缭绕的山那边走去，呼啸的北风把马的嘶鸣声吹得断断续续。置身深秋的遥远边塞，叫人如何承受这般情怀！",
+    "一抹傍晚的烟霭笼罩着荒凉的戍守营垒，低斜的太阳离地仿佛只有半竿高，映照着古老的关城。",
+    "从古到今积下的深沉憾恨，究竟什么时候才能平息！"
+  ],
+  "annotations": [
+    {
+      "term": "那畔",
+      "content": "那边，那一侧。"
+    },
+    {
+      "term": "吹断",
+      "content": "写风声猛烈，使马嘶听来断续难辨。"
+    },
+    {
+      "term": "若为情",
+      "content": "如何承受这样的情怀，含有难以排遣之意。"
+    },
+    {
+      "term": "戍垒",
+      "content": "边防驻军的营垒。"
+    },
+    {
+      "term": "半竿",
+      "content": "用竹竿的高度形容落日低垂。"
+    },
+    {
+      "term": "幽恨",
+      "content": "深藏心中的憾恨、愁苦。"
+    }
+  ],
+  "background": "这首《浣溪沙》以深秋赴边途中所见为内容，写北风、马嘶、荒垒与旧关，具有鲜明的边塞行旅色彩。词中的情绪从个人旅愁扩展到古今共有的憾恨。材料未说明这次行程的具体时间、路线与事由，不宜据此补定。",
+  "appreciation": "起句以“身向”写人正在行进，云山却显得遥远迷蒙；“吹断马嘶声”把强劲北风落实到听觉，边地的寒苦由此可感。“若为情”直接提出情感难题，下片却先以两幅暮景承接：一抹晚烟、半竿斜日，分别笼罩荒垒与旧城。量词使景物显得稀薄低沉，“荒”“旧”又引出时间的沉积。末句骤然推向“古今”，个人行旅之愁遂扩展为对边塞历史的深长感慨。"
+}

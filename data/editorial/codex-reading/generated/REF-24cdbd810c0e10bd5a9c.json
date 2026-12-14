@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-24cdbd810c0e10bd5a9c",
+  "version_id": "REF-24cdbd810c0e10bd5a9c:v1",
+  "title": "木兰花令·次马中玉韵",
+  "canonical_body_sha256": "3a88a88a2892368969d78fc0edd06da0f02b0496be7ae21145778898cc78d3bd",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "2d8c907c873e7ecb340f34f5e26299ba379621f51dd90d8811e5905b6e2e215d",
+    "generated_at": "2026-10-25T10:05:53.971168+00:00",
+    "raw_result_sha256": "271ebce9b74dde1a0cc2fdf79a89295abdb56eb4f237ff5d6ab55106086bc92f",
+    "batch_run": "batch-00066-2d8c907c873e-ldy6rxlw",
+    "original_sources": [
+      {
+        "title": "木兰花令·次马中玉韵·原文底本",
+        "url": "https://haitang.app/works/630596",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "我知道你有神仙般的风骨，不受寒暑变化的拘束，即使千年才相逢一次，也仿佛只是早晚之间。偏偏故意说出离别的话来惹佳人伤心，是想看看她那梨花带雨般的含泪模样。",
+    "落花已经随着旋风飘走，花本来无意离去，只是黄莺独自在那里哀诉。明天沿归路走向下塘西边，就再也看不见这莺啼花落的地方了。"
+  ],
+  "annotations": [
+    {
+      "term": "仙骨",
+      "content": "神仙般超脱尘俗的风骨，用来赞许对方。"
+    },
+    {
+      "term": "旦暮",
+      "content": "早晚之间，形容时间短暂。"
+    },
+    {
+      "term": "故",
+      "content": "故意，特意。"
+    },
+    {
+      "term": "梨花枝上雨",
+      "content": "以沾雨的梨花比喻佳人含泪的容颜。"
+    },
+    {
+      "term": "回风",
+      "content": "回旋的风。"
+    },
+    {
+      "term": "无心",
+      "content": "并非有意如此，此处说花并无主动离去的意愿。"
+    }
+  ],
+  "background": "题目说明这是一首先依马中玉原韵写成的唱和词。正文围绕离别展开，既有对友人超逸风骨的称许，也有佳人落泪和归途想象。下塘是词中所涉地点，但现有材料不足以确定具体行程、人物关系及写作年月。",
+  "appreciation": "上片先以“仙骨”“千载”把相逢放到超脱时间的尺度中，随后却写“别语”惹泪，显出旷达言语与离情之间的张力。“梨花枝上雨”使人物泪容转化为花的意象。下片接以落花与黄莺，“花本无心莺自诉”把不得不去与不忍分别分别寄托于花、鸟。结尾预想明日归路，连眼前可供伤感的景物也将不见，情绪由眼前惜别推进到别后的空落。"
+}

@@ -1,0 +1,57 @@
+{
+  "work_id": "SCH-c3eb593ebbd2e18b46b9",
+  "version_id": "SCH-c3eb593ebbd2e18b46b9:v1",
+  "title": "三五七言 / 秋风词",
+  "canonical_body_sha256": "979ce202e7d6d9a5690e6144c4fb5206e180189056f5561034952d6a23aafb90",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "6eb7be3ea2bd7cd07a71bcdbc8db42c20e95e16e9ce075b2dd8e0350f81a6cc5",
+    "generated_at": "2026-10-25T09:05:08.910680+00:00",
+    "raw_result_sha256": "cf4a0b47d25ccc500d79e599b0fd4f587da6ac849c79080a60156a26aff2f781",
+    "batch_run": "batch-00022-6eb7be3ea2bd-h3cdxfwo",
+    "original_sources": [
+      {
+        "title": "三五七言 / 秋风词·原文底本",
+        "url": "https://haitang.app/works/11147",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "秋风清凉，秋夜的月亮明亮。",
+    "落叶被风吹得聚在一起，又四散开来；寒鸦刚刚栖定，又受到惊扰。",
+    "心中这样思念着你，却不知哪一天才能相见；在这样的时刻、这样的夜里，实在难以承受这份相思之情！"
+  ],
+  "annotations": [
+    {
+      "term": "清",
+      "content": "清凉，写秋风给人的感受。"
+    },
+    {
+      "term": "聚还散",
+      "content": "聚拢以后又散开，写落叶随风飘动的反复。"
+    },
+    {
+      "term": "寒鸦",
+      "content": "秋寒中的乌鸦，带有清冷的季节意味。"
+    },
+    {
+      "term": "栖复惊",
+      "content": "刚停落栖息，又受到惊扰。"
+    },
+    {
+      "term": "难为情",
+      "content": "难以承受心中的情感，这里指相思令人痛苦难耐，并非现代口语中害羞的意思。"
+    }
+  ],
+  "background": "这篇以秋风、秋月、落叶和寒鸦构成夜景，随后转入盼望相见的相思之情。“三五七言”点明句式由三言、五言递进到七言的安排，形式与情绪展开相配合。所给正文没有说明思念对象的身份，也不能确定作品的具体写作时间和地点。",
+  "appreciation": "开头两个三字句分别写风与月，节奏短促清晰，先建立清冷明净的秋夜。接着五字句加入落叶与寒鸦，“聚还散”“栖复惊”都有反复不定的动态，使静夜显出难以安顿的气息，也暗合相思者的心绪。末尾扩展为七字句，终于从景物转为直接抒情：先问相见何日，再叹今夜难熬。句子由短渐长，情感由含蓄到迫切；“何日”的遥远与“此时此夜”的切近相对，把等待的痛楚凝聚在当下。"
+}

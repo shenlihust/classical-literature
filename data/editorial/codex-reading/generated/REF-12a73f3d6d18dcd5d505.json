@@ -1,0 +1,52 @@
+{
+  "work_id": "REF-12a73f3d6d18dcd5d505",
+  "version_id": "REF-12a73f3d6d18dcd5d505:v1",
+  "title": "长干行 其二",
+  "canonical_body_sha256": "b7f0018b233bf54cbab97bc657372e544a09e09381324fed239d7fe610376c66",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "c2746ff6897d4150985e4a42e32271b4d83ea443fa31d9a572fa35a842f6d6bf",
+    "generated_at": "2026-10-25T09:38:54.642719+00:00",
+    "raw_result_sha256": "3144bb138649fc98cd290eb5af1e5b1664c8815fe201c0b3226f8803858fb703",
+    "batch_run": "batch-00048-c2746ff6897d-prt40ns0",
+    "original_sources": [
+      {
+        "title": "长干行 其二·原文底本",
+        "url": "https://haitang.app/works/10649",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "我家靠近九江的水边，平日就在九江一带来来往往。",
+    "我们同是长干地方的人，从小却一直不认识。"
+  ],
+  "annotations": [
+    {
+      "term": "临",
+      "content": "靠近、邻接。"
+    },
+    {
+      "term": "九江",
+      "content": "诗中指人物居住、往来的江水区域，不宜仅据本篇等同于今天某一行政区。"
+    },
+    {
+      "term": "长干",
+      "content": "地名，今南京一带的古代居民聚居区。"
+    },
+    {
+      "term": "生小",
+      "content": "从小，自幼。"
+    }
+  ],
+  "background": "《长干行》以江边生活和人物对话见长，这一首采用自述口吻，交代居处与往来范围，再说彼此同乡却未曾相识。短短四句保留了相逢时自然问答的意味。所给材料没有完整交代对话双方及相逢经过，具体情境不宜过度补足。",
+  "appreciation": "前两句两次出现“九江”，语言近于口头交谈，既回答家在何处，也显出沿江来往的生活状态。“同是长干人”忽然拉近双方距离，末句“生小不相识”又添上一层意外：乡里如此相近，人生却直到此刻才相接。全诗没有直说惊喜或亲切，而让情味从“同是”与“不相识”的转折中自然生出。四句短语构成一个完整而含蓄的相逢瞬间。"
+}

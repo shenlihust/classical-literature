@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-142341632902561886b9",
+  "version_id": "REF-142341632902561886b9:v1",
+  "title": "鹧鸪天·正月十一日观灯",
+  "canonical_body_sha256": "a97b1899bf9f2dd475bbb1576233b2397ac1af0bae8688efa6613e8338f5f8fb",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "3ab464f86225f073ed0088a817414211118e2823798dcff7bb45129270babd6d",
+    "generated_at": "2026-10-25T09:41:54.361440+00:00",
+    "raw_result_sha256": "f19a06ebd4b5d0baa8ad28331abb339f60a11fe8eeec30f878409f79d5fb85d9",
+    "batch_run": "batch-00049-3ab464f86225-5zafau7s",
+    "original_sources": [
+      {
+        "title": "鹧鸪天·正月十一日观灯·原文底本",
+        "url": "https://haitang.app/works/11402",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "正是可以尽情观赏街巷风光的时候，纱笼灯还没有出门，马儿已经先嘶叫起来。我这白头居士没有喝道护卫的随从，身边只有一个骑在肩头的小女儿相伴。",
+    "花灯摆满街市，月光洒上衣裳；年轻时的那些情事，如今回想起来令人悲伤。沙河塘边春寒已不算深，我看过来往游人，便慢慢地回家。"
+  ],
+  "annotations": [
+    {
+      "term": "笼纱",
+      "content": "以纱罩住的灯，指夜间出行所用的灯笼。"
+    },
+    {
+      "term": "呵殿",
+      "content": "出行时在前喝道、在后护卫的随从。"
+    },
+    {
+      "term": "乘肩",
+      "content": "骑在大人的肩头。"
+    },
+    {
+      "term": "花满市",
+      "content": "花灯布满街市，写观灯时灯彩繁盛的景象。"
+    },
+    {
+      "term": "月侵衣",
+      "content": "月光渐渐洒满衣裳，写人在月下停留的情景。"
+    }
+  ],
+  "background": "题目注明正月十一日观灯，属于元宵节前的灯市游赏。词中写街巷灯彩、出行人马，以及白头居士带着小女儿看灯的情景，并由眼前节日引出少年旧事。正文出现沙河塘地名，但不足以确定此次观灯的具体年份和旧事情由。",
+  "appreciation": "上片先用“马先嘶”写出节日将出的兴奋，再把热闹场面收束到白头居士与肩头小女，亲昵之中又显出清简。“花满市，月侵衣”以两句短语铺开灯与月的明亮，紧接“少年情事老来悲”，使盛景成为触发年华之感的契机。结尾不继续倾诉，只写春寒渐浅、观看游人和缓缓归去。“缓缓”既是脚步，也是情绪的沉落，让繁华过后的惆怅留在平静动作里。"
+}

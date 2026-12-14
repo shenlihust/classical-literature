@@ -1,0 +1,62 @@
+{
+  "work_id": "REF-1b6d58869e21c54851b1",
+  "version_id": "REF-1b6d58869e21c54851b1:v1",
+  "title": "利州南渡",
+  "canonical_body_sha256": "37452beabe31acdc9c6fc57fb333a642e248573afa01994ff82e709d339120d8",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "c9c9135bfd8b6a9b085c94ad215b7f4406a9a051a0600972510e91acd1060bd1",
+    "generated_at": "2026-10-25T09:51:48.635285+00:00",
+    "raw_result_sha256": "f7ae1ff2ec0faab5ad2cfec9cfd519e7d13aa5c3d13e9b42caa5dd2e22c5c5b2",
+    "batch_run": "batch-00056-c9c9135bfd8b-igmcndjf",
+    "original_sources": [
+      {
+        "title": "利州南渡·原文底本",
+        "url": "https://haitang.app/works/10626",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "天空与江水清淡宁静，映着西斜的阳光；曲折的洲岛一片苍茫，与青翠的山色相连接。",
+    "水波上的渡船里传来马的嘶鸣，人们望着船划去；柳树旁的人歇息着，等待渡船回来。",
+    "几丛沙草间，一群鸥鸟飞散；辽阔的江边田野上，一只白鹭凌空飞过。",
+    "谁能懂得我想乘舟追寻范蠡的心意，在五湖烟水之间独自忘却世俗的机心呢？"
+  ],
+  "annotations": [
+    {
+      "term": "澹然",
+      "content": "恬静清淡的样子，形容水天景色。"
+    },
+    {
+      "term": "翠微",
+      "content": "青翠幽深的山色。"
+    },
+    {
+      "term": "棹",
+      "content": "船桨，这里借指渡船。"
+    },
+    {
+      "term": "江田",
+      "content": "江边的田野。"
+    },
+    {
+      "term": "范蠡",
+      "content": "春秋时人物，后世常以其功成泛舟五湖的形象寄托退隐之志。"
+    },
+    {
+      "term": "忘机",
+      "content": "忘却计较利害得失的机心。"
+    }
+  ],
+  "background": "诗题点出利州南渡，正文围绕日暮渡口展开，既写水天、洲岛和山色，也写渡船、人马及候渡者。尾联借范蠡泛舟五湖的形象寄托远离世俗机心的愿望。所给材料不足以确定具体作年及此次行旅的缘由。",
+  "appreciation": "首联以斜晖、曲岛、翠微构成水天相接的远景，定下宁静而苍茫的基调。颔联加入马嘶、船去和人待，渡口的声息与往来使画面生动；颈联再由群鸥飞散转到一鹭独飞，视野开阔，节奏渐趋疏静。末联从实景转入范蠡的典故，江上行舟由日常交通化为精神上的退身远游。全诗的清旷景色，也因此带上了摆脱世俗牵扰的意味。"
+}

@@ -1,0 +1,62 @@
+{
+  "work_id": "REF-1eb94d64bb001d4e25bb",
+  "version_id": "REF-1eb94d64bb001d4e25bb:v1",
+  "title": "初出城留别",
+  "canonical_body_sha256": "55d7f536b75eb8ddc11edfa87df4f38d3eeb81caa8e467e428f44f426d82385f",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "15b4dc2d4fd99f8caf4c2452ac4893aeed0d25dc54968b05b629fa2947359380",
+    "generated_at": "2026-10-25T09:56:43.886912+00:00",
+    "raw_result_sha256": "eecd55015c8d8b95c21b101e08db5c9041ab928e11edb9946e04124466950809",
+    "batch_run": "batch-00060-15b4dc2d4fd9-o0gnnlti",
+    "original_sources": [
+      {
+        "title": "初出城留别·原文底本",
+        "url": "https://haitang.app/works/11433",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "早晨从皇宫归来，傍晚便出了城东的城门。",
+    "不要只说这里是城东的道路，它已经是通往江南的路了。",
+    "扬起马鞭，车马聚集着启程；我挥手告别亲人和老朋友。",
+    "我这一生本没有固定的故乡，心能安定的地方，就是我的归宿。"
+  ],
+  "annotations": [
+    {
+      "term": "紫禁",
+      "content": "皇帝居住的宫禁。"
+    },
+    {
+      "term": "青门",
+      "content": "借指京城东面的城门。"
+    },
+    {
+      "term": "陌",
+      "content": "道路，此处指城东郊外的路。"
+    },
+    {
+      "term": "簇",
+      "content": "聚集、簇拥，写启程时车马相聚的情景。"
+    },
+    {
+      "term": "亲故",
+      "content": "亲人和旧友。"
+    },
+    {
+      "term": "无乡",
+      "content": "没有固定不变的故乡，是诗人面对离别的自我宽解。"
+    }
+  ],
+  "background": "这是一首出城启程时留赠亲友的告别诗。正文写诗人从宫禁归来后出东门，踏上通往江南的道路，与亲故挥手作别。作品着重呈现启程这一刻的心理调适。材料未说明此次远行的具体任职缘由、年份与最终目的地，不宜补定。",
+  "appreciation": "“朝”与“暮”、“归”与“出”紧密相对，把生活的转折压缩在一天之内。第二联提醒读者：脚下看似熟悉的城东道路，已经连接遥远江南，离意由此展开。扬鞭与挥手并写，一面催动行程，一面牵住亲情。结尾不再铺写路途，而以“心安是归处”回应漂泊，将故乡由地理所在转为内心安顿，语气平静，仍能见出告别时的自我劝解。"
+}

@@ -1,0 +1,12 @@
+.jump, .jump label { display: flex; align-items: center; gap: 8px; }
+.jump { color: var(--muted); font-size: 13px; }
+.jump input[type="number"] {
+  width: 68px; min-height: 44px; padding: 8px; text-align: center;
+  border: 1px solid var(--line); border-radius: 8px;
+  background: var(--surface); color: var(--ink); font: inherit;
+  font-variant-numeric: tabular-nums; appearance: textfield;
+}
+.jump input::-webkit-inner-spin-button, .jump input::-webkit-outer-spin-button { appearance: none; margin: 0; }
+.jump button { min-height: 44px; padding: 8px 14px; border: 1px solid var(--line); border-radius: 8px; background: var(--soft); color: var(--green); font: inherit; cursor: pointer; }
+.jump button:hover { border-color: var(--green); }
+.jump input:focus-visible, .jump button:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }

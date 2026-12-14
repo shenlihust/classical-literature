@@ -1,0 +1,52 @@
+{
+  "work_id": "SCH-37d0e9e6091b51fecaa3",
+  "version_id": "SCH-37d0e9e6091b51fecaa3:v1",
+  "title": "囊萤夜读",
+  "canonical_body_sha256": "7e07db0d13769cc3972d61ca286053555c5004a925ee538f0e4aa00139e487b5",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "9f27e7c2a0c634c2727328a04e96297ac7fd96b6445bfd60063d49b599660a9c",
+    "generated_at": "2026-10-25T08:41:37.437637+00:00",
+    "raw_result_sha256": "f72f95583d1fbc2c92782bb95a0f057aa31fd430ff3ff5af5900f53e8216cbc1",
+    "batch_run": "batch-00002-9f27e7c2a0c6-8s9j52t4",
+    "original_sources": [
+      {
+        "title": "囊萤夜读·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "车胤为人恭谨，勤奋而不知疲倦，学问广博，通晓许多知识。",
+    "他家境贫寒，不能经常得到点灯用的油。夏天，他就用白色薄绢做成袋子，装进几十只萤火虫，用来照着书读，夜里接着白天继续学习。"
+  ],
+  "annotations": [
+    {
+      "term": "胤",
+      "content": "车胤，人名，本篇所记的读书者。"
+    },
+    {
+      "term": "恭勤",
+      "content": "恭谨而勤奋。"
+    },
+    {
+      "term": "练囊",
+      "content": "用白色薄绢制成的袋子；这里指用这样的袋子装萤火虫。"
+    },
+    {
+      "term": "以夜继日",
+      "content": "夜间接着白天，形容持续勤学。"
+    }
+  ],
+  "background": "这篇短文以车胤贫寒勤学的故事为中心，属于简短的人物事迹记述。文字先概括他的品行与学识，再写缺少灯油时借萤光夜读的办法，突出困境中的求学意愿。所给材料未注明作者、出处及具体成文年代。",
+  "appreciation": "开头“恭勤不倦，博学多通”先作总评，把勤勉与学识联系起来；随后以一个具体场景说明“不倦”。“家贫不常得油”交代困难，“夏月则练囊盛数十萤火”呈现应对办法，叙事由阻碍转向行动。末尾“以夜继日”落在时间的延续上，使读者看到长期投入。全文少有议论，而由贫困条件与主动求学之间的关系显出人物精神。"
+}

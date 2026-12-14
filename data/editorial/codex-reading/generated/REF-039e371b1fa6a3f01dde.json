@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-039e371b1fa6a3f01dde",
+  "version_id": "REF-039e371b1fa6a3f01dde:v1",
+  "title": "菩萨蛮",
+  "canonical_body_sha256": "713f698f10fa7c2f020ecd79ba3d96aea51d7e4fd5db36a6e77b276367aa0138",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "b38015d01a3db7bf3a870dca114104b1449378bf06235fe51851fc5994562e94",
+    "generated_at": "2026-10-25T09:21:17.819417+00:00",
+    "raw_result_sha256": "afd466121b1c65ea358324fdfa826189b746f675a78345905f7ca8e35142020e",
+    "batch_run": "batch-00033-b38015d01a3d-p0cbqzk7",
+    "original_sources": [
+      {
+        "title": "菩萨蛮·原文底本",
+        "url": "https://haitang.app/works/106211",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "南园里轻柔的柳絮堆满地面，听见清明时节一阵急雨，心中更添忧愁。雨过之后又露出斜阳，凋落的杏花仍散发着香气。",
+    "她默默整理着睡醒后的面容，枕边画着山景的屏风仍遮掩着。时光已近黄昏，她百无聊赖，独自倚在门边。"
+  ],
+  "annotations": [
+    {
+      "term": "轻絮",
+      "content": "轻柔飘飞的柳絮。"
+    },
+    {
+      "term": "一霎",
+      "content": "很短的时间，这里指短暂的一阵雨。"
+    },
+    {
+      "term": "匀睡脸",
+      "content": "整理、匀饰睡醒后的面容。"
+    },
+    {
+      "term": "屏山",
+      "content": "绘有山景或形似山峦的屏风。"
+    },
+    {
+      "term": "无憀",
+      "content": "无聊，情绪无所寄托；“憀”同“聊”。"
+    }
+  ],
+  "background": "这首词以清明时节的南园为外景，写落絮、急雨、斜阳与残杏，再转入女子睡起、独倚门边的室内外活动。它采用闺情词的写法，以暮春景象表现独处愁绪，具体人物及写作年月未见交代。",
+  "appreciation": "“满地堆轻絮”写春色将残，继以“一霎清明雨”，把视觉中的零落变成听觉里的愁。“雨后却斜阳”虽有天气转晴，杏花却已凋落，明亮反添迟暮意味。下片从园景转到女子，“无言”与“独”将愁绪落到人物身上。整理睡脸只是细小动作，黄昏前倚门又显出无所排遣。全词不说明所等何人，借时间流逝与暮春景色留下绵长的空寂。"
+}

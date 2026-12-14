@@ -1,0 +1,56 @@
+{
+  "work_id": "SCH-6de331ba998ad08a9fc4",
+  "version_id": "SCH-6de331ba998ad08a9fc4:v1",
+  "title": "马诗",
+  "canonical_body_sha256": "827ae37cd396de93ecda766528b246b5c079f5d5bb12a36496a89b3b1f3537c5",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "ce1e48f59dd09753b578b3da59d146f9a2a8d7d21abf805425a1a2091f24633e",
+    "generated_at": "2026-10-25T08:46:16.472436+00:00",
+    "raw_result_sha256": "494bc964105cfb3884007fdf4d58779596b4e8ba680a98960f9ab7996ea53fd9",
+    "batch_run": "batch-00008-ce1e48f59dd0-i0llkbhb",
+    "original_sources": [
+      {
+        "title": "马诗·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "辽阔沙漠上的沙子白得像雪，燕山上空的月亮弯得像钩。",
+    "什么时候才能给骏马戴上金饰的络头，让它在清爽的秋日里纵情奔驰呢？"
+  ],
+  "annotations": [
+    {
+      "term": "燕山",
+      "content": "山名，此处用来构成北方边地的环境。"
+    },
+    {
+      "term": "何当",
+      "content": "什么时候才能，含有急切盼望之意。"
+    },
+    {
+      "term": "金络脑",
+      "content": "用金饰装点的马络头，显示骏马受到重视和任用。"
+    },
+    {
+      "term": "快走",
+      "content": "迅疾奔跑；“走”在这里是跑的意思。"
+    },
+    {
+      "term": "清秋",
+      "content": "天空清朗、气候凉爽的秋天。"
+    }
+  ],
+  "background": "这首咏马诗先展现沙漠与燕山月色，再转写骏马得到装具、奔驰秋野的愿望。边地环境与马的形象相互配合，具有寄托志向的意味。正文没有说明具体行旅经历，也不足以确定作年、作地或所针对的现实事件。",
+  "appreciation": "“沙如雪”写出月下沙地的洁白寒意，“月似钩”则以弯月的形状增添边地的冷峻感。两句只写环境，尚未让马正面出现，却已铺好驰骋的广阔空间。后两句以“何当”突转为热切设问，“金络脑”暗示受到赏识，“快走”释放蓄积的力量。末尾的“清秋”回应开头景色，把眼前的空旷化为理想中的奔腾，寄寓施展才能的期待。"
+}

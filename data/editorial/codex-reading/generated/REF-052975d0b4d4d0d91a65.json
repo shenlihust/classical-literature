@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-052975d0b4d4d0d91a65",
+  "version_id": "REF-052975d0b4d4d0d91a65:v1",
+  "title": "菩萨蛮·半烟半雨溪桥畔",
+  "canonical_body_sha256": "57ae2d5054e54fcfae15f4bade2b5b013efbf84ae938620971bc35a2d3dafff8",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "cb4d2423fe323146936a7998050a6f0fecce4507365f97634215c7fd8851759a",
+    "generated_at": "2026-10-25T09:22:39.006142+00:00",
+    "raw_result_sha256": "b677cfce0febb37d0efc350f2c89427503095dde65116028ae944f8ff87f40dc",
+    "batch_run": "batch-00035-cb4d2423fe32-a44stg5m",
+    "original_sources": [
+      {
+        "title": "菩萨蛮·半烟半雨溪桥畔·原文底本",
+        "url": "https://haitang.app/works/577610",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "溪桥旁，烟霭和细雨交织，渔翁醉倒睡着，没有人把他唤醒。这份疏放闲散的情趣多么悠长，春风吹来，花草散发着芳香。",
+    "江山仿佛正在等待知心的人，这番意味，陶渊明能够懂得。你问我将要往哪里去，你只管前行，到了那里自然就会明白。"
+  ],
+  "annotations": [
+    {
+      "term": "醉著",
+      "content": "醉后睡着。"
+    },
+    {
+      "term": "疏懒",
+      "content": "疏放闲散，不受俗务拘束。"
+    },
+    {
+      "term": "有待",
+      "content": "有所等待，这里将江山写得仿佛期待人的到来。"
+    },
+    {
+      "term": "陶潜",
+      "content": "陶渊明，以归隐田园及热爱自然著称的诗人。"
+    },
+    {
+      "term": "何之",
+      "content": "到哪里去；“之”意为往、到。"
+    }
+  ],
+  "background": "这首词以烟雨溪桥和醉卧渔翁构成春日水乡图景，由此引出疏懒自适、亲近山水的情趣。下片借陶潜点明对归隐心境的认同，并以问答作结。材料不足以确定具体作时，也不能将渔翁直接认定为某位实有其人。",
+  "appreciation": "“半烟半雨”让溪桥笼罩在朦胧水气里，渔翁“无人唤”，则将外在景色转成不受打扰的生活状态。“意何长”不急于讲明道理，只让春风和花草香延展这份自在。下片写“江山如有待”，赋予山水以迎人的情意，再借陶潜指出心灵上的知音。结尾不直答去处，而说“到自知”，把理解交给亲身体验，使全词由可见景物走向难以言尽的闲适境界。"
+}

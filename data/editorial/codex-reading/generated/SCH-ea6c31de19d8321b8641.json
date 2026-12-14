@@ -1,0 +1,72 @@
+{
+  "work_id": "SCH-ea6c31de19d8321b8641",
+  "version_id": "SCH-ea6c31de19d8321b8641:v1",
+  "title": "诫子书",
+  "canonical_body_sha256": "bcf470628d623e6e1096c3ac1eb8e9bccd5fca09451719443d439be62f2d3422",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "3994682937ca084350e9b13e8155716a9cdd268512fced619f564a7b4b96cd49",
+    "generated_at": "2026-10-25T09:12:14.587928+00:00",
+    "raw_result_sha256": "67382de675241fb8c67767d5152cc188be29842373afca5f4c82d36d972c9561",
+    "batch_run": "batch-00028-3994682937ca-veyg0xyz",
+    "original_sources": [
+      {
+        "title": "诫子书·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "有德行的人，以内心宁静来修养自身，以生活节俭来培养品德。",
+    "不淡于名利，就无法明确自己的志向；不能保持内心宁静，就无法实现远大的目标。",
+    "学习必须静心，才干必须依靠学习来增长。",
+    "不学习就无法增长才干，没有志向就无法使学业有所成就。",
+    "放纵懈怠就不能振奋精神，轻薄急躁就不能陶冶性情。",
+    "年龄随着时光飞快增长，意志也随着岁月逐渐消退，最终如枯枝落叶般衰败，大多不能对社会有所贡献，只能悲伤地困守在简陋的屋中，到那时再后悔，又怎么来得及！"
+  ],
+  "annotations": [
+    {
+      "term": "淡泊",
+      "content": "不追逐名利，使内心不受外物牵扰。"
+    },
+    {
+      "term": "致远",
+      "content": "达到远大的目标。"
+    },
+    {
+      "term": "广才",
+      "content": "增长才干。"
+    },
+    {
+      "term": "淫慢",
+      "content": "放纵懈怠。"
+    },
+    {
+      "term": "险躁",
+      "content": "轻薄浮躁，不能沉着自持。"
+    },
+    {
+      "term": "冶性",
+      "content": "陶冶、修养性情。"
+    },
+    {
+      "term": "接世",
+      "content": "与世事相接，对社会有所贡献。"
+    },
+    {
+      "term": "穷庐",
+      "content": "简陋的居所，此处也表现困顿失意的处境。"
+    }
+  ],
+  "background": "题目表明这是一篇告诫儿子的书信。正文从修身养德谈起，把宁静、节俭、立志与学习联系起来，又警示放纵浮躁和虚度年华的后果。所给材料没有交代具体写信时间、地点或收信人的详细情况，宜以家训文体及其劝学内容理解。",
+  "appreciation": "开篇用“静”“俭”提出修养原则，随后两组“非……无以……”把淡泊、宁静、志向和学习连接起来，句式整齐而逻辑紧密。“才须学”说明才能依赖积累，“非志无以成学”又强调持续学习需要方向。后文转用反面警戒，“淫慢”“险躁”与前面的宁静形成呼应。结尾让年龄增长与意志消退并行，最终落到“将复何及”的追问，使平实劝诫具有时间迫近的力量。"
+}

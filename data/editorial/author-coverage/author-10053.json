@@ -1,0 +1,31 @@
+{
+  "author": "张志和",
+  "id": "10053",
+  "url": "https://haitang.app/authors/10053",
+  "complete_page": true,
+  "reference_count": 2,
+  "reference_works": [
+    {
+      "title": "渔歌子 · 西塞山前白鹭飞",
+      "author": "张志和",
+      "body": "西塞山前白鹭飞，桃花流水鳜鱼肥。青箬笠，绿蓑衣，斜风细雨不须归。",
+      "url": "https://haitang.app/works/10191",
+      "author_page": "https://haitang.app/authors/10053?page=1"
+    },
+    {
+      "title": "渔父",
+      "author": "张志和",
+      "body": "青草湖中月正圆，巴陵渔父棹歌连。钓车子，橛头船，乐在风波不用仙。",
+      "url": "https://haitang.app/works/102833",
+      "author_page": "https://haitang.app/authors/10053?page=1"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://haitang.app/authors/10053?page=1",
+      "page": 1,
+      "declared_total": 2,
+      "html_sha256": "44e84ed8b3364adfc3edc33c8f1edbd476314147beed60fc1a7701d66807c530"
+    }
+  ]
+}

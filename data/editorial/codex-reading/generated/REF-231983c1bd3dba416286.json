@@ -1,0 +1,64 @@
+{
+  "work_id": "REF-231983c1bd3dba416286",
+  "version_id": "REF-231983c1bd3dba416286:v1",
+  "title": "兰",
+  "canonical_body_sha256": "302c41b16e926177c390f47da5411ad691ffb64079e4a5f0fbf52c2112d18c6e",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "b9075b12bfdef4dbaf958c8eeb704da6dccb3a6ce5206bac5026efc3653ea047",
+    "generated_at": "2026-10-25T10:01:04.645431+00:00",
+    "raw_result_sha256": "f1257c31f407acd7c9e4a45a6b75f3a1833a94376032ef5ad1b6fc270e848b42",
+    "batch_run": "batch-00064-b9075b12bfde-qvdldzj4",
+    "original_sources": [
+      {
+        "title": "兰·原文底本",
+        "url": "https://haitang.app/works/438172",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "不过随意种了四五茎秋兰，为什么竟对疏帘内外的照护这样牵挂？",
+    "难道能不为凉风将来侵袭作些打算，设法保护这清幽的香气，一直留到清凉的晚间吗？"
+  ],
+  "annotations": [
+    {
+      "term": "谩",
+      "content": "姑且、随意，写最初种兰时似乎并未刻意经营。"
+    },
+    {
+      "term": "茎",
+      "content": "植物枝干的计量单位。"
+    },
+    {
+      "term": "底事",
+      "content": "为什么，因为什么事。"
+    },
+    {
+      "term": "关情",
+      "content": "牵动情思，使人挂念。"
+    },
+    {
+      "term": "可能",
+      "content": "岂能、难道能够，表示反问。"
+    },
+    {
+      "term": "作凉风计",
+      "content": "为应对凉风、保护兰花而作打算。"
+    },
+    {
+      "term": "晚清",
+      "content": "晚间的清凉时分。"
+    }
+  ],
+  "background": "这首咏兰诗围绕少量秋兰的种植与照护展开，以疏帘、凉风、幽香组成清静的生活场景。诗人从随手种花写到深切关心花的处境，显出惜兰之情。正文未提供明确作时作地，也不足以断定兰花对应某个具体人物或事件。",
+  "appreciation": "首句“谩种”显得漫不经心，“四五茎”又把对象写得微小而具体；次句却忽然自问“底事太关情”，随意与牵挂之间形成细微张力。“疏帘”既带出幽静居处，也使读者想到兰花与外界风气相通。后两句由情意转入照护的打算，“凉风”是需要顾及的环境，“幽香”则是珍惜的核心。全诗不铺陈花貌，只写种花人心思的变化，使惜物之情显得细密而内敛。"
+}

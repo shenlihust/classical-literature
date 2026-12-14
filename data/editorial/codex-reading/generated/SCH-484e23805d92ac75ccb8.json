@@ -1,0 +1,60 @@
+{
+  "work_id": "SCH-484e23805d92ac75ccb8",
+  "version_id": "SCH-484e23805d92ac75ccb8:v1",
+  "title": "无衣",
+  "canonical_body_sha256": "b15c102bd7359dcca7ff9acb980880c2af9dc6230733b79ffd4dde96ff02bc37",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "b34452bc7723bfeb504d0246b42128d5d0202718921b4f59e6442a36c4476e8e",
+    "generated_at": "2026-10-25T08:37:37.881124+00:00",
+    "raw_result_sha256": "219d808f4d70eaa1ed90673b6aa7b5682421dd1cc4868b0607ee3af9c2c01c20",
+    "batch_run": "batch-00004-b34452bc7723-i43u3x1r",
+    "original_sources": [
+      {
+        "title": "无衣·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "谁说我没有衣服？",
+    "我有七套呢。",
+    "却都不如你给的衣服，穿着安适，又吉祥。",
+    "谁说我没有衣服？",
+    "我有六套呢。",
+    "却都不如你给的衣服，穿着安适，又暖和。"
+  ],
+  "annotations": [
+    {
+      "term": "岂曰",
+      "content": "哪里能说，谁说；以反问语气引出下文。"
+    },
+    {
+      "term": "七兮",
+      "content": "有七套衣服啊。“七”后省略所计数的衣服，“兮”为语气词。"
+    },
+    {
+      "term": "子",
+      "content": "对对方的称呼，相当于“你”；具体指谁，本文未明说。"
+    },
+    {
+      "term": "吉",
+      "content": "吉祥，含有美好、合宜的意味。"
+    },
+    {
+      "term": "燠",
+      "content": "温暖，指衣服穿在身上的暖和感受。"
+    }
+  ],
+  "background": "这首《无衣》以衣服为中心，反复比较自己已有的衣服与对方所给之衣。两章句式相同，呈现重章复唱的歌辞特点。正文没有说明说话者及“子”的具体身份，也不足以确定赠衣的缘由，宜从衣物承载的亲近与珍重之意理解。",
+  "appreciation": "两章都用“岂曰无衣”起头，随即以“七兮”“六兮”表明衣物并不缺乏，给“不如子之衣”蓄足转折的力量。所珍爱的显然不仅是衣服的数量或实用价值，更是它与赠衣者的联系。“安且吉”写安适与美好，“安且燠”进一步落实到贴身的温暖。数字和末字的少量变换，使重复中有层次，也使珍重之情在复唱里不断加深。"
+}

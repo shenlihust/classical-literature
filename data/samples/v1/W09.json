@@ -1,0 +1,1181 @@
+{
+  "id": "W09",
+  "title": "水调歌头·明月几时有",
+  "author_ids": [
+    "P01"
+  ],
+  "kind": "ci",
+  "form": "词",
+  "tune": "水调歌头",
+  "status": "draft",
+  "revision": 2,
+  "script": "Hans",
+  "composition_date": {
+    "year_min": 1076,
+    "year_max": 1076,
+    "precision": "year",
+    "calendar": "common_era_year",
+    "original_text": "丙辰中秋",
+    "source_id": "S02"
+  },
+  "version": {
+    "id": "W09-v1",
+    "primary_source_id": "S02",
+    "supporting_source_ids": [
+      "S10"
+    ],
+    "display_text": "丙辰中秋，欢饮达旦，大醉，作此篇，兼怀子由。\n明月几时有？把酒问青天。不知天上宫阙，今夕是何年。我欲乘风归去，又恐琼楼玉宇，高处不胜寒。起舞弄清影，何似在人间。\n转朱阁，低绮户，照无眠。不应有恨，何事长向别时圆？人有悲欢离合，月有阴晴圆缺，此事古难全。但愿人长久，千里共婵娟。",
+    "transform_note": "底本“惟恐”采用“又恐”（香港教育局教学资料亦见此写法）；保留小序，分上、下阕，问句标点为编辑处理。",
+    "review_status": "needs_editor_review"
+  },
+  "segments": [
+    {
+      "id": "W09-v1-title",
+      "version_id": "W09-v1",
+      "parent_id": null,
+      "kind": "title",
+      "ordinal": 0,
+      "text": "水调歌头·明月几时有"
+    },
+    {
+      "id": "W09-v1-p1",
+      "version_id": "W09-v1",
+      "parent_id": null,
+      "kind": "preface",
+      "ordinal": 1,
+      "text": "丙辰中秋，欢饮达旦，大醉，作此篇，兼怀子由。"
+    },
+    {
+      "id": "W09-v1-p1-s1",
+      "version_id": "W09-v1",
+      "parent_id": "W09-v1-p1",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "丙辰中秋，欢饮达旦，大醉，作此篇，兼怀子由。"
+    },
+    {
+      "id": "W09-v1-p2",
+      "version_id": "W09-v1",
+      "parent_id": null,
+      "kind": "upper",
+      "ordinal": 2,
+      "text": "明月几时有？把酒问青天。不知天上宫阙，今夕是何年。我欲乘风归去，又恐琼楼玉宇，高处不胜寒。起舞弄清影，何似在人间。"
+    },
+    {
+      "id": "W09-v1-p2-s1",
+      "version_id": "W09-v1",
+      "parent_id": "W09-v1-p2",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "明月几时有？"
+    },
+    {
+      "id": "W09-v1-p2-s2",
+      "version_id": "W09-v1",
+      "parent_id": "W09-v1-p2",
+      "kind": "sentence",
+      "ordinal": 2,
+      "text": "把酒问青天。"
+    },
+    {
+      "id": "W09-v1-p2-s3",
+      "version_id": "W09-v1",
+      "parent_id": "W09-v1-p2",
+      "kind": "sentence",
+      "ordinal": 3,
+      "text": "不知天上宫阙，今夕是何年。"
+    },
+    {
+      "id": "W09-v1-p2-s4",
+      "version_id": "W09-v1",
+      "parent_id": "W09-v1-p2",
+      "kind": "sentence",
+      "ordinal": 4,
+      "text": "我欲乘风归去，又恐琼楼玉宇，高处不胜寒。"
+    },
+    {
+      "id": "W09-v1-p2-s5",
+      "version_id": "W09-v1",
+      "parent_id": "W09-v1-p2",
+      "kind": "sentence",
+      "ordinal": 5,
+      "text": "起舞弄清影，何似在人间。"
+    },
+    {
+      "id": "W09-v1-p3",
+      "version_id": "W09-v1",
+      "parent_id": null,
+      "kind": "lower",
+      "ordinal": 3,
+      "text": "转朱阁，低绮户，照无眠。不应有恨，何事长向别时圆？人有悲欢离合，月有阴晴圆缺，此事古难全。但愿人长久，千里共婵娟。"
+    },
+    {
+      "id": "W09-v1-p3-s1",
+      "version_id": "W09-v1",
+      "parent_id": "W09-v1-p3",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "转朱阁，低绮户，照无眠。"
+    },
+    {
+      "id": "W09-v1-p3-s2",
+      "version_id": "W09-v1",
+      "parent_id": "W09-v1-p3",
+      "kind": "sentence",
+      "ordinal": 2,
+      "text": "不应有恨，何事长向别时圆？"
+    },
+    {
+      "id": "W09-v1-p3-s3",
+      "version_id": "W09-v1",
+      "parent_id": "W09-v1-p3",
+      "kind": "sentence",
+      "ordinal": 3,
+      "text": "人有悲欢离合，月有阴晴圆缺，此事古难全。"
+    },
+    {
+      "id": "W09-v1-p3-s4",
+      "version_id": "W09-v1",
+      "parent_id": "W09-v1-p3",
+      "kind": "sentence",
+      "ordinal": 4,
+      "text": "但愿人长久，千里共婵娟。"
+    }
+  ],
+  "pronunciations": [
+    {
+      "segment_id": "W09-v1-title",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "ai_authored",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "水",
+          "reading": "shuǐ"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "调",
+          "reading": "diào"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "歌",
+          "reading": "gē"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "头",
+          "reading": "tóu"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "明",
+          "reading": "míng"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "月",
+          "reading": "yuè"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "几",
+          "reading": "jǐ"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "时",
+          "reading": "shí"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "有",
+          "reading": "yǒu"
+        }
+      ]
+    },
+    {
+      "segment_id": "W09-v1-p1-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "ai_authored",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "丙",
+          "reading": "bǐng"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "辰",
+          "reading": "chén"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "中",
+          "reading": "zhōng"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "秋",
+          "reading": "qiū"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "欢",
+          "reading": "huān"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "饮",
+          "reading": "yǐn"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "达",
+          "reading": "dá"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "旦",
+          "reading": "dàn"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "大",
+          "reading": "dà"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "醉",
+          "reading": "zuì"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "作",
+          "reading": "zuò"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "此",
+          "reading": "cǐ"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "char": "篇",
+          "reading": "piān"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "char": "兼",
+          "reading": "jiān"
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "char": "怀",
+          "reading": "huái"
+        },
+        {
+          "start": 19,
+          "end": 20,
+          "char": "子",
+          "reading": "zǐ"
+        },
+        {
+          "start": 20,
+          "end": 21,
+          "char": "由",
+          "reading": "yóu"
+        }
+      ]
+    },
+    {
+      "segment_id": "W09-v1-p2-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "ai_authored",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "明",
+          "reading": "míng"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "月",
+          "reading": "yuè"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "几",
+          "reading": "jǐ"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "时",
+          "reading": "shí"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "有",
+          "reading": "yǒu"
+        }
+      ]
+    },
+    {
+      "segment_id": "W09-v1-p2-s2",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "ai_authored",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "把",
+          "reading": "bǎ"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "酒",
+          "reading": "jiǔ"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "问",
+          "reading": "wèn"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "青",
+          "reading": "qīng"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "天",
+          "reading": "tiān"
+        }
+      ]
+    },
+    {
+      "segment_id": "W09-v1-p2-s3",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "ai_authored",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "不",
+          "reading": "bù"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "知",
+          "reading": "zhī"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "天",
+          "reading": "tiān"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "上",
+          "reading": "shàng"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "宫",
+          "reading": "gōng"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "阙",
+          "reading": "què"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "今",
+          "reading": "jīn"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "夕",
+          "reading": "xī"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "是",
+          "reading": "shì"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "何",
+          "reading": "hé"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "年",
+          "reading": "nián"
+        }
+      ]
+    },
+    {
+      "segment_id": "W09-v1-p2-s4",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "ai_authored",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "我",
+          "reading": "wǒ"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "欲",
+          "reading": "yù"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "乘",
+          "reading": "chéng"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "风",
+          "reading": "fēng"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "归",
+          "reading": "guī"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "去",
+          "reading": "qù"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "又",
+          "reading": "yòu"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "恐",
+          "reading": "kǒng"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "琼",
+          "reading": "qióng"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "楼",
+          "reading": "lóu"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "玉",
+          "reading": "yù"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "宇",
+          "reading": "yǔ"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "高",
+          "reading": "gāo"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "char": "处",
+          "reading": "chù"
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "char": "不",
+          "reading": "bù"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "char": "胜",
+          "reading": "shèng"
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "char": "寒",
+          "reading": "hán"
+        }
+      ]
+    },
+    {
+      "segment_id": "W09-v1-p2-s5",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "ai_authored",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "起",
+          "reading": "qǐ"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "舞",
+          "reading": "wǔ"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "弄",
+          "reading": "nòng"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "清",
+          "reading": "qīng"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "影",
+          "reading": "yǐng"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "何",
+          "reading": "hé"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "似",
+          "reading": "sì"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "在",
+          "reading": "zài"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "人",
+          "reading": "rén"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "间",
+          "reading": "jiān"
+        }
+      ]
+    },
+    {
+      "segment_id": "W09-v1-p3-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "ai_authored",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "转",
+          "reading": "zhuǎn"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "朱",
+          "reading": "zhū"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "阁",
+          "reading": "gé"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "低",
+          "reading": "dī"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "绮",
+          "reading": "qǐ"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "户",
+          "reading": "hù"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "照",
+          "reading": "zhào"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "无",
+          "reading": "wú"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "眠",
+          "reading": "mián"
+        }
+      ]
+    },
+    {
+      "segment_id": "W09-v1-p3-s2",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "ai_authored",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "不",
+          "reading": "bù"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "应",
+          "reading": "yīng"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "有",
+          "reading": "yǒu"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "恨",
+          "reading": "hèn"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "何",
+          "reading": "hé"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "事",
+          "reading": "shì"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "长",
+          "reading": "cháng"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "向",
+          "reading": "xiàng"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "别",
+          "reading": "bié"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "时",
+          "reading": "shí"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "圆",
+          "reading": "yuán"
+        }
+      ]
+    },
+    {
+      "segment_id": "W09-v1-p3-s3",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "ai_authored",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "人",
+          "reading": "rén"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "有",
+          "reading": "yǒu"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "悲",
+          "reading": "bēi"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "欢",
+          "reading": "huān"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "离",
+          "reading": "lí"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "合",
+          "reading": "hé"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "月",
+          "reading": "yuè"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "有",
+          "reading": "yǒu"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "阴",
+          "reading": "yīn"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "晴",
+          "reading": "qíng"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "圆",
+          "reading": "yuán"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "缺",
+          "reading": "quē"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "此",
+          "reading": "cǐ"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "char": "事",
+          "reading": "shì"
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "char": "古",
+          "reading": "gǔ"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "char": "难",
+          "reading": "nán"
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "char": "全",
+          "reading": "quán"
+        }
+      ]
+    },
+    {
+      "segment_id": "W09-v1-p3-s4",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "ai_authored",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "但",
+          "reading": "dàn"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "愿",
+          "reading": "yuàn"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "人",
+          "reading": "rén"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "长",
+          "reading": "cháng"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "久",
+          "reading": "jiǔ"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "千",
+          "reading": "qiān"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "里",
+          "reading": "lǐ"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "共",
+          "reading": "gòng"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "婵",
+          "reading": "chán"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "娟",
+          "reading": "juān"
+        }
+      ]
+    }
+  ],
+  "teaching": [
+    {
+      "id": "W09-v1-tr1",
+      "kind": "translation",
+      "content": "丙辰年的中秋，畅饮直到天亮，醉得很深，写下这首词，也寄托对弟弟子由的思念。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W09-v1-p1-s1",
+          "start": 0,
+          "end": 22
+        }
+      ]
+    },
+    {
+      "id": "W09-v1-tr2",
+      "kind": "translation",
+      "content": "明月从什么时候开始出现？我举杯向天空发问。不知道天上的宫殿里，今夜是哪一年。我想乘风回到天上，却又担心那玉石般的楼阁太高，承受不住寒冷。月下起舞，清晰的身影随之摇动，天上哪里比得上人间。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W09-v1-p2-s1",
+          "start": 0,
+          "end": 6
+        },
+        {
+          "segment_id": "W09-v1-p2-s2",
+          "start": 0,
+          "end": 6
+        },
+        {
+          "segment_id": "W09-v1-p2-s3",
+          "start": 0,
+          "end": 13
+        },
+        {
+          "segment_id": "W09-v1-p2-s4",
+          "start": 0,
+          "end": 20
+        },
+        {
+          "segment_id": "W09-v1-p2-s5",
+          "start": 0,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": "W09-v1-tr3",
+      "kind": "translation",
+      "content": "月光移过红色楼阁，低低地照进雕饰的窗户，照着无法入睡的人。月亮不该有什么怨恨，为何总在人们离别时圆满？人有悲伤、欢乐、离散、团聚，月有阴暗、明亮、圆满、亏缺，这些事自古难以十全十美。只愿彼此长久安好，即使相隔千里，也能共同欣赏这美好的月光。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W09-v1-p3-s1",
+          "start": 0,
+          "end": 12
+        },
+        {
+          "segment_id": "W09-v1-p3-s2",
+          "start": 0,
+          "end": 13
+        },
+        {
+          "segment_id": "W09-v1-p3-s3",
+          "start": 0,
+          "end": 20
+        },
+        {
+          "segment_id": "W09-v1-p3-s4",
+          "start": 0,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": "W09-v1-note1",
+      "kind": "annotation",
+      "term": "子由",
+      "content": "苏辙的字，苏轼的弟弟。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W09-v1-p1-s1",
+          "start": 19,
+          "end": 21
+        }
+      ]
+    },
+    {
+      "id": "W09-v1-note2",
+      "kind": "annotation",
+      "term": "不胜寒",
+      "content": "承受不住寒冷。“胜”读 shèng。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W09-v1-p2-s4",
+          "start": 16,
+          "end": 19
+        }
+      ]
+    },
+    {
+      "id": "W09-v1-note3",
+      "kind": "annotation",
+      "term": "绮户",
+      "content": "有雕饰的门窗。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W09-v1-p3-s1",
+          "start": 5,
+          "end": 7
+        }
+      ]
+    },
+    {
+      "id": "W09-v1-note4",
+      "kind": "annotation",
+      "term": "婵娟",
+      "content": "本指美好的姿态，这里借指月亮。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W09-v1-p3-s4",
+          "start": 9,
+          "end": 11
+        }
+      ]
+    },
+    {
+      "id": "W09-v1-guide",
+      "kind": "guide",
+      "content": "上阕由问月展开想象，又回到人间；下阕从月照不眠写到离别之情，最后以共同赏月的祝愿收束。小序中的“兼怀子由”帮助理解这份思念。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W09-v1-p1",
+          "start": 0,
+          "end": 22
+        },
+        {
+          "segment_id": "W09-v1-p2",
+          "start": 0,
+          "end": 57
+        },
+        {
+          "segment_id": "W09-v1-p3",
+          "start": 0,
+          "end": 57
+        }
+      ]
+    },
+    {
+      "id": "W09-v1-background",
+      "kind": "background",
+      "content": "小序明确写丙辰中秋，并说兼怀子由。丙辰对应1076年，苏轼当时在密州任职，子由是弟弟苏辙。中秋本有团圆意味，兄弟却分处异地，饮酒赏月于是与怀人联系起来。水调歌头是词牌，明月几时有是开篇语，不是两首不同作品。\n\n这首词并不只是写思乡，也没有停在对弟弟的私人思念。上片想象天上与人间，下片从照见不眠转向对离合的理解。作者让一次中秋之夜承载了关于生活选择、缺憾和祝愿的思考。",
+      "method": "ai_synthesized_from_chinese_references",
+      "status": "draft",
+      "source_ids": [
+        "EW09",
+        "EW09B"
+      ],
+      "anchors": [
+        {
+          "segment_id": "W09-v1-title",
+          "start": 0,
+          "end": 10
+        }
+      ]
+    },
+    {
+      "id": "W09-v1-appreciation",
+      "kind": "appreciation",
+      "content": "开头把酒问天，问题很大，语气却像直接与月亮交谈。乘风归去的想象把天上写成可以向往的地方，随后的又恐则立即带来犹豫：高处也可能寒冷，并不天然比人间更适合生活。何似在人间完成一次回转，说明对现实的肯定经过了内心比较。\n\n下片由转朱阁、低绮户写月光移动，镜头从天上落到屋内不眠的人。月亮本无意志，偏偏在别离时圆，词人于是暂时把怨意投向它。这种近乎孩子气的追问保存了情感的真切，并没有因为后面将要讲道理而被提前抹去。\n\n人有悲欢离合与月有阴晴圆缺并列，把私人遭遇放进更普遍的变化中。此事古难全不是轻率地说不必难过，而是承认圆满难以强求，为祝愿留下空间。结尾没有要求立即团聚，而愿彼此长久，共享同一轮月亮。\n\n整首词最重要的不是单一的乐观，而是从向往、犹豫、埋怨到理解与祝福的过程。把这些转折读出来，结尾的温厚才有分量；若从头到尾只读成豪放，便容易错过它面对亲情与缺憾时的柔软。",
+      "method": "ai_synthesized_from_chinese_references",
+      "status": "draft",
+      "source_ids": [
+        "EW09",
+        "EW09B"
+      ],
+      "anchors": [
+        {
+          "segment_id": "W09-v1-title",
+          "start": 0,
+          "end": 10
+        }
+      ]
+    }
+  ],
+  "proofreading": {
+    "status": "completed",
+    "reviewer_kind": "ai",
+    "reviewed_on": "2026-10-24",
+    "scope": [
+      "简体正文逐句核对",
+      "全文拼音逐字复核",
+      "逐段译文对照原文",
+      "重点注释与导读复核"
+    ],
+    "source_ids": [
+      "S02",
+      "S10",
+      "S13"
+    ],
+    "notes": [
+      "确认又恐所在PDF第14页。",
+      "不胜寒采用现代普通话shèng；不以吟诵旧音覆盖。"
+    ],
+    "publication_status": "unpublished"
+  }
+}

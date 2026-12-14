@@ -1,0 +1,62 @@
+{
+  "work_id": "SCH-f1d6157a62e7d0a29e95",
+  "version_id": "SCH-f1d6157a62e7d0a29e95:v1",
+  "title": "浣溪沙·游蕲水清泉寺",
+  "canonical_body_sha256": "a940529763f86da55e8196a76b20a43636f71ac8c9f3faf961321a73f25c8173",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "4b39dd93dce38686307d37cf962391530d34c71d7ad210717880f7b77baa3525",
+    "generated_at": "2026-10-25T09:14:14.484390+00:00",
+    "raw_result_sha256": "86e30fe60945bf1fbf505d080701246b0a1816cb804032c3555a59d5aeb283e4",
+    "batch_run": "batch-00029-4b39dd93dce3-926p2ejz",
+    "original_sources": [
+      {
+        "title": "浣溪沙·游蕲水清泉寺·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "山下初生的兰芽短短地浸在溪水里，松林间的沙路洁净，没有泥泞；傍晚细雨潇潇，传来杜鹃的啼叫。",
+    "谁说人一生就不能再拥有年轻的心境？",
+    "你看，寺门前的流水尚且能够向西流去！",
+    "不要因为头发白了，就吟唱黄鸡催晓、人生易老的感伤之歌。"
+  ],
+  "annotations": [
+    {
+      "term": "兰芽",
+      "content": "兰草初生的嫩芽。"
+    },
+    {
+      "term": "潇潇",
+      "content": "形容细雨连绵飘落的样子或声音。"
+    },
+    {
+      "term": "子规",
+      "content": "杜鹃鸟，其啼声在诗词中常引起愁思。"
+    },
+    {
+      "term": "再少",
+      "content": "重新年轻，这里着重指恢复年轻的精神与意气。"
+    },
+    {
+      "term": "西",
+      "content": "向西流，写眼前溪流的流向。"
+    },
+    {
+      "term": "唱黄鸡",
+      "content": "吟唱黄鸡报晓、催促时光流逝的歌辞，借指感叹衰老。"
+    }
+  ],
+  "background": "题目交代词人游览蕲水清泉寺的情境。上片集中写寺旁山溪、松间沙路和暮雨鸟声，下片由门前西流的溪水生发人生感想。它是一首即景抒怀的小令；具体游览年月、同行人物及当时仕履，所给材料未提供，不能据此补定。",
+  "appreciation": "上片的“兰芽”短小新生，“沙路”清净无泥，构成清新的春日气息；“暮雨”“子规”又轻轻加入迟暮与哀啼的意味。下片以“谁道”突然提振语势，将潜在的伤老情绪转向自我振作。“流水尚能西”用眼前少见的流向打破惯常思路，并非真说年岁倒退，而是强调精神仍可更新。末句以劝止的口吻收束，既回应白发之忧，也保留了面对衰老的清醒与旷达。"
+}

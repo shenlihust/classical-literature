@@ -1,0 +1,70 @@
+{
+  "work_id": "REF-23438b1ebfa1f7aa0e6b",
+  "version_id": "REF-23438b1ebfa1f7aa0e6b:v1",
+  "title": "题柳",
+  "canonical_body_sha256": "cb5491f0ad4d7bd0d98ba03a0536e0fb51956158f437541540e8158ef6db0a33",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "b9075b12bfdef4dbaf958c8eeb704da6dccb3a6ce5206bac5026efc3653ea047",
+    "generated_at": "2026-10-25T10:01:04.646401+00:00",
+    "raw_result_sha256": "f798ae4cb5429f70a3a3fe009bf799ea2d8ca48ea994af720679da74ce15f2df",
+    "batch_run": "batch-00064-b9075b12bfde-qvdldzj4",
+    "original_sources": [
+      {
+        "title": "题柳·原文底本",
+        "url": "https://haitang.app/works/105978",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "杨柳垂下千条丝缕般的枝条，轻拂人的脸庞；烟雾般的绿叶、金穗般的嫩条，在风中柔弱地摇动。",
+    "柳的芳香仿佛随着静婉歌唱时扬起的轻尘升起，柳的身影又伴着娇美舞人的衣袖低垂。",
+    "不知哪里传来一声羌笛，吹奏着什么曲调；黄莺停在最高的柳枝上，宛转地啼叫不休。",
+    "千家门户、纵横街道间，柳絮像雪花一样纷飞；它们飞过宫墙，墙内墙外的情景，只有柳与飞絮彼此知晓。"
+  ],
+  "annotations": [
+    {
+      "term": "金穗",
+      "content": "金黄色穗状物，这里形容初生柳条或柳花的色泽形态。"
+    },
+    {
+      "term": "不胜吹",
+      "content": "仿佛禁不起风吹，形容柳枝纤柔。"
+    },
+    {
+      "term": "静婉",
+      "content": "古代善舞女子的名字，此处借以表现柳姿与歌舞之美。"
+    },
+    {
+      "term": "娇娆",
+      "content": "娇美动人，文中指姿态柔美的舞人。"
+    },
+    {
+      "term": "羌管",
+      "content": "羌笛，一种管乐器。"
+    },
+    {
+      "term": "百啭",
+      "content": "反复宛转鸣叫。"
+    },
+    {
+      "term": "九陌",
+      "content": "纵横交错的都城街道。"
+    },
+    {
+      "term": "花如雪",
+      "content": "柳絮纷飞如雪。"
+    }
+  ],
+  "background": "这首题柳诗将春柳放在歌舞、笛声、莺啼与都城街巷之间描绘，既写其柔美姿态，也写柳絮飞越宫墙的景象。全篇富于联想和声色情致；具体写作年月、所见城市以及是否寄寓某段身世，正文没有明确交代。",
+  "appreciation": "首联以“丝”“绿烟”“金穗”连续设喻，写出柳条的柔细、朦胧与鲜嫩。颔联把柳姿接入歌舞场景，“起”与“垂”一上一下，使香气和影子都有了动作。颈联转入听觉，远处羌管与高枝莺声交相应答，让咏柳不只停留于外形。尾联由一树扩展到“千门九陌”，柳絮又飞过宫墙，空间逐层打开；“两自知”却忽然收向隐秘，给繁华春景添上难以说尽的幽微情绪。"
+}

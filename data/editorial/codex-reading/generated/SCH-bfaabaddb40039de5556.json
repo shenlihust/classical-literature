@@ -1,0 +1,67 @@
+{
+  "work_id": "SCH-bfaabaddb40039de5556",
+  "version_id": "SCH-bfaabaddb40039de5556:v1",
+  "title": "自相矛盾",
+  "canonical_body_sha256": "2220a2b85a50652720488c77be55dd55936ae7829e864e8babb2f10f59d62db8",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "d04d5e51ef8a5e0fd6ee3cf3e30c2a3ddc3faf498f1806a835fc6a55ffa9215c",
+    "generated_at": "2026-10-25T09:02:20.455301+00:00",
+    "raw_result_sha256": "ff1b69b2ea4215d4a811f355b36a82e1fb18b7c0f16e88b4eb986078ba1f3781",
+    "batch_run": "batch-00020-d04d5e51ef8a-ispfumko",
+    "original_sources": [
+      {
+        "title": "自相矛盾·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "楚国有一个卖盾和矛的人，夸耀自己的盾说：“我的盾十分坚固，没有什么东西能够刺穿它。”",
+    "他又夸耀自己的矛说：“我的矛十分锋利，任何东西都能刺穿。”",
+    "有人问：“拿您的矛去刺您的盾，会怎么样呢？”",
+    "那个人无法回答。",
+    "那种什么也刺不穿的盾，与那种什么都能刺穿的矛，不可能同时存在于世上。"
+  ],
+  "annotations": [
+    {
+      "term": "鬻",
+      "content": "卖。"
+    },
+    {
+      "term": "誉",
+      "content": "夸耀，称赞自己的货物。"
+    },
+    {
+      "term": "陷",
+      "content": "刺穿。"
+    },
+    {
+      "term": "或",
+      "content": "有人。"
+    },
+    {
+      "term": "子",
+      "content": "对对方的尊称，相当于“您”。"
+    },
+    {
+      "term": "弗能应",
+      "content": "不能回答。"
+    },
+    {
+      "term": "立",
+      "content": "成立、存在，指两种绝对的说法不能同时为真。"
+    }
+  ],
+  "background": "本篇以楚人卖矛与盾的短小故事展开说理，属于寓言式论证。人物为推销货物作出两种绝对夸赞，旁人通过一个问题揭露其冲突，篇末再直接点明道理。材料没有提供更大的论述语境，不能据此补出针对的具体人物或事件。",
+  "appreciation": "故事先让卖者接连夸盾、夸矛，两句都用“莫能”“无不”作绝对断言，使矛盾在他自己的话中形成。问者没有另作长篇反驳，只将同属一人的两件货物放在一起检验：“以子之矛陷子之盾。”这一问把隐藏的冲突转成直观情境。“弗能应”以沉默完成讽刺，最后一句再由故事上升为判断。篇幅虽短，设说、质问、失语、结论四步清晰，说明言论必须前后一致。"
+}

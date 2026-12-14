@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-0f79c482bbad650971a6",
+  "version_id": "REF-0f79c482bbad650971a6:v1",
+  "title": "菩萨蛮·回文冬闺怨",
+  "canonical_body_sha256": "276a0d6ebea84ed9c252edcbf29d728930bd9c01733dcf392a90012af1b0d034",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "58abf98b81a1578f1666853e9568ecad5f6bff7d7db10ba44de36767f10b4cb1",
+    "generated_at": "2026-10-25T09:37:00.425124+00:00",
+    "raw_result_sha256": "2222bfcc6c2fa1b1265386bea6897dea5f5db4889559a14278cd9b6ab2ffa4f9",
+    "batch_run": "batch-00045-58abf98b81a1-5vgdshdc",
+    "original_sources": [
+      {
+        "title": "菩萨蛮·回文冬闺怨·原文底本",
+        "url": "https://haitang.app/works/630712",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "飞雪落到温暖芬芳的脸颊上，融化了；脸颊芬芳而温暖，融去了飞来的雪花。只穿单衣也任意迎着雪，仿佛要欺侮冰雪；衣衫单薄，却只能任凭冰雪欺凌。",
+    "分别的时候，梅树正结着果子；梅树结子的时候，我们离别。盼你归来，却怨梅花迟迟不开；梅花迟开，我便不怨你归来得迟。"
+  ],
+  "annotations": [
+    {
+      "term": "香颊",
+      "content": "芬芳的面颊，写闺中人的容貌。"
+    },
+    {
+      "term": "欺雪",
+      "content": "与风雪相抗，写穿着单衣迎雪的姿态。"
+    },
+    {
+      "term": "任雪欺",
+      "content": "任凭风雪侵袭，与上句倒转词序后形成情意转折。"
+    },
+    {
+      "term": "梅子结",
+      "content": "梅树结出果实，交代分别时的物候。"
+    },
+    {
+      "term": "归恨不开迟",
+      "content": "语序受到回文限制，可理解为盼人归来而怨梅花开迟，以花期关联归期。"
+    }
+  ],
+  "background": "题目标明“回文冬闺怨”，词中各组相邻句通过字序逆转成对，借这种形式写冬日相思。飞雪、单衣与梅花联系着眼前寒意和昔日分别的时间。回文使部分语句格外凝缩，具体所怀人物、约定归期及写作本事，材料均未明确交代。",
+  "appreciation": "回文在这里既是字序技巧，也不断改变情感方向。“雪花飞暖融香颊”倒读后，仍围绕雪与暖颊的接触展开，保留了柔美而清冷的画面。“欺雪任单衣”转成“衣单任雪欺”，主动迎寒忽然变为承受寒冷，恰好显出强作自持背后的脆弱。下片用“梅子结”追记离别，再以梅花迟开牵连归人的迟归。最后一组把怨与不怨来回翻转，语意因回文而含蓄，也使等待中的自责、自解与盼望交织在一起。"
+}

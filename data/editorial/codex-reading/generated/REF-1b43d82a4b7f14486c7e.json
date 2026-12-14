@@ -1,0 +1,62 @@
+{
+  "work_id": "REF-1b43d82a4b7f14486c7e",
+  "version_id": "REF-1b43d82a4b7f14486c7e:v1",
+  "title": "塞下曲·其二",
+  "canonical_body_sha256": "bed2b64b843e23fbbe5efb52bcabf10744f1d666da461b24cab930c315c18cff",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "c9c9135bfd8b6a9b085c94ad215b7f4406a9a051a0600972510e91acd1060bd1",
+    "generated_at": "2026-10-25T09:51:48.634822+00:00",
+    "raw_result_sha256": "3f8f1b6cc71d44b821fa57eb22bf703a1938767269fa7b9e83d91391ab923ee9",
+    "batch_run": "batch-00056-c9c9135bfd8b-igmcndjf",
+    "original_sources": [
+      {
+        "title": "塞下曲·其二·原文底本",
+        "url": "https://haitang.app/works/10489",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "牵马渡过秋日的河水，让马饮水；河水冰冷，风刮在身上像刀割一样。",
+    "平旷的沙地上，太阳还没有落下，昏暗中远远望见临洮。",
+    "说起往日在长城一带的战争，人们都说将士们意气豪迈。",
+    "可是从古到今，这里尽是弥漫的黄尘，白骨散乱地埋在蓬蒿之间。"
+  ],
+  "annotations": [
+    {
+      "term": "饮马",
+      "content": "让马喝水，“饮”在这里是使动用法。"
+    },
+    {
+      "term": "黯黯",
+      "content": "昏暗不明的样子。"
+    },
+    {
+      "term": "临洮",
+      "content": "古代西北边地的地名，诗中作为边塞战地出现。"
+    },
+    {
+      "term": "咸",
+      "content": "都，全都。"
+    },
+    {
+      "term": "足",
+      "content": "充满、遍布。"
+    },
+    {
+      "term": "蓬蒿",
+      "content": "野生杂草，衬托战场的荒凉。"
+    }
+  ],
+  "background": "这首诗采用乐府边塞题“塞下曲”，写饮马渡水、远望临洮的边地景象，并由眼前荒沙引出对昔日战争的追想。篇末以白骨揭示征战代价，不能仅因题材而认定是作者某次亲历。具体作年与所指战役，材料未明。",
+  "appreciation": "起句从饮马这一具体动作落笔，“水寒风似刀”把边地苦寒化为切身感受。接着铺开平沙与暗淡城影，视线由近及远，气氛愈见苍凉。第三联忽然引入“咸言意气高”的众人口吻，似乎要赞扬战功，结尾却以黄尘、白骨和蓬蒿回应。传说中的豪气与眼前的死亡遗迹形成强烈反差，诗人没有直接议论，反思战争的力量却因此更加沉着。"
+}

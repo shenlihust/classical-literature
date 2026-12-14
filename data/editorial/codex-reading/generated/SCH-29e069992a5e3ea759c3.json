@@ -1,0 +1,55 @@
+{
+  "work_id": "SCH-29e069992a5e3ea759c3",
+  "version_id": "SCH-29e069992a5e3ea759c3:v1",
+  "title": "登飞来峰",
+  "canonical_body_sha256": "89c27f78c9397223b164f5945a7d692c2b8f9647e6a9f689dbf60cc83d74a981",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "285c780dc524dfd6b2243389714d87e8c4d502615cc988d16ba06258b3691cba",
+    "generated_at": "2026-10-25T08:33:18.146270+00:00",
+    "raw_result_sha256": "72e0827e9ad26fa2329ff9f9c44f52a0c91e8412ccd9f5ddb723b282b6411821",
+    "original_sources": [
+      {
+        "title": "登飞来峰·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "飞来山上耸立着极高的塔，听说鸡鸣的时候，在塔上能看见太阳升起。",
+    "我不怕浮云遮住远望的视线，只因为自己站在塔的最高一层。"
+  ],
+  "annotations": [
+    {
+      "term": "千寻",
+      "content": "形容极高；寻，古代长度单位，八尺为一寻。"
+    },
+    {
+      "term": "闻说",
+      "content": "听说，表明下文日出的景象出自传闻。"
+    },
+    {
+      "term": "望眼",
+      "content": "远望的视线。"
+    },
+    {
+      "term": "只缘",
+      "content": "只因为。"
+    },
+    {
+      "term": "最高层",
+      "content": "塔的最高一层，也使全诗具有立足高处、视野开阔的意味。"
+    }
+  ],
+  "background": "这首七言绝句以登临飞来峰高塔为题，先写塔高及传闻中的日出，再写身处高层时无惧浮云的感受。它由登高所见引出对眼界和立足位置的思考。所给材料没有说明具体作年，也不足以确定诗句对应的某件政治事件。",
+  "appreciation": "首句以“千寻”夸张塔高，为末句的“最高层”预先蓄势；次句写鸡鸣见日升，让高处的视野具有明亮开阔的方向。后两句以“不畏”直抒胸臆，再用“只缘”交代原因，语势坚定而清楚。“浮云”既是登临所遇的景象，也能使人联想到妨碍判断的遮蔽。诗从塔的高度推进到人的眼界，把登高体验写成富有自信的认识，同时保持了景物与议论的紧密联系。"
+}

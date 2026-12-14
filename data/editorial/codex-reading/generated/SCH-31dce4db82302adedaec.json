@@ -1,0 +1,74 @@
+{
+  "work_id": "SCH-31dce4db82302adedaec",
+  "version_id": "SCH-31dce4db82302adedaec:v1",
+  "title": "念奴娇·过洞庭",
+  "canonical_body_sha256": "c0ca0c1426004d8237469a42a3f7398bf6747c6a9ae9acbb539243b5a30e0ba8",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "46e28a357fe0c091bb9db3adce8c94ecf7fbb65529d49816ccf330a341be68c8",
+    "generated_at": "2026-10-25T08:38:02.983687+00:00",
+    "raw_result_sha256": "ef63514784ac0750aaed31edb0d955437ddf967d4361bb3dde18a475d3bcc3f7",
+    "batch_run": "batch-00001-46e28a357fe0-5hrwvc6n",
+    "original_sources": [
+      {
+        "title": "念奴娇·过洞庭·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems_highschool.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "洞庭湖与青草湖一带，临近中秋，湖上连一点风的迹象也没有。",
+    "三万顷湖面像白玉的世界、晶莹的田野，容纳着我这一叶小舟。",
+    "皎洁的月亮把光辉洒向湖面，明亮的银河也将身影映入水中，天上水下，全都清明透彻。",
+    "我悠然地在心中领会着这一切，其中的美妙，很难向你说清。",
+    "想起在岭南度过的那些岁月，只有清孤的月光照着自己，我的心地始终像冰雪一般纯洁。",
+    "稀疏的短发随风飘动，衣襟和袖子透着寒意，我安稳地泛舟于空阔的碧水之上。",
+    "我要把西江之水全舀来，以北斗作酒勺慢慢斟饮，请天地间的万物都来做我的宾客。",
+    "我敲着船舷，独自放声长啸，忘了今夜究竟是什么夜晚。"
+  ],
+  "annotations": [
+    {
+      "term": "青草",
+      "content": "青草湖，与洞庭湖相连的湖泊。"
+    },
+    {
+      "term": "玉界琼田",
+      "content": "如美玉构成的世界和田野，比喻月下晶莹洁净的湖面。"
+    },
+    {
+      "term": "明河",
+      "content": "银河。"
+    },
+    {
+      "term": "岭表",
+      "content": "五岭以南，即岭南地区。"
+    },
+    {
+      "term": "萧骚",
+      "content": "稀疏而飘动的样子，这里形容短发。"
+    },
+    {
+      "term": "挹",
+      "content": "舀取。"
+    },
+    {
+      "term": "北斗",
+      "content": "北斗七星，这里想象为斟酒的斗勺。"
+    },
+    {
+      "term": "扣舷",
+      "content": "敲击船边。"
+    }
+  ],
+  "background": "此词以“念奴娇”为词牌，题目说明泛舟经过洞庭的情境。正文写近中秋时湖上风平月明，并由澄澈湖光回想到岭南岁月，表达清白自守的心志。材料没有交代此次行程的具体年月及缘由，不宜据此补定。",
+  "appreciation": "上片以“更无一点风色”奠定宁静基调，继而用“玉界琼田”与“一叶”小舟构成巨大尺度的对照。“表里俱澄澈”既写水天相映，也为下片“肝胆皆冰雪”的自述铺垫，使外在清景与内在操守相通。由“心会”转入往事后，词意没有陷入低回，而以挹江、斟斗、宴请万象的想象骤然放开。结句独啸忘时，将孤身泛舟提升为与天地相亲的自由境界。"
+}

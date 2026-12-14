@@ -1,0 +1,62 @@
+{
+  "work_id": "SCH-404248eec1ebf7baa9e1",
+  "version_id": "SCH-404248eec1ebf7baa9e1:v1",
+  "title": "咏怀古迹（其四）",
+  "canonical_body_sha256": "a67c34d449922dc940e9ab90d612464b5a1561f6a730db8496c2e47b9fd75991",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "bf3713e5859b863d55226e357efd80b01e58fdbe5215b57a874b05e7eb7f3413",
+    "generated_at": "2026-10-25T08:39:49.783810+00:00",
+    "raw_result_sha256": "4615c08c2d64283845ba28d7de4009a5cc910598623c1bbc5e1aa9f9a9f637a3",
+    "batch_run": "batch-00003-bf3713e5859b-o_tx0qni",
+    "original_sources": [
+      {
+        "title": "咏怀古迹（其四）·原文底本",
+        "url": "https://haitang.app/works/10607",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "蜀主刘备谋取东吴，出巡来到三峡一带，他去世的那一年，也是在这里的永安宫中。",
+    "当年帝王仪仗的盛况，如今只能在空山里想象；昔日华美的宫殿，在荒野寺院之中已无迹可寻。",
+    "古庙的杉树松树上，水鹤筑起了巢；每逢伏日、腊日等祭祀时节，村中老人便赶来祭拜。",
+    "诸葛武侯的祠堂长久与这里相邻，君臣如同一体，一同受到后人的祭祀。"
+  ],
+  "annotations": [
+    {
+      "term": "蜀主",
+      "content": "指蜀汉君主刘备。"
+    },
+    {
+      "term": "窥吴",
+      "content": "谋求进攻、夺取东吴，含有伺机进取之意。"
+    },
+    {
+      "term": "翠华",
+      "content": "用翠鸟羽毛装饰的旗帜，代指帝王仪仗。"
+    },
+    {
+      "term": "伏腊",
+      "content": "伏日和腊日，古代举行祭祀的节日。"
+    },
+    {
+      "term": "武侯",
+      "content": "指诸葛亮，曾封武乡侯。"
+    },
+    {
+      "term": "一体",
+      "content": "形容刘备与诸葛亮君臣关系密切，情义相通。"
+    }
+  ],
+  "background": "本诗是杜甫《咏怀古迹》组诗中的一首，以刘备永安宫遗迹及邻近的武侯祠为凭吊对象。诗中既追述蜀主伐吴与身殁之事，又写古庙松杉、村民祭祀，属于借古迹寄托历史感怀的七言律诗。所给正文不足以确定具体作年和现场游踪。",
+  "appreciation": "首联以“窥吴”与“崩年”紧接，将进取的雄心和生命的终结并置，历史盛衰骤然显现。颔联中的“想象”“虚无”写出宫阙已逝、旧事难寻，空山野寺更添寂寥。颈联却从遗迹转入仍在延续的生活：水鹤营巢，村翁赴祭，荒凉中保存着民间的追念。尾联落到武侯祠，以“一体”概括君臣关系，使全诗由感叹兴亡转向赞重君臣相知、同受后世祭祀的情义。"
+}

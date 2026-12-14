@@ -1,0 +1,702 @@
+{
+  "id": "W05",
+  "title": "登高",
+  "author_ids": [
+    "P07"
+  ],
+  "kind": "poem",
+  "form": "七言律诗",
+  "tune": null,
+  "status": "draft",
+  "revision": 2,
+  "script": "Hans",
+  "composition_date": null,
+  "version": {
+    "id": "W05-v1",
+    "primary_source_id": "SW05",
+    "supporting_source_ids": [],
+    "display_text": "风急天高猿啸哀，渚清沙白鸟飞回。\n无边落木萧萧下，不尽长江滚滚来。\n万里悲秋常作客，百年多病独登台。\n艰难苦恨繁霜鬓，潦倒新停浊酒杯。",
+    "transform_note": "简体转写，标点和段落按阅读结构整理。采用渚清、滚滚、常作客。",
+    "review_status": "needs_editor_review"
+  },
+  "segments": [
+    {
+      "id": "W05-v1-title",
+      "version_id": "W05-v1",
+      "parent_id": null,
+      "kind": "title",
+      "ordinal": 0,
+      "text": "登高"
+    },
+    {
+      "id": "W05-v1-p1",
+      "version_id": "W05-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 1,
+      "text": "风急天高猿啸哀，渚清沙白鸟飞回。"
+    },
+    {
+      "id": "W05-v1-p1-s1",
+      "version_id": "W05-v1",
+      "parent_id": "W05-v1-p1",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "风急天高猿啸哀，渚清沙白鸟飞回。"
+    },
+    {
+      "id": "W05-v1-p2",
+      "version_id": "W05-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 2,
+      "text": "无边落木萧萧下，不尽长江滚滚来。"
+    },
+    {
+      "id": "W05-v1-p2-s1",
+      "version_id": "W05-v1",
+      "parent_id": "W05-v1-p2",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "无边落木萧萧下，不尽长江滚滚来。"
+    },
+    {
+      "id": "W05-v1-p3",
+      "version_id": "W05-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 3,
+      "text": "万里悲秋常作客，百年多病独登台。"
+    },
+    {
+      "id": "W05-v1-p3-s1",
+      "version_id": "W05-v1",
+      "parent_id": "W05-v1-p3",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "万里悲秋常作客，百年多病独登台。"
+    },
+    {
+      "id": "W05-v1-p4",
+      "version_id": "W05-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 4,
+      "text": "艰难苦恨繁霜鬓，潦倒新停浊酒杯。"
+    },
+    {
+      "id": "W05-v1-p4-s1",
+      "version_id": "W05-v1",
+      "parent_id": "W05-v1-p4",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "艰难苦恨繁霜鬓，潦倒新停浊酒杯。"
+    }
+  ],
+  "pronunciations": [
+    {
+      "segment_id": "W05-v1-title",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "ai_authored",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "登",
+          "reading": "dēng"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "高",
+          "reading": "gāo"
+        }
+      ]
+    },
+    {
+      "segment_id": "W05-v1-p1-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "风",
+          "reading": "fēng"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "急",
+          "reading": "jí"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "天",
+          "reading": "tiān"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "高",
+          "reading": "gāo"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "猿",
+          "reading": "yuán"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "啸",
+          "reading": "xiào"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "哀",
+          "reading": "āi"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "渚",
+          "reading": "zhǔ"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "清",
+          "reading": "qīng"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "沙",
+          "reading": "shā"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "白",
+          "reading": "bái"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "鸟",
+          "reading": "niǎo"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "飞",
+          "reading": "fēi"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "回",
+          "reading": "huí"
+        }
+      ]
+    },
+    {
+      "segment_id": "W05-v1-p2-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "无",
+          "reading": "wú"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "边",
+          "reading": "biān"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "落",
+          "reading": "luò"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "木",
+          "reading": "mù"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "萧",
+          "reading": "xiāo"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "萧",
+          "reading": "xiāo"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "下",
+          "reading": "xià"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "不",
+          "reading": "bù"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "尽",
+          "reading": "jìn"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "长",
+          "reading": "cháng"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "江",
+          "reading": "jiāng"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "滚",
+          "reading": "gǔn"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "滚",
+          "reading": "gǔn"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "来",
+          "reading": "lái"
+        }
+      ]
+    },
+    {
+      "segment_id": "W05-v1-p3-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "万",
+          "reading": "wàn"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "里",
+          "reading": "lǐ"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "悲",
+          "reading": "bēi"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "秋",
+          "reading": "qiū"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "常",
+          "reading": "cháng"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "作",
+          "reading": "zuò"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "客",
+          "reading": "kè"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "百",
+          "reading": "bǎi"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "年",
+          "reading": "nián"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "多",
+          "reading": "duō"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "病",
+          "reading": "bìng"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "独",
+          "reading": "dú"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "登",
+          "reading": "dēng"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "台",
+          "reading": "tái"
+        }
+      ]
+    },
+    {
+      "segment_id": "W05-v1-p4-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "艰",
+          "reading": "jiān"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "难",
+          "reading": "nán"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "苦",
+          "reading": "kǔ"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "恨",
+          "reading": "hèn"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "繁",
+          "reading": "fán"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "霜",
+          "reading": "shuāng"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "鬓",
+          "reading": "bìn"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "潦",
+          "reading": "liáo"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "倒",
+          "reading": "dǎo"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "新",
+          "reading": "xīn"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "停",
+          "reading": "tíng"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "浊",
+          "reading": "zhuó"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "酒",
+          "reading": "jiǔ"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "杯",
+          "reading": "bēi"
+        }
+      ]
+    }
+  ],
+  "teaching": [
+    {
+      "id": "W05-v1-tr1",
+      "kind": "translation",
+      "content": "风势急劲，天空高远，猿啼声悲凉；水中小洲清朗，沙地洁白，鸟儿回旋飞翔。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W05-v1-p1-s1",
+          "start": 0,
+          "end": 16
+        }
+      ]
+    },
+    {
+      "id": "W05-v1-tr2",
+      "kind": "translation",
+      "content": "无边的树木落叶萧萧飘下，奔流不尽的长江滚滚而来。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W05-v1-p2-s1",
+          "start": 0,
+          "end": 16
+        }
+      ]
+    },
+    {
+      "id": "W05-v1-tr3",
+      "kind": "translation",
+      "content": "远离故乡万里，长年漂泊，面对秋景更觉悲凉；暮年多病，独自登上高台。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W05-v1-p3-s1",
+          "start": 0,
+          "end": 16
+        }
+      ]
+    },
+    {
+      "id": "W05-v1-tr4",
+      "kind": "translation",
+      "content": "时世艰难、身世困顿，深深遗憾两鬓白发越来越多；衰颓失意之中，近来又停止了饮酒。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W05-v1-p4-s1",
+          "start": 0,
+          "end": 16
+        }
+      ]
+    },
+    {
+      "id": "W05-v1-note1",
+      "kind": "annotation",
+      "term": "渚",
+      "content": "水中的小块陆地。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W05-v1-p1-s1",
+          "start": 8,
+          "end": 9
+        }
+      ]
+    },
+    {
+      "id": "W05-v1-note2",
+      "kind": "annotation",
+      "term": "落木",
+      "content": "这里指飘落的树叶。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W05-v1-p2-s1",
+          "start": 2,
+          "end": 4
+        }
+      ]
+    },
+    {
+      "id": "W05-v1-note3",
+      "kind": "annotation",
+      "term": "百年",
+      "content": "人的一生，这里落在暮年处境上，不是说活了一百岁。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W05-v1-p3-s1",
+          "start": 8,
+          "end": 10
+        }
+      ]
+    },
+    {
+      "id": "W05-v1-note4",
+      "kind": "annotation",
+      "term": "苦恨",
+      "content": "极为遗憾，苦表示程度深。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W05-v1-p4-s1",
+          "start": 2,
+          "end": 4
+        }
+      ]
+    },
+    {
+      "id": "W05-v1-note5",
+      "kind": "annotation",
+      "term": "潦倒",
+      "content": "衰颓、困顿失意。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W05-v1-p4-s1",
+          "start": 8,
+          "end": 10
+        }
+      ]
+    },
+    {
+      "id": "W05-v1-guide",
+      "kind": "guide",
+      "content": "前四句展开高远、辽阔而萧瑟的秋景，后四句写漂泊、老病与独处。自然景象中的无边和不尽，与个人生命的短暂形成强烈对照。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W05-v1-p1",
+          "start": 0,
+          "end": 16
+        },
+        {
+          "segment_id": "W05-v1-p2",
+          "start": 0,
+          "end": 16
+        },
+        {
+          "segment_id": "W05-v1-p3",
+          "start": 0,
+          "end": 16
+        },
+        {
+          "segment_id": "W05-v1-p4",
+          "start": 0,
+          "end": 16
+        }
+      ]
+    },
+    {
+      "id": "W05-v1-background",
+      "kind": "background",
+      "content": "《登高》作于767年秋，杜甫居于夔州，即今重庆奉节一带。安史之乱虽已结束，诗人的漂泊与疾病并未随之终止。理解作品不需要补出未经核对的某一天或某座高台，关键在于秋日登临所见的辽阔江天，与久客、老病的个人处境同时存在。\n\n这首七言律诗在结构和对仗上极为严密，却不显得只是技巧展示。前半写景，后半转入身世，但景物从一开始便带着感受，个人悲慨也始终置于广阔天地之中。",
+      "method": "ai_synthesized_from_chinese_references",
+      "status": "draft",
+      "source_ids": [
+        "EW05",
+        "EW05B"
+      ],
+      "anchors": [
+        {
+          "segment_id": "W05-v1-title",
+          "start": 0,
+          "end": 2
+        }
+      ]
+    },
+    {
+      "id": "W05-v1-appreciation",
+      "kind": "appreciation",
+      "content": "首联在很短的篇幅中安排风、天、猿、渚、沙、鸟，视觉与听觉同时展开。风急、猿啸使环境带上紧张与悲凉，鸟飞回又让动作形成盘旋，读者仿佛停在高处，感到四周都在流动。这里的秋景并非一张静态风景画。\n\n颔联把尺度进一步放大。落木萧萧而下，长江滚滚而来，一个指向凋落，一个显出不息；无边与不尽让空间和时间都超出个人所能把握的范围。两句既壮阔又沉重，不能只读成衰败，也不能只欣赏气势而忽略情绪。\n\n万里、常、百年、多病、独等词，把后半的处境逐层压紧：离家远，作客久，生命已晚，又有疾病，还要独自承受。登台这个通常可以开阔胸襟的动作，反而让人与天地的悬殊更明显。末联再落到霜鬓与停杯，连借酒排遣的方式也受到身体限制。\n\n这首诗的深处，是广阔景象与受限生命之间的相互映照。杜甫没有简单告诉读者自己很苦，而让秋声、江流、距离、时间与身体一起构成困境。朗读时可以先放开前两联的空间，再在后两联的限定词上放慢，体会气势如何逐渐压回一个人的身上。",
+      "method": "ai_synthesized_from_chinese_references",
+      "status": "draft",
+      "source_ids": [
+        "EW05",
+        "EW05B"
+      ],
+      "anchors": [
+        {
+          "segment_id": "W05-v1-title",
+          "start": 0,
+          "end": 2
+        }
+      ]
+    }
+  ],
+  "proofreading": {
+    "status": "completed",
+    "reviewer_kind": "ai",
+    "reviewed_on": "2026-10-24",
+    "scope": [
+      "固定版本古代原文对照",
+      "全篇逐字拼音语境校读",
+      "逐段译文、注释和导读复核"
+    ],
+    "source_ids": [
+      "SW05"
+    ],
+    "notes": [
+      "采用渚清、滚滚、常作客。",
+      "注音初稿来自pypinyin 0.55.0，语境覆盖见editorial/pinyin-context-overrides.json；未经过人工终审。"
+    ],
+    "publication_status": "unpublished"
+  }
+}

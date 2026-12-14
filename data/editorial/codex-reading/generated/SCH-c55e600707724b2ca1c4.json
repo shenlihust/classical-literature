@@ -1,0 +1,72 @@
+{
+  "work_id": "SCH-c55e600707724b2ca1c4",
+  "version_id": "SCH-c55e600707724b2ca1c4:v1",
+  "title": "子衿",
+  "canonical_body_sha256": "ac38c6126ad3f7dde3a7f01e5473fe5fd67e865f7bc6f8d59dfe1f2278e9dd3e",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "6eb7be3ea2bd7cd07a71bcdbc8db42c20e95e16e9ce075b2dd8e0350f81a6cc5",
+    "generated_at": "2026-10-25T09:05:08.913314+00:00",
+    "raw_result_sha256": "c3b242dd6f214743ee2e08376e76b75a1c50a840fd48f2ff1d40067fa80b7a14",
+    "batch_run": "batch-00022-6eb7be3ea2bd-h3cdxfwo",
+    "original_sources": [
+      {
+        "title": "子衿·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "你那青青的衣领，牵动着我绵长的心绪。",
+    "纵然我没有去找你，你难道就不能传个音信来吗？",
+    "你那青青的佩玉绶带，牵引着我悠长的思念。",
+    "纵然我没有去找你，你难道就不能来找我吗？",
+    "我在城门楼上来回走动，徘徊张望。",
+    "一天见不到你，就像过了三个月那么漫长啊。"
+  ],
+  "annotations": [
+    {
+      "term": "子",
+      "content": "对所思念之人的称呼，相当于“你”。"
+    },
+    {
+      "term": "衿",
+      "content": "衣领。"
+    },
+    {
+      "term": "悠悠",
+      "content": "绵长不尽的样子，形容心绪和思念久久不能平息。"
+    },
+    {
+      "term": "宁",
+      "content": "难道，表示反问。"
+    },
+    {
+      "term": "嗣音",
+      "content": "继续传来音信，这里指给思念自己的人捎信。"
+    },
+    {
+      "term": "佩",
+      "content": "这里指佩玉的绶带，“青青”写其颜色。"
+    },
+    {
+      "term": "挑兮达兮",
+      "content": "来回走动、徘徊的样子。"
+    },
+    {
+      "term": "城阙",
+      "content": "城门两旁的楼台，这里是抒情者徘徊等待的地方。"
+    }
+  ],
+  "background": "《子衿》是《诗经》中的一篇，所给材料未署具体作者。诗以衣领、佩饰唤起对一个人的思念，又写城阙上的徘徊等待，具有反复咏叹的歌谣特点。仅据正文，可以把握盼信、盼来的情境，但不能确知双方身份、性别及某次具体相会的缘由。",
+  "appreciation": "前两章以“青青子衿”“青青子佩”起句，从衣领和佩饰这些熟悉细节唤出对人的记忆，再以“悠悠”写思念的绵长。两次“纵我不往”都含自我解释，接下来的反问则带着亲近而委屈的责怨；从“不嗣音”到“不来”，期待也由一封音信加深为亲身相见。末章不再重复问话，而以城阙徘徊呈现等待者的动作。“一日”与“三月”形成夸张对照，把漫长的主观感受推到结尾，使思念从内心延伸到时间体验。"
+}

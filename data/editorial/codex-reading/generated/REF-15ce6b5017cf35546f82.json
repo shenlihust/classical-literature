@@ -1,0 +1,68 @@
+{
+  "work_id": "REF-15ce6b5017cf35546f82",
+  "version_id": "REF-15ce6b5017cf35546f82:v1",
+  "title": "移居二首· 其一",
+  "canonical_body_sha256": "86aea7c0b9f0afa54a5a9f80a1efa6bca3074a763c5ce652b9cf1432161a8275",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "e92490ec6ddb1f20c27d38e1c52373323484aa7ab26ed94e879a00dcce47b2ef",
+    "generated_at": "2026-10-25T09:42:19.616413+00:00",
+    "raw_result_sha256": "6fd82aadf8db24c473cd89a48cb798087cb93a5c1936372c2944c3def6e03d44",
+    "batch_run": "batch-00050-e92490ec6ddb-5d5e0amy",
+    "original_sources": [
+      {
+        "title": "移居二首· 其一·原文底本",
+        "url": "https://haitang.app/works/633816",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "从前就想住到南村，并不是因为占卜认定那里的住宅吉利。",
+    "听说那里有许多心地质朴的人，我很愿意同他们常常相处，度过一个个早晨和黄昏。",
+    "怀着这个愿望已经有好些年，今天才着手完成这次搬迁。",
+    "简陋的房屋何必宽大，只要足够遮蔽床铺，让人安身就可以了。",
+    "邻居们不时前来，大家畅所欲言，谈论往昔的人物和事情。",
+    "遇到精彩的文章就共同欣赏，碰到疑难的义理就一起分析。"
+  ],
+  "annotations": [
+    {
+      "term": "卜其宅",
+      "content": "占卜住宅所在之地是否吉利。"
+    },
+    {
+      "term": "素心人",
+      "content": "心地质朴真诚、不以世俗名利为重的人。"
+    },
+    {
+      "term": "数晨夕",
+      "content": "常常朝夕相处。“数”读shuò，有频繁之意。"
+    },
+    {
+      "term": "兹役",
+      "content": "这一次事务，指搬家。"
+    },
+    {
+      "term": "邻曲",
+      "content": "邻里、邻居。"
+    },
+    {
+      "term": "抗言",
+      "content": "高声而坦率地交谈，有畅所欲言之意。"
+    },
+    {
+      "term": "奇文",
+      "content": "出众、精彩的文章。"
+    }
+  ],
+  "background": "这首诗是《移居二首》的第一首，围绕迁居南村的愿望及迁居后的邻里生活展开。诗人说明择居重在亲近“素心人”，而不在住宅吉凶与大小。正文可见共同谈古读书的生活理想，但未交代具体迁居年份及住宅的详细位置。",
+  "appreciation": "诗先用“非为卜其宅”排除通常的择居理由，再以“闻多素心人”点明迁居的真正吸引力，人与人的契合成为全篇中心。“颇有年”与“今日”相接，写愿望终于落实；“何必广”“取足”则以朴素口吻说明物质要求的有限。末四句由居所转向交往，“时时来”写亲近自然，“共”“相与”突出平等分享。全诗不刻意渲染喜悦，读书谈古的日常本身便呈现了满足。"
+}

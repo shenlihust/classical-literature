@@ -1,0 +1,2450 @@
+{
+  "checked_on": "2026-10-25",
+  "local_author_count": 145,
+  "authors": [
+    {
+      "person_id": "school-author:5693a9c31231eea8f5a6a2c6",
+      "author": "贾谊",
+      "dynasty": "西汉",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "贾谊",
+          "dynasty": "汉",
+          "id": "10382"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 4,
+      "reference_url": "https://haitang.app/authors/10382",
+      "catalog_file": "author-10382.json"
+    },
+    {
+      "person_id": "school-author:73bcd561160cefab5193f4e2",
+      "author": "班固",
+      "dynasty": "东汉",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "班固",
+          "dynasty": "汉",
+          "id": "18080"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 3,
+      "reference_url": "https://haitang.app/authors/18080",
+      "catalog_file": "author-18080.json"
+    },
+    {
+      "person_id": "school-author:b487204ec21f746d1dce33ad",
+      "author": "曹操",
+      "dynasty": "东汉",
+      "local_count": 3,
+      "reference_matches": [
+        {
+          "name": "曹操",
+          "dynasty": "汉",
+          "id": "10012"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 6,
+      "reference_url": "https://haitang.app/authors/10012",
+      "catalog_file": "author-10012.json"
+    },
+    {
+      "person_id": "school-author:1149725ee42fbf5d814db6be",
+      "author": "诸葛亮",
+      "dynasty": "三国蜀汉",
+      "local_count": 2,
+      "reference_matches": [
+        {
+          "name": "诸葛亮",
+          "dynasty": "三国",
+          "id": "10026"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 14,
+      "reference_url": "https://haitang.app/authors/10026",
+      "catalog_file": "author-10026.json"
+    },
+    {
+      "person_id": "school-author:12baea9d65bb3e4dd699560e",
+      "author": "曹丕",
+      "dynasty": "三国魏",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "曹丕",
+          "dynasty": "三国",
+          "id": "10276"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 3,
+      "reference_url": "https://haitang.app/authors/10276",
+      "catalog_file": "author-10276.json"
+    },
+    {
+      "person_id": "school-author:83108b7196dac4777a54024b",
+      "author": "曹植",
+      "dynasty": "三国魏",
+      "local_count": 2,
+      "reference_matches": [
+        {
+          "name": "曹植",
+          "dynasty": "三国",
+          "id": "10037"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 18,
+      "reference_url": "https://haitang.app/authors/10037",
+      "catalog_file": "author-10037.json"
+    },
+    {
+      "person_id": "school-author:6be960ff39be6188465226dd",
+      "author": "李密",
+      "dynasty": "西晋",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "李密",
+          "dynasty": "晋",
+          "id": "10332"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 1,
+      "reference_url": "https://haitang.app/authors/10332",
+      "catalog_file": "author-10332.json"
+    },
+    {
+      "person_id": "P10",
+      "author": "陶渊明",
+      "dynasty": "东晋至刘宋",
+      "local_count": 5,
+      "reference_matches": [
+        {
+          "name": "陶渊明",
+          "dynasty": "晋",
+          "id": "10011"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 46,
+      "reference_url": "https://haitang.app/authors/10011",
+      "catalog_file": "author-10011.json"
+    },
+    {
+      "person_id": "school-author:f132318f92d9ed4e77f6e359",
+      "author": "刘义庆",
+      "dynasty": "南朝宋",
+      "local_count": 4,
+      "reference_matches": [
+        {
+          "name": "刘义庆",
+          "dynasty": "南北朝",
+          "id": "10260"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 40,
+      "reference_url": "https://haitang.app/authors/10260",
+      "catalog_file": "author-10260.json"
+    },
+    {
+      "person_id": "school-author:faeb0a21ef381fedd6f2ef6c",
+      "author": "陶弘景",
+      "dynasty": "南朝梁",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "陶弘景",
+          "dynasty": "南北朝",
+          "id": "35962"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 2,
+      "reference_url": "https://haitang.app/authors/35962",
+      "catalog_file": "author-35962.json"
+    },
+    {
+      "person_id": "school-author:5d868fa873024c75c5f64ff5",
+      "author": "吴均",
+      "dynasty": "南朝梁",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "吴均",
+          "dynasty": "南北朝",
+          "id": "10371"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 8,
+      "reference_url": "https://haitang.app/authors/10371",
+      "catalog_file": "author-10371.json"
+    },
+    {
+      "person_id": "school-author:898dab87b80b6a0ddbc5ec63",
+      "author": "魏征",
+      "dynasty": "唐",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "魏征",
+          "dynasty": "唐",
+          "id": "14283"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 1,
+      "reference_url": "https://haitang.app/authors/14283",
+      "catalog_file": "author-14283.json"
+    },
+    {
+      "person_id": "school-author:3f3061ee70e8543bce644e8c",
+      "author": "贺知章",
+      "dynasty": "唐",
+      "local_count": 2,
+      "reference_matches": [
+        {
+          "name": "贺知章",
+          "dynasty": "唐",
+          "id": "10157"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 5,
+      "reference_url": "https://haitang.app/authors/10157",
+      "catalog_file": "author-10157.json"
+    },
+    {
+      "person_id": "school-author:45c7ab71f7039912fb0e4f01",
+      "author": "陈子昂",
+      "dynasty": "唐",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "陈子昂",
+          "dynasty": "唐",
+          "id": "10123"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 7,
+      "reference_url": "https://haitang.app/authors/10123",
+      "catalog_file": "author-10123.json"
+    },
+    {
+      "person_id": "school-author:5c2ff95e5809f2e36bc3d60d",
+      "author": "王之涣",
+      "dynasty": "唐",
+      "local_count": 2,
+      "reference_matches": [
+        {
+          "name": "王之涣",
+          "dynasty": "唐",
+          "id": "10094"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 4,
+      "reference_url": "https://haitang.app/authors/10094",
+      "catalog_file": "author-10094.json"
+    },
+    {
+      "person_id": "school-author:66784564d1766c51e372fe4f",
+      "author": "孟浩然",
+      "dynasty": "唐",
+      "local_count": 4,
+      "reference_matches": [
+        {
+          "name": "孟浩然",
+          "dynasty": "唐",
+          "id": "10029"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 26,
+      "reference_url": "https://haitang.app/authors/10029",
+      "catalog_file": "author-10029.json"
+    },
+    {
+      "person_id": "P06",
+      "author": "李白",
+      "dynasty": "唐",
+      "local_count": 60,
+      "reference_matches": [
+        {
+          "name": "李白",
+          "dynasty": "唐",
+          "id": "10041"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 174,
+      "reference_url": "https://haitang.app/authors/10041",
+      "catalog_file": "author-10041.json"
+    },
+    {
+      "person_id": "P08",
+      "author": "王维",
+      "dynasty": "唐",
+      "local_count": 9,
+      "reference_matches": [
+        {
+          "name": "王维",
+          "dynasty": "唐",
+          "id": "10075"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 55,
+      "reference_url": "https://haitang.app/authors/10075",
+      "catalog_file": "author-10075.json"
+    },
+    {
+      "person_id": "P07",
+      "author": "杜甫",
+      "dynasty": "唐",
+      "local_count": 61,
+      "reference_matches": [
+        {
+          "name": "杜甫",
+          "dynasty": "唐",
+          "id": "10035"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 130,
+      "reference_url": "https://haitang.app/authors/10035",
+      "catalog_file": "author-10035.json"
+    },
+    {
+      "person_id": "school-author:204d99c70bcf6ea12c341591",
+      "author": "孟郊",
+      "dynasty": "唐",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "孟郊",
+          "dynasty": "唐",
+          "id": "10030"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 8,
+      "reference_url": "https://haitang.app/authors/10030",
+      "catalog_file": "author-10030.json"
+    },
+    {
+      "person_id": "P11",
+      "author": "韩愈",
+      "dynasty": "唐",
+      "local_count": 5,
+      "reference_matches": [
+        {
+          "name": "韩愈",
+          "dynasty": "唐",
+          "id": "10125"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 40,
+      "reference_url": "https://haitang.app/authors/10125",
+      "catalog_file": "author-10125.json"
+    },
+    {
+      "person_id": "school-author:811b36178376f6dd06f77a6c",
+      "author": "白居易",
+      "dynasty": "唐",
+      "local_count": 41,
+      "reference_matches": [
+        {
+          "name": "白居易",
+          "dynasty": "唐",
+          "id": "10005"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 102,
+      "reference_url": "https://haitang.app/authors/10005",
+      "catalog_file": "author-10005.json"
+    },
+    {
+      "person_id": "school-author:c5c1e91b4fc3cbeafcc25236",
+      "author": "李绅",
+      "dynasty": "唐",
+      "local_count": 2,
+      "reference_matches": [
+        {
+          "name": "李绅",
+          "dynasty": "唐",
+          "id": "10233"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 5,
+      "reference_url": "https://haitang.app/authors/10233",
+      "catalog_file": "author-10233.json"
+    },
+    {
+      "person_id": "school-author:e001f4d4c1c1408a2e0f1779",
+      "author": "刘禹锡",
+      "dynasty": "唐",
+      "local_count": 5,
+      "reference_matches": [
+        {
+          "name": "刘禹锡",
+          "dynasty": "唐",
+          "id": "10047"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 42,
+      "reference_url": "https://haitang.app/authors/10047",
+      "catalog_file": "author-10047.json"
+    },
+    {
+      "person_id": "school-author:922070e40e9e2384b8bf7d41",
+      "author": "柳宗元",
+      "dynasty": "唐",
+      "local_count": 3,
+      "reference_matches": [
+        {
+          "name": "柳宗元",
+          "dynasty": "唐",
+          "id": "10055"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 28,
+      "reference_url": "https://haitang.app/authors/10055",
+      "catalog_file": "author-10055.json"
+    },
+    {
+      "person_id": "school-author:872d3cccce09953271f4c52e",
+      "author": "贾岛",
+      "dynasty": "唐",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "贾岛",
+          "dynasty": "唐",
+          "id": "10153"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 13,
+      "reference_url": "https://haitang.app/authors/10153",
+      "catalog_file": "author-10153.json"
+    },
+    {
+      "person_id": "school-author:153ba57fcae5a5140af9cb23",
+      "author": "李贺",
+      "dynasty": "唐",
+      "local_count": 3,
+      "reference_matches": [
+        {
+          "name": "李贺",
+          "dynasty": "唐",
+          "id": "10108"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 33,
+      "reference_url": "https://haitang.app/authors/10108",
+      "catalog_file": "author-10108.json"
+    },
+    {
+      "person_id": "school-author:75ee6066e858b7dafc3282c2",
+      "author": "杜牧",
+      "dynasty": "唐",
+      "local_count": 6,
+      "reference_matches": [
+        {
+          "name": "杜牧",
+          "dynasty": "唐",
+          "id": "10109"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 28,
+      "reference_url": "https://haitang.app/authors/10109",
+      "catalog_file": "author-10109.json"
+    },
+    {
+      "person_id": "school-author:9798cfe283e69db3cb8a4683",
+      "author": "林杰",
+      "dynasty": "唐",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "林杰",
+          "dynasty": "唐",
+          "id": "12713"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 1,
+      "reference_url": "https://haitang.app/authors/12713",
+      "catalog_file": "author-12713.json"
+    },
+    {
+      "person_id": "school-author:32d118244d72fdc01ea52209",
+      "author": "罗隐",
+      "dynasty": "唐",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "罗隐",
+          "dynasty": "唐",
+          "id": "10374"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 8,
+      "reference_url": "https://haitang.app/authors/10374",
+      "catalog_file": "author-10374.json"
+    },
+    {
+      "person_id": "school-author:028368751e96d190a2b3fa3c",
+      "author": "李煜",
+      "dynasty": "南唐",
+      "local_count": 3,
+      "reference_matches": [
+        {
+          "name": "李煜",
+          "dynasty": "五代十国",
+          "id": "10017"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 33,
+      "reference_url": "https://haitang.app/authors/10017",
+      "catalog_file": "author-10017.json"
+    },
+    {
+      "person_id": "school-author:6c7ede7546159175f777ba55",
+      "author": "王禹偁",
+      "dynasty": "北宋",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "王禹偁",
+          "dynasty": "宋",
+          "id": "10433"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 8,
+      "reference_url": "https://haitang.app/authors/10433",
+      "catalog_file": "author-10433.json"
+    },
+    {
+      "person_id": "P04",
+      "author": "范仲淹",
+      "dynasty": "北宋",
+      "local_count": 3,
+      "reference_matches": [
+        {
+          "name": "范仲淹",
+          "dynasty": "宋",
+          "id": "10032"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 6,
+      "reference_url": "https://haitang.app/authors/10032",
+      "catalog_file": "author-10032.json"
+    },
+    {
+      "person_id": "school-author:2a7f2a98479f49ba20642870",
+      "author": "晏殊",
+      "dynasty": "北宋",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "晏殊",
+          "dynasty": "宋",
+          "id": "10170"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 46,
+      "reference_url": "https://haitang.app/authors/10170",
+      "catalog_file": "author-10170.json"
+    },
+    {
+      "person_id": "P09",
+      "author": "欧阳修",
+      "dynasty": "北宋",
+      "local_count": 5,
+      "reference_matches": [
+        {
+          "name": "欧阳修",
+          "dynasty": "宋",
+          "id": "10018"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 96,
+      "reference_url": "https://haitang.app/authors/10018",
+      "catalog_file": "author-10018.json"
+    },
+    {
+      "person_id": "P03",
+      "author": "苏洵",
+      "dynasty": "北宋",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "苏洵",
+          "dynasty": "宋",
+          "id": "10289"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 6,
+      "reference_url": "https://haitang.app/authors/10289",
+      "catalog_file": "author-10289.json"
+    },
+    {
+      "person_id": "school-author:882ec0007fd2176a6a3ce363",
+      "author": "周敦颐",
+      "dynasty": "北宋",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "周敦颐",
+          "dynasty": "宋",
+          "id": "10087"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 2,
+      "reference_url": "https://haitang.app/authors/10087",
+      "catalog_file": "author-10087.json"
+    },
+    {
+      "person_id": "school-author:c5a1ff9cb9e1b1ed63b36c0d",
+      "author": "司马光",
+      "dynasty": "北宋",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "司马光",
+          "dynasty": "宋",
+          "id": "10351"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 27,
+      "reference_url": "https://haitang.app/authors/10351",
+      "catalog_file": "author-10351.json"
+    },
+    {
+      "person_id": "school-author:7f616bbb8c144c4477049437",
+      "author": "王安石",
+      "dynasty": "北宋",
+      "local_count": 8,
+      "reference_matches": [
+        {
+          "name": "王安石",
+          "dynasty": "宋",
+          "id": "10067"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 55,
+      "reference_url": "https://haitang.app/authors/10067",
+      "catalog_file": "author-10067.json"
+    },
+    {
+      "person_id": "school-author:864e04c58f4abe52c53ac1d7",
+      "author": "沈括",
+      "dynasty": "北宋",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "沈括",
+          "dynasty": "宋",
+          "id": "28522"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 4,
+      "reference_url": "https://haitang.app/authors/28522",
+      "catalog_file": "author-28522.json"
+    },
+    {
+      "person_id": "P01",
+      "author": "苏轼",
+      "dynasty": "北宋",
+      "local_count": 16,
+      "reference_matches": [
+        {
+          "name": "苏轼",
+          "dynasty": "宋",
+          "id": "10001"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 280,
+      "reference_url": "https://haitang.app/authors/10001",
+      "catalog_file": "author-10001.json"
+    },
+    {
+      "person_id": "P02",
+      "author": "苏辙",
+      "dynasty": "北宋",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "苏辙",
+          "dynasty": "宋",
+          "id": "10360"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 18,
+      "reference_url": "https://haitang.app/authors/10360",
+      "catalog_file": "author-10360.json"
+    },
+    {
+      "person_id": "school-author:b77aee7c3f7414725ed37d72",
+      "author": "黄庭坚",
+      "dynasty": "北宋",
+      "local_count": 2,
+      "reference_matches": [
+        {
+          "name": "黄庭坚",
+          "dynasty": "宋",
+          "id": "10086"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 65,
+      "reference_url": "https://haitang.app/authors/10086",
+      "catalog_file": "author-10086.json"
+    },
+    {
+      "person_id": "school-author:fa0ccca48ea22e9f96b31ac9",
+      "author": "秦观",
+      "dynasty": "北宋",
+      "local_count": 2,
+      "reference_matches": [
+        {
+          "name": "秦观",
+          "dynasty": "宋",
+          "id": "10085"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 63,
+      "reference_url": "https://haitang.app/authors/10085",
+      "catalog_file": "author-10085.json"
+    },
+    {
+      "person_id": "school-author:085091f52942f8553f3ff9f1",
+      "author": "周邦彦",
+      "dynasty": "北宋",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "周邦彦",
+          "dynasty": "宋",
+          "id": "10111"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 62,
+      "reference_url": "https://haitang.app/authors/10111",
+      "catalog_file": "author-10111.json"
+    },
+    {
+      "person_id": "school-author:ed14fe8a5c42d48b9b44b604",
+      "author": "朱敦儒",
+      "dynasty": "宋",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "朱敦儒",
+          "dynasty": "宋",
+          "id": "10321"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 42,
+      "reference_url": "https://haitang.app/authors/10321",
+      "catalog_file": "author-10321.json"
+    },
+    {
+      "person_id": "school-author:defc3d0fe0a78fc630358ed3",
+      "author": "曾几",
+      "dynasty": "南宋",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "曾几",
+          "dynasty": "宋",
+          "id": "31589"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 1,
+      "reference_url": "https://haitang.app/authors/31589",
+      "catalog_file": "author-31589.json"
+    },
+    {
+      "person_id": "school-author:4cd7c401a0ef5193d982c95f",
+      "author": "陈与义",
+      "dynasty": "宋",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "陈与义",
+          "dynasty": "宋",
+          "id": "10102"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 12,
+      "reference_url": "https://haitang.app/authors/10102",
+      "catalog_file": "author-10102.json"
+    },
+    {
+      "person_id": "school-author:7bfa057125a160b261652645",
+      "author": "岳飞",
+      "dynasty": "南宋",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "岳飞",
+          "dynasty": "宋",
+          "id": "10016"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 8,
+      "reference_url": "https://haitang.app/authors/10016",
+      "catalog_file": "author-10016.json"
+    },
+    {
+      "person_id": "school-author:d801c1d0bb7a861a7a830f75",
+      "author": "陆游",
+      "dynasty": "南宋",
+      "local_count": 8,
+      "reference_matches": [
+        {
+          "name": "陆游",
+          "dynasty": "宋",
+          "id": "10019"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 129,
+      "reference_url": "https://haitang.app/authors/10019",
+      "catalog_file": "author-10019.json"
+    },
+    {
+      "person_id": "school-author:ee61d04df0b335fdc6ae5cd9",
+      "author": "范成大",
+      "dynasty": "南宋",
+      "local_count": 2,
+      "reference_matches": [
+        {
+          "name": "范成大",
+          "dynasty": "宋",
+          "id": "10207"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 37,
+      "reference_url": "https://haitang.app/authors/10207",
+      "catalog_file": "author-10207.json"
+    },
+    {
+      "person_id": "school-author:7246b5cd02aa26b24e29c105",
+      "author": "杨万里",
+      "dynasty": "南宋",
+      "local_count": 6,
+      "reference_matches": [
+        {
+          "name": "杨万里",
+          "dynasty": "宋",
+          "id": "10248"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 36,
+      "reference_url": "https://haitang.app/authors/10248",
+      "catalog_file": "author-10248.json"
+    },
+    {
+      "person_id": "school-author:2cab284f47fbf5660e25a6a0",
+      "author": "朱熹",
+      "dynasty": "南宋",
+      "local_count": 4,
+      "reference_matches": [
+        {
+          "name": "朱熹",
+          "dynasty": "宋",
+          "id": "10015"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 15,
+      "reference_url": "https://haitang.app/authors/10015",
+      "catalog_file": "author-10015.json"
+    },
+    {
+      "person_id": "school-author:7aed09e9a023a1411cfd0592",
+      "author": "张孝祥",
+      "dynasty": "南宋",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "张孝祥",
+          "dynasty": "宋",
+          "id": "10054"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 24,
+      "reference_url": "https://haitang.app/authors/10054",
+      "catalog_file": "author-10054.json"
+    },
+    {
+      "person_id": "school-author:13d8374685ec6ca533a8e215",
+      "author": "辛弃疾",
+      "dynasty": "南宋",
+      "local_count": 10,
+      "reference_matches": [
+        {
+          "name": "辛弃疾",
+          "dynasty": "宋",
+          "id": "10003"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 212,
+      "reference_url": "https://haitang.app/authors/10003",
+      "catalog_file": "author-10003.json"
+    },
+    {
+      "person_id": "school-author:a372f0437207dcce2f721899",
+      "author": "赵师秀",
+      "dynasty": "南宋",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "赵师秀",
+          "dynasty": "宋",
+          "id": "10243"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 3,
+      "reference_url": "https://haitang.app/authors/10243",
+      "catalog_file": "author-10243.json"
+    },
+    {
+      "person_id": "school-author:457e02d8f67740c0b976fd39",
+      "author": "刘克庄",
+      "dynasty": "南宋",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "刘克庄",
+          "dynasty": "宋",
+          "id": "10214"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 42,
+      "reference_url": "https://haitang.app/authors/10214",
+      "catalog_file": "author-10214.json"
+    },
+    {
+      "person_id": "school-author:05ade4f3a893b47bf57a2828",
+      "author": "王应麟",
+      "dynasty": "南宋",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "王应麟",
+          "dynasty": "宋",
+          "id": "18505"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 1,
+      "reference_url": "https://haitang.app/authors/18505",
+      "catalog_file": "author-18505.json"
+    },
+    {
+      "person_id": "school-author:ba66ef91d2641c175e187b0c",
+      "author": "文天祥",
+      "dynasty": "南宋",
+      "local_count": 3,
+      "reference_matches": [
+        {
+          "name": "文天祥",
+          "dynasty": "宋",
+          "id": "10066"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 18,
+      "reference_url": "https://haitang.app/authors/10066",
+      "catalog_file": "author-10066.json"
+    },
+    {
+      "person_id": "school-author:546bd7a465610ff76350ef71",
+      "author": "张养浩",
+      "dynasty": "元",
+      "local_count": 2,
+      "reference_matches": [
+        {
+          "name": "张养浩",
+          "dynasty": "元",
+          "id": "10090"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 22,
+      "reference_url": "https://haitang.app/authors/10090",
+      "catalog_file": "author-10090.json"
+    },
+    {
+      "person_id": "school-author:bd289d42fc2f0c1e40a6d683",
+      "author": "宋濂",
+      "dynasty": "明",
+      "local_count": 2,
+      "reference_matches": [
+        {
+          "name": "宋濂",
+          "dynasty": "明",
+          "id": "10280"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 3,
+      "reference_url": "https://haitang.app/authors/10280",
+      "catalog_file": "author-10280.json"
+    },
+    {
+      "person_id": "school-author:ef8db9a1aeeb882b6f11c98a",
+      "author": "于谦",
+      "dynasty": "明",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "于谦",
+          "dynasty": "明",
+          "id": "10423"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 6,
+      "reference_url": "https://haitang.app/authors/10423",
+      "catalog_file": "author-10423.json"
+    },
+    {
+      "person_id": "school-author:789e70c77c12e5d75c5196a5",
+      "author": "唐寅",
+      "dynasty": "明",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "唐寅",
+          "dynasty": "明",
+          "id": "10103"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 11,
+      "reference_url": "https://haitang.app/authors/10103",
+      "catalog_file": "author-10103.json"
+    },
+    {
+      "person_id": "school-author:0c86a3a3b67ead12a862f1c3",
+      "author": "杨慎",
+      "dynasty": "明",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "杨慎",
+          "dynasty": "明",
+          "id": "10059"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 6,
+      "reference_url": "https://haitang.app/authors/10059",
+      "catalog_file": "author-10059.json"
+    },
+    {
+      "person_id": "school-author:579eaa4548f2e91f853a1635",
+      "author": "归有光",
+      "dynasty": "明",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "归有光",
+          "dynasty": "明",
+          "id": "10004"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 5,
+      "reference_url": "https://haitang.app/authors/10004",
+      "catalog_file": "author-10004.json"
+    },
+    {
+      "person_id": "school-author:91b7c207a295b4394a27ca85",
+      "author": "汤显祖",
+      "dynasty": "明",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "汤显祖",
+          "dynasty": "明",
+          "id": "16815"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 2,
+      "reference_url": "https://haitang.app/authors/16815",
+      "catalog_file": "author-16815.json"
+    },
+    {
+      "person_id": "school-author:555926ce504a0689acd8704f",
+      "author": "夏完淳",
+      "dynasty": "明",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "夏完淳",
+          "dynasty": "明",
+          "id": "10325"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 4,
+      "reference_url": "https://haitang.app/authors/10325",
+      "catalog_file": "author-10325.json"
+    },
+    {
+      "person_id": "school-author:14c3c3492c86227c48721391",
+      "author": "蒲松龄",
+      "dynasty": "清",
+      "local_count": 2,
+      "reference_matches": [
+        {
+          "name": "蒲松龄",
+          "dynasty": "清",
+          "id": "25053"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 5,
+      "reference_url": "https://haitang.app/authors/25053",
+      "catalog_file": "author-25053.json"
+    },
+    {
+      "person_id": "school-author:7582ecdf31c6217d97ef827c",
+      "author": "查慎行",
+      "dynasty": "清",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "查慎行",
+          "dynasty": "清",
+          "id": "21872"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 2,
+      "reference_url": "https://haitang.app/authors/21872",
+      "catalog_file": "author-21872.json"
+    },
+    {
+      "person_id": "school-author:e8544a56cb9a542f086dce9b",
+      "author": "纳兰性德",
+      "dynasty": "清",
+      "local_count": 3,
+      "reference_matches": [
+        {
+          "name": "纳兰性德",
+          "dynasty": "清",
+          "id": "10020"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 112,
+      "reference_url": "https://haitang.app/authors/10020",
+      "catalog_file": "author-10020.json"
+    },
+    {
+      "person_id": "school-author:2c7b61d4c7e512d4e608726e",
+      "author": "郑燮",
+      "dynasty": "清",
+      "local_count": 2,
+      "reference_matches": [
+        {
+          "name": "郑燮",
+          "dynasty": "清",
+          "id": "10246"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 12,
+      "reference_url": "https://haitang.app/authors/10246",
+      "catalog_file": "author-10246.json"
+    },
+    {
+      "person_id": "school-author:9928b21f697d2cfc550fb057",
+      "author": "吴敬梓",
+      "dynasty": "清",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "吴敬梓",
+          "dynasty": "清",
+          "id": "20144"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 2,
+      "reference_url": "https://haitang.app/authors/20144",
+      "catalog_file": "author-20144.json"
+    },
+    {
+      "person_id": "school-author:138880d8c46ca373fc0fe2e0",
+      "author": "袁枚",
+      "dynasty": "清",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "袁枚",
+          "dynasty": "清",
+          "id": "10099"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 26,
+      "reference_url": "https://haitang.app/authors/10099",
+      "catalog_file": "author-10099.json"
+    },
+    {
+      "person_id": "school-author:5e65b7a8cacf6519d9801115",
+      "author": "姚鼐",
+      "dynasty": "清",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "姚鼐",
+          "dynasty": "清",
+          "id": "21935"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 1,
+      "reference_url": "https://haitang.app/authors/21935",
+      "catalog_file": "author-21935.json"
+    },
+    {
+      "person_id": "school-author:2c8d8df8297c1291babd4aea",
+      "author": "龚自珍",
+      "dynasty": "清",
+      "local_count": 2,
+      "reference_matches": [
+        {
+          "name": "龚自珍",
+          "dynasty": "清",
+          "id": "10080"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 13,
+      "reference_url": "https://haitang.app/authors/10080",
+      "catalog_file": "author-10080.json"
+    },
+    {
+      "person_id": "school-author:c7118e43fa73cbf2454b21fd",
+      "author": "曾国藩",
+      "dynasty": "清",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "曾国藩",
+          "dynasty": "清",
+          "id": "24361"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 1,
+      "reference_url": "https://haitang.app/authors/24361",
+      "catalog_file": "author-24361.json"
+    },
+    {
+      "person_id": "school-author:e72e949a2fb4c84528fedaa3",
+      "author": "谭嗣同",
+      "dynasty": "清",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "谭嗣同",
+          "dynasty": "清",
+          "id": "10119"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 4,
+      "reference_url": "https://haitang.app/authors/10119",
+      "catalog_file": "author-10119.json"
+    },
+    {
+      "person_id": "school-author:eeb7867738a6ffb22f8277cc",
+      "author": "梁启超",
+      "dynasty": "近现代",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "梁启超",
+          "dynasty": "清",
+          "id": "10424"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 4,
+      "reference_url": "https://haitang.app/authors/10424",
+      "catalog_file": "author-10424.json"
+    },
+    {
+      "person_id": "school-author:ea9ef99882baa48aad972a74",
+      "author": "秋瑾",
+      "dynasty": "近现代",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "秋瑾",
+          "dynasty": "当代",
+          "id": "36401"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 11,
+      "reference_url": "https://haitang.app/authors/36401",
+      "catalog_file": "author-36401.json"
+    },
+    {
+      "person_id": "school-author:f4ce69933a385110f35e3243",
+      "author": "王国维",
+      "dynasty": "近现代",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "王国维",
+          "dynasty": "清",
+          "id": "10070"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 83,
+      "reference_url": "https://haitang.app/authors/10070",
+      "catalog_file": "author-10070.json"
+    },
+    {
+      "person_id": "school-author:6aa5454d62e3b572c6dd7a1b",
+      "author": "林觉民",
+      "dynasty": "近现代",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "林觉民",
+          "dynasty": "当代",
+          "id": "36781"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 1,
+      "reference_url": "https://haitang.app/authors/36781",
+      "catalog_file": "author-36781.json"
+    },
+    {
+      "person_id": "school-author:c6f5171800f78ff3803356de",
+      "author": "毛泽东",
+      "dynasty": "近现代",
+      "local_count": 0,
+      "reference_matches": [
+        {
+          "name": "毛泽东",
+          "dynasty": "当代",
+          "id": "10025"
+        }
+      ],
+      "status": "modern_catalog_only"
+    },
+    {
+      "person_id": "school-author:06a26d5488a3adc5e87f044f",
+      "author": "马致远",
+      "dynasty": "元",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "马致远",
+          "dynasty": "元",
+          "id": "10091"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 19,
+      "reference_url": "https://haitang.app/authors/10091",
+      "catalog_file": "author-10091.json"
+    },
+    {
+      "person_id": "school-author:0a4bb9554bc5d9980f26df5c",
+      "author": "魏学洢",
+      "dynasty": "明",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "魏学洢",
+          "dynasty": "明",
+          "id": "36798"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 1,
+      "reference_url": "https://haitang.app/authors/36798",
+      "catalog_file": "author-36798.json"
+    },
+    {
+      "person_id": "school-author:0bbb046967a1aa65e640cad1",
+      "author": "崔颢",
+      "dynasty": "唐",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "崔颢",
+          "dynasty": "唐",
+          "id": "10093"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 4,
+      "reference_url": "https://haitang.app/authors/10093",
+      "catalog_file": "author-10093.json"
+    },
+    {
+      "person_id": "school-author:0f01fa4bb93fd3151c62588c",
+      "author": "张志和",
+      "dynasty": "唐",
+      "local_count": 2,
+      "reference_matches": [
+        {
+          "name": "张志和",
+          "dynasty": "唐",
+          "id": "10053"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 2,
+      "reference_url": "https://haitang.app/authors/10053",
+      "catalog_file": "author-10053.json"
+    },
+    {
+      "person_id": "school-author:10f42eb11767b3e62d8b73b2",
+      "author": "翁卷",
+      "dynasty": "南宋",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "翁卷",
+          "dynasty": "宋",
+          "id": "10241"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 1,
+      "reference_url": "https://haitang.app/authors/10241",
+      "catalog_file": "author-10241.json"
+    },
+    {
+      "person_id": "school-author:1960e15a3c14f36abc25a305",
+      "author": "王建",
+      "dynasty": "唐",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "王建",
+          "dynasty": "唐",
+          "id": "10150"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 16,
+      "reference_url": "https://haitang.app/authors/10150",
+      "catalog_file": "author-10150.json"
+    },
+    {
+      "person_id": "school-author:199b856198c4c3995eccfeeb",
+      "author": "李商隐",
+      "dynasty": "唐",
+      "local_count": 5,
+      "reference_matches": [
+        {
+          "name": "李商隐",
+          "dynasty": "唐",
+          "id": "10009"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 68,
+      "reference_url": "https://haitang.app/authors/10009",
+      "catalog_file": "author-10009.json"
+    },
+    {
+      "person_id": "school-author:1d2dbf5d5087fa9fdac1e995",
+      "author": "张继",
+      "dynasty": "唐",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "张继",
+          "dynasty": "唐",
+          "id": "10068"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 2,
+      "reference_url": "https://haitang.app/authors/10068",
+      "catalog_file": "author-10068.json"
+    },
+    {
+      "person_id": "school-author:2434aa159016f8eb445d901c",
+      "author": "叶绍翁",
+      "dynasty": "南宋",
+      "local_count": 2,
+      "reference_matches": [
+        {
+          "name": "叶绍翁",
+          "dynasty": "宋",
+          "id": "10240"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 2,
+      "reference_url": "https://haitang.app/authors/10240",
+      "catalog_file": "author-10240.json"
+    },
+    {
+      "person_id": "school-author:24b142a9e23b29f583d5e516",
+      "author": "王绩",
+      "dynasty": "唐",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "王绩",
+          "dynasty": "唐",
+          "id": "10144"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 3,
+      "reference_url": "https://haitang.app/authors/10144",
+      "catalog_file": "author-10144.json"
+    },
+    {
+      "person_id": "school-author:2d851f078d4e5e5f2bf32523",
+      "author": "胡令能",
+      "dynasty": "唐",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "胡令能",
+          "dynasty": "唐",
+          "id": "10420"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 2,
+      "reference_url": "https://haitang.app/authors/10420",
+      "catalog_file": "author-10420.json"
+    },
+    {
+      "person_id": "school-author:301f64c0bc1f18dce0ca5221",
+      "author": "司马迁",
+      "dynasty": "西汉",
+      "local_count": 5,
+      "reference_matches": [
+        {
+          "name": "司马迁",
+          "dynasty": "汉",
+          "id": "10065"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 135,
+      "reference_url": "https://haitang.app/authors/10065",
+      "catalog_file": "author-10065.json"
+    },
+    {
+      "person_id": "school-author:31f71c7a4b213a0d223b6a92",
+      "author": "列御寇",
+      "dynasty": "先秦",
+      "local_count": 2,
+      "reference_matches": [],
+      "status": "no_exact_match"
+    },
+    {
+      "person_id": "school-author:32c26e9fb1f07114d1c33c97",
+      "author": "祝穆",
+      "dynasty": "南宋",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "祝穆",
+          "dynasty": "宋",
+          "id": "29301"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 1,
+      "reference_url": "https://haitang.app/authors/29301",
+      "catalog_file": "author-29301.json"
+    },
+    {
+      "person_id": "school-author:37edbb6fa050a189932ffe0a",
+      "author": "荀子",
+      "dynasty": "战国",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "荀子",
+          "dynasty": "周",
+          "id": "10279"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 8,
+      "reference_url": "https://haitang.app/authors/10279",
+      "catalog_file": "author-10279.json"
+    },
+    {
+      "person_id": "school-author:4298bf48709b1c6034fa3ee1",
+      "author": "韦应物",
+      "dynasty": "唐",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "韦应物",
+          "dynasty": "唐",
+          "id": "10115"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 24,
+      "reference_url": "https://haitang.app/authors/10115",
+      "catalog_file": "author-10115.json"
+    },
+    {
+      "person_id": "school-author:42ceea5b103f6fed24cdc14a",
+      "author": "关汉卿",
+      "dynasty": "元",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "关汉卿",
+          "dynasty": "元",
+          "id": "10436"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 27,
+      "reference_url": "https://haitang.app/authors/10436",
+      "catalog_file": "author-10436.json"
+    },
+    {
+      "person_id": "school-author:44c0fd6bda3a6745690d00b6",
+      "author": "刘向",
+      "dynasty": "西汉",
+      "local_count": 2,
+      "reference_matches": [
+        {
+          "name": "刘向",
+          "dynasty": "汉",
+          "id": "18105"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 29,
+      "reference_url": "https://haitang.app/authors/18105",
+      "catalog_file": "author-18105.json"
+    },
+    {
+      "person_id": "school-author:452bf8a24719ab69aa80724a",
+      "author": "鲍照",
+      "dynasty": "南朝宋",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "鲍照",
+          "dynasty": "南北朝",
+          "id": "10386"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 29,
+      "reference_url": "https://haitang.app/authors/10386",
+      "catalog_file": "author-10386.json"
+    },
+    {
+      "person_id": "school-author:47d0eca7bc29042fd29de796",
+      "author": "罗贯中",
+      "dynasty": "元末明初",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "罗贯中",
+          "dynasty": "明",
+          "id": "36958"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 120,
+      "reference_url": "https://haitang.app/authors/36958",
+      "catalog_file": "author-36958.json"
+    },
+    {
+      "person_id": "school-author:48ceaa5266c430759937c65f",
+      "author": "岑参",
+      "dynasty": "唐",
+      "local_count": 3,
+      "reference_matches": [
+        {
+          "name": "岑参",
+          "dynasty": "唐",
+          "id": "10096"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 22,
+      "reference_url": "https://haitang.app/authors/10096",
+      "catalog_file": "author-10096.json"
+    },
+    {
+      "person_id": "school-author:4a1d9940b23820796240ab20",
+      "author": "柳永",
+      "dynasty": "北宋",
+      "local_count": 3,
+      "reference_matches": [
+        {
+          "name": "柳永",
+          "dynasty": "宋",
+          "id": "10060"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 75,
+      "reference_url": "https://haitang.app/authors/10060",
+      "catalog_file": "author-10060.json"
+    },
+    {
+      "person_id": "school-author:599ab5f4c06c90e9aa16b0f4",
+      "author": "许浑",
+      "dynasty": "唐",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "许浑",
+          "dynasty": "唐",
+          "id": "10135"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 12,
+      "reference_url": "https://haitang.app/authors/10135",
+      "catalog_file": "author-10135.json"
+    },
+    {
+      "person_id": "school-author:5cf9b4e905ec50a309202728",
+      "author": "李益",
+      "dynasty": "唐",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "李益",
+          "dynasty": "唐",
+          "id": "10112"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 12,
+      "reference_url": "https://haitang.app/authors/10112",
+      "catalog_file": "author-10112.json"
+    },
+    {
+      "person_id": "school-author:6166c0b5e070572afa07f421",
+      "author": "王冕",
+      "dynasty": "元",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "王冕",
+          "dynasty": "元",
+          "id": "10244"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 7,
+      "reference_url": "https://haitang.app/authors/10244",
+      "catalog_file": "author-10244.json"
+    },
+    {
+      "person_id": "school-author:6191e854e442cbaa3f5cce62",
+      "author": "刘桢",
+      "dynasty": "东汉",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "刘桢",
+          "dynasty": "汉",
+          "id": "10413"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 1,
+      "reference_url": "https://haitang.app/authors/10413",
+      "catalog_file": "author-10413.json"
+    },
+    {
+      "person_id": "school-author:648c73289d96eb7a3edcabc3",
+      "author": "刘长卿",
+      "dynasty": "唐",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "刘长卿",
+          "dynasty": "唐",
+          "id": "10113"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 19,
+      "reference_url": "https://haitang.app/authors/10113",
+      "catalog_file": "author-10113.json"
+    },
+    {
+      "person_id": "school-author:65965b1356c7584650220a2b",
+      "author": "雷震",
+      "dynasty": "宋",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "雷震",
+          "dynasty": "宋",
+          "id": "32475"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 1,
+      "reference_url": "https://haitang.app/authors/32475",
+      "catalog_file": "author-32475.json"
+    },
+    {
+      "person_id": "school-author:69c536cb41467c4b25115112",
+      "author": "墨子",
+      "dynasty": "先秦",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "墨子",
+          "dynasty": "周",
+          "id": "36785"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 6,
+      "reference_url": "https://haitang.app/authors/36785",
+      "catalog_file": "author-36785.json"
+    },
+    {
+      "person_id": "school-author:6f01b81bb7e6a60290207351",
+      "author": "王观",
+      "dynasty": "北宋",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "王观",
+          "dynasty": "宋",
+          "id": "10172"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 8,
+      "reference_url": "https://haitang.app/authors/10172",
+      "catalog_file": "author-10172.json"
+    },
+    {
+      "person_id": "school-author:72d402f55cad11ccc37e53ed",
+      "author": "王勃",
+      "dynasty": "唐",
+      "local_count": 2,
+      "reference_matches": [
+        {
+          "name": "王勃",
+          "dynasty": "唐",
+          "id": "10034"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 10,
+      "reference_url": "https://haitang.app/authors/10034",
+      "catalog_file": "author-10034.json"
+    },
+    {
+      "person_id": "school-author:733a6d31f48e9f1212f0d705",
+      "author": "卢纶",
+      "dynasty": "唐",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "卢纶",
+          "dynasty": "唐",
+          "id": "10014"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 10,
+      "reference_url": "https://haitang.app/authors/10014",
+      "catalog_file": "author-10014.json"
+    },
+    {
+      "person_id": "school-author:781d7692f55454dc5c75c3c7",
+      "author": "王翰",
+      "dynasty": "唐",
+      "local_count": 1,
+      "reference_matches": [],
+      "status": "no_exact_match"
+    },
+    {
+      "person_id": "school-author:7e50e330a80c9c731d4bff31",
+      "author": "骆宾王",
+      "dynasty": "唐",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "骆宾王",
+          "dynasty": "唐",
+          "id": "10042"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 4,
+      "reference_url": "https://haitang.app/authors/10042",
+      "catalog_file": "author-10042.json"
+    },
+    {
+      "person_id": "school-author:8a6bb8d9145481aa46af23d7",
+      "author": "王磐",
+      "dynasty": "明",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "王磐",
+          "dynasty": "明",
+          "id": "10414"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 1,
+      "reference_url": "https://haitang.app/authors/10414",
+      "catalog_file": "author-10414.json"
+    },
+    {
+      "person_id": "school-author:8ca25b6376edf5edb442ad7d",
+      "author": "左丘明",
+      "dynasty": "先秦",
+      "local_count": 2,
+      "reference_matches": [
+        {
+          "name": "左丘明",
+          "dynasty": "周",
+          "id": "10409"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 299,
+      "reference_url": "https://haitang.app/authors/10409",
+      "catalog_file": "author-10409.json"
+    },
+    {
+      "person_id": "school-author:8d03a4f374b80a23b384136c",
+      "author": "老子",
+      "dynasty": "先秦",
+      "local_count": 2,
+      "reference_matches": [
+        {
+          "name": "老子",
+          "dynasty": "周",
+          "id": "10006"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 81,
+      "reference_url": "https://haitang.app/authors/10006",
+      "catalog_file": "author-10006.json"
+    },
+    {
+      "person_id": "school-author:8d63bf09f3aabc1ca531ad33",
+      "author": "王实甫",
+      "dynasty": "元",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "王实甫",
+          "dynasty": "元",
+          "id": "10666"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 27,
+      "reference_url": "https://haitang.app/authors/10666",
+      "catalog_file": "author-10666.json"
+    },
+    {
+      "person_id": "school-author:9300f0bcea565c875521875f",
+      "author": "李斯",
+      "dynasty": "秦",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "李斯",
+          "dynasty": "秦",
+          "id": "10400"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 1,
+      "reference_url": "https://haitang.app/authors/10400",
+      "catalog_file": "author-10400.json"
+    },
+    {
+      "person_id": "school-author:9c0d088e44f370ef6d619d13",
+      "author": "屈原",
+      "dynasty": "战国",
+      "local_count": 2,
+      "reference_matches": [
+        {
+          "name": "屈原",
+          "dynasty": "周",
+          "id": "10031"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 30,
+      "reference_url": "https://haitang.app/authors/10031",
+      "catalog_file": "author-10031.json"
+    },
+    {
+      "person_id": "school-author:a244f01b31970f75d040fd5c",
+      "author": "王湾",
+      "dynasty": "唐",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "王湾",
+          "dynasty": "唐",
+          "id": "10116"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 1,
+      "reference_url": "https://haitang.app/authors/10116",
+      "catalog_file": "author-10116.json"
+    },
+    {
+      "person_id": "school-author:a42e8fba4213840130043d64",
+      "author": "吕不韦",
+      "dynasty": "战国",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "吕不韦",
+          "dynasty": "秦",
+          "id": "36825"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 5,
+      "reference_url": "https://haitang.app/authors/36825",
+      "catalog_file": "author-36825.json"
+    },
+    {
+      "person_id": "school-author:a4c3247a49ef3f9c9cf2a516",
+      "author": "常建",
+      "dynasty": "唐",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "常建",
+          "dynasty": "唐",
+          "id": "10117"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 4,
+      "reference_url": "https://haitang.app/authors/10117",
+      "catalog_file": "author-10117.json"
+    },
+    {
+      "person_id": "school-author:ab279c80e4f5d5b853ec5101",
+      "author": "曹雪芹",
+      "dynasty": "清",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "曹雪芹",
+          "dynasty": "清",
+          "id": "10293"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 129,
+      "reference_url": "https://haitang.app/authors/10293",
+      "catalog_file": "author-10293.json"
+    },
+    {
+      "person_id": "school-author:af4ac84d6523b6822345eec0",
+      "author": "张岱",
+      "dynasty": "明末清初",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "张岱",
+          "dynasty": "明",
+          "id": "10007"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 13,
+      "reference_url": "https://haitang.app/authors/10007",
+      "catalog_file": "author-10007.json"
+    },
+    {
+      "person_id": "school-author:b76a676d0d68426f67b0a37c",
+      "author": "温庭筠",
+      "dynasty": "唐",
+      "local_count": 2,
+      "reference_matches": [
+        {
+          "name": "温庭筠",
+          "dynasty": "唐",
+          "id": "10069"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 47,
+      "reference_url": "https://haitang.app/authors/10069",
+      "catalog_file": "author-10069.json"
+    },
+    {
+      "person_id": "school-author:b7d5f18e17498e28bc4ded4f",
+      "author": "王昌龄",
+      "dynasty": "唐",
+      "local_count": 4,
+      "reference_matches": [
+        {
+          "name": "王昌龄",
+          "dynasty": "唐",
+          "id": "10051"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 20,
+      "reference_url": "https://haitang.app/authors/10051",
+      "catalog_file": "author-10051.json"
+    },
+    {
+      "person_id": "school-author:bdd83e37ee00d37071f31ac8",
+      "author": "孟子",
+      "dynasty": "战国",
+      "local_count": 8,
+      "reference_matches": [
+        {
+          "name": "孟子",
+          "dynasty": "周",
+          "id": "10278"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 267,
+      "reference_url": "https://haitang.app/authors/10278",
+      "catalog_file": "author-10278.json"
+    },
+    {
+      "person_id": "school-author:c3e1ac9dd7d09c74935c6649",
+      "author": "王羲之",
+      "dynasty": "东晋",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "王羲之",
+          "dynasty": "晋",
+          "id": "10033"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 3,
+      "reference_url": "https://haitang.app/authors/10033",
+      "catalog_file": "author-10033.json"
+    },
+    {
+      "person_id": "school-author:c4ad3ea15b98c80b176645c6",
+      "author": "韩翃",
+      "dynasty": "唐",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "韩翃",
+          "dynasty": "唐",
+          "id": "10131"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 7,
+      "reference_url": "https://haitang.app/authors/10131",
+      "catalog_file": "author-10131.json"
+    },
+    {
+      "person_id": "school-author:c67b7549cce2dd1e7ec57179",
+      "author": "郦道元",
+      "dynasty": "北魏",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "郦道元",
+          "dynasty": "南北朝",
+          "id": "10270"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 1,
+      "reference_url": "https://haitang.app/authors/10270",
+      "catalog_file": "author-10270.json"
+    },
+    {
+      "person_id": "school-author:cfda6bac7427d645e8e853b7",
+      "author": "钟嵘",
+      "dynasty": "南朝梁",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "钟嵘",
+          "dynasty": "南北朝",
+          "id": "36874"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 1,
+      "reference_url": "https://haitang.app/authors/36874",
+      "catalog_file": "author-36874.json"
+    },
+    {
+      "person_id": "school-author:d82533e94e8491b54f17a5dc",
+      "author": "高鼎",
+      "dynasty": "清",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "高鼎",
+          "dynasty": "清",
+          "id": "10247"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 1,
+      "reference_url": "https://haitang.app/authors/10247",
+      "catalog_file": "author-10247.json"
+    },
+    {
+      "person_id": "school-author:dc314d9fde73b6bd181344fc",
+      "author": "施耐庵",
+      "dynasty": "元末明初",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "施耐庵",
+          "dynasty": "明",
+          "id": "10333"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 122,
+      "reference_url": "https://haitang.app/authors/10333",
+      "catalog_file": "author-10333.json"
+    },
+    {
+      "person_id": "school-author:e04778408c008a99f966061d",
+      "author": "韩非",
+      "dynasty": "战国",
+      "local_count": 2,
+      "reference_matches": [
+        {
+          "name": "韩非",
+          "dynasty": "秦",
+          "id": "36801"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 4,
+      "reference_url": "https://haitang.app/authors/36801",
+      "catalog_file": "author-36801.json"
+    },
+    {
+      "person_id": "school-author:e65ce9ea7295e7e7b3adb0bb",
+      "author": "姜夔",
+      "dynasty": "南宋",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "姜夔",
+          "dynasty": "宋",
+          "id": "10049"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 42,
+      "reference_url": "https://haitang.app/authors/10049",
+      "catalog_file": "author-10049.json"
+    },
+    {
+      "person_id": "school-author:eb4349e9632fcd6d2ec18add",
+      "author": "张若虚",
+      "dynasty": "唐",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "张若虚",
+          "dynasty": "唐",
+          "id": "10036"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 1,
+      "reference_url": "https://haitang.app/authors/10036",
+      "catalog_file": "author-10036.json"
+    },
+    {
+      "person_id": "school-author:eed22125c16b23d4b76ffcc4",
+      "author": "林升",
+      "dynasty": "南宋",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "林升",
+          "dynasty": "宋",
+          "id": "10239"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 1,
+      "reference_url": "https://haitang.app/authors/10239",
+      "catalog_file": "author-10239.json"
+    },
+    {
+      "person_id": "school-author:f0c95a14745388c1f4706951",
+      "author": "卢梅坡",
+      "dynasty": "南宋",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "卢梅坡",
+          "dynasty": "宋",
+          "id": "10259"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 1,
+      "reference_url": "https://haitang.app/authors/10259",
+      "catalog_file": "author-10259.json"
+    },
+    {
+      "person_id": "school-author:f87645083550c295712add5c",
+      "author": "李峤",
+      "dynasty": "唐",
+      "local_count": 1,
+      "reference_matches": [
+        {
+          "name": "李峤",
+          "dynasty": "唐",
+          "id": "12394"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 3,
+      "reference_url": "https://haitang.app/authors/12394",
+      "catalog_file": "author-12394.json"
+    },
+    {
+      "person_id": "school-author:f88490c22d189eae32e597ff",
+      "author": "庄子",
+      "dynasty": "战国",
+      "local_count": 3,
+      "reference_matches": [
+        {
+          "name": "庄子",
+          "dynasty": "周",
+          "id": "10064"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 15,
+      "reference_url": "https://haitang.app/authors/10064",
+      "catalog_file": "author-10064.json"
+    },
+    {
+      "person_id": "school-author:fc8bf1b43a006f8ce68b17d6",
+      "author": "李清照",
+      "dynasty": "宋",
+      "local_count": 8,
+      "reference_matches": [
+        {
+          "name": "李清照",
+          "dynasty": "宋",
+          "id": "10043"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 52,
+      "reference_url": "https://haitang.app/authors/10043",
+      "catalog_file": "author-10043.json"
+    },
+    {
+      "person_id": "school-author:fccd2c8bf2f155e89dcd656e",
+      "author": "高适",
+      "dynasty": "唐",
+      "local_count": 2,
+      "reference_matches": [
+        {
+          "name": "高适",
+          "dynasty": "唐",
+          "id": "10126"
+        }
+      ],
+      "status": "complete",
+      "reference_count": 18,
+      "reference_url": "https://haitang.app/authors/10126",
+      "catalog_file": "author-10126.json"
+    }
+  ]
+}

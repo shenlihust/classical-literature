@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-0403ee87a820ab945c02",
+  "version_id": "REF-0403ee87a820ab945c02:v1",
+  "title": "浣溪沙·小阁重帘有燕过",
+  "canonical_body_sha256": "09f3e67ab4636133c0781584cbad2e6139fe63cadaf24ea52b885e13408b911e",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "e8964264fdf635e13f789b87f19f9ea28311c03a6a5efd15bcfb6399c70db45e",
+    "generated_at": "2026-10-25T09:21:58.525002+00:00",
+    "raw_result_sha256": "78e0c154cf6c949d249a165575dc53ec44cd5e493a9e0287b710f8a9f40d4d32",
+    "batch_run": "batch-00034-e8964264fdf6-rcrr80wa",
+    "original_sources": [
+      {
+        "title": "浣溪沙·小阁重帘有燕过·原文底本",
+        "url": "https://haitang.app/works/502352",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "燕子从小楼重重帘幕间飞过，晚开的花朵飘下红色花瓣，落在庭院的莎草上。曲折栏杆的影子映入清凉的水波。",
+    "一阵宜人的风忽然吹动翠绿的帘幕，几番稀疏的雨点滴落在圆圆的荷叶上。酒意消退，宾客散去，留下的人反而添了许多愁绪。"
+  ],
+  "annotations": [
+    {
+      "term": "重帘",
+      "content": "层层相叠的帘幕。"
+    },
+    {
+      "term": "晚花",
+      "content": "时令较晚时仍开放的花。"
+    },
+    {
+      "term": "庭莎",
+      "content": "庭院中生长的莎草。"
+    },
+    {
+      "term": "曲阑干",
+      "content": "曲折的栏杆；“阑干”即栏杆。"
+    },
+    {
+      "term": "一霎",
+      "content": "极短的时间，这里指片刻之间。"
+    },
+    {
+      "term": "翠幕",
+      "content": "翠绿色的帘幕。"
+    }
+  ],
+  "background": "这首《浣溪沙》以小阁庭院为中心，写燕过帘幕、花落莎草、栏影入水以及风雨中的荷叶。词中有饮酒聚会后的情境，却未交代聚会缘由和参与者身份。具体作年、地点无法由所给材料确定，整理时宜着眼于景物与独处愁绪的关联。",
+  "appreciation": "上片由燕子的飞动写到花瓣飘落，再落到水中栏影，视线逐渐安定，庭院的幽静也随之显出。“红片”与“庭莎”形成色彩映衬，落花又暗含时光消逝的意味。下片“一霎”“几回”写风雨断续而来，使静景有了轻微的声息与变化。直到“酒醒人散”，前面的清丽景色才显出孤独的底色；“得愁多”以近乎口语的说法收束，把聚会散后的空落直截了当地托出。"
+}

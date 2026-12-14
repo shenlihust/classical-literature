@@ -1,0 +1,62 @@
+{
+  "work_id": "REF-1f055cb5dfd47fb294c3",
+  "version_id": "REF-1f055cb5dfd47fb294c3:v1",
+  "title": "苏武庙",
+  "canonical_body_sha256": "71cdd3f22bb3d2d8ec9c4a991b9cd4a9485a866e06c4fd94bc7ff720d7c2fc1e",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "15b4dc2d4fd99f8caf4c2452ac4893aeed0d25dc54968b05b629fa2947359380",
+    "generated_at": "2026-10-25T09:56:43.887868+00:00",
+    "raw_result_sha256": "d5ce7756a3d26cd9fee4fd7410ce182c618fdd548ceb4d434a1f157f1398420d",
+    "batch_run": "batch-00060-15b4dc2d4fd9-o0gnnlti",
+    "original_sources": [
+      {
+        "title": "苏武庙·原文底本",
+        "url": "https://haitang.app/works/10627",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "苏武当年见到汉朝使者，激动得魂魄仿佛消散；如今古庙与高树静静相对，都显得幽远而迷茫。",
+    "遥远的云边，大雁踪迹断绝，只有胡地的月亮；山坡上，羊群归来，边塞草野笼着烟霭。",
+    "归来时，宫中楼台已不再是当年汉武帝设甲帐的旧景；离去时，他还是戴冠佩剑的壮年人。",
+    "长眠茂陵的汉武帝，未能看见苏武归来受封的印绶；苏武只能面对秋水，为逝去的君王和流走的岁月徒然哭泣。"
+  ],
+  "annotations": [
+    {
+      "term": "魂销",
+      "content": "形容情绪极度激动，仿佛魂魄消散。"
+    },
+    {
+      "term": "胡天",
+      "content": "北方边地的天空，此处联系苏武被留匈奴的处境。"
+    },
+    {
+      "term": "甲帐",
+      "content": "汉武帝所用的华美帐幕，诗中借指旧日宫廷。"
+    },
+    {
+      "term": "丁年",
+      "content": "壮年，正当强健有为的年纪。"
+    },
+    {
+      "term": "茂陵",
+      "content": "汉武帝的陵墓，此处借指已经去世的汉武帝。"
+    },
+    {
+      "term": "逝川",
+      "content": "流去的河水，兼含时光不可挽回之意。"
+    }
+  ],
+  "background": "这首咏史诗以苏武庙为触发点，追想苏武出使、久留异域、牧羊和归汉的经历。诗中尤其着眼于壮年离国、归来人事已非的时间落差，以庙宇高树承接历史余悲。正文没有交代诗人谒庙的具体年月和行程，不能自行补定。",
+  "appreciation": "首联把苏武见汉使的强烈激动与古祠高树的寂静并置，历史骤然被唤起，又退入苍茫。颔联以断雁、胡月、归羊、塞烟构成孤寒画面，不正面叙说坚守，却使漫长羁留可感。颈联用“回日”“去时”对举，显出壮年消磨与宫廷更替。末联写故主已逝，即使归来受封，也无法弥补时间的缺失，使赞忠之意落在深切的迟暮悲哀中。"
+}

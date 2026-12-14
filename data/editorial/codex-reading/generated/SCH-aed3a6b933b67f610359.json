@@ -1,0 +1,70 @@
+{
+  "work_id": "SCH-aed3a6b933b67f610359",
+  "version_id": "SCH-aed3a6b933b67f610359:v1",
+  "title": "人之初(节选)",
+  "canonical_body_sha256": "58ed09ced1835b8f0fee042724e23b5cab4fde71c8eb31525448421556da375c",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "7a18f27b2ea271ded50a4b37ba9249a8d2b3441a10eb5b2d5f92e9c8ed48c2b0",
+    "generated_at": "2026-10-25T08:59:51.079790+00:00",
+    "raw_result_sha256": "a186d8758ade8e7a350d0f5aa190cf5c3a5f95bacfad1f6c7cf7fd386601c5a4",
+    "batch_run": "batch-00019-7a18f27b2ea2-1w2n5gt7",
+    "original_sources": [
+      {
+        "title": "人之初(节选)·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "人刚出生的时候，本性原本是善良的。",
+    "人的天性原本相近，后来受到不同习惯和环境的影响，彼此便逐渐有了很大差别。",
+    "如果不加以教育，人的本性就会发生改变。",
+    "教育的方法，贵在专心而持久地进行。",
+    "做孩子的不肯学习，是不应该的。",
+    "年幼时不学习，到了年老的时候还能有什么作为呢？",
+    "玉石不经过雕琢，就不能成为有用的玉器。",
+    "人不学习，就不懂得做人处事应当遵循的道理。"
+  ],
+  "annotations": [
+    {
+      "term": "性",
+      "content": "人的天性、本性。"
+    },
+    {
+      "term": "习",
+      "content": "后天形成的习惯，也包括环境与教养带来的影响。"
+    },
+    {
+      "term": "苟",
+      "content": "如果。"
+    },
+    {
+      "term": "迁",
+      "content": "改变，此处指本性因缺少教育而发生变化。"
+    },
+    {
+      "term": "专",
+      "content": "专心一致，持续用功。"
+    },
+    {
+      "term": "琢",
+      "content": "雕刻、打磨玉石。"
+    },
+    {
+      "term": "义",
+      "content": "做人处事应当遵循的正当道理。"
+    }
+  ],
+  "background": "本篇是三字句蒙学文字的节选，题目取自开头“人之初”。内容从人的天性说到后天教育，再劝儿童及时学习，体现传统启蒙教育将知识学习与品行养成相结合的取向。所给材料未交代具体写作时间与地点。",
+  "appreciation": "篇章先以“性本善”提出人性认识，再用“性相近，习相远”说明后天影响，由此引出教育的必要。“苟不教”与“贵以专”相承，既说明失教的后果，也指出用功的方法。随后从一般道理转向对儿童的直接劝诫，“老何为”的反问加强紧迫感。结尾把玉石雕琢与人的学习并列，将抽象的成才道理化为可见的加工过程。三字短句节奏整齐，便于诵记，论述也层层推进。"
+}

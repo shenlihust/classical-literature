@@ -1,0 +1,68 @@
+{
+  "work_id": "REF-0d273ba52c6431be542d",
+  "version_id": "REF-0d273ba52c6431be542d:v1",
+  "title": "鹧鸪天·休舞银貂小契丹",
+  "canonical_body_sha256": "94f4e6c7b4f355eacff9c90efae2c9549929b8fb9864e9613adc775bc802bae4",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "1bcad901f3ed64cb5266b49b0ebb3fa8f3e042c8a6306aa76c53b05b216d7711",
+    "generated_at": "2026-10-25T09:32:35.432304+00:00",
+    "raw_result_sha256": "8970297b10ea1e6fedff056819ecf0cde80678d356a77fdd0fd4608eb31c8f43",
+    "batch_run": "batch-00043-1bcad901f3ed-y1mbp2db",
+    "original_sources": [
+      {
+        "title": "鹧鸪天·休舞银貂小契丹·原文底本",
+        "url": "https://haitang.app/works/637876",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "不要再跳那戴着银貂饰物的“小契丹”舞了，满堂宾客的心思都被遥远的关山牵住。从今以后，面对这些轻柔婀娜的舞姿，谁还能安然专注地欣赏呢？",
+    "描摹泪痕容易，写出心中的愁苦却难。就像潇湘江边的竹子，斑斑点点都寄着眼泪与哀伤。碧云笼罩，天色已晚，却没有书信可以寄去；寂寥的烟霭里，一只孤雁带着寒意。"
+  ],
+  "annotations": [
+    {
+      "term": "银貂",
+      "content": "舞者佩戴的貂皮装饰，这里点出舞装特征。"
+    },
+    {
+      "term": "小契丹",
+      "content": "带有契丹风格的舞曲或歌舞称名。"
+    },
+    {
+      "term": "关山",
+      "content": "关塞山川，这里寄托宾客对远方的牵念。"
+    },
+    {
+      "term": "袅袅盈盈",
+      "content": "形容舞姿轻柔婀娜。"
+    },
+    {
+      "term": "端端正正看",
+      "content": "安稳、专心地观赏。"
+    },
+    {
+      "term": "模泪",
+      "content": "描摹眼泪或泪痕。"
+    },
+    {
+      "term": "竹枝斑",
+      "content": "借湘妃泪染竹成斑的传说，寄托深重哀愁。"
+    },
+    {
+      "term": "寥落",
+      "content": "冷落、孤寂。"
+    }
+  ],
+  "background": "词中从席间观看“小契丹”歌舞写起，却以“休舞”打断宴乐，转而表现宾客心系关山的愁绪。下片借潇湘斑竹、暮云与孤雁寄托难以传达的情感。正文没有明确说明宴会地点、宾客身份及所寄何人，不能仅据这些意象补定具体事件。",
+  "appreciation": "开篇“休舞”突兀有力，随后的“尽关山”将满堂人的心绪引向遥远之处，使眼前歌舞与内心牵念形成张力。“谁复”反问说明美好的舞姿也已难以使人安坐欣赏。下片“模泪易，写愁难”由外在泪痕深入无法尽言的愁情，斑竹则把这份哀伤化为可见的印记。结尾不再直说愁，而让暮云、烟霭与寒雁构成空阔冷寂的画面，无书可寄的隔绝感随之加深。"
+}

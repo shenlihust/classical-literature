@@ -1,0 +1,66 @@
+{
+  "work_id": "REF-18f48b78f52f5e81336d",
+  "version_id": "REF-18f48b78f52f5e81336d:v1",
+  "title": "冬至",
+  "canonical_body_sha256": "5f0ec5ef9f80e7bba88d08b29f99e054e77ac06f904dd20be9f734de146d63df",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "b49844e3a5eb25b1be5bb94eac4c92fc1e8f3f780a2b9ac5f5c54d1af86a89c0",
+    "generated_at": "2026-10-25T09:47:17.950677+00:00",
+    "raw_result_sha256": "893119e38ded5710306c45d0add1bd87ee24efbc63aa572a893976606447c956",
+    "batch_run": "batch-00053-b49844e3a5eb-5rcmc6_e",
+    "original_sources": [
+      {
+        "title": "冬至·原文底本",
+        "url": "https://haitang.app/works/11634",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "年年到了冬至，我总还漂泊在外；恍惚失意，穷困忧愁紧紧缠住我，真叫人难以忍受。",
+    "在这江边，只有我独自容颜衰老；身处天涯，看当地人按着节俗往来，自有一番亲热。",
+    "雪后，我拄着藜杖来到红色的山谷边；想来今晨朝廷官员佩玉叮当，已经从紫宸殿退朝散去了。",
+    "此时我的心已寸寸折碎，找不到一寸完整之处；归路茫然，要到哪里才能再见到三秦故土呢？"
+  ],
+  "annotations": [
+    {
+      "term": "至日",
+      "content": "冬至日，承接题目中的节令。"
+    },
+    {
+      "term": "忽忽",
+      "content": "失意恍惚、心神不定的样子。"
+    },
+    {
+      "term": "泥杀人",
+      "content": "纠缠、困住人到了极点；“泥”有缠住之意，“杀”加重语气。"
+    },
+    {
+      "term": "杖藜",
+      "content": "拄着藜木制成的手杖。"
+    },
+    {
+      "term": "鸣玉",
+      "content": "官员行走时佩玉相击作响，这里借指朝官。"
+    },
+    {
+      "term": "紫宸",
+      "content": "宫殿名，这里代表朝廷朝会之所。"
+    },
+    {
+      "term": "三秦",
+      "content": "关中地区的代称，诗中指向长安所在的地域。"
+    }
+  ],
+  "background": "这首诗写冬至客居江边的感怀。节俗中的亲聚与诗人自身的衰老漂泊形成反差，雪后山谷又引出对朝廷和三秦的遥想。正文呈现出久客、穷愁与归思交织的处境，但不足以单独确定具体作年及客居地点。",
+  "appreciation": "首联以“年年”叠出漂泊的漫长，“泥杀人”使穷愁具有紧缠不放的压迫感。颔联把“吾独老”与“自相亲”并置：当地人越显亲热，客子的孤独越清楚。颈联从雪后拄杖的近景，忽然转向佩玉退朝的想象，江边衰老之身与宫廷仪仗隔空相对，思绪由乡情延伸到朝廷。末联“无一寸”把心折写到极处，“路迷”又使归望无从落实，收束在欲归不得的沉痛之中。"
+}

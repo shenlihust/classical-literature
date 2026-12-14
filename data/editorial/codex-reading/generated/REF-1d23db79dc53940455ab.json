@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-1d23db79dc53940455ab",
+  "version_id": "REF-1d23db79dc53940455ab:v1",
+  "title": "秋夕",
+  "canonical_body_sha256": "e57974dc7ac0fd0e2513ccb87e6a7ca21ab719ec195cd28eed6860c141e0d758",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "e37b6d38415391ff37c7a14470d585aa7df7fdd66ab6628d50befc5415be828c",
+    "generated_at": "2026-10-25T09:52:57.357760+00:00",
+    "raw_result_sha256": "13175ed419b4ef05c87e16cbbf5f67d56e44127a833c998fedbe264abf3cfb79",
+    "batch_run": "batch-00058-e37b6d384153-1md_ag5s",
+    "original_sources": [
+      {
+        "title": "秋夕·原文底本",
+        "url": "https://haitang.app/works/10676",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "银烛的光映着秋夜，使彩绘屏风显得清冷；她拿着轻薄丝罗制成的小扇，扑打飞来飞去的萤火虫。",
+    "宫殿前的石阶上，夜色清凉得像水一样；她坐在那里，望着天上的牵牛星和织女星。"
+  ],
+  "annotations": [
+    {
+      "term": "画屏",
+      "content": "绘有图案的屏风。"
+    },
+    {
+      "term": "轻罗",
+      "content": "轻薄的丝织品，这里指制作小扇的材料。"
+    },
+    {
+      "term": "流萤",
+      "content": "飞动的萤火虫。"
+    },
+    {
+      "term": "天阶",
+      "content": "宫廷中的石阶。"
+    },
+    {
+      "term": "牵牛织女星",
+      "content": "牵牛星与织女星，因牛郎织女的传说而带有相思、阻隔的意味。"
+    }
+  ],
+  "background": "本诗写秋夜宫廷中的人物活动，以画屏、罗扇和宫阶构成环境，常可理解为对宫中女子孤寂生活的描绘。正文没有交代人物姓名与具体遭遇，也未明说节日，不能仅凭观星场景确定为七夕或系于某一宫廷事件。",
+  "appreciation": "首句以烛光照画屏，却落在一个“冷”字上，华美陈设因而透出寂寥。“扑流萤”写人物尚有动作，也显出无事可遣的心境；轻罗小扇置于秋夜，更添时节已变的意味。后两句从室内移向宫阶，从扑萤转为静坐，空间渐开，人物却愈显孤单。“凉如水”把夜色写成可感的寒凉，末句借遥望双星含蓄流露对情爱与相聚的向往，全诗不直言怨而怨意自深。"
+}

@@ -1,0 +1,61 @@
+{
+  "work_id": "SCH-1da39519ff25390b0212",
+  "version_id": "SCH-1da39519ff25390b0212:v1",
+  "title": "别云间",
+  "canonical_body_sha256": "bd043bd7d192f31674ad38741ecfb210348f69351aa07b0a396fc63557def8b4",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "8e9b849bd975e2ce05f3b54b7cf7afd9099befb785499d6d7499951edc272e58",
+    "generated_at": "2026-10-25T08:22:36.570377+00:00",
+    "raw_result_sha256": "348679dd2fc7877526937bf48085754a078f79468142d2959fae8ef2d3b9fe8d",
+    "original_sources": [
+      {
+        "title": "别云间·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "三年来，我一直漂泊在外；今天又成了被拘押的囚徒。",
+    "为破碎的山河流下无尽泪水，谁还说天地宽广！",
+    "已经知道死亡就在眼前，却仍难以与故乡告别。",
+    "等我坚毅的魂魄归来时，还要在天空中观看那战旗飘扬。"
+  ],
+  "annotations": [
+    {
+      "term": "羁旅",
+      "content": "寄居异乡、漂泊在外。"
+    },
+    {
+      "term": "南冠",
+      "content": "借古代戴南方冠帽的囚徒典故，指被囚禁的人。"
+    },
+    {
+      "term": "泉路",
+      "content": "通向地下的道路，指死亡。"
+    },
+    {
+      "term": "毅魄",
+      "content": "坚毅不屈的魂魄。"
+    },
+    {
+      "term": "灵旗",
+      "content": "战旗，这里寄托死后仍关注抗争事业的心愿。"
+    },
+    {
+      "term": "空际",
+      "content": "天空之中。"
+    }
+  ],
+  "background": "题目点出告别云间，正文以三年羁旅、今日被囚和临近死亡交代告别时的处境。山河之泪与身后观旗的愿望，使个人离乡之痛带上家国忧愤。仅据所给材料，可以确认其临难抒怀的内容，具体被捕经过及写作地点仍不能详定。",
+  "appreciation": "首联以“三年”与“今日”对举，把长久漂泊压缩到眼前被囚的时刻。“无限山河泪”将悲痛投向国土，“谁言天地宽”则用反问写出无处容身的逼迫。颈联坦言死亡将近，却把最深的不舍落在故乡，显出刚毅中的柔情。末联由现实转入死后想象，以“毅魄”回应肉身将亡，以仰看战旗延续未竟心愿，使全诗从悲愤与留恋走向不肯止息的抗争意志。"
+}

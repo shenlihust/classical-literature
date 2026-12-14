@@ -1,0 +1,74 @@
+{
+  "work_id": "SCH-a42bedfd1674d13292ff",
+  "version_id": "SCH-a42bedfd1674d13292ff:v1",
+  "title": "十五从军征",
+  "canonical_body_sha256": "031f41dcfddf6329edcaa36a2fa90595f74d0182c1378ec2da880757f478d813",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "889a20a029192dd84f9624429368aa6c6cd35a99e1c283be8877d5f2b7c079f9",
+    "generated_at": "2026-10-25T08:57:09.079112+00:00",
+    "raw_result_sha256": "37e911f938f6434b75bbef1454e4138088a1358c9689472bc8cf8d2f36032d87",
+    "batch_run": "batch-00016-889a20a02919-lsjs8w48",
+    "original_sources": [
+      {
+        "title": "十五从军征·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "十五岁便跟随军队出征，到了八十岁才得以回乡。",
+    "路上遇见同乡的人，我问：“我家里还有谁在？”",
+    "他回答：“远远望去，那就是你的家，松柏下面坟墓一座连着一座。”",
+    "兔子从狗进出的小洞钻进屋里，野鸡从屋梁上飞起来。",
+    "院子中央长着野生的谷子，井边长着野生的葵菜。",
+    "我舂去谷子的壳，拿来做饭，又采下葵菜，拿来煮汤。",
+    "汤和饭一会儿都熟了，却不知道还能送给谁吃。",
+    "我走出门，朝东方望去，眼泪落下来，沾湿了我的衣服。"
+  ],
+  "annotations": [
+    {
+      "term": "始",
+      "content": "才，突出归来之迟。"
+    },
+    {
+      "term": "阿谁",
+      "content": "谁；“阿”是语音上的前缀。"
+    },
+    {
+      "term": "冢累累",
+      "content": "坟墓一座接一座的样子。"
+    },
+    {
+      "term": "狗窦",
+      "content": "墙上供狗出入的小洞；“窦”读dòu。"
+    },
+    {
+      "term": "旅谷",
+      "content": "未经播种、自然生出的谷物。"
+    },
+    {
+      "term": "旅葵",
+      "content": "野生的葵菜，葵在这里是可食用的蔬菜。"
+    },
+    {
+      "term": "舂",
+      "content": "用杵在臼中捣谷，去掉谷壳；读chōng。"
+    },
+    {
+      "term": "贻",
+      "content": "送给，此处指把饭菜给人吃。"
+    }
+  ],
+  "background": "这是一首以老兵归乡为中心的古代乐府叙事诗，作者未详。正文用十五从军、八十归来的巨大年龄跨度，展示长期征役之后家园荒废、亲人亡失的处境。材料没有说明具体战争、服役制度及主人公身份，不能将故事直接落实到某次历史事件。",
+  "appreciation": "“十五”与“八十”并置，一生漫长的征役被压缩在两句之中，“始得归”更显归乡的艰难。随后由问乡人到见坟墓，归家的期待逐步破灭。兔、雉占据屋宇，野谷、野葵长满院井，诗不直说无人，却处处显示生活已中断。最沉痛的是煮饭之后的“不知贻阿谁”：老人仿佛仍循着家庭生活的习惯行动，食物熟时才再次面对亲人尽失。末尾仅写东望落泪，将悲剧留在沉默之中。"
+}

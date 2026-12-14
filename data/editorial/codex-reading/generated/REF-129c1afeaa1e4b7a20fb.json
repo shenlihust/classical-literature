@@ -1,0 +1,59 @@
+{
+  "work_id": "REF-129c1afeaa1e4b7a20fb",
+  "version_id": "REF-129c1afeaa1e4b7a20fb:v1",
+  "title": "人间词话·第五十八则",
+  "canonical_body_sha256": "091493d3c8d4f151394161a0ec58f264714168bb616f56170e4619be56e9d6b2",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "c2746ff6897d4150985e4a42e32271b4d83ea443fa31d9a572fa35a842f6d6bf",
+    "generated_at": "2026-10-25T09:38:54.642464+00:00",
+    "raw_result_sha256": "db3255a373dbe2b96aaff1ecd0bedcfb22e9f5304ede0534e7defa7d78d7ebd5",
+    "batch_run": "batch-00048-c2746ff6897d-prt40ns0",
+    "original_sources": [
+      {
+        "title": "人间词话·第五十八则·原文底本",
+        "url": "https://haitang.app/works/636680",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "凭《长恨歌》那样宏富华美的文采，所使用的典故却只有“小玉双成”四个字，这是才力充裕的表现。梅村的歌行，却不依靠用典就写不成。白居易与吴伟业的高下，从这里就可以看出来。不只是作诗如此，填词的人也不可不懂得这个道理。"
+  ],
+  "annotations": [
+    {
+      "term": "壮采",
+      "content": "雄健宏富、华美动人的文采。"
+    },
+    {
+      "term": "隶事",
+      "content": "援引旧事或典故来组织诗文。"
+    },
+    {
+      "term": "小玉双成",
+      "content": "这里作为《长恨歌》使用仙界人物典故的例子。"
+    },
+    {
+      "term": "梅村",
+      "content": "吴伟业的号，文中以此称吴伟业。"
+    },
+    {
+      "term": "不办",
+      "content": "不能完成，写不成。"
+    },
+    {
+      "term": "白、吴",
+      "content": "白居易与吴伟业。"
+    }
+  ],
+  "background": "这一则是简短的诗词评论，通过《长恨歌》与吴伟业歌行的比较，讨论才力、文采和用典之间的关系。作者由诗歌的评价进一步提出填词也应懂得这一原则。材料没有展开具体篇章的全面比较，因此其判断应在本则论题内理解。",
+  "appreciation": "论说以“壮采”与“只……四字”相对，先建立文采丰盛而用典简少的张力，再用“才有余”给出解释。写梅村时，“非隶事不办”把用典从可供选择的手段写成不可缺少的支撑，由此判定两家高下。末句将比较推广到填词，点出批评的实际用意。这一则看重作者自行组织情感与语言的能力，其锋芒集中于对典故的依赖程度。"
+}

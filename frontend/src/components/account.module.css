@@ -1,0 +1,180 @@
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  flex-shrink: 0;
+  color: var(--green);
+  font-size: 14px;
+}
+.login {
+  max-width: 560px;
+  margin: 64px auto 96px;
+  padding: 40px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  border-radius: 8px;
+}
+.login h1 {
+  font-size: 32px;
+  margin: 14px 0 20px;
+}
+.login p {
+  color: var(--muted);
+  line-height: 1.9;
+  margin: 16px 0;
+}
+.github {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  min-height: 48px;
+  background: var(--green);
+  color: var(--on-accent);
+  border-radius: 6px;
+  margin: 28px 0 18px;
+}
+.login .hint {
+  font-size: 13px;
+}
+.notice {
+  background: var(--soft);
+  padding: 16px;
+  border-radius: 6px;
+}
+.page {
+  max-width: 960px;
+  margin: 40px auto 80px;
+}
+.heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 28px;
+}
+.heading h1,
+.page > h1 {
+  font-size: 36px;
+  margin: 8px 0;
+}
+.heading p {
+  color: var(--muted);
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  margin: 20px 0;
+}
+.page button,
+.login button {
+  min-height: 44px;
+}
+.tabs {
+  display: flex;
+  gap: 12px;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 12px;
+  margin-bottom: 24px;
+}
+.tabs button[aria-pressed="true"] {
+  color: var(--green);
+  background: var(--soft);
+  opacity: 1;
+}
+.list {
+  list-style: none;
+  margin: 0 0 28px;
+  padding: 0;
+}
+.list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line);
+}
+.list li > a,
+.list li > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.list strong {
+  display: block;
+  font: 24px/1.6 var(--font-serif);
+}
+.list small {
+  display: block;
+  color: var(--muted);
+  margin-top: 6px;
+}
+.list button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  font-size: 13px;
+}
+.empty {
+  text-align: center;
+  padding: 56px 16px;
+  color: var(--muted);
+}
+.empty svg {
+  margin: auto;
+  color: var(--green);
+}
+.empty h2 {
+  font-size: 25px;
+  color: var(--ink);
+  margin: 20px 0 12px;
+}
+.favorite {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.favorite > a,
+.favorite > button {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+}
+.favorite small {
+  color: var(--red);
+  max-width: 240px;
+  font-size: 12px;
+}
+@media (max-width: 640px) {
+  .login {
+    margin: 28px auto;
+    padding: 24px;
+  }
+  .login h1 {
+    font-size: 27px;
+  }
+  .page {
+    margin-top: 24px;
+  }
+  .heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .heading h1,
+  .page > h1 {
+    font-size: 30px;
+  }
+  .list strong {
+    font-size: 21px;
+  }
+  .list li {
+    gap: 12px;
+  }
+}

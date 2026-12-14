@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-203c286eb4f2256e5d59",
+  "version_id": "REF-203c286eb4f2256e5d59:v1",
+  "title": "玉楼春·洛阳正值芳菲节",
+  "canonical_body_sha256": "4673254b5dbf891a8709b433f2e22965dddf4180d95315c930a9fc8a813e067d",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "623e89426f6d89b50edcfdca00040572966e9a04bff65574b49c6ff97ae0bc30",
+    "generated_at": "2026-10-25T09:56:49.996765+00:00",
+    "raw_result_sha256": "8324d524d0c2a935c1a16e97ccd53c51414a9724e55e4e8c0d3eff675f509d49",
+    "batch_run": "batch-00061-623e89426f6d-xymd5ct7",
+    "original_sources": [
+      {
+        "title": "玉楼春·洛阳正值芳菲节·原文底本",
+        "url": "https://haitang.app/works/637839",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "洛阳正是百花芳香繁盛的时节，浓艳的花朵与清雅的花香交相呈现。空中飘荡的游丝仿佛有意，苦苦地缠绕着我；路旁的垂柳又无缘无故地争着向我送别。",
+    "红杏盛开的地方，青山露出一道缺口；沿山行走的人，在山下停歇。今晚谁肯一直陪着我走到远方呢？只有寂寞旅馆上空的那一轮月亮。"
+  ],
+  "annotations": [
+    {
+      "term": "芳菲节",
+      "content": "花草芳香繁盛的春日时节。"
+    },
+    {
+      "term": "秾艳",
+      "content": "花色浓丽鲜艳。"
+    },
+    {
+      "term": "相间发",
+      "content": "交错呈现、相继散发，写花色与花香相互映衬。"
+    },
+    {
+      "term": "游丝",
+      "content": "春天空中飘浮的细丝，多为蛛丝。"
+    },
+    {
+      "term": "无端",
+      "content": "无缘无故，带有离人面对春柳时的怨惜口吻。"
+    },
+    {
+      "term": "孤馆",
+      "content": "旅途中独自投宿的客馆。"
+    }
+  ],
+  "background": "词中明确写到洛阳的繁花春日，并以行人离城、山下停歇和夜宿客馆构成行旅场景。作品借游丝、垂柳、杏花与月色表现离别后的孤独。现有材料未说明此次出行的目的、送别者及具体年月，不能另行补定。",
+  "appreciation": "上片先写洛阳春色的浓丽芬芳，随后让游丝“有意”、垂柳“争赠别”，把景物写成挽留行人的伙伴。“苦相萦”“无端”又含着离人自己的不舍，使明媚景色染上别情。下片的杏花与青山将视线带向城外，行人停歇，热闹春景逐渐让位于独行处境。末两句以设问转入夜晚，回答只剩“孤馆月”，由白日万物似有情推进到夜中无人相伴，清冷结尾使前面的繁华更令人留恋。"
+}

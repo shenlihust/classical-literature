@@ -1,0 +1,59 @@
+{
+  "work_id": "SCH-2393eb61ff15b73d7282",
+  "version_id": "SCH-2393eb61ff15b73d7282:v1",
+  "title": "从军行",
+  "canonical_body_sha256": "77815d0c7ecdbdcba943dbf4e005771651590f1db235f48c9514cd3258255486",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "c4fd026e646e6b89ccd8f8e263ba145f4a300a2db58a4ca215c1f43874ee6033",
+    "generated_at": "2026-10-25T08:27:13.146387+00:00",
+    "raw_result_sha256": "9270f05ca01413993066f27f61cb9ddc3679ebf84894ee5a99980ea0c8395710",
+    "original_sources": [
+      {
+        "title": "从军行·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "青海上空绵延的云层遮暗了雪山；从孤立的边城遥遥望向玉门关。",
+    "在黄沙之地经历了无数次战斗，连金属铠甲都磨穿了；不打败敌人，决不回还。"
+  ],
+  "annotations": [
+    {
+      "term": "长云",
+      "content": "绵延铺展的云层。"
+    },
+    {
+      "term": "暗",
+      "content": "使昏暗，指云层遮蔽雪山的光色。"
+    },
+    {
+      "term": "孤城",
+      "content": "孤立在边地的城池。"
+    },
+    {
+      "term": "穿金甲",
+      "content": "磨穿金属铠甲，形容征战长久、战斗艰苦。"
+    },
+    {
+      "term": "楼兰",
+      "content": "古代西域国名，此处借指边境敌对势力，并非必须落实为当时具体的作战对象。"
+    },
+    {
+      "term": "终不还",
+      "content": "决不返回，表示未完成战斗目标便不归家的誓言。"
+    }
+  ],
+  "background": "这首《从军行》用乐府旧题写边塞征战，以青海、雪山、玉门关等地理意象构成辽阔而艰苦的边地空间。后两句集中表达将士久战不退的决心。正文未交代具体战役、写作地点或作年，不宜把这些意象直接拼接为一条实际行军路线。",
+  "appreciation": "前两句先铺开边地景象：“长云”使雪山昏暗，“孤城”则把人的驻守压缩在广阔天地之间，形成沉重而遥远的空间感。后两句由环境转入战士的经历与意志，“百战”“穿金甲”让豪言有了长期苦战的重量。末句“不破”“终不还”以坚决的否定句式收紧全篇，把艰苦推向誓愿。诗中的昂扬并未抹去阴云、孤城和铠甲磨损，正是这些具体压力，衬出了决心的坚定。"
+}

@@ -1,0 +1,73 @@
+{
+  "work_id": "SCH-bf854840bc3def1278bc",
+  "version_id": "SCH-bf854840bc3def1278bc:v1",
+  "title": "下终南山过斛斯山人宿置酒",
+  "canonical_body_sha256": "21ccda077e71024563cfef057b872aa78b38c34c14a01fb71d5d94ce5cac34a1",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "d04d5e51ef8a5e0fd6ee3cf3e30c2a3ddc3faf498f1806a835fc6a55ffa9215c",
+    "generated_at": "2026-10-25T09:02:20.454810+00:00",
+    "raw_result_sha256": "2aa028f89442fe433eac3309249858e4a1c009e02b673335d5ef0023d8fa3dcf",
+    "batch_run": "batch-00020-d04d5e51ef8a-ispfumko",
+    "original_sources": [
+      {
+        "title": "下终南山过斛斯山人宿置酒·原文底本",
+        "url": "https://haitang.app/works/10217",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "傍晚从青翠的山上下来，山间的月亮仿佛随着我一同归去。",
+    "回头望望来时的小路，只见青苍的山色横亘在苍翠的山间。",
+    "与主人相伴来到田家，孩子打开了柴门。",
+    "沿着绿竹掩映的幽静小路走入，青色藤萝轻轻拂过行人的衣裳。",
+    "欢喜地说找到了歇息的好地方，姑且一同畅饮美酒。",
+    "放声长歌，吟唱《松风》，等到歌曲唱完，银河中的星星已渐渐稀疏。",
+    "我喝醉了，你也十分欢乐，两人都在陶然自得中忘却了世俗的机心。"
+  ],
+  "annotations": [
+    {
+      "term": "却顾",
+      "content": "回头看。"
+    },
+    {
+      "term": "翠微",
+      "content": "青翠的山色，也指青翠幽深的山间。"
+    },
+    {
+      "term": "荆扉",
+      "content": "用荆条等制成的柴门，指田家简朴的门户。"
+    },
+    {
+      "term": "青萝",
+      "content": "青绿色的攀缘藤萝。"
+    },
+    {
+      "term": "挥",
+      "content": "这里指举杯畅饮。"
+    },
+    {
+      "term": "松风",
+      "content": "这里按琴曲名理解，指吟唱《松风》曲。"
+    },
+    {
+      "term": "河星",
+      "content": "银河中的星星。"
+    },
+    {
+      "term": "忘机",
+      "content": "忘掉计较得失、巧诈取利的心思。"
+    }
+  ],
+  "background": "题目交代了下终南山后访斛斯山人、留宿饮酒的行程。正文从暮色山路写到田家夜饮，是一首兼有纪游、访友与抒怀意味的诗。斛斯山人的具体身世及诗的写作年月，所给材料均未说明，不宜进一步补定。",
+  "appreciation": "诗按行程与时间展开：先是暮色下山，再入田家，最后饮酒长歌。开篇“山月随人归”把月亮写得像亲近的同行者，奠定人与自然相契的情调。柴门、童稚、绿竹和青萝逐层引入幽静而有生气的居处，“拂行衣”尤其富于触感。夜饮由“欢言”推进到“长歌”，星稀暗示时光流逝。结尾“共忘机”将山居环境与宾主情谊汇合，显出舒展自在的精神状态。"
+}

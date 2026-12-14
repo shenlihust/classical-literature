@@ -1,0 +1,72 @@
+{
+  "work_id": "SCH-c49277605e62c54c89de",
+  "version_id": "SCH-c49277605e62c54c89de:v1",
+  "title": "咏雪 / 咏雪联句",
+  "canonical_body_sha256": "5299c9241c247134002555188849951426df17e7a7ad981cf235646af9a47cdc",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "6eb7be3ea2bd7cd07a71bcdbc8db42c20e95e16e9ce075b2dd8e0350f81a6cc5",
+    "generated_at": "2026-10-25T09:05:08.911157+00:00",
+    "raw_result_sha256": "cccc78f58bec04a540384b05246df81a5b738b7c7b4d9230872a8e57148111ea",
+    "batch_run": "batch-00022-6eb7be3ea2bd-h3cdxfwo",
+    "original_sources": [
+      {
+        "title": "咏雪 / 咏雪联句·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "一个寒冷的下雪天，谢太傅把家人聚集在一起，和家中子侄辈讲解、讨论文章的义理。",
+    "不一会儿，雪下得急了，谢太傅高兴地说：“这纷纷扬扬的白雪像什么呢？”",
+    "他哥哥的儿子胡儿说：“把盐撒在空中，大致可以拿来比拟。”",
+    "他哥哥的女儿说：“不如比作柳絮乘着风飘起来。”",
+    "谢太傅听后大笑，十分高兴。",
+    "这个女孩就是谢太傅的大哥谢无奕的女儿，后来成为左将军王凝之的妻子。"
+  ],
+  "annotations": [
+    {
+      "term": "谢太傅",
+      "content": "指谢安，以其官衔相称。"
+    },
+    {
+      "term": "内集",
+      "content": "家人在家中聚会。"
+    },
+    {
+      "term": "儿女",
+      "content": "这里泛指家中的子侄晚辈，不只指亲生儿女。"
+    },
+    {
+      "term": "文义",
+      "content": "文章、诗文中的意义和道理。"
+    },
+    {
+      "term": "俄而",
+      "content": "不一会儿。"
+    },
+    {
+      "term": "骤",
+      "content": "急，紧，这里指雪下得大而急。"
+    },
+    {
+      "term": "差可拟",
+      "content": "大致可以相比。“差”表示大致、差不多，“拟”是比拟。"
+    },
+    {
+      "term": "因风起",
+      "content": "乘着风、随着风飘起。"
+    }
+  ],
+  "background": "本文是一则记述人物言谈的笔记短文，场景是谢氏家庭在雪日聚会、讲论文义。长辈即景发问，晚辈各出比喻，展现家庭清谈与文学教育的气氛。末段补叙女孩的亲属关系和婚姻身份；材料未交代聚会的具体日期，不能由雪景推定作年。",
+  "appreciation": "开篇“寒雪日内集”交代时令与场景，“讲论文义”又使咏雪问答顺势发生。雪忽然下急，谢太傅“欣然”发问，表现出由观景触发的兴致。两个回答一取撒盐，一取柳絮：前者抓住白色颗粒的形态，后者进一步写出随风飞扬的轻盈姿态，让冬雪带上春日意趣。作者没有直接评判高下，而以“大笑乐”和末尾对女孩身份的补记突出其才思。短短数语，人物神情、家庭氛围与语言机趣相互映衬。"
+}

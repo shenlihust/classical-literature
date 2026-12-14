@@ -1,0 +1,1656 @@
+{
+  "id": "W03",
+  "title": "将进酒",
+  "author_ids": [
+    "P06"
+  ],
+  "kind": "poem",
+  "form": "乐府古体诗",
+  "tune": null,
+  "status": "draft",
+  "revision": 2,
+  "script": "Hans",
+  "composition_date": null,
+  "version": {
+    "id": "W03-v1",
+    "primary_source_id": "SW03",
+    "supporting_source_ids": [],
+    "display_text": "君不见，黄河之水天上来，奔流到海不复回！君不见，高堂明镜悲白发，朝如青丝暮成雪！\n人生得意须尽欢，莫使金樽空对月。天生我材必有用，千金散尽还复来。烹羊宰牛且为乐，会须一饮三百杯。\n岑夫子，丹丘生，将进酒，君莫停。与君歌一曲，请君为我倾耳听。\n钟鼓馔玉不足贵，但愿长醉不复醒。古来圣贤皆寂寞，惟有饮者留其名。陈王昔时宴平乐，斗酒十千恣欢谑。\n主人何为言少钱？径须沽取对君酌。五花马，千金裘，呼儿将出换美酒，与尔同销万古愁。",
+    "transform_note": "简体转写，标点和段落按阅读结构整理。采用主条目正文并取已列异文君莫停；保留我材、不复醒、同销。将进酒之将读qiāng，呼儿将出之将读jiāng。",
+    "review_status": "needs_editor_review"
+  },
+  "segments": [
+    {
+      "id": "W03-v1-title",
+      "version_id": "W03-v1",
+      "parent_id": null,
+      "kind": "title",
+      "ordinal": 0,
+      "text": "将进酒"
+    },
+    {
+      "id": "W03-v1-p1",
+      "version_id": "W03-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 1,
+      "text": "君不见，黄河之水天上来，奔流到海不复回！君不见，高堂明镜悲白发，朝如青丝暮成雪！"
+    },
+    {
+      "id": "W03-v1-p1-s1",
+      "version_id": "W03-v1",
+      "parent_id": "W03-v1-p1",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "君不见，黄河之水天上来，奔流到海不复回！"
+    },
+    {
+      "id": "W03-v1-p1-s2",
+      "version_id": "W03-v1",
+      "parent_id": "W03-v1-p1",
+      "kind": "sentence",
+      "ordinal": 2,
+      "text": "君不见，高堂明镜悲白发，朝如青丝暮成雪！"
+    },
+    {
+      "id": "W03-v1-p2",
+      "version_id": "W03-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 2,
+      "text": "人生得意须尽欢，莫使金樽空对月。天生我材必有用，千金散尽还复来。烹羊宰牛且为乐，会须一饮三百杯。"
+    },
+    {
+      "id": "W03-v1-p2-s1",
+      "version_id": "W03-v1",
+      "parent_id": "W03-v1-p2",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "人生得意须尽欢，莫使金樽空对月。"
+    },
+    {
+      "id": "W03-v1-p2-s2",
+      "version_id": "W03-v1",
+      "parent_id": "W03-v1-p2",
+      "kind": "sentence",
+      "ordinal": 2,
+      "text": "天生我材必有用，千金散尽还复来。"
+    },
+    {
+      "id": "W03-v1-p2-s3",
+      "version_id": "W03-v1",
+      "parent_id": "W03-v1-p2",
+      "kind": "sentence",
+      "ordinal": 3,
+      "text": "烹羊宰牛且为乐，会须一饮三百杯。"
+    },
+    {
+      "id": "W03-v1-p3",
+      "version_id": "W03-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 3,
+      "text": "岑夫子，丹丘生，将进酒，君莫停。与君歌一曲，请君为我倾耳听。"
+    },
+    {
+      "id": "W03-v1-p3-s1",
+      "version_id": "W03-v1",
+      "parent_id": "W03-v1-p3",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "岑夫子，丹丘生，将进酒，君莫停。"
+    },
+    {
+      "id": "W03-v1-p3-s2",
+      "version_id": "W03-v1",
+      "parent_id": "W03-v1-p3",
+      "kind": "sentence",
+      "ordinal": 2,
+      "text": "与君歌一曲，请君为我倾耳听。"
+    },
+    {
+      "id": "W03-v1-p4",
+      "version_id": "W03-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 4,
+      "text": "钟鼓馔玉不足贵，但愿长醉不复醒。古来圣贤皆寂寞，惟有饮者留其名。陈王昔时宴平乐，斗酒十千恣欢谑。"
+    },
+    {
+      "id": "W03-v1-p4-s1",
+      "version_id": "W03-v1",
+      "parent_id": "W03-v1-p4",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "钟鼓馔玉不足贵，但愿长醉不复醒。"
+    },
+    {
+      "id": "W03-v1-p4-s2",
+      "version_id": "W03-v1",
+      "parent_id": "W03-v1-p4",
+      "kind": "sentence",
+      "ordinal": 2,
+      "text": "古来圣贤皆寂寞，惟有饮者留其名。"
+    },
+    {
+      "id": "W03-v1-p4-s3",
+      "version_id": "W03-v1",
+      "parent_id": "W03-v1-p4",
+      "kind": "sentence",
+      "ordinal": 3,
+      "text": "陈王昔时宴平乐，斗酒十千恣欢谑。"
+    },
+    {
+      "id": "W03-v1-p5",
+      "version_id": "W03-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 5,
+      "text": "主人何为言少钱？径须沽取对君酌。五花马，千金裘，呼儿将出换美酒，与尔同销万古愁。"
+    },
+    {
+      "id": "W03-v1-p5-s1",
+      "version_id": "W03-v1",
+      "parent_id": "W03-v1-p5",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "主人何为言少钱？"
+    },
+    {
+      "id": "W03-v1-p5-s2",
+      "version_id": "W03-v1",
+      "parent_id": "W03-v1-p5",
+      "kind": "sentence",
+      "ordinal": 2,
+      "text": "径须沽取对君酌。"
+    },
+    {
+      "id": "W03-v1-p5-s3",
+      "version_id": "W03-v1",
+      "parent_id": "W03-v1-p5",
+      "kind": "sentence",
+      "ordinal": 3,
+      "text": "五花马，千金裘，呼儿将出换美酒，与尔同销万古愁。"
+    }
+  ],
+  "pronunciations": [
+    {
+      "segment_id": "W03-v1-title",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "ai_authored",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "将",
+          "reading": "qiāng"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "进",
+          "reading": "jìn"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "酒",
+          "reading": "jiǔ"
+        }
+      ]
+    },
+    {
+      "segment_id": "W03-v1-p1-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "君",
+          "reading": "jūn"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "不",
+          "reading": "bù"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "见",
+          "reading": "jiàn"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "黄",
+          "reading": "huáng"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "河",
+          "reading": "hé"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "水",
+          "reading": "shuǐ"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "天",
+          "reading": "tiān"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "上",
+          "reading": "shàng"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "来",
+          "reading": "lái"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "奔",
+          "reading": "bēn"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "流",
+          "reading": "liú"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "到",
+          "reading": "dào"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "char": "海",
+          "reading": "hǎi"
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "char": "不",
+          "reading": "bù"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "char": "复",
+          "reading": "fù"
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "char": "回",
+          "reading": "huí"
+        }
+      ]
+    },
+    {
+      "segment_id": "W03-v1-p1-s2",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "君",
+          "reading": "jūn"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "不",
+          "reading": "bù"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "见",
+          "reading": "jiàn"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "高",
+          "reading": "gāo"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "堂",
+          "reading": "táng"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "明",
+          "reading": "míng"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "镜",
+          "reading": "jìng"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "悲",
+          "reading": "bēi"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "白",
+          "reading": "bái"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "发",
+          "reading": "fà"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "朝",
+          "reading": "zhāo"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "如",
+          "reading": "rú"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "青",
+          "reading": "qīng"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "char": "丝",
+          "reading": "sī"
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "char": "暮",
+          "reading": "mù"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "char": "成",
+          "reading": "chéng"
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "char": "雪",
+          "reading": "xuě"
+        }
+      ]
+    },
+    {
+      "segment_id": "W03-v1-p2-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "人",
+          "reading": "rén"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "生",
+          "reading": "shēng"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "得",
+          "reading": "dé"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "意",
+          "reading": "yì"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "须",
+          "reading": "xū"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "尽",
+          "reading": "jìn"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "欢",
+          "reading": "huān"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "莫",
+          "reading": "mò"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "使",
+          "reading": "shǐ"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "金",
+          "reading": "jīn"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "樽",
+          "reading": "zūn"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "空",
+          "reading": "kōng"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "对",
+          "reading": "duì"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "月",
+          "reading": "yuè"
+        }
+      ]
+    },
+    {
+      "segment_id": "W03-v1-p2-s2",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "天",
+          "reading": "tiān"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "生",
+          "reading": "shēng"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "我",
+          "reading": "wǒ"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "材",
+          "reading": "cái"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "必",
+          "reading": "bì"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "有",
+          "reading": "yǒu"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "用",
+          "reading": "yòng"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "千",
+          "reading": "qiān"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "金",
+          "reading": "jīn"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "散",
+          "reading": "sàn"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "尽",
+          "reading": "jìn"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "还",
+          "reading": "hái"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "复",
+          "reading": "fù"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "来",
+          "reading": "lái"
+        }
+      ]
+    },
+    {
+      "segment_id": "W03-v1-p2-s3",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "烹",
+          "reading": "pēng"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "羊",
+          "reading": "yáng"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "宰",
+          "reading": "zǎi"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "牛",
+          "reading": "niú"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "且",
+          "reading": "qiě"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "为",
+          "reading": "wéi"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "乐",
+          "reading": "lè"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "会",
+          "reading": "huì"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "须",
+          "reading": "xū"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "一",
+          "reading": "yī"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "饮",
+          "reading": "yǐn"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "三",
+          "reading": "sān"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "百",
+          "reading": "bǎi"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "杯",
+          "reading": "bēi"
+        }
+      ]
+    },
+    {
+      "segment_id": "W03-v1-p3-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "岑",
+          "reading": "cén"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "夫",
+          "reading": "fū"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "子",
+          "reading": "zǐ"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "丹",
+          "reading": "dān"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "丘",
+          "reading": "qiū"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "生",
+          "reading": "shēng"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "将",
+          "reading": "qiāng"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "进",
+          "reading": "jìn"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "酒",
+          "reading": "jiǔ"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "君",
+          "reading": "jūn"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "莫",
+          "reading": "mò"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "停",
+          "reading": "tíng"
+        }
+      ]
+    },
+    {
+      "segment_id": "W03-v1-p3-s2",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "与",
+          "reading": "yǔ"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "君",
+          "reading": "jūn"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "歌",
+          "reading": "gē"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "一",
+          "reading": "yī"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "曲",
+          "reading": "qǔ"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "请",
+          "reading": "qǐng"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "君",
+          "reading": "jūn"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "为",
+          "reading": "wèi"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "我",
+          "reading": "wǒ"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "倾",
+          "reading": "qīng"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "耳",
+          "reading": "ěr"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "听",
+          "reading": "tīng"
+        }
+      ]
+    },
+    {
+      "segment_id": "W03-v1-p4-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "钟",
+          "reading": "zhōng"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "鼓",
+          "reading": "gǔ"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "馔",
+          "reading": "zhuàn"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "玉",
+          "reading": "yù"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "不",
+          "reading": "bù"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "足",
+          "reading": "zú"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "贵",
+          "reading": "guì"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "但",
+          "reading": "dàn"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "愿",
+          "reading": "yuàn"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "长",
+          "reading": "cháng"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "醉",
+          "reading": "zuì"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "不",
+          "reading": "bù"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "复",
+          "reading": "fù"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "醒",
+          "reading": "xǐng"
+        }
+      ]
+    },
+    {
+      "segment_id": "W03-v1-p4-s2",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "古",
+          "reading": "gǔ"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "来",
+          "reading": "lái"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "圣",
+          "reading": "shèng"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "贤",
+          "reading": "xián"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "皆",
+          "reading": "jiē"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "寂",
+          "reading": "jì"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "寞",
+          "reading": "mò"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "惟",
+          "reading": "wéi"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "有",
+          "reading": "yǒu"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "饮",
+          "reading": "yǐn"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "者",
+          "reading": "zhě"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "留",
+          "reading": "liú"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "其",
+          "reading": "qí"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "名",
+          "reading": "míng"
+        }
+      ]
+    },
+    {
+      "segment_id": "W03-v1-p4-s3",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "陈",
+          "reading": "chén"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "王",
+          "reading": "wáng"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "昔",
+          "reading": "xī"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "时",
+          "reading": "shí"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "宴",
+          "reading": "yàn"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "平",
+          "reading": "píng"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "乐",
+          "reading": "lè"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "斗",
+          "reading": "dǒu"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "酒",
+          "reading": "jiǔ"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "十",
+          "reading": "shí"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "千",
+          "reading": "qiān"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "恣",
+          "reading": "zì"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "欢",
+          "reading": "huān"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "谑",
+          "reading": "xuè"
+        }
+      ]
+    },
+    {
+      "segment_id": "W03-v1-p5-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "主",
+          "reading": "zhǔ"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "人",
+          "reading": "rén"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "何",
+          "reading": "hé"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "为",
+          "reading": "wèi"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "言",
+          "reading": "yán"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "少",
+          "reading": "shǎo"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "钱",
+          "reading": "qián"
+        }
+      ]
+    },
+    {
+      "segment_id": "W03-v1-p5-s2",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "径",
+          "reading": "jìng"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "须",
+          "reading": "xū"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "沽",
+          "reading": "gū"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "取",
+          "reading": "qǔ"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "对",
+          "reading": "duì"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "君",
+          "reading": "jūn"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "酌",
+          "reading": "zhuó"
+        }
+      ]
+    },
+    {
+      "segment_id": "W03-v1-p5-s3",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "五",
+          "reading": "wǔ"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "花",
+          "reading": "huā"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "马",
+          "reading": "mǎ"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "千",
+          "reading": "qiān"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "金",
+          "reading": "jīn"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "裘",
+          "reading": "qiú"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "呼",
+          "reading": "hū"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "儿",
+          "reading": "ér"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "将",
+          "reading": "jiāng"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "出",
+          "reading": "chū"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "换",
+          "reading": "huàn"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "美",
+          "reading": "měi"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "酒",
+          "reading": "jiǔ"
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "char": "与",
+          "reading": "yǔ"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "char": "尔",
+          "reading": "ěr"
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "char": "同",
+          "reading": "tóng"
+        },
+        {
+          "start": 19,
+          "end": 20,
+          "char": "销",
+          "reading": "xiāo"
+        },
+        {
+          "start": 20,
+          "end": 21,
+          "char": "万",
+          "reading": "wàn"
+        },
+        {
+          "start": 21,
+          "end": 22,
+          "char": "古",
+          "reading": "gǔ"
+        },
+        {
+          "start": 22,
+          "end": 23,
+          "char": "愁",
+          "reading": "chóu"
+        }
+      ]
+    }
+  ],
+  "teaching": [
+    {
+      "id": "W03-v1-tr1",
+      "kind": "translation",
+      "content": "你难道没看见，黄河仿佛从天上奔涌而来，流入大海便不再返回！你难道没看见，人在高堂对镜悲叹白发，早晨还像黑丝的头发，转眼就白如霜雪！",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W03-v1-p1-s1",
+          "start": 0,
+          "end": 20
+        },
+        {
+          "segment_id": "W03-v1-p1-s2",
+          "start": 0,
+          "end": 20
+        }
+      ]
+    },
+    {
+      "id": "W03-v1-tr2",
+      "kind": "translation",
+      "content": "人生畅意的时候应尽情欢乐，不要让酒杯空对明月。上天给我的才能一定有用，纵使千金用尽，也还能再来。姑且烹羊宰牛寻求快乐，定要痛饮三百杯。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W03-v1-p2-s1",
+          "start": 0,
+          "end": 16
+        },
+        {
+          "segment_id": "W03-v1-p2-s2",
+          "start": 0,
+          "end": 16
+        },
+        {
+          "segment_id": "W03-v1-p2-s3",
+          "start": 0,
+          "end": 16
+        }
+      ]
+    },
+    {
+      "id": "W03-v1-tr3",
+      "kind": "translation",
+      "content": "岑先生、丹丘先生，请喝酒，不要停下。我为你们唱一首歌，请你们为我侧耳细听。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W03-v1-p3-s1",
+          "start": 0,
+          "end": 16
+        },
+        {
+          "segment_id": "W03-v1-p3-s2",
+          "start": 0,
+          "end": 14
+        }
+      ]
+    },
+    {
+      "id": "W03-v1-tr4",
+      "kind": "translation",
+      "content": "钟鸣鼎食的富贵生活不值得看重，只愿长久沉醉，不再醒来。古来圣贤往往寂寞，只有饮酒的人留下名声。陈王当年在平乐观宴饮，喝着昂贵的美酒，尽情欢笑戏谑。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W03-v1-p4-s1",
+          "start": 0,
+          "end": 16
+        },
+        {
+          "segment_id": "W03-v1-p4-s2",
+          "start": 0,
+          "end": 16
+        },
+        {
+          "segment_id": "W03-v1-p4-s3",
+          "start": 0,
+          "end": 16
+        }
+      ]
+    },
+    {
+      "id": "W03-v1-tr5",
+      "kind": "translation",
+      "content": "主人为什么说钱不够？只管买酒来与你们对饮。把名贵的五花马、价值千金的皮衣，都叫人拿出去换成美酒，与你们一同消解绵延无尽的愁苦。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W03-v1-p5-s1",
+          "start": 0,
+          "end": 8
+        },
+        {
+          "segment_id": "W03-v1-p5-s2",
+          "start": 0,
+          "end": 8
+        },
+        {
+          "segment_id": "W03-v1-p5-s3",
+          "start": 0,
+          "end": 24
+        }
+      ]
+    },
+    {
+      "id": "W03-v1-note1",
+      "kind": "annotation",
+      "term": "会须",
+      "content": "一定要。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W03-v1-p2-s3",
+          "start": 8,
+          "end": 10
+        }
+      ]
+    },
+    {
+      "id": "W03-v1-note2",
+      "kind": "annotation",
+      "term": "将进酒",
+      "content": "请喝酒。将在劝请语中读qiāng。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W03-v1-p3-s1",
+          "start": 8,
+          "end": 11
+        }
+      ]
+    },
+    {
+      "id": "W03-v1-note3",
+      "kind": "annotation",
+      "term": "馔玉",
+      "content": "珍美的食物，连同钟鼓指富贵生活。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W03-v1-p4-s1",
+          "start": 2,
+          "end": 4
+        }
+      ]
+    },
+    {
+      "id": "W03-v1-note4",
+      "kind": "annotation",
+      "term": "陈王",
+      "content": "曹植，曾封陈王；平乐指平乐观，乐读lè。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W03-v1-p4-s3",
+          "start": 0,
+          "end": 2
+        }
+      ]
+    },
+    {
+      "id": "W03-v1-note5",
+      "kind": "annotation",
+      "term": "何为",
+      "content": "为什么，为读wèi。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W03-v1-p5-s1",
+          "start": 2,
+          "end": 4
+        }
+      ]
+    },
+    {
+      "id": "W03-v1-note6",
+      "kind": "annotation",
+      "term": "将出",
+      "content": "拿出去，将读jiāng。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W03-v1-p5-s3",
+          "start": 10,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": "W03-v1-guide",
+      "kind": "guide",
+      "content": "全诗的情绪从时光流逝的悲感，转为自信与豪饮，再落回万古之愁。豪迈和失意交织；“圣贤皆寂寞”是诗中激愤的表达，不宜当成客观历史结论。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W03-v1-p1",
+          "start": 0,
+          "end": 40
+        },
+        {
+          "segment_id": "W03-v1-p2",
+          "start": 0,
+          "end": 48
+        },
+        {
+          "segment_id": "W03-v1-p3",
+          "start": 0,
+          "end": 30
+        },
+        {
+          "segment_id": "W03-v1-p4",
+          "start": 0,
+          "end": 48
+        },
+        {
+          "segment_id": "W03-v1-p5",
+          "start": 0,
+          "end": 40
+        }
+      ]
+    },
+    {
+      "id": "W03-v1-background",
+      "kind": "background",
+      "content": "将进酒是乐府旧题，意在劝酒，李白借这一形式写自己的生命感受。诗中直接呼唤岑夫子、丹丘生，呈现与友人饮宴的交际场景。常见解释把它联系到李白离开长安后理想难酬的处境，具体作年仍有不同意见，不宜把某一年的某一次聚饮当成毫无争议的事实。\n\n李白曾奉召供奉翰林，却没有得到期待中的政治施展，后来继续漫游。这一生平线索有助于理解诗里自信与愤激并存的声音。酒在这里既是聚会中的实物，也是放开语言、冲破拘束的契机；诗的中心并不只是赞美饮酒。",
+      "method": "ai_synthesized_from_chinese_references",
+      "status": "draft",
+      "source_ids": [
+        "EW03",
+        "EW03B",
+        "EP06B"
+      ],
+      "anchors": [
+        {
+          "segment_id": "W03-v1-title",
+          "start": 0,
+          "end": 3
+        }
+      ]
+    },
+    {
+      "id": "W03-v1-appreciation",
+      "kind": "appreciation",
+      "content": "开头两次君不见把读者拉入现场。黄河奔向大海，是无法返回的时间形象；镜中青丝变白发，又把宏大的流逝压缩到一个人的身体。由天地转到自身，诗一开始就让豪迈带上紧迫感。后面的及时行乐，是对这种压力的回应，并非没有忧愁的轻快。\n\n天生我材必有用突然把情绪抬高，自信与失意构成张力：越是强调才能应当有用，读者越能感到现实没有给予相称回应。诗中大量数字、呼告和短句推动节奏，仿佛席间谈话不断升温。读到岑夫子、丹丘生时，声音从面向天地转回朋友，抽象感慨重新落到可以相互倾诉的人际关系里。\n\n陈王宴饮的典故，为不被理解的才士寻找了历史同伴；结尾换取美酒的夸张，则把金钱、名贵物品暂时放到次要位置。尤其值得注意的是，最终收束在万古愁，而不是欢尽。酒席的热烈并没有消灭问题，反而使深层悲愤更清楚地显出。\n\n因此，这首诗可以沿着悲叹、自信、狂放、愤激与深愁的变化来读。不要把每一句都用同样高昂的语气朗诵，也不要将其中的劝酒当作生活建议。它真正动人的地方，是一个人试图以巨大的语言能量守住自我价值，同时又无法完全摆脱时间和现实的限制。",
+      "method": "ai_synthesized_from_chinese_references",
+      "status": "draft",
+      "source_ids": [
+        "EW03",
+        "EW03B",
+        "EP06B"
+      ],
+      "anchors": [
+        {
+          "segment_id": "W03-v1-title",
+          "start": 0,
+          "end": 3
+        }
+      ]
+    }
+  ],
+  "proofreading": {
+    "status": "completed",
+    "reviewer_kind": "ai",
+    "reviewed_on": "2026-10-24",
+    "scope": [
+      "固定版本古代原文对照",
+      "全篇逐字拼音语境校读",
+      "逐段译文、注释和导读复核"
+    ],
+    "source_ids": [
+      "SW03"
+    ],
+    "notes": [
+      "采用主条目正文并取已列异文君莫停；保留我材、不复醒、同销。将进酒之将读qiāng，呼儿将出之将读jiāng。",
+      "注音初稿来自pypinyin 0.55.0，语境覆盖见editorial/pinyin-context-overrides.json；未经过人工终审。"
+    ],
+    "publication_status": "unpublished"
+  }
+}

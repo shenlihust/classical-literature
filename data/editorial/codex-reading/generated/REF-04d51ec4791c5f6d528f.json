@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-04d51ec4791c5f6d528f",
+  "version_id": "REF-04d51ec4791c5f6d528f:v1",
+  "title": "瑞鹧鸪·全吴嘉会古风流",
+  "canonical_body_sha256": "1272f80e1ae293beeed0a3fe071a787f01168ddb85e1251572b1fadf331a7671",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "cb4d2423fe323146936a7998050a6f0fecce4507365f97634215c7fd8851759a",
+    "generated_at": "2026-10-25T09:22:39.002492+00:00",
+    "raw_result_sha256": "e499b143f9ad01aadd36bc36943fd831fb1d23b91bdda7e90ca5e494cb93ae9b",
+    "batch_run": "batch-00035-cb4d2423fe32-a44stg5m",
+    "original_sources": [
+      {
+        "title": "瑞鹧鸪·全吴嘉会古风流·原文底本",
+        "url": "https://haitang.app/works/486764",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "整个吴地向来是美好事物汇聚的地方，自古便有风雅流韵。想起往年，渭南那位诗人曾到这里游赏。西施才来到吴国，越国的相国范蠡却在功业完成后离去，乘一叶小舟，驶入绵延千里的苍茫江水。",
+    "直到如今，仍有无数姿态轻盈的女子，都来到芳草满布的水洲上拾取翠羽。最引人注目的，是一簇簇清寒的村落；晚烟消散时，远远还能辨认南朝留下的道路。古老的渡口边，散落着三两户人家。"
+  ],
+  "annotations": [
+    {
+      "term": "嘉会",
+      "content": "美好事物的汇聚，这里称赞吴地风物繁盛。"
+    },
+    {
+      "term": "渭南",
+      "content": "这里借指曾任渭南县尉的诗人赵嘏，句中追忆其往日吴地之游。"
+    },
+    {
+      "term": "越相",
+      "content": "指越国大臣范蠡，辅佐越王成就功业后离去。"
+    },
+    {
+      "term": "盈盈者",
+      "content": "姿态美好的女子。"
+    },
+    {
+      "term": "拾翠",
+      "content": "拾取翠鸟羽毛，诗词中也常用来写女子春日游赏。"
+    }
+  ],
+  "background": "这首词写吴地水乡的风物与历史记忆，将西施、范蠡的往事和芳洲游女、寒村古渡并置。词中既有对昔日风流的追想，也有眼前江村的清疏景象。提供材料未交代具体写作时间及游览地点。",
+  "appreciation": "上片以“全吴”总领，先称风流，再由昔人来游引出西施入吴、范蠡功成远去的历史画面。“千里沧江一叶舟”以广阔江面衬托轻舟，将繁华旧事化为悠远余韵。下片“至今”承接古今，芳洲上女子拾翠，仍见吴地风致；随后笔锋移向“簇簇寒村”，景色渐趋清淡。结尾晚烟散去，古渡只见三两人家，热闹与寂寥相映，使怀古之意融入水乡暮景。"
+}

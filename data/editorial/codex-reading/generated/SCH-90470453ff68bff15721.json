@@ -1,0 +1,56 @@
+{
+  "work_id": "SCH-90470453ff68bff15721",
+  "version_id": "SCH-90470453ff68bff15721:v1",
+  "title": "八阵图",
+  "canonical_body_sha256": "37301d6a6550fde85cbd61adb927ad586bd83ff14a4feef2e00b479f23882bfb",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "e38e1c681832d006cf123cba9d8f41de6c3465c91a6c6463443cfde0a437614a",
+    "generated_at": "2026-10-25T08:54:23.860056+00:00",
+    "raw_result_sha256": "11156680a91a4b1f1f109dbab24401d28646514f293f19910466a534f86398bd",
+    "batch_run": "batch-00012-e38e1c681832-v3csg2cl",
+    "original_sources": [
+      {
+        "title": "八阵图·原文底本",
+        "url": "https://haitang.app/works/10444",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "在奠定天下三分局面的功业中，诸葛亮的功劳最为卓著；他又因八阵图而成就盛名。",
+    "江水奔流，阵中的石头却不曾移转；令人长久遗憾的是，吞并东吴的失策使大业受挫。"
+  ],
+  "annotations": [
+    {
+      "term": "盖",
+      "content": "超过、居于其上，赞美诸葛亮功业卓著。"
+    },
+    {
+      "term": "三分国",
+      "content": "魏、蜀、吴三国鼎立的局面。"
+    },
+    {
+      "term": "八阵图",
+      "content": "传为诸葛亮创制的阵法及其布阵遗迹，是诗中凭吊的对象。"
+    },
+    {
+      "term": "石不转",
+      "content": "布阵的石头没有被江流冲移，寄寓对遗迹与功业的感怀。"
+    },
+    {
+      "term": "失吞吴",
+      "content": "指刘备试图吞并东吴的失策；诗中将其视为蜀汉事业的重大遗憾。"
+    }
+  ],
+  "background": "这首五言绝句围绕八阵图遗迹咏史怀人，以诸葛亮的功业与声名起笔，再由江流、阵石引出对蜀汉往事的遗憾。正文没有交代凭吊的具体年月及行程，背景只能就诗中涉及的历史对象和遗迹场景说明。",
+  "appreciation": "前两句以“功盖”“名成”并举，从天下三分的大局收束到八阵图这一具体遗迹，赞颂中已有凭吊意味。第三句写江水流动而阵石不转，以动静相对，使历史变迁与遗迹长存同时呈现。末句突然落在“遗恨”，将昂扬的功名转为未竟事业的悲慨。“吞吴”的失策又点出联盟破坏与大业受挫的关联。短短二十字由赞功转入论史，余意凝聚在江流不尽、遗憾难消之间。"
+}

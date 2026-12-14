@@ -1,0 +1,70 @@
+{
+  "work_id": "REF-0470fd564cc1c912132b",
+  "version_id": "REF-0470fd564cc1c912132b:v1",
+  "title": "葛溪驿",
+  "canonical_body_sha256": "1a525c62ab88bccd338a9004b455790d90e599bbab2305d0debc0cc59b68bd99",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "e8964264fdf635e13f789b87f19f9ea28311c03a6a5efd15bcfb6399c70db45e",
+    "generated_at": "2026-10-25T09:21:58.529979+00:00",
+    "raw_result_sha256": "a0e5a175dbe257aff356d46a6635de014e9c34ff9561a07a1582dbb6a1d151f8",
+    "batch_run": "batch-00034-e8964264fdf6-rcrr80wa",
+    "original_sources": [
+      {
+        "title": "葛溪驿·原文底本",
+        "url": "https://haitang.app/works/322785",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "残月昏暗，夜间的漏刻还未走完，一盏忽明忽暗的灯照着秋夜的床铺。",
+    "带病的身体最能感觉到秋风寒露来得早，归乡的梦却不知道现实中山遥水长。",
+    "坐着感慨岁月流逝，不禁慷慨悲歌；起身看那天地之间，只见一片凄凉的景色。",
+    "蝉声更加扰乱旅人的心绪，那些蝉正抱着枝叶稀疏的梧桐鸣叫，树叶已经一半变黄。"
+  ],
+  "annotations": [
+    {
+      "term": "缺月",
+      "content": "不圆的月亮，此处指夜空中的残月。"
+    },
+    {
+      "term": "漏未央",
+      "content": "漏刻所计的夜间时光还未尽；“漏”为古代计时器，“央”意为尽。"
+    },
+    {
+      "term": "明灭",
+      "content": "忽明忽暗。"
+    },
+    {
+      "term": "归梦",
+      "content": "梦中回到家乡。"
+    },
+    {
+      "term": "岁时",
+      "content": "岁月、时序。"
+    },
+    {
+      "term": "慷慨",
+      "content": "情绪激昂而带有悲意。"
+    },
+    {
+      "term": "行人",
+      "content": "在外旅行的人，诗中指诗人自己。"
+    },
+    {
+      "term": "疏桐",
+      "content": "枝叶稀疏的梧桐。"
+    }
+  ],
+  "background": "题目所示葛溪驿是旅途歇宿的场所，诗中以秋夜病卧、归梦与起坐所见写羁旅行愁。月色、灯火、风露和蝉声共同构成客居环境，思归又与岁时之感相连。具体行程、写作年份及病情，所给正文均未交代，不宜补作确定事实。",
+  "appreciation": "首联把“缺月”“一灯”“秋床”并置，光线昏弱，空间冷清，为不眠的病中旅人设下背景。颔联以“病身”对“归梦”：身体对寒意异常敏感，梦境却能越过山水，现实拘束与心愿自由形成反差。颈联由卧转坐、由坐而起，动作变化显示愁绪难以排解。末联再添蝉声，“更乱”承接此前积累的烦忧，而半黄桐叶又把岁时流逝落实为可见的秋色，收束得凄清绵长。"
+}

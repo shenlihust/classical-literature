@@ -1,0 +1,54 @@
+{
+  "work_id": "REF-2177645ec4ee02ce7055",
+  "version_id": "REF-2177645ec4ee02ce7055:v1",
+  "title": "江夏别宋之悌",
+  "canonical_body_sha256": "1249e022bf2cc253e75b426a06e1f11c5580920fb511fb980cca9ac4f9c2be0e",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "3ed1951892dbbefe5d9068bdb86cdd95a6fd4f59d682d1bfb90788c4dc2c7d4d",
+    "generated_at": "2026-10-25T10:03:36.619103+00:00",
+    "raw_result_sha256": "00cc6e676d1c9a02e9e5e203a04c2ee12f0f894f2fc083cefecdc3d6fe4793a2",
+    "batch_run": "batch-00063-3ed1951892db-8iui8_1w",
+    "original_sources": [
+      {
+        "title": "江夏别宋之悌·原文底本",
+        "url": "https://haitang.app/works/634052",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "楚地的江水清澈得仿佛空无所有，远远地与碧蓝的大海相通。",
+    "你我即将分别，远隔千里，此刻的情意与意兴都寄托在这一杯酒中。",
+    "山谷里的鸟儿在晴日里鸣唱，江边的猿猴迎着晚风长啸。",
+    "我平生向来不轻易流泪，此刻却泪流不尽。"
+  ],
+  "annotations": [
+    {
+      "term": "楚水",
+      "content": "楚地的江水，这里指江夏一带的江流。"
+    },
+    {
+      "term": "兴",
+      "content": "临别饮酒时的意兴，也包含对友人的深厚情意。"
+    },
+    {
+      "term": "江猿",
+      "content": "江边的猿猴，其啼声在诗中渲染离别的凄清。"
+    },
+    {
+      "term": "于此",
+      "content": "在这里、在此刻，指眼前与友人分别之时。"
+    }
+  ],
+  "background": "这是一首在江夏送别宋之悌的诗。诗中以清澈而通向远海的江流展开，接写临别饮酒、晴日鸟鸣与晚风猿啸，最后直抒离愁。题目与正文未交代送别的具体年月、友人的行程缘由，不宜另作补足。",
+  "appreciation": "首联“清若空”写出江水的澄澈，“遥将碧海通”又把视线推向远方，为千里之别铺开空间。颔联将“千里”与“一杯”并置，辽阔的离程与眼前的相聚彼此映照，情意因而集中。颈联从晴日鸟吟转到晚风猿啸，时间渐晚，景物的声调也趋于凄清。末联以“平生不下泪”反衬“泣无穷”，骤然放开此前含蓄的情绪，使友人之别显出格外深重的分量。"
+}

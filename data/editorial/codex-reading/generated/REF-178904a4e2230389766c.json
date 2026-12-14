@@ -1,0 +1,57 @@
+{
+  "work_id": "REF-178904a4e2230389766c",
+  "version_id": "REF-178904a4e2230389766c:v1",
+  "title": "元家花",
+  "canonical_body_sha256": "712a008b9408f77f785f63f8be8ddd2578c797c67eebf5673346a94edffc33f9",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "4f860c6909faa1a3244584a8ee5c4be8ed8d48f7b58670957121b2914ef9bf97",
+    "generated_at": "2026-10-25T09:46:05.009779+00:00",
+    "raw_result_sha256": "8beb5b00fa7f8c0176a35fb42f81d660ae7d6e0b2a04e3c617d9994ce9b543c1",
+    "batch_run": "batch-00052-4f860c6909fa-udh39jwa",
+    "original_sources": [
+      {
+        "title": "元家花·原文底本",
+        "url": "https://haitang.app/works/80507",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "今天来到元家的宅院，看见樱桃树有几枝开了花。",
+    "花朵的疏密和颜色，全都与去年一样。",
+    "只是东园已经失去了主人，这件事，春风能够知道吗？"
+  ],
+  "annotations": [
+    {
+      "term": "发",
+      "content": "开放，指樱桃开花。"
+    },
+    {
+      "term": "稀稠",
+      "content": "疏密，指花朵分布的多少。"
+    },
+    {
+      "term": "一似",
+      "content": "完全像，与……一模一样。"
+    },
+    {
+      "term": "失却",
+      "content": "失去；此处写园主已经不在。"
+    },
+    {
+      "term": "可",
+      "content": "能够，含有疑问语气。"
+    }
+  ],
+  "background": "这首五言短诗以重访元家宅院、观看樱桃花为场景，借今年与去年的花景相同，反衬园主不在的人事变化。全诗带有悼念意味，但所给题目与正文不足以确定元家主人的具体身份、离世经过及作品作年。",
+  "appreciation": "诗的前四句只写寻常花事：“今日”与“去年”相接，“稀稠与颜色”又把观察落到具体细处，仿佛一切如旧。“一似”把这种不变推到极致，正为“失却东园主”的突转蓄势。花仍照常开放，人的缺席却无法弥补。末句不直接诉说哀痛，而问春风是否知情，把无从告慰的思念寄托于无知无觉的自然。语气平淡，物在人亡的伤感却因此更加深长。"
+}

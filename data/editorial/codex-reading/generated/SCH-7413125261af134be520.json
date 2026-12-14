@@ -1,0 +1,60 @@
+{
+  "work_id": "SCH-7413125261af134be520",
+  "version_id": "SCH-7413125261af134be520:v1",
+  "title": "观游鱼",
+  "canonical_body_sha256": "d54ea56150e9b080afd85bd96fb8da52c3c166f631594c16889a9f71d76e44a1",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "7961b007ce938f6ca0e45f317d80241873c5cfedc516d859a62a9fbdde9fdc62",
+    "generated_at": "2026-10-25T08:47:14.702649+00:00",
+    "raw_result_sha256": "7fa905fb3a5d1daf4cddf633aad92057a223a5a6eb3b58873587fd55faf2c397",
+    "batch_run": "batch-00009-7961b007ce93-_49mx_ns",
+    "original_sources": [
+      {
+        "title": "观游鱼·原文底本",
+        "url": "https://haitang.app/works/11005",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "我绕着池塘悠闲散步，观看鱼儿游动，恰好遇见孩子们摆弄着钓鱼的小船。",
+    "同样是喜爱鱼儿，心思却各不相同：我来给鱼儿投食，你们却垂下鱼钩去钓它们。"
+  ],
+  "annotations": [
+    {
+      "term": "闲步",
+      "content": "悠闲地散步。"
+    },
+    {
+      "term": "正值",
+      "content": "恰好遇上。"
+    },
+    {
+      "term": "弄",
+      "content": "摆弄、操弄。"
+    },
+    {
+      "term": "一种",
+      "content": "同样，一样。"
+    },
+    {
+      "term": "施食",
+      "content": "投放食物，这里指喂鱼。"
+    },
+    {
+      "term": "尔",
+      "content": "你、你们，这里指钓鱼的儿童。"
+    }
+  ],
+  "background": "这首诗写白居易在池边散步观鱼，遇见儿童垂钓，由两种亲近鱼儿的行为引出对“爱鱼”的思考。它采用日常见闻入诗，以简短对话般的语句表现生活趣味。所给材料未交代池塘所在，也不足以确定具体作年。",
+  "appreciation": "前两句用“闲步”“看鱼游”写出从容的观赏状态，儿童与钓舟的出现又为静景增添了动作。后两句从眼前小事中拈出“一种爱鱼”的共同点，再用“心各异”揭示分歧。“施食”与“垂钩”形成清楚的行为对照：一方愿意养护，一方想要获取。诗没有展开严厉训诫，而以“我”“尔”的当面对举留下意味，使轻松的生活场景生出值得回味的辨析。"
+}

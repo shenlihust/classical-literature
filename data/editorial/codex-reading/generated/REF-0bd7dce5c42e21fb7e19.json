@@ -1,0 +1,58 @@
+{
+  "work_id": "REF-0bd7dce5c42e21fb7e19",
+  "version_id": "REF-0bd7dce5c42e21fb7e19:v1",
+  "title": "鲁中送鲁使君归郑州",
+  "canonical_body_sha256": "113441f1d62e34694a0fab45a21d83666cd2ca127ef4691befbcd8a954b0e56b",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "e358cb9c92b43170f604036d5c7e2939752ed6799f5ba9be3442fed7e16c2778",
+    "generated_at": "2026-10-25T09:34:27.019267+00:00",
+    "raw_result_sha256": "bf623da8144f887d63c7603c60048716e3f7ec8d1aecd551b7375b8bec4c3815",
+    "batch_run": "batch-00042-e358cb9c92b4-ojs1bic6",
+    "original_sources": [
+      {
+        "title": "鲁中送鲁使君归郑州·原文底本",
+        "url": "https://haitang.app/works/11610",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "城里骑着金饰络头骏马的人们，出城为鲁使君饯行，把他比作风雅的沈东阳。",
+    "九月里，寒冷的露水泛白，沿途关塞间的秋草已经枯黄。",
+    "齐地的歌谣，听来十分美妙；鲁地的美酒，举杯时便觉芳香。",
+    "酒醉之后，你扬鞭上路，通向梅山的道路还很漫长。"
+  ],
+  "annotations": [
+    {
+      "term": "金络骑",
+      "content": "配有金饰马络头的骑乘，借写送行队伍的华盛。"
+    },
+    {
+      "term": "沈东阳",
+      "content": "指曾任东阳太守的沈约，诗中借这位善诗的前人称美鲁使君。"
+    },
+    {
+      "term": "六关",
+      "content": "这里用于描写关塞路途；仅据本诗不能确定各关的具体所指。"
+    },
+    {
+      "term": "齐讴",
+      "content": "齐地的歌唱，指饯行宴席上所听的地方歌谣。"
+    },
+    {
+      "term": "着鞭",
+      "content": "挥鞭策马，表示启程。"
+    }
+  ],
+  "background": "题目表明这是一首在鲁中送鲁使君返回郑州的送别诗。正文写出城饯行、秋日景色、席间歌酒和醉后策马，以地方风物烘托送行场景。“沈东阳”是称美性的用典，不是本次受送者的姓名；具体作年与席间人物不能据此确定。",
+  "appreciation": "首联以“金络骑”写送行的盛况，再用“沈东阳”称许友人的文雅，开篇庄重而亲切。颔联转入九月露白、秋草枯黄，色调渐冷，为离别添上清肃气息。颈联从远景收回宴席，歌声之妙与鲁酒之香构成听觉、嗅觉的热闹场面。结尾“醉后”承接饮酒，“着鞭”骤然推动行程，而“道路长”把视线送向远方。全诗不直说难舍，依靠冷暖场景的转换显出别意。"
+}

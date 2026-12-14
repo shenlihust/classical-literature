@@ -1,0 +1,19 @@
+name: classical-literature
+services:
+  db:
+    image: postgres:18
+    environment:
+      POSTGRES_DB: classical_literature
+      POSTGRES_USER: classical
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-classical_local_only}
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - classical_pgdata:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U classical -d classical_literature"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+volumes:
+  classical_pgdata:

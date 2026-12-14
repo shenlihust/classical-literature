@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-214ed356c8dd2ed427f0",
+  "version_id": "REF-214ed356c8dd2ed427f0:v1",
+  "title": "寒食寄京师诸弟",
+  "canonical_body_sha256": "844dbded11d4eb8ea0ed4cd28bcb3e22c21e1d59a83d6f12ea7f72f6270c4c8f",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "7bdb111a2103f0b71be87264c55f22c9ea2afeffe2c592bff98d9335539d09dc",
+    "generated_at": "2026-10-25T09:57:39.856688+00:00",
+    "raw_result_sha256": "6d91923de39b26cb310786f804d73dfa9cb5e2ed636575e9f13df8fc6fdcbac2",
+    "batch_run": "batch-00062-7bdb111a2103-lb9z1jzl",
+    "original_sources": [
+      {
+        "title": "寒食寄京师诸弟·原文底本",
+        "url": "https://haitang.app/works/11232",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "寒食禁火，又逢下雨，空寂的居室格外寒冷；我独自坐着，听江边流莺婉转鸣叫。",
+    "端起酒杯，望着春花，我想念起各位弟弟；想来杜陵正逢寒食，草色也已一片青青。"
+  ],
+  "annotations": [
+    {
+      "term": "禁火",
+      "content": "寒食节停止生火做饭的习俗。"
+    },
+    {
+      "term": "空斋",
+      "content": "空寂的居室，突出独处的冷清。"
+    },
+    {
+      "term": "流莺",
+      "content": "往来飞翔、鸣声婉转的黄莺。"
+    },
+    {
+      "term": "把酒",
+      "content": "端起酒杯。"
+    },
+    {
+      "term": "诸弟",
+      "content": "各位弟弟，是题目所说寄诗的对象。"
+    },
+    {
+      "term": "杜陵",
+      "content": "长安附近的地名，诗中指向弟弟们所在的京师一带。"
+    }
+  ],
+  "background": "题目明确这是一首寒食时寄给京师诸弟的诗。诗人身在江边，于雨中禁火、独坐听莺，又借饮酒看花遥想杜陵春草，节日与家人分隔成为情感中心。正文未交代江边居所的具体位置，也没有提供足以确定作年的信息。",
+  "appreciation": "首句把雨、禁火、空斋叠在一起，“冷”既是身体感受，也染出独处的寂寞。次句有流莺声，却以“独坐听”承接，春日的生动反衬无人相伴。第三句“把酒看花”原可成赏春乐事，一着“想诸弟”，便显出举杯无人与共的缺憾。末句把视线从眼前江边移向想象中的杜陵，以青青春草收住思念。全诗不直说离愁深重，而使两地春景承担亲情的遥寄。"
+}

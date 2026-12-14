@@ -1,0 +1,51 @@
+{
+  "work_id": "SCH-82e103452dde4d6c6ead",
+  "version_id": "SCH-82e103452dde4d6c6ead:v1",
+  "title": "绝句·迟日江山丽",
+  "canonical_body_sha256": "1d10ff6caee60ced8e647e261f53b3f57fcdb604bc7f7c6738d15171598fb50f",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "bf37062e191084073b03cd64064ecb2eb8c18aab1cbaf92e52dc4b454915d778",
+    "generated_at": "2026-10-25T08:50:35.121610+00:00",
+    "raw_result_sha256": "19042c18ebdcfb500cc3a3ae58ccb094c50eeaf22e84a839962c4f3c520af01e",
+    "batch_run": "batch-00011-bf37062e1910-whyd9y4i",
+    "original_sources": [
+      {
+        "title": "绝句·迟日江山丽·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "春日白昼渐长，江山沐浴在阳光中，格外秀丽；春风吹来，带着花草的芳香。泥土融化湿润，燕子飞来飞去；沙地温暖，鸳鸯安然睡卧。"
+  ],
+  "annotations": [
+    {
+      "term": "迟日",
+      "content": "春季渐长的白昼，也指和暖的春日。"
+    },
+    {
+      "term": "泥融",
+      "content": "泥土解冻而变得湿软。"
+    },
+    {
+      "term": "沙暖",
+      "content": "沙地受到日光照晒而温暖。"
+    },
+    {
+      "term": "鸳鸯",
+      "content": "一种常成对活动的水鸟，此处写它们在暖沙上安睡。"
+    }
+  ],
+  "background": "这首绝句以春日江边景物为描写对象，四句依次呈现江山、花草、燕子与鸳鸯。正文没有直接叙事，也没有交代具体写作地点与时间，而是通过阳光、春风、湿泥和暖沙，展现春天的生机及安适气息。",
+  "appreciation": "前两句从整体春景落笔，“丽”写江山的明净，“香”写随风而来的花草气息，视觉与嗅觉相互补充。后两句移向近处，以“泥融”照应燕子活动，以“沙暖”说明鸳鸯安睡，景物之间有自然的联系。“飞”与“睡”一动一静，使画面既活泼又安宁。全诗用语浅近，四句排列匀称，情绪并不直接说出，而是融入温暖、舒展的春日景象之中。"
+}

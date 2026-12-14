@@ -1,0 +1,59 @@
+{
+  "work_id": "REF-070e1526318fb7ef0f00",
+  "version_id": "REF-070e1526318fb7ef0f00:v1",
+  "title": "人间词话· 第三十六则",
+  "canonical_body_sha256": "bd1e658cb96917f0baa2e19cd514c77f76139f06a9cf333fe7edabf16a4ac438",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "a7692e8690d9d6a0ed1a8225a83924c643d37b7b8d7ed0b47c745eb99411ed3e",
+    "generated_at": "2026-10-25T09:27:01.042022+00:00",
+    "raw_result_sha256": "bd7233cdae05c71005246838043baf2f99c094de0f036bdc29459cf06a57c44e",
+    "batch_run": "batch-00037-a7692e8690d9-t14e86e0",
+    "original_sources": [
+      {
+        "title": "人间词话· 第三十六则·原文底本",
+        "url": "https://haitang.app/works/636636",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "周邦彦的《苏幕遮》词中写道：“荷叶上初升的阳光晒干了昨夜的雨水。水面上的荷叶清润圆整，一片片迎着风挺举起来。”这才是真正能够表现荷花内在神韵和自然情态的笔墨。相比之下，觉得姜夔的《念奴娇》《惜红衣》两首词，还留有仿佛隔着雾看花、看得不够真切的遗憾。"
+  ],
+  "annotations": [
+    {
+      "term": "美成",
+      "content": "周邦彦的字，此处用来称周邦彦。"
+    },
+    {
+      "term": "宿雨",
+      "content": "前一夜留下的雨水。"
+    },
+    {
+      "term": "清圆",
+      "content": "清润而圆整，形容水面荷叶的样子。"
+    },
+    {
+      "term": "神理",
+      "content": "事物内在的神韵及其自然情态。"
+    },
+    {
+      "term": "白石",
+      "content": "姜夔的号，此处用来称姜夔。"
+    },
+    {
+      "term": "隔雾看花",
+      "content": "比喻描写与对象之间存在一层阻隔，未能使其形神直接、真切地呈现。"
+    }
+  ],
+  "background": "本则属于《人间词话》的词学短评，围绕咏荷笔墨展开。王国维先引周邦彦《苏幕遮》的句子，再与姜夔的两首词相较，提出能否写出荷的“神理”这一尺度。材料没有引出姜词原文，不能据此详述两词各自的具体不足。",
+  "appreciation": "本则篇幅很短，却有引文、判断、比较三个层次。所引词句从“初阳”晒雨写到荷叶临水，再落在“一一风荷举”，光线、水分、形状与动态共同使荷叶鲜活起来。“举”尤其传出迎风挺立的姿态，成为“得荷之神理”的具体依据。随后以“隔雾看花”概括另一种审美感受，将抽象批评转成视觉经验。王国维的着眼点因此不止于辞藻是否精巧，更在于语言能否让读者直接接近对象的生命情态。"
+}

@@ -1,0 +1,447 @@
+{
+  "schema_version": "0.1-sample",
+  "test_only": true,
+  "publication_allowed": false,
+  "scope_note": "全部场景是相互独立的结构样例；published仅为状态模拟，无可访问图片。",
+  "assets": [
+    {
+      "id": "A01",
+      "media_type": "image",
+      "title": "测试占位资源",
+      "origin_kind": "unknown",
+      "lifecycle_status": "placeholder",
+      "review_status": "draft",
+      "files": []
+    },
+    {
+      "id": "A02",
+      "media_type": "image",
+      "title": "测试占位资源",
+      "origin_kind": "unknown",
+      "lifecycle_status": "placeholder",
+      "review_status": "draft",
+      "files": []
+    },
+    {
+      "id": "A03",
+      "media_type": "image",
+      "title": "测试占位资源",
+      "origin_kind": "unknown",
+      "lifecycle_status": "placeholder",
+      "review_status": "draft",
+      "files": []
+    },
+    {
+      "id": "A04",
+      "media_type": "image",
+      "title": "人物想象图／AI 生成（结构占位，尚未生成）",
+      "origin_kind": "ai_generated",
+      "lifecycle_status": "placeholder",
+      "review_status": "draft",
+      "files": [],
+      "generation": {
+        "provider": null,
+        "model": null,
+        "generated_at": null,
+        "prompt_record": null
+      }
+    }
+  ],
+  "articles": [
+    {
+      "id": "T01",
+      "title": "看山与读诗（测试专题）",
+      "revision": 1,
+      "blocks": [
+        {
+          "id": "B01",
+          "kind": "paragraph",
+          "text": "结构测试，不发布。"
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "M01",
+      "name": "作品零图",
+      "work_media": [],
+      "expected_count": 0
+    },
+    {
+      "id": "M02",
+      "name": "作品一图",
+      "work_media": [
+        {
+          "id": "L01",
+          "asset_id": "A01",
+          "role": "cover",
+          "position": 1,
+          "caption": "结构验证用图注",
+          "alt_text": "测试占位，无实际图片",
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "status": "draft",
+          "work_id": "W08"
+        }
+      ],
+      "expected_count": 1
+    },
+    {
+      "id": "M03",
+      "name": "作品多图",
+      "work_media": [
+        {
+          "id": "L02",
+          "asset_id": "A01",
+          "role": "cover",
+          "position": 1,
+          "caption": "结构验证用图注",
+          "alt_text": "测试占位，无实际图片",
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "status": "draft",
+          "work_id": "W14"
+        },
+        {
+          "id": "L03",
+          "asset_id": "A02",
+          "role": "illustration",
+          "position": 1,
+          "caption": "结构验证用图注",
+          "alt_text": "测试占位，无实际图片",
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "status": "draft",
+          "work_id": "W14",
+          "work_version_id": "W14-v1",
+          "segment_id": "W14-v1-p2"
+        },
+        {
+          "id": "L04",
+          "asset_id": "A02",
+          "role": "illustration",
+          "position": 2,
+          "caption": "结构验证用图注",
+          "alt_text": "测试占位，无实际图片",
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "status": "draft",
+          "work_id": "W14",
+          "work_version_id": "W14-v1",
+          "segment_id": "W14-v1-p3"
+        },
+        {
+          "id": "L05",
+          "asset_id": "A02",
+          "role": "illustration",
+          "position": 3,
+          "caption": "结构验证用图注",
+          "alt_text": "测试占位，无实际图片",
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "status": "draft",
+          "work_id": "W14",
+          "work_version_id": "W14-v1",
+          "segment_id": "W14-v1-p4"
+        }
+      ],
+      "expected_count": 4
+    },
+    {
+      "id": "M04",
+      "name": "作者多图",
+      "person_media": [
+        {
+          "id": "L06",
+          "asset_id": "A01",
+          "role": "portrait_primary",
+          "position": 1,
+          "caption": "结构验证用图注",
+          "alt_text": "测试占位，无实际图片",
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "status": "draft",
+          "person_id": "P01"
+        },
+        {
+          "id": "L07",
+          "asset_id": "A02",
+          "role": "calligraphy",
+          "position": 1,
+          "caption": "结构验证用图注",
+          "alt_text": "测试占位，无实际图片",
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "status": "draft",
+          "person_id": "P01"
+        }
+      ],
+      "expected_count": 2
+    },
+    {
+      "id": "M05",
+      "name": "专题多图",
+      "article_media": [
+        {
+          "id": "L08",
+          "asset_id": "A01",
+          "role": "cover",
+          "position": 1,
+          "caption": "结构验证用图注",
+          "alt_text": "测试占位，无实际图片",
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "status": "draft",
+          "article_id": "T01"
+        },
+        {
+          "id": "L09",
+          "asset_id": "A02",
+          "role": "inline",
+          "position": 1,
+          "caption": "结构验证用图注",
+          "alt_text": "测试占位，无实际图片",
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "status": "draft",
+          "article_id": "T01",
+          "article_revision": 1,
+          "article_block_id": "B01"
+        },
+        {
+          "id": "L10",
+          "asset_id": "A03",
+          "role": "gallery",
+          "position": 1,
+          "caption": "结构验证用图注",
+          "alt_text": "测试占位，无实际图片",
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "status": "draft",
+          "article_id": "T01"
+        }
+      ],
+      "expected_count": 3
+    },
+    {
+      "id": "M06",
+      "name": "同图复用",
+      "work_media": [
+        {
+          "id": "L11",
+          "asset_id": "A01",
+          "role": "cover",
+          "position": 1,
+          "caption": "庐山景象",
+          "alt_text": "测试占位，无实际图片",
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "status": "draft",
+          "work_id": "W08"
+        }
+      ],
+      "article_media": [
+        {
+          "id": "L12",
+          "asset_id": "A01",
+          "role": "inline",
+          "position": 1,
+          "caption": "观察角度示意",
+          "alt_text": "测试占位，无实际图片",
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "status": "draft",
+          "article_id": "T01"
+        }
+      ],
+      "expected_count": 2
+    },
+    {
+      "id": "M07",
+      "name": "同图多位置",
+      "work_media": [
+        {
+          "id": "L13",
+          "asset_id": "A02",
+          "role": "illustration",
+          "position": 1,
+          "caption": "结构验证用图注",
+          "alt_text": "测试占位，无实际图片",
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "status": "draft",
+          "work_version_id": "W08-v1",
+          "segment_id": "W08-v1-p1",
+          "work_id": "W08"
+        },
+        {
+          "id": "L14",
+          "asset_id": "A02",
+          "role": "illustration",
+          "position": 1,
+          "caption": "结构验证用图注",
+          "alt_text": "测试占位，无实际图片",
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "status": "draft",
+          "work_version_id": "W08-v1",
+          "segment_id": "W08-v1-p2",
+          "work_id": "W08"
+        }
+      ],
+      "expected_count": 2
+    },
+    {
+      "id": "M08",
+      "name": "更换主图",
+      "before": [
+        {
+          "id": "L15",
+          "asset_id": "A01",
+          "role": "cover",
+          "position": 1,
+          "caption": "结构验证用图注",
+          "alt_text": "测试占位，无实际图片",
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "status": "published",
+          "work_id": "W08"
+        }
+      ],
+      "after": [
+        {
+          "id": "L15",
+          "asset_id": "A01",
+          "role": "cover",
+          "position": 1,
+          "caption": "结构验证用图注",
+          "alt_text": "测试占位，无实际图片",
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "status": "withdrawn",
+          "work_id": "W08"
+        },
+        {
+          "id": "L16",
+          "asset_id": "A02",
+          "role": "cover",
+          "position": 1,
+          "caption": "结构验证用图注",
+          "alt_text": "测试占位，无实际图片",
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "status": "published",
+          "work_id": "W08"
+        }
+      ],
+      "rejected_state": [
+        {
+          "id": "L17",
+          "asset_id": "A01",
+          "role": "cover",
+          "position": 1,
+          "caption": "结构验证用图注",
+          "alt_text": "测试占位，无实际图片",
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "status": "published",
+          "work_id": "W08"
+        },
+        {
+          "id": "L18",
+          "asset_id": "A02",
+          "role": "cover",
+          "position": 1,
+          "caption": "结构验证用图注",
+          "alt_text": "测试占位，无实际图片",
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "status": "published",
+          "work_id": "W08"
+        }
+      ]
+    },
+    {
+      "id": "M09",
+      "name": "正文修订锚点失效",
+      "old_segment_id": "W08-v1-p2",
+      "new_version_id": "TEST-W08-v2",
+      "mapping_status": "unresolved",
+      "after_link_status": "needs_review",
+      "expected_visible": false
+    },
+    {
+      "id": "M10",
+      "name": "AI人物图",
+      "person_media": [
+        {
+          "id": "L19",
+          "asset_id": "A04",
+          "role": "portrait",
+          "position": 1,
+          "caption": "人物想象图／AI 生成",
+          "alt_text": "苏轼人物想象图，AI 生成；本样本无实际文件",
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "status": "draft",
+          "person_id": "P01"
+        }
+      ],
+      "expected_count": 1
+    },
+    {
+      "id": "M11",
+      "name": "原图与衍生图",
+      "file_plans": [
+        {
+          "id": "F01",
+          "asset_id": "A03",
+          "variant_key": "original",
+          "parent_file_id": null,
+          "storage_key": null,
+          "mime_type": null,
+          "width": null,
+          "height": null,
+          "byte_size": null,
+          "sha256": null,
+          "status": "planned"
+        },
+        {
+          "id": "F02",
+          "asset_id": "A03",
+          "variant_key": "thumbnail",
+          "parent_file_id": "F01",
+          "transform_spec": {
+            "max_width": 320
+          },
+          "storage_key": null,
+          "mime_type": null,
+          "width": null,
+          "height": null,
+          "byte_size": null,
+          "sha256": null,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "M12",
+      "name": "撤回资源",
+      "asset_id": "A01",
+      "before_lifecycle_status": "active",
+      "after_lifecycle_status": "withdrawn",
+      "affected_link_ids": [
+        "L01",
+        "L02",
+        "L06",
+        "L08",
+        "L11",
+        "L12"
+      ],
+      "expected_visible": false,
+      "expected_text_retained": true,
+      "expected_physical_delete": false
+    }
+  ]
+}

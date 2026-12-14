@@ -1,0 +1,52 @@
+{
+  "work_id": "REF-03008b960fd4b5bd779e",
+  "version_id": "REF-03008b960fd4b5bd779e:v1",
+  "title": "好事近·七月十三日夜登万花川谷望月作",
+  "canonical_body_sha256": "b60a9085dfbb8dff657c4884b84ff726d9065acc3fcc1d47bc46d019794889d2",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "b38015d01a3db7bf3a870dca114104b1449378bf06235fe51851fc5994562e94",
+    "generated_at": "2026-10-25T09:21:17.818703+00:00",
+    "raw_result_sha256": "c869ce93b312de24426b9d4f06bd9eef57d1b2f4c86fc65de80453553b8647b5",
+    "batch_run": "batch-00033-b38015d01a3d-p0cbqzk7",
+    "original_sources": [
+      {
+        "title": "好事近·七月十三日夜登万花川谷望月作·原文底本",
+        "url": "https://haitang.app/works/573805",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "月光还没有照到诚斋，倒先照到了万花川谷。并不是诚斋那里没有月亮，只是被一片高高的竹林挡住了。",
+    "如今才到七月十三的夜晚，月光已经像美玉一样明净。这还不是秋夜风光最奇妙的时候，且看十五、十六那两夜吧。"
+  ],
+  "annotations": [
+    {
+      "term": "诚斋",
+      "content": "词中作者居处的斋名，也是杨万里的号。"
+    },
+    {
+      "term": "万花川谷",
+      "content": "题目与正文所写的赏月处名称。"
+    },
+    {
+      "term": "修竹",
+      "content": "高而修长的竹子。"
+    },
+    {
+      "term": "奇绝",
+      "content": "奇妙到了极点。"
+    }
+  ],
+  "background": "题目明确写七月十三日夜登万花川谷望月。正文以诚斋与万花川谷所受月光的差别起兴，记录竹林遮月这一生活发现，并由眼前月色期待望日清辉。作品的具体纪年，所给材料没有说明。",
+  "appreciation": "开头把月光说成有先后行程的访客，“未到”与“先到”造成一个小悬念。紧接“不是”自问自解，揭开竹林遮月的原因，口吻亲切而有机趣。下片由空间差别转向日期推移，“才是十三”与“已如玉”相对，显出赏月的惊喜。结句仍不把赞叹说尽，而把最美月色留待十五、十六，形成向未来敞开的余味，也流露从容乐观的情致。"
+}

@@ -1,0 +1,58 @@
+{
+  "work_id": "SCH-fd3bd1a84366d1b07f98",
+  "version_id": "SCH-fd3bd1a84366d1b07f98:v1",
+  "title": "临安春雨初霁",
+  "canonical_body_sha256": "79ff8a027a90fc8c876104f4b8fb3d12d1602a27314f54a4ec38a6380f1168d1",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "1dcb0c17653ce3d8c90dcb055c06aa936aea32676cb0eda294a1fb95687c2d4f",
+    "generated_at": "2026-10-25T09:18:28.139941+00:00",
+    "raw_result_sha256": "a9868047629f57656fe8a6013d1d92880d2f6ed8f3a4343b32e7ac96060c04a9",
+    "batch_run": "batch-00031-1dcb0c17653c-a9480ufr",
+    "original_sources": [
+      {
+        "title": "临安春雨初霁·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems_highschool.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "这些年来，世态人情淡薄得像一层纱，又是谁让我骑马来到京城作客呢？",
+    "住在小楼里听了一整夜春雨，明早幽深的巷子里便会传来卖杏花的声音。",
+    "闲来在短幅纸上斜斜地写几行草书，又在晴明的窗前，看着茶汤上细细的乳沫，玩赏分茶的技艺。",
+    "不要因为白衣染上京城风尘而叹息，清明以前还来得及回到家中。"
+  ],
+  "annotations": [
+    {
+      "term": "世味",
+      "content": "对世态人情与仕途生活的感受、体味。"
+    },
+    {
+      "term": "京华",
+      "content": "京城，这里与题目中的临安相应。"
+    },
+    {
+      "term": "细乳",
+      "content": "烹点茶汤时形成的细白泡沫。"
+    },
+    {
+      "term": "分茶",
+      "content": "使茶汤乳沫呈现纹样的一种饮茶技艺。"
+    },
+    {
+      "term": "素衣",
+      "content": "白色衣服；此处兼用衣服受尘染污的意味，寄寓对京城生活的感慨。"
+    }
+  ],
+  "background": "本诗是一首七言律诗，题目点明临安春雨初晴，正文写客居京城时的听雨、闻花、写字和分茶。诗人一面观察城市春景，一面流露对世情的疏淡与归家的愿望。材料没有交代此次入京的具体缘由，也不足以独立确定作年。",
+  "appreciation": "“薄似纱”先把世情的淡漠落到可感的比喻，“谁令”随即显出客京的无奈。中间两联却写得清丽从容：一夜听雨，明朝卖花，声音串起春夜与清晨；草书和分茶又把时间拉得缓慢。“闲”“戏”表面轻松，联系开篇便透出无所施展的寂寥。结尾借“素衣”回应世味，以清明前归家自我宽解。全诗的婉曲正在于，美好春景与精雅日常始终包裹着未能排遣的心事。"
+}

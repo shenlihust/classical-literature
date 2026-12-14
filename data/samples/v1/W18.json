@@ -1,0 +1,1280 @@
+{
+  "id": "W18",
+  "title": "归园田居·其一",
+  "author_ids": [
+    "P10"
+  ],
+  "kind": "poem",
+  "form": "五言古诗",
+  "tune": null,
+  "status": "draft",
+  "revision": 2,
+  "script": "Hans",
+  "composition_date": null,
+  "version": {
+    "id": "W18-v1",
+    "primary_source_id": "SW18",
+    "supporting_source_ids": [],
+    "display_text": "少无适俗韵，性本爱丘山。\n误落尘网中，一去三十年。\n羁鸟恋旧林，池鱼思故渊。\n开荒南野际，守拙归园田。\n方宅十余亩，草屋八九间。\n榆柳荫后檐，桃李罗堂前。\n暧暧远人村，依依墟里烟。\n狗吠深巷中，鸡鸣桑树巅。\n户庭无尘杂，虚室有余闲。\n久在樊笼里，复得返自然。",
+    "transform_note": "简体转写，标点和段落按阅读结构整理。只取其一，采用主底本适俗韵、三十年、南野、方宅。三十年为原文表述，不据此计算任官年数。每联成段。后簷规范为后檐。",
+    "review_status": "needs_editor_review"
+  },
+  "segments": [
+    {
+      "id": "W18-v1-title",
+      "version_id": "W18-v1",
+      "parent_id": null,
+      "kind": "title",
+      "ordinal": 0,
+      "text": "归园田居·其一"
+    },
+    {
+      "id": "W18-v1-p1",
+      "version_id": "W18-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 1,
+      "text": "少无适俗韵，性本爱丘山。"
+    },
+    {
+      "id": "W18-v1-p1-s1",
+      "version_id": "W18-v1",
+      "parent_id": "W18-v1-p1",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "少无适俗韵，性本爱丘山。"
+    },
+    {
+      "id": "W18-v1-p2",
+      "version_id": "W18-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 2,
+      "text": "误落尘网中，一去三十年。"
+    },
+    {
+      "id": "W18-v1-p2-s1",
+      "version_id": "W18-v1",
+      "parent_id": "W18-v1-p2",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "误落尘网中，一去三十年。"
+    },
+    {
+      "id": "W18-v1-p3",
+      "version_id": "W18-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 3,
+      "text": "羁鸟恋旧林，池鱼思故渊。"
+    },
+    {
+      "id": "W18-v1-p3-s1",
+      "version_id": "W18-v1",
+      "parent_id": "W18-v1-p3",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "羁鸟恋旧林，池鱼思故渊。"
+    },
+    {
+      "id": "W18-v1-p4",
+      "version_id": "W18-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 4,
+      "text": "开荒南野际，守拙归园田。"
+    },
+    {
+      "id": "W18-v1-p4-s1",
+      "version_id": "W18-v1",
+      "parent_id": "W18-v1-p4",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "开荒南野际，守拙归园田。"
+    },
+    {
+      "id": "W18-v1-p5",
+      "version_id": "W18-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 5,
+      "text": "方宅十余亩，草屋八九间。"
+    },
+    {
+      "id": "W18-v1-p5-s1",
+      "version_id": "W18-v1",
+      "parent_id": "W18-v1-p5",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "方宅十余亩，草屋八九间。"
+    },
+    {
+      "id": "W18-v1-p6",
+      "version_id": "W18-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 6,
+      "text": "榆柳荫后檐，桃李罗堂前。"
+    },
+    {
+      "id": "W18-v1-p6-s1",
+      "version_id": "W18-v1",
+      "parent_id": "W18-v1-p6",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "榆柳荫后檐，桃李罗堂前。"
+    },
+    {
+      "id": "W18-v1-p7",
+      "version_id": "W18-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 7,
+      "text": "暧暧远人村，依依墟里烟。"
+    },
+    {
+      "id": "W18-v1-p7-s1",
+      "version_id": "W18-v1",
+      "parent_id": "W18-v1-p7",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "暧暧远人村，依依墟里烟。"
+    },
+    {
+      "id": "W18-v1-p8",
+      "version_id": "W18-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 8,
+      "text": "狗吠深巷中，鸡鸣桑树巅。"
+    },
+    {
+      "id": "W18-v1-p8-s1",
+      "version_id": "W18-v1",
+      "parent_id": "W18-v1-p8",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "狗吠深巷中，鸡鸣桑树巅。"
+    },
+    {
+      "id": "W18-v1-p9",
+      "version_id": "W18-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 9,
+      "text": "户庭无尘杂，虚室有余闲。"
+    },
+    {
+      "id": "W18-v1-p9-s1",
+      "version_id": "W18-v1",
+      "parent_id": "W18-v1-p9",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "户庭无尘杂，虚室有余闲。"
+    },
+    {
+      "id": "W18-v1-p10",
+      "version_id": "W18-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 10,
+      "text": "久在樊笼里，复得返自然。"
+    },
+    {
+      "id": "W18-v1-p10-s1",
+      "version_id": "W18-v1",
+      "parent_id": "W18-v1-p10",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "久在樊笼里，复得返自然。"
+    }
+  ],
+  "pronunciations": [
+    {
+      "segment_id": "W18-v1-title",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "ai_authored",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "归",
+          "reading": "guī"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "园",
+          "reading": "yuán"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "田",
+          "reading": "tián"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "居",
+          "reading": "jū"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "其",
+          "reading": "qí"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "一",
+          "reading": "yī"
+        }
+      ]
+    },
+    {
+      "segment_id": "W18-v1-p1-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "少",
+          "reading": "shào"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "无",
+          "reading": "wú"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "适",
+          "reading": "shì"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "俗",
+          "reading": "sú"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "韵",
+          "reading": "yùn"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "性",
+          "reading": "xìng"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "本",
+          "reading": "běn"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "爱",
+          "reading": "ài"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "丘",
+          "reading": "qiū"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "山",
+          "reading": "shān"
+        }
+      ]
+    },
+    {
+      "segment_id": "W18-v1-p2-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "误",
+          "reading": "wù"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "落",
+          "reading": "luò"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "尘",
+          "reading": "chén"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "网",
+          "reading": "wǎng"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "中",
+          "reading": "zhōng"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "一",
+          "reading": "yī"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "去",
+          "reading": "qù"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "三",
+          "reading": "sān"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "十",
+          "reading": "shí"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "年",
+          "reading": "nián"
+        }
+      ]
+    },
+    {
+      "segment_id": "W18-v1-p3-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "羁",
+          "reading": "jī"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "鸟",
+          "reading": "niǎo"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "恋",
+          "reading": "liàn"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "旧",
+          "reading": "jiù"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "林",
+          "reading": "lín"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "池",
+          "reading": "chí"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "鱼",
+          "reading": "yú"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "思",
+          "reading": "sī"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "故",
+          "reading": "gù"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "渊",
+          "reading": "yuān"
+        }
+      ]
+    },
+    {
+      "segment_id": "W18-v1-p4-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "开",
+          "reading": "kāi"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "荒",
+          "reading": "huāng"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "南",
+          "reading": "nán"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "野",
+          "reading": "yě"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "际",
+          "reading": "jì"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "守",
+          "reading": "shǒu"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "拙",
+          "reading": "zhuō"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "归",
+          "reading": "guī"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "园",
+          "reading": "yuán"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "田",
+          "reading": "tián"
+        }
+      ]
+    },
+    {
+      "segment_id": "W18-v1-p5-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "方",
+          "reading": "fāng"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "宅",
+          "reading": "zhái"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "十",
+          "reading": "shí"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "余",
+          "reading": "yú"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "亩",
+          "reading": "mǔ"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "草",
+          "reading": "cǎo"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "屋",
+          "reading": "wū"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "八",
+          "reading": "bā"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "九",
+          "reading": "jiǔ"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "间",
+          "reading": "jiān"
+        }
+      ]
+    },
+    {
+      "segment_id": "W18-v1-p6-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "榆",
+          "reading": "yú"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "柳",
+          "reading": "liǔ"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "荫",
+          "reading": "yìn"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "后",
+          "reading": "hòu"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "檐",
+          "reading": "yán"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "桃",
+          "reading": "táo"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "李",
+          "reading": "lǐ"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "罗",
+          "reading": "luó"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "堂",
+          "reading": "táng"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "前",
+          "reading": "qián"
+        }
+      ]
+    },
+    {
+      "segment_id": "W18-v1-p7-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "暧",
+          "reading": "ài"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "暧",
+          "reading": "ài"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "远",
+          "reading": "yuǎn"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "人",
+          "reading": "rén"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "村",
+          "reading": "cūn"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "依",
+          "reading": "yī"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "依",
+          "reading": "yī"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "墟",
+          "reading": "xū"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "里",
+          "reading": "lǐ"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "烟",
+          "reading": "yān"
+        }
+      ]
+    },
+    {
+      "segment_id": "W18-v1-p8-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "狗",
+          "reading": "gǒu"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "吠",
+          "reading": "fèi"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "深",
+          "reading": "shēn"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "巷",
+          "reading": "xiàng"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "中",
+          "reading": "zhōng"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "鸡",
+          "reading": "jī"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "鸣",
+          "reading": "míng"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "桑",
+          "reading": "sāng"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "树",
+          "reading": "shù"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "巅",
+          "reading": "diān"
+        }
+      ]
+    },
+    {
+      "segment_id": "W18-v1-p9-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "户",
+          "reading": "hù"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "庭",
+          "reading": "tíng"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "无",
+          "reading": "wú"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "尘",
+          "reading": "chén"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "杂",
+          "reading": "zá"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "虚",
+          "reading": "xū"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "室",
+          "reading": "shì"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "有",
+          "reading": "yǒu"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "余",
+          "reading": "yú"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "闲",
+          "reading": "xián"
+        }
+      ]
+    },
+    {
+      "segment_id": "W18-v1-p10-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "久",
+          "reading": "jiǔ"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "在",
+          "reading": "zài"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "樊",
+          "reading": "fán"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "笼",
+          "reading": "lóng"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "里",
+          "reading": "lǐ"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "复",
+          "reading": "fù"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "得",
+          "reading": "dé"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "返",
+          "reading": "fǎn"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "自",
+          "reading": "zì"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "然",
+          "reading": "rán"
+        }
+      ]
+    }
+  ],
+  "teaching": [
+    {
+      "id": "W18-v1-tr1",
+      "kind": "translation",
+      "content": "从年轻时就没有适应世俗的性情，天性原本喜爱山野。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W18-v1-p1-s1",
+          "start": 0,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": "W18-v1-tr2",
+      "kind": "translation",
+      "content": "误入尘世的罗网，一离开便是漫长的三十年。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W18-v1-p2-s1",
+          "start": 0,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": "W18-v1-tr3",
+      "kind": "translation",
+      "content": "笼中鸟眷恋旧日树林，池中鱼思念原来的深潭。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W18-v1-p3-s1",
+          "start": 0,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": "W18-v1-tr4",
+      "kind": "translation",
+      "content": "到南边田野开垦荒地，守住朴拙本性，回归园田。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W18-v1-p4-s1",
+          "start": 0,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": "W18-v1-tr5",
+      "kind": "translation",
+      "content": "住宅四周有十多亩地，茅草房有八九间。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W18-v1-p5-s1",
+          "start": 0,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": "W18-v1-tr6",
+      "kind": "translation",
+      "content": "榆树柳树遮蔽后檐，桃树李树排列堂前。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W18-v1-p6-s1",
+          "start": 0,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": "W18-v1-tr7",
+      "kind": "translation",
+      "content": "远处村落隐约可见，村里的炊烟轻柔地升起。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W18-v1-p7-s1",
+          "start": 0,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": "W18-v1-tr8",
+      "kind": "translation",
+      "content": "深巷里传来狗叫，桑树顶上传来鸡鸣。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W18-v1-p8-s1",
+          "start": 0,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": "W18-v1-tr9",
+      "kind": "translation",
+      "content": "门庭没有尘俗事务纷扰，清静屋内有充足闲暇。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W18-v1-p9-s1",
+          "start": 0,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": "W18-v1-tr10",
+      "kind": "translation",
+      "content": "长久困在牢笼之中，如今终于重新回到自然自在的生活。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W18-v1-p10-s1",
+          "start": 0,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": "W18-v1-note1",
+      "kind": "annotation",
+      "term": "少",
+      "content": "年轻时，读shào。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W18-v1-p1-s1",
+          "start": 0,
+          "end": 1
+        }
+      ]
+    },
+    {
+      "id": "W18-v1-note2",
+      "kind": "annotation",
+      "term": "适俗韵",
+      "content": "适应世俗生活的性情。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W18-v1-p1-s1",
+          "start": 2,
+          "end": 5
+        }
+      ]
+    },
+    {
+      "id": "W18-v1-note3",
+      "kind": "annotation",
+      "term": "三十年",
+      "content": "保留底本；另有十三年之说与不同解释，不据此反推生平时间。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W18-v1-p2-s1",
+          "start": 8,
+          "end": 11
+        }
+      ]
+    },
+    {
+      "id": "W18-v1-note4",
+      "kind": "annotation",
+      "term": "羁鸟",
+      "content": "被拘束的鸟。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W18-v1-p3-s1",
+          "start": 0,
+          "end": 2
+        }
+      ]
+    },
+    {
+      "id": "W18-v1-note5",
+      "kind": "annotation",
+      "term": "守拙",
+      "content": "坚持朴拙本性，不以机巧迎合世俗。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W18-v1-p4-s1",
+          "start": 6,
+          "end": 8
+        }
+      ]
+    },
+    {
+      "id": "W18-v1-note6",
+      "kind": "annotation",
+      "term": "暧暧",
+      "content": "昏暗不明、隐约的样子，读ài ài。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W18-v1-p7-s1",
+          "start": 0,
+          "end": 2
+        }
+      ]
+    },
+    {
+      "id": "W18-v1-note7",
+      "kind": "annotation",
+      "term": "樊笼",
+      "content": "关鸟兽的笼子，在诗中比喻束缚人的尘世生活。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W18-v1-p10-s1",
+          "start": 2,
+          "end": 4
+        }
+      ]
+    },
+    {
+      "id": "W18-v1-guide",
+      "kind": "guide",
+      "content": "开篇交代本性与世俗的不合，中间铺写归田后的住宅、树木、村烟和鸡犬，最后以返自然回应爱丘山。画面朴素，却使摆脱束缚的感受变得具体。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W18-v1-p1",
+          "start": 0,
+          "end": 12
+        },
+        {
+          "segment_id": "W18-v1-p2",
+          "start": 0,
+          "end": 12
+        },
+        {
+          "segment_id": "W18-v1-p3",
+          "start": 0,
+          "end": 12
+        },
+        {
+          "segment_id": "W18-v1-p4",
+          "start": 0,
+          "end": 12
+        },
+        {
+          "segment_id": "W18-v1-p5",
+          "start": 0,
+          "end": 12
+        },
+        {
+          "segment_id": "W18-v1-p6",
+          "start": 0,
+          "end": 12
+        },
+        {
+          "segment_id": "W18-v1-p7",
+          "start": 0,
+          "end": 12
+        },
+        {
+          "segment_id": "W18-v1-p8",
+          "start": 0,
+          "end": 12
+        },
+        {
+          "segment_id": "W18-v1-p9",
+          "start": 0,
+          "end": 12
+        },
+        {
+          "segment_id": "W18-v1-p10",
+          "start": 0,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": "W18-v1-background",
+      "kind": "background",
+      "content": "《归园田居》是一组诗，现收录其一，写陶渊明辞官归田后的感受，通常系于405年辞彭泽令之后、约406年的阶段。归不是简单回到某个地理位置，也意味着重新选择生活方式。诗中对官场的拒斥与对田园的喜爱，需要放在作者曾经出仕、又主动离开的经历中理解。\n\n三十年有作十三年的异文，不能据单一版本反推精确任官年数。本项目保留所采用底本文字；相关数字首先参与久困与归返的情感表达，版本问题另行记录。",
+      "method": "ai_synthesized_from_chinese_references",
+      "status": "draft",
+      "source_ids": [
+        "EW18",
+        "EW18B",
+        "EP10B"
+      ],
+      "anchors": [
+        {
+          "segment_id": "W18-v1-title",
+          "start": 0,
+          "end": 7
+        }
+      ]
+    },
+    {
+      "id": "W18-v1-appreciation",
+      "kind": "appreciation",
+      "content": "开头以少无、性本说明自我认同，再用误落解释进入官场的经历。尘网、羁鸟、池鱼把不自由转成具体形象，鸟恋旧林、鱼思故渊又让归返显得像恢复本性。这里的自然既是山川田园，也与不违背自身意愿有关。\n\n中段没有写奇景，而写田宅、树木、村落、炊烟和鸡犬。空间从近处房屋庭院伸向远村，再通过声音返回生活之中。方宅与草屋并不豪华，却构成能够安顿身体的地方；鸡鸣狗吠不是打破诗意的噪声，正是乡居有人情、有日常秩序的证明。\n\n户庭无尘杂、虚室有余闲，把景物转为生活感受。尘杂在这里联系官场应酬与外在牵扰，不宜理解成屋里绝无灰尘。作者得到的也不是永远不必劳动，而是有机会按照自己的意愿安排生活。\n\n结尾从久在樊笼回到复得返自然，与开头的误落形成闭环。整首诗的快乐因此有前提：它是摆脱不适合自己的生活后获得的自由。将这一首与陶渊明写劳作、贫困的作品并读，更能理解归田不是没有代价的浪漫选择，而是他愿意承担后果的决定。",
+      "method": "ai_synthesized_from_chinese_references",
+      "status": "draft",
+      "source_ids": [
+        "EW18",
+        "EW18B",
+        "EP10B"
+      ],
+      "anchors": [
+        {
+          "segment_id": "W18-v1-title",
+          "start": 0,
+          "end": 7
+        }
+      ]
+    }
+  ],
+  "proofreading": {
+    "status": "completed",
+    "reviewer_kind": "ai",
+    "reviewed_on": "2026-10-24",
+    "scope": [
+      "固定版本古代原文对照",
+      "全篇逐字拼音语境校读",
+      "逐段译文、注释和导读复核"
+    ],
+    "source_ids": [
+      "SW18"
+    ],
+    "notes": [
+      "只取其一，采用主底本适俗韵、三十年、南野、方宅。三十年为原文表述，不据此计算任官年数。每联成段。后簷规范为后檐。",
+      "注音初稿来自pypinyin 0.55.0，语境覆盖见editorial/pinyin-context-overrides.json；未经过人工终审。"
+    ],
+    "publication_status": "unpublished"
+  }
+}

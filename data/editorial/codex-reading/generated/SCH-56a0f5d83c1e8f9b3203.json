@@ -1,0 +1,56 @@
+{
+  "work_id": "SCH-56a0f5d83c1e8f9b3203",
+  "version_id": "SCH-56a0f5d83c1e8f9b3203:v1",
+  "title": "游园不值",
+  "canonical_body_sha256": "e0ecb65e565fe586933c2b9c6bddf819e71eba3de09470d292ac3fd670de0b83",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "dee5987a65c0e24aba25bd9bf5648b97a291249eded8420ed17a9897a4281f92",
+    "generated_at": "2026-10-25T08:42:34.270941+00:00",
+    "raw_result_sha256": "4ed014b23f3c496027763ce324d5b96a50fb0bd8432b8d4fbe46cfaebebb6f91",
+    "batch_run": "batch-00005-dee5987a65c0-jk1opqgi",
+    "original_sources": [
+      {
+        "title": "游园不值·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "想来主人是爱惜青苔，怕我的木屐齿在上面留下脚印吧；我轻轻敲着柴门，等了很久也没有人来开。",
+    "满园的春色终究关不住，一枝红杏已经伸出墙外来。"
+  ],
+  "annotations": [
+    {
+      "term": "应",
+      "content": "想来、大概，表示诗人的猜测。"
+    },
+    {
+      "term": "怜",
+      "content": "爱惜，指爱惜园中青苔。"
+    },
+    {
+      "term": "屐齿",
+      "content": "木屐底部突出的齿，行走时会在地面留下印痕。"
+    },
+    {
+      "term": "小扣",
+      "content": "轻轻敲门。"
+    },
+    {
+      "term": "柴扉",
+      "content": "用树枝等编成的简陋院门。"
+    }
+  ],
+  "background": "这首七言绝句写春日访园而未能入内的经历，题目“不值”点出没有遇到主人。诗人从门外所见、敲门等待写起，最后由出墙红杏想见满园春色。具体园主、游访地点与写作日期均未见于材料，不能据此补定。",
+  "appreciation": "首句以“应怜”揣想闭门缘由，把无人开门写得富有人情趣味；“小扣”又表现访客的轻缓与体贴。“久不开”延长了等待，也带来小小失落。转折处不再执着于柴门，而让“红杏出墙”进入视野，一枝花便足以引出对满园春色的想象。“关不住”赋予春意主动伸展的力量，使访园未成的遗憾转为意外发现的喜悦，篇幅虽短，情绪却有鲜明变化。"
+}

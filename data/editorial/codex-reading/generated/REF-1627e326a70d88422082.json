@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-1627e326a70d88422082",
+  "version_id": "REF-1627e326a70d88422082:v1",
+  "title": "摊破浣溪沙",
+  "canonical_body_sha256": "c95c3981f91526aa8deaa5d5ad80115eff590b3f318e0038561dc92df6a1a50f",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "e92490ec6ddb1f20c27d38e1c52373323484aa7ab26ed94e879a00dcce47b2ef",
+    "generated_at": "2026-10-25T09:42:19.617334+00:00",
+    "raw_result_sha256": "581816b05f6c8aca61e44f444eb8d32941cea5bc89cde0033c30fd08b7cde4b9",
+    "batch_run": "batch-00050-e92490ec6ddb-5d5e0amy",
+    "original_sources": [
+      {
+        "title": "摊破浣溪沙·原文底本",
+        "url": "https://haitang.app/works/450608",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "仿佛把黄金揉碎，化成无数轻盈的花点，又把碧玉剪成一层层的叶片。它的风姿神采，如同彦辅那样出众，实在太鲜明动人。",
+    "梅花层层叠叠的花蕊，显得何等俗气；丁香那仿佛打着千重结的花朵，也未免生得粗疏。它的香气熏透了愁人梦里千里之外的天地，却不体谅人的愁思，真是无情。"
+  ],
+  "annotations": [
+    {
+      "term": "黄金",
+      "content": "用金子的色泽比喻桂花细小而密集的黄色花朵。"
+    },
+    {
+      "term": "碧玉",
+      "content": "比喻桂树青绿而有光泽的叶片。"
+    },
+    {
+      "term": "彦辅",
+      "content": "晋人乐广的字，古人称赏其风神清朗；词中借来赞美桂花的风姿。"
+    },
+    {
+      "term": "丁香千结",
+      "content": "形容丁香花蕾密集、宛如许多小结的形态。"
+    },
+    {
+      "term": "粗生",
+      "content": "生得粗疏、不够精巧。“生”为语助成分。"
+    },
+    {
+      "term": "千里梦",
+      "content": "梦魂远赴千里，寄托对远方人或事的思念。"
+    }
+  ],
+  "background": "这首《摊破浣溪沙》虽未在题目中点明花名，但金色碎花、碧绿层叶以及浓郁香气，构成了咏桂的鲜明特征。词先赞其形色风神，再借花香引出愁人的远梦。所给材料未交代具体作年与寄托对象，不能把梦中所思坐实为某个人或某处故园。",
+  "appreciation": "“揉破”“剪成”把桂花与绿叶写成精心制作的珍贵物件，黄金细碎、碧玉层叠，形色相映；随后以彦辅比拟风神，赞美便由外貌升到气质。下片故意贬低梅蕊与丁香，借强烈比较突出桂花的清雅。结尾却从赞花转为怨花：“熏透”极写香气深入梦境，“却无情”把情绪突然翻转。花香越浓，愁人的远思越难排遣，咏物因此落到了人的内心。"
+}

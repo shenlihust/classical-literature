@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-09f0c579e119bee507a4",
+  "version_id": "REF-09f0c579e119bee507a4:v1",
+  "title": "少年游",
+  "canonical_body_sha256": "65b8248024eb75699d2c8171bc36876a42963cd8bfdcb97fcfef96c7d8f093aa",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "6437f3aba50f3d8b72715cf8773e8b4484ffb2f37aa26d5d921188298df665b0",
+    "generated_at": "2026-10-25T09:30:13.449552+00:00",
+    "raw_result_sha256": "d7fa878626cde2452f99c693e12588abf54618639be6edd0a91f21ee727af4ea",
+    "batch_run": "batch-00040-6437f3aba50f-g678i0ua",
+    "original_sources": [
+      {
+        "title": "少年游·原文底本",
+        "url": "https://haitang.app/works/486692",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "她是世间格外出众的美人，也是我心中爱慕的人，腰身轻盈纤细。她从芳香的帷帐中睡起，理好头发和妆容，浓浓酒意映在脸上，红润得像春天的杏花。",
+    "她娇态很多，爱拿着洁白细绢做的团扇，含笑遮住红唇。她性情温柔，品格举止安详文雅，实在不该置身于这样的风尘生活。"
+  ],
+  "annotations": [
+    {
+      "term": "尤物",
+      "content": "容貌格外出众的人，这里指所爱慕的女子。"
+    },
+    {
+      "term": "酒酽",
+      "content": "酒味浓厚，这里写浓浓酒意所呈现的情态。"
+    },
+    {
+      "term": "齐纨扇",
+      "content": "以精细白绢制成的团扇。"
+    },
+    {
+      "term": "详雅",
+      "content": "安详文雅；“详”通“祥”。"
+    },
+    {
+      "term": "风尘",
+      "content": "这里指女子所处的歌舞侍客生活。"
+    }
+  ],
+  "background": "这首《少年游》以一位女子为描写对象，先展现她睡起含酒的容貌，再写持扇微笑的动作和温柔文雅的性情，结尾流露对其身处风尘的怜惜。材料没有说明女子姓名，也不能确定具体写作时间与交往经过。",
+  "appreciation": "开篇“世间尤物意中人”同时点明女子的美貌与词人的倾心，语气直接。腰身、香帏、红脸和杏花构成柔艳的画面，“睡起”又让人物带有日常的亲近感。下片用“和笑掩朱唇”捕捉一个含蓄动作，使娇态具体可见。随后笔锋由外貌转向“心性”“品流”，末句“不称在风尘”因此具有分量：赞美逐渐深化为理解和怜惜。"
+}

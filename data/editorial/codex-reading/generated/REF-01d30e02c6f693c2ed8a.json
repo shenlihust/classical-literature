@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-01d30e02c6f693c2ed8a",
+  "version_id": "REF-01d30e02c6f693c2ed8a:v1",
+  "title": "斜径",
+  "canonical_body_sha256": "cb896cd9ede05a4463218cefcdab402830f0bdc3131177e7f055b8f2c58758e6",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "ced71f5c72b31eae5a7631d183a092c32e6d1d723bb0997f63e41bf29e14cc36",
+    "generated_at": "2026-10-25T09:17:50.191461+00:00",
+    "raw_result_sha256": "183b5312054b585de59eee033e85edd13535f5c925074e17b2db2068c507d3fe",
+    "batch_run": "batch-00032-ced71f5c72b3-r6sspf6f",
+    "original_sources": [
+      {
+        "title": "斜径·原文底本",
+        "url": "https://haitang.app/works/323186",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "一条斜斜的小径偶然接通了通往南边堤坝的道路，几户人家远远朝对着北山的峰头。",
+    "暮色中，草梢上蛱蝶飞舞，黄色的花朵开放；菱叶的尖角旁蜻蜓停驻，翠绿的藤蔓长得浓密幽深。"
+  ],
+  "annotations": [
+    {
+      "term": "埭",
+      "content": "拦水的土坝，也可指堤堰。"
+    },
+    {
+      "term": "岑",
+      "content": "山峰，山头。"
+    },
+    {
+      "term": "蛱蝶",
+      "content": "蝴蝶，此处写草花间飞舞的小虫。"
+    },
+    {
+      "term": "菱角",
+      "content": "此处指菱叶突出的尖角，与蜻蜓相映成景。"
+    },
+    {
+      "term": "翠蔓",
+      "content": "青翠的蔓生枝叶。"
+    }
+  ],
+  "background": "这首小诗以“斜径”为题，写沿山村小路所见的住家、远峰与草木虫蝶。画面从道路村舍移向近处细物，呈现闲步观景的视角。正文没有标示具体作年、地点或出游缘由，不宜进一步坐实。",
+  "appreciation": "开篇“偶通”写小径与大路不经意相接，带出随步而行的自然感；“数家遥对”则以稀疏人家和远处山峰构成安静的空间。后联骤然缩小视野，草头、黄花、菱角、翠蔓成为目光停留的细处，蛱蝶与蜻蜓又使静景含有轻微生机。黄色花朵与青翠枝蔓互相映衬，远山村舍和眼前小虫也各有层次。全诗没有直接表白情绪，闲适之感从观看的从容和细密中自然流露。"
+}

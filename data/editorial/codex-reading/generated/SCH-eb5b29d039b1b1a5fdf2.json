@@ -1,0 +1,65 @@
+{
+  "work_id": "SCH-eb5b29d039b1b1a5fdf2",
+  "version_id": "SCH-eb5b29d039b1b1a5fdf2:v1",
+  "title": "典论·论文（选段）",
+  "canonical_body_sha256": "0f755f2fc462565029bf1b5a57b5ffdd5581eabfd3dfc008a819ac7ae377f919",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "3994682937ca084350e9b13e8155716a9cdd268512fced619f564a7b4b96cd49",
+    "generated_at": "2026-10-25T09:12:14.588194+00:00",
+    "raw_result_sha256": "c67677984dd38c7f83c73ede234059790ed6e932b8036ba6ff0c3cdd916d5b4e",
+    "batch_run": "batch-00028-3994682937ca-veyg0xyz",
+    "original_sources": [
+      {
+        "title": "典论·论文（选段）·原文底本",
+        "url": "https://cdn.zizzs.com/zixunzhan/202310/8576844c-2ccb-47fd-be57-54603ad327c7.pdf",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "文章是治理国家的重要事业，也是能够使声名不朽的盛大事业。",
+    "人的寿命有终结的时候，荣华与享乐也只限于自身；这两者都有必然到来的终点，比不上文章能够长久流传。",
+    "因此，古代的作者把自身寄托于笔墨，在著作中表达心意，不借助优秀史家的记述，也不依靠显赫强盛的权势，声名便能自然流传到后世。"
+  ],
+  "annotations": [
+    {
+      "term": "经国",
+      "content": "治理国家。"
+    },
+    {
+      "term": "不朽",
+      "content": "不随个人生命结束而消失，指文章及其声名长久流传。"
+    },
+    {
+      "term": "常期",
+      "content": "必然到来的期限、终点。"
+    },
+    {
+      "term": "翰墨",
+      "content": "笔墨，这里代指文章写作。"
+    },
+    {
+      "term": "见意",
+      "content": "显现、表达自己的心意；“见”通“现”。"
+    },
+    {
+      "term": "假",
+      "content": "借助。"
+    },
+    {
+      "term": "飞驰之势",
+      "content": "迅疾显赫的权势，指足以推扬声名的政治地位与势力。"
+    }
+  ],
+  "background": "这段文字选自《典论·论文》，集中讨论文章的社会作用与传世价值。作者先提出文章关乎治国和不朽，再以寿命、荣乐的有限反衬著述的长久，最后说明作者能够借写作自行传名。选段不足以确定具体写作情境或针对的个人。",
+  "appreciation": "首句以“经国之大业”“不朽之盛事”并列，一面强调文章参与现实治理，一面确立其超越生命的价值。第二段把年寿、荣乐都置于必然终结的时间尺度中，用有限反衬文章的“无穷”。末段从价值判断转向作者的实践：“寄身”“见意”说明写作保存人的存在与思想，两个“不”又排除史家代传和权势推扬，突出文章自身的传世力量，论证由宏观地位逐步落到创作主体。"
+}

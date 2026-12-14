@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-1c05853d339dcf8d4dbc",
+  "version_id": "REF-1c05853d339dcf8d4dbc:v1",
+  "title": "桃源忆故人五首·其三",
+  "canonical_body_sha256": "86e3bd1a8724ee89d7e0f39a83665100520c8d208fbe6873b70500f84f6e37e9",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "b1378b0edfb6345a5542651c10b0c94da35ce0e41f936aea6764fe259043acca",
+    "generated_at": "2026-10-25T09:51:20.323101+00:00",
+    "raw_result_sha256": "d4c3e4918a625ec6d94d744bce5b9621f49482470d497d72b8556b26acb5ce93",
+    "batch_run": "batch-00057-b1378b0edfb6-fci8gwjn",
+    "original_sources": [
+      {
+        "title": "桃源忆故人五首·其三·原文底本",
+        "url": "https://haitang.app/works/531199",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "转眼一弹指，短暂的人生就过去了。掉落的瓦甑，本来就知道终究会破。且去吧，醉后吟诗，安然高卧；独自放声歌唱，何必一定要有人应和。",
+    "在余下的岁月里，让我重新做回原本的自己，乘一叶小舟，漂游在烟波迷蒙的万里江湖上。把名利的缰绳和枷锁全都挣脱，才发现天地原来如此宽广。"
+  ],
+  "annotations": [
+    {
+      "term": "一弹指顷",
+      "content": "弹一下手指的短暂时间，形容人生流逝迅速。"
+    },
+    {
+      "term": "浮生",
+      "content": "漂浮不定、短暂的人生。"
+    },
+    {
+      "term": "堕甑",
+      "content": "掉落的瓦制蒸器。此处借器物既坠必破，表达对已成损失不再追悔的态度。"
+    },
+    {
+      "term": "和",
+      "content": "应和，随着他人的歌声唱答；读hè。"
+    },
+    {
+      "term": "烟舸",
+      "content": "烟波中的船，指在江湖上自在漂游的小舟。"
+    },
+    {
+      "term": "利名缰锁",
+      "content": "把名利比作束缚人的缰绳和锁链。"
+    }
+  ],
+  "background": "《桃源忆故人》是词牌，此篇为陆游同题组词的第三首。词中从人生短促、往事难追回说起，转向醉吟独唱与泛舟江湖的自我设想，集中表达晚年摆脱名利束缚的愿望。正文虽有“残年”，仍不足以据此确定具体写作年份与触发事件。",
+  "appreciation": "上片以“一弹指顷”压缩人生，又以“堕甑”把无法挽回的损失化成具体器物，语气仿佛通达，背后却有历事后的自我劝解。“独唱何须和”进一步把孤独改写为自主。下片“还我从来我”是情感转折的中心：所求并非新身份，而是收回本来的自我。“万里江湖烟舸”舒展出开阔空间，与“缰锁”的拘束形成鲜明对照，末句以近乎惊叹的口吻写精神解脱后的天地。"
+}

@@ -1,0 +1,66 @@
+{
+  "work_id": "SCH-5bf10089ea33bcbb8978",
+  "version_id": "SCH-5bf10089ea33bcbb8978:v1",
+  "title": "插秧歌",
+  "canonical_body_sha256": "c3e925239707edc1dcb976bdc7c91ab4b022435714b61cd78e6e47a8a7a42e0c",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "cdd566e1e2b1add76eb01bc5257ac2c6831afb89e42412872aacbbee406e3622",
+    "generated_at": "2026-10-25T08:43:51.980971+00:00",
+    "raw_result_sha256": "d55faaf44dd988d3c57fd0d1be2f40749f9fb44c632475cdcd8b9b5b5efa93a0",
+    "batch_run": "batch-00006-cdd566e1e2b1-3cl0lzbn",
+    "original_sources": [
+      {
+        "title": "插秧歌·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems_highschool.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "农夫把秧苗抛过去，农妇接住；小孩子拔秧苗，大孩子把秧苗插进田里。",
+    "斗笠仿佛头盔，蓑衣仿佛铠甲，雨水从头顶一直浸湿到肩背。",
+    "叫他来吃早饭，歇息一小会儿，他却只顾低头弯腰干活，没有回答。",
+    "他终于说：“秧苗的根还没有扎稳，田也还没插完，要留心看好小鹅和小鸭，别让它们来损坏秧苗。”"
+  ],
+  "annotations": [
+    {
+      "term": "兜鍪",
+      "content": "古代战士的头盔，这里比喻农人戴的斗笠。"
+    },
+    {
+      "term": "胛",
+      "content": "肩胛，指肩背部位。"
+    },
+    {
+      "term": "渠",
+      "content": "他，指田中忙于插秧的人。"
+    },
+    {
+      "term": "半霎",
+      "content": "很短的一会儿。"
+    },
+    {
+      "term": "莳",
+      "content": "栽种，这里指插秧。"
+    },
+    {
+      "term": "匝",
+      "content": "遍、满，这里说整块田还没有插完。"
+    },
+    {
+      "term": "照管",
+      "content": "照看、留意看守。"
+    }
+  ],
+  "background": "这首诗以一家人在雨中插秧为中心，写出抛秧、接秧、拔秧、插秧的劳动分工，又穿插催吃早饭与叮嘱看护禽畜的对话。它采用通俗生动的歌行笔调，把农忙时节的紧迫与劳作艰辛凝聚在短小场景中；具体作时、作地未见于材料。",
+  "appreciation": "首联连用“抛”“接”“拔”“插”，四个人物与四个动作迅速交接，使田间劳动像在眼前展开。“笠是兜鍪蓑是甲”把雨中农人比作披甲作战者，既写形貌，也点出抢时劳作的紧张。第三联的呼唤与“只不答”形成停顿，读者随之注意到劳动者无暇停手。末联终于出现回应，内容却仍是秧根、未插完的田和鹅鸭，进一步显出他牵挂农事、顾不上自身休息的心情。"
+}

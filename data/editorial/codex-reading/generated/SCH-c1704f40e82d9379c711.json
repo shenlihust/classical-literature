@@ -1,0 +1,65 @@
+{
+  "work_id": "SCH-c1704f40e82d9379c711",
+  "version_id": "SCH-c1704f40e82d9379c711:v1",
+  "title": "子夜吴歌 · 夏歌",
+  "canonical_body_sha256": "22057a78e53e1e901084b0fe9db5ec9583cd94c6834498aa2f55df40b2fb9ddc",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "6eb7be3ea2bd7cd07a71bcdbc8db42c20e95e16e9ce075b2dd8e0350f81a6cc5",
+    "generated_at": "2026-10-25T09:05:08.908685+00:00",
+    "raw_result_sha256": "6a8da1a622ca679cda6bda376610334c77546cfa40a050feb6db69b2cf5cfafd",
+    "batch_run": "batch-00022-6eb7be3ea2bd-h3cdxfwo",
+    "original_sources": [
+      {
+        "title": "子夜吴歌 · 夏歌·原文底本",
+        "url": "https://haitang.app/works/11184",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "方圆三百里的镜湖上，含苞的荷花竞相开放。",
+    "五月里，西施在水上采莲，观看她的人把若耶溪一带都挤满了。",
+    "还没等到月亮升起，她便掉转小船，回到越王的宫中去了。"
+  ],
+  "annotations": [
+    {
+      "term": "镜湖",
+      "content": "湖名，在今浙江绍兴一带，诗中用来铺写开阔的江南水景。"
+    },
+    {
+      "term": "菡萏",
+      "content": "荷花，也可指未开的荷花苞；这里与“发荷花”连用，写荷花开放。"
+    },
+    {
+      "term": "西施",
+      "content": "古代越国美女，诗中作为采莲女子的中心形象出现。"
+    },
+    {
+      "term": "隘",
+      "content": "拥挤、挤满，形容观看的人很多。"
+    },
+    {
+      "term": "若耶",
+      "content": "若耶溪，在今浙江绍兴一带，与西施采莲的传说相联系。"
+    },
+    {
+      "term": "回舟",
+      "content": "掉转船头，驾船返回。"
+    },
+    {
+      "term": "越王家",
+      "content": "越王的宫廷。诗中用“家”指王宫。"
+    }
+  ],
+  "background": "《子夜吴歌》承续乐府歌辞传统，这首以夏日采莲为题材，把镜湖荷花、西施与若耶溪组合成富有江南色彩的画面。诗中带有历史传说因素，重在塑造人物与景物的神采。正文没有交代具体创作时间，也不能把其中行程直接当作历史实录。",
+  "appreciation": "开篇“三百里”先展开宽阔水面，荷花盛放为全诗铺上明丽的夏日底色。中间两句转向西施，却不正面描摹她的眉目衣饰，而以“人看隘若耶”写观看者的拥挤，从旁衬出美貌与吸引力。末两句忽然收回舟上，“不待月”使归去显得迅疾，繁盛热闹的场面随之结束。全诗由湖面到人群，再到回舟，层层收束；人物的美既融在荷花水色中，也留在众人的注目与匆匆归去的余韵里。"
+}

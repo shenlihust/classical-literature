@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-2315130933ee7eb78daa",
+  "version_id": "REF-2315130933ee7eb78daa:v1",
+  "title": "儋耳山",
+  "canonical_body_sha256": "3d7c947032fd4332385d36bb34fb649962f0701030c0b103e8b1ddb3850ef462",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "b9075b12bfdef4dbaf958c8eeb704da6dccb3a6ce5206bac5026efc3653ea047",
+    "generated_at": "2026-10-25T10:01:04.644841+00:00",
+    "raw_result_sha256": "dbcb8daf2c48338069dde81681685571c7a5f47925a589ebb3aaff0b5537cc9a",
+    "batch_run": "batch-00064-b9075b12bfde-qvdldzj4",
+    "original_sources": [
+      {
+        "title": "儋耳山·原文底本",
+        "url": "https://haitang.app/works/11489",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "儋耳山高高突起，仿佛把广阔的天空都挤窄了，别的山总没有它这样的气势。",
+    "你看那道路旁边的石头，全都是当年女娲补天剩下来的啊。"
+  ],
+  "annotations": [
+    {
+      "term": "突兀",
+      "content": "高耸而突出。"
+    },
+    {
+      "term": "隘",
+      "content": "使狭窄，形容山势高大，仿佛挤占了天空。"
+    },
+    {
+      "term": "空虚",
+      "content": "空阔的天空。"
+    },
+    {
+      "term": "道傍",
+      "content": "道路旁边。“傍”同“旁”。"
+    },
+    {
+      "term": "补天馀",
+      "content": "女娲补天剩余的石头，借神话夸写山石的非凡来历。"
+    }
+  ],
+  "background": "这首题咏儋耳山的短诗，以高山和路旁石为对象，运用夸张与女娲补天的神话，赋予寻常山石宏大的来历。诗中没有展开游览路线，也没有交代具体写作时间；其着眼点在山势的奇崛和由此引出的想象。",
+  "appreciation": "“突兀”先立起山峰形象，“隘空虚”更把天空写成受到山体挤压的空间，夸张中凸显雄奇。“他山总不如”直率推尊，形成强烈语势。后两句却把视线移向低处的“道傍石”，以亲切的“君看”引人细察，再突然揭出“补天馀”的神话来历。高山与碎石由此贯通，眼前景物接上远古想象，也使被弃置的余石带有不凡价值，短章因而兼具豪气与诙谐。"
+}

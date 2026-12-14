@@ -1,0 +1,24 @@
+{
+  "author": "翁卷",
+  "id": "10241",
+  "url": "https://haitang.app/authors/10241",
+  "complete_page": true,
+  "reference_count": 1,
+  "reference_works": [
+    {
+      "title": "乡村四月",
+      "author": "翁卷",
+      "body": "绿遍山原白满川，子规声里雨如烟。\n乡村四月闲人少，才了蚕桑又插田。",
+      "url": "https://haitang.app/works/11036",
+      "author_page": "https://haitang.app/authors/10241?page=1"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://haitang.app/authors/10241?page=1",
+      "page": 1,
+      "declared_total": 1,
+      "html_sha256": "dcbbec04718c86ca7ab4771f8f7aa28871c108aa05d7acba3e7b5e3f3b32fa66"
+    }
+  ]
+}

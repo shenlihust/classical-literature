@@ -1,0 +1,56 @@
+{
+  "work_id": "SCH-3b0de0de97b610e05f9d",
+  "version_id": "SCH-3b0de0de97b610e05f9d:v1",
+  "title": "雪梅",
+  "canonical_body_sha256": "eb1ecc20d216ff6ce3bf406d945fbbf9e868e8c0dfb4915bdb7485a193167bac",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "9f27e7c2a0c634c2727328a04e96297ac7fd96b6445bfd60063d49b599660a9c",
+    "generated_at": "2026-10-25T08:41:37.440085+00:00",
+    "raw_result_sha256": "7ec132c31de73c6f5bdd9591d50f0a4c3d610a3fcd278ae5bdb76605b44916d2",
+    "batch_run": "batch-00002-9f27e7c2a0c6-8s9j52t4",
+    "original_sources": [
+      {
+        "title": "雪梅·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "梅花和白雪争着展现春意，谁也不肯服输，诗人放下笔，为评定它们的高下费尽思量。",
+    "梅花的洁白要比雪逊色几分，雪却少了梅花的那一缕清香。"
+  ],
+  "annotations": [
+    {
+      "term": "降",
+      "content": "服输，读xiáng。"
+    },
+    {
+      "term": "骚人",
+      "content": "诗人。"
+    },
+    {
+      "term": "阁笔",
+      "content": "放下笔，暂不书写；“阁”同“搁”。"
+    },
+    {
+      "term": "评章",
+      "content": "品评、评议，此处指评定梅与雪的高下。"
+    },
+    {
+      "term": "一段香",
+      "content": "一番清香，指梅花具有而白雪没有的香气。"
+    }
+  ],
+  "background": "这是一首围绕梅与雪展开品评的咏物诗。正文先设想两者争春，再由诗人辨析各自的长处，用洁白与清香形成比较。题目与诗句都未交代一次特定的赏梅经历，因此不能据此确定具体写作时间、地点。",
+  "appreciation": "“争春未肯降”把梅与雪写成互不相让的对手，起笔便有趣味；“骚人阁笔”又把评判的难题引入诗中。后两句以“须逊”“却输”相对，在洁白与香气两个维度分别判断，使争胜转为各有所长。“三分”与“一段”都是灵活的诗意衡量，并非实际数量。诗的意味由具体物性自然生发：看见一种长处时，也应承认另一种价值，轻巧的咏物因此带有思辨意味。"
+}

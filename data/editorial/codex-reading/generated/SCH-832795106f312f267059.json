@@ -1,0 +1,52 @@
+{
+  "work_id": "SCH-832795106f312f267059",
+  "version_id": "SCH-832795106f312f267059:v1",
+  "title": "蜂",
+  "canonical_body_sha256": "a872954334bd86fc98e9831afc0898399bfc425451904bf1f71dcc1eeb606fdc",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "bf37062e191084073b03cd64064ecb2eb8c18aab1cbaf92e52dc4b454915d778",
+    "generated_at": "2026-10-25T08:50:35.122248+00:00",
+    "raw_result_sha256": "b5a0901f9e4debf6ad8998a0a26487706fadd718f6fb48fb3ac526e6d2ce1a16",
+    "batch_run": "batch-00011-bf37062e1910-whyd9y4i",
+    "original_sources": [
+      {
+        "title": "蜂·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "无论平地还是高高的山头，花开处的无边风光，都留下了蜜蜂采花的身影。",
+    "采遍百花、酿成蜂蜜以后，它究竟是为谁辛劳，又让谁享用了甘甜？"
+  ],
+  "annotations": [
+    {
+      "term": "山尖",
+      "content": "山顶、山头。"
+    },
+    {
+      "term": "占",
+      "content": "占有、占尽，写蜜蜂处处飞行采花。"
+    },
+    {
+      "term": "采得",
+      "content": "采集到，指蜜蜂采集花蜜。"
+    },
+    {
+      "term": "甜",
+      "content": "蜂蜜的甘甜，这里也指劳动成果带来的享受。"
+    }
+  ],
+  "background": "《蜂》是一首借蜜蜂寄托感慨的咏物诗。前两句写蜜蜂遍及山野，后两句转向采花酿蜜之后的归属问题，由自然物象引出对辛劳与享用关系的思考。正文没有指明具体讽刺对象，不能将诗意锁定为某一人物或事件。",
+  "appreciation": "诗的前半以“平地与山尖”展开广阔空间，“无限”“尽”连用，仿佛写蜜蜂拥有满眼风光，语气明快而充满动势。后半却由“采得百花”转到“为谁辛苦”，使读者重新理解这种忙碌：遍历花间的背后，是持续付出的劳动。两个“为谁”相接，让“辛苦”与“甜”形成鲜明对应。诗没有替疑问作答，因而既保留了对蜜蜂的怜惜，也留下对劳动成果归属的深长追问。"
+}

@@ -1,0 +1,68 @@
+{
+  "work_id": "REF-2327542efe585fc2cee2",
+  "version_id": "REF-2327542efe585fc2cee2:v1",
+  "title": "踏莎行·赋木樨",
+  "canonical_body_sha256": "6cfce41af425b864035744471ed79c95207daf23f5983b671543e18c37e6cb8f",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "b9075b12bfdef4dbaf958c8eeb704da6dccb3a6ce5206bac5026efc3653ea047",
+    "generated_at": "2026-10-25T10:01:04.645836+00:00",
+    "raw_result_sha256": "893318046c790ba67f429e5f9862cdc165ade824b826549dcabf32364ef895d1",
+    "batch_run": "batch-00064-b9075b12bfde-qvdldzj4",
+    "original_sources": [
+      {
+        "title": "踏莎行·赋木樨·原文底本",
+        "url": "https://haitang.app/works/468548",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "桂枝在栏杆旁摇弄花影，山谷间的风吹送着它的香气。枝头一簇簇、一点点花朵，像金黄色的粟粒。眼下还舍不得把花收集起来交给熏炉，姑且就在窗前对着桂花读一读《离骚》。",
+    "在桂花面前，葵花只配作奴仆，金菊也只能算小辈。整个秋天的清风凉露，它都享受得十分充足。身旁只差一个嫦娥，眼前分明就像住在月宫里一样。"
+  ],
+  "annotations": [
+    {
+      "term": "嵓谷",
+      "content": "山岩间的谷地。“嵓”同“岩”。"
+    },
+    {
+      "term": "黄金粟",
+      "content": "金黄色的粟粒，比喻细小而繁密的桂花。"
+    },
+    {
+      "term": "未堪",
+      "content": "还不忍心、还舍不得。"
+    },
+    {
+      "term": "薰炉",
+      "content": "焚香或熏物所用的炉子。"
+    },
+    {
+      "term": "奴仆葵花",
+      "content": "把葵花看作奴仆，以夸张手法衬出桂花的高贵。"
+    },
+    {
+      "term": "儿曹",
+      "content": "小辈，文中用来压低金菊的地位。"
+    },
+    {
+      "term": "姮娥",
+      "content": "即嫦娥，传说中居住在月宫的仙女。"
+    },
+    {
+      "term": "蟾宫",
+      "content": "月宫，古代传说月中有蟾蜍，故有此称。"
+    }
+  ],
+  "background": "木樨即桂花，本词以咏物形式写桂花的色泽、香气和清秋风致。窗前读《离骚》与月宫想象，使赏花带上高洁、清逸的意味。词中可见居处赏桂的场景，但具体作年、地点及是否另有所寄，所给材料不足以确定。",
+  "appreciation": "上片从“弄影”“吹香”分别写姿态与气息，再以“黄金粟”点出花朵细密的形色，层次鲜明。“未堪收拾”流露爱惜，窗前读《离骚》又使桂香与诗人的精神趣味相通。下片不再细描，而把葵花降为奴仆、金菊视作儿曹，以带有游戏意味的品评推尊桂花。“一秋风露”扩展其清凉境界，末尾由眼前桂树联想到嫦娥和蟾宫，现实庭院遂化作仙境，收得轻快而有余韵。"
+}

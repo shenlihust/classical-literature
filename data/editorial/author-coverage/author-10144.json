@@ -1,0 +1,38 @@
+{
+  "author": "王绩",
+  "id": "10144",
+  "url": "https://haitang.app/authors/10144",
+  "complete_page": true,
+  "reference_count": 3,
+  "reference_works": [
+    {
+      "title": "野望",
+      "author": "王绩",
+      "body": "东皋薄暮望，徙倚欲何依。\n树树皆秋色，山山唯落晖。\n牧人驱犊返，猎马带禽归。\n相顾无相识，长歌怀采薇。",
+      "url": "https://haitang.app/works/11113",
+      "author_page": "https://haitang.app/authors/10144?page=1"
+    },
+    {
+      "title": "秋夜喜遇王处士",
+      "author": "王绩",
+      "body": "北场芸藿罢，东皋刈黍归。\n相逢秋月满，更值夜萤飞。",
+      "url": "https://haitang.app/works/12030",
+      "author_page": "https://haitang.app/authors/10144?page=1"
+    },
+    {
+      "title": "石竹咏",
+      "author": "王绩",
+      "body": "萋萋结绿枝，晔晔垂朱英。\n常恐零露降，不得全其生。\n叹息聊自思，此生岂我情。\n昔我未生时，谁者令我萌。\n弃置勿重陈，委化何足惊。",
+      "url": "https://haitang.app/works/75115",
+      "author_page": "https://haitang.app/authors/10144?page=1"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://haitang.app/authors/10144?page=1",
+      "page": 1,
+      "declared_total": 3,
+      "html_sha256": "977374ae23d68a89d1ae45bdb77db995ab9bc94f8cda74a54a200fcc7b822dc1"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "work_id": "REF-047b865acffb9440da23",
+  "version_id": "REF-047b865acffb9440da23:v1",
+  "title": "边思",
+  "canonical_body_sha256": "a285a16a9789db388198ac3fb7fa60f6741188b830c9174e537486492208f494",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "e8964264fdf635e13f789b87f19f9ea28311c03a6a5efd15bcfb6399c70db45e",
+    "generated_at": "2026-10-25T09:21:58.530415+00:00",
+    "raw_result_sha256": "ea82d2fe0bdc5ff2a35644482326d30225a416c4be96daa86d3156000b69c120",
+    "batch_run": "batch-00034-e8964264fdf6-rcrr80wa",
+    "original_sources": [
+      {
+        "title": "边思·原文底本",
+        "url": "https://haitang.app/works/638106",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "腰间系着锦带，佩着锋利的吴钩，我也曾策马驰骋，在秋天守卫边塞。",
+    "不要笑我这个关西将门出身的人，如今只把一腔诗情带进凉州。"
+  ],
+  "annotations": [
+    {
+      "term": "吴钩",
+      "content": "一种弯形兵器，这里泛指佩带的利刃。"
+    },
+    {
+      "term": "走马",
+      "content": "骑马奔驰。"
+    },
+    {
+      "term": "玉塞",
+      "content": "边关的美称。"
+    },
+    {
+      "term": "防玉塞秋",
+      "content": "在秋季守卫边塞，防备敌方侵扰。"
+    },
+    {
+      "term": "关西",
+      "content": "关中以西一带的地域称谓。"
+    },
+    {
+      "term": "将家子",
+      "content": "将门出身的人。"
+    },
+    {
+      "term": "诗思",
+      "content": "作诗的情思、兴致。"
+    }
+  ],
+  "background": "这首题为《边思》的绝句，将边塞从军经历与诗人的吟咏情怀相联系。正文以锦带、吴钩、走马塑造武人姿态，又自称“关西将家子”，结尾落在携诗思入凉州。材料未提供具体作年和行军背景，不能仅据“曾”字补出完整经历。",
+  "appreciation": "前两句用“悬”“佩”“走马”接连铺写动作，锦带与吴钩兼具华采和锋芒，显出意气昂扬的边地形象。“曾”字又使这番描写带有回望意味。后两句忽以“莫笑”向读者发话，引出将门身份与诗思之间的张力。“只将”看似自谦，实则把诗情作为值得携带的力量。全诗由武备转到吟咏，语气爽朗而含自许，使边塞经验与文人的敏锐感受在一个形象中相互映照。"
+}

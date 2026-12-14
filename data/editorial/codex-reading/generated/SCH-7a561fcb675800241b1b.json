@@ -1,0 +1,60 @@
+{
+  "work_id": "SCH-7a561fcb675800241b1b",
+  "version_id": "SCH-7a561fcb675800241b1b:v1",
+  "title": "乞巧",
+  "canonical_body_sha256": "8b6cd0c44e91197db7792814ffec027fa2631004fba5bd76034302eb5dd50daf",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "2dc3e66ef16e844cc19aa808224080f79158012bd063559f0868e7633268cb7c",
+    "generated_at": "2026-10-25T08:48:25.664802+00:00",
+    "raw_result_sha256": "70554d9c3569a8f07583a8192626637c7932e383a2604614873b173030202690",
+    "batch_run": "batch-00010-2dc3e66ef16e-k8_hrviv",
+    "original_sources": [
+      {
+        "title": "乞巧·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "今晚是七夕，人们仰望碧蓝的夜空，想象牛郎织女渡过银河上的鹊桥相会。",
+    "家家户户对着秋月祈求灵巧，穿过针眼的红丝线多得数也数不清。"
+  ],
+  "annotations": [
+    {
+      "term": "七夕",
+      "content": "农历七月初七的夜晚，民间有牛郎织女相会的传说和乞巧习俗。"
+    },
+    {
+      "term": "碧霄",
+      "content": "碧蓝的天空。"
+    },
+    {
+      "term": "牵牛织女",
+      "content": "牵牛星与织女星，这里联系牛郎织女相会的传说。"
+    },
+    {
+      "term": "河桥",
+      "content": "银河上的桥，指传说中供牛郎织女相会的鹊桥。"
+    },
+    {
+      "term": "乞巧",
+      "content": "向织女祈求针线等女红技艺的灵巧。"
+    },
+    {
+      "term": "几万条",
+      "content": "以夸张写红丝数量之多，表现参与乞巧者众多。"
+    }
+  ],
+  "background": "这首七言绝句围绕七夕乞巧展开，把天上的牛郎织女传说与人间穿针引线的节俗联系起来。诗中“家家”显示活动的普遍与热闹，“秋月”标明节令氛围。所给材料没有交代具体作年、地点，宜视为对七夕民俗场面的诗意描写。",
+  "appreciation": "首句以“今宵”把节日落到眼前，以“看碧霄”带出众人共同仰望的动作。第二句顺着视线写到牵牛织女，让天空成为充满故事的空间。后两句由天上转入人间，“家家”扩展场面，“穿尽”则把祈愿落实为忙碌而具体的手上动作。“几万条”以夸张表现红丝繁多，既增添节日色彩，也写出人们求巧的热切。全诗在天上相会与人间祈愿之间形成自然呼应。"
+}

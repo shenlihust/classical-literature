@@ -1,0 +1,61 @@
+{
+  "work_id": "SCH-de596976ff9cdbc2ac46",
+  "version_id": "SCH-de596976ff9cdbc2ac46:v1",
+  "title": "毛诗序（选段）",
+  "canonical_body_sha256": "7f3c1a89b038b971e4eb994c4318f56a395128e3805c2c4acfb3dcba7e5d8c06",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "cc8245230530e09b81f54efa58f164f556b518ecd93b59872ed8ef23fa8ea0eb",
+    "generated_at": "2026-10-25T09:10:04.590390+00:00",
+    "raw_result_sha256": "074f65534ad47e8c23f7183426d2b3bf6a11c6aede35be97d17167476843c7d2",
+    "batch_run": "batch-00026-cc8245230530-lnm0fwel",
+    "original_sources": [
+      {
+        "title": "毛诗序（选段）·原文底本",
+        "url": "https://cdn.zizzs.com/zixunzhan/202310/8576844c-2ccb-47fd-be57-54603ad327c7.pdf",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "诗，是人的心志所趋向、所寄托的表达。",
+    "蕴藏在心中时叫作志，表达为言语时便成为诗。",
+    "情感在内心激荡，便通过言语表现出来；言语还不足以表达，就发出叹息；叹息仍不足以表达，就拖长声音歌唱；歌唱还不足以表达，便不知不觉地手舞足蹈起来。"
+  ],
+  "annotations": [
+    {
+      "term": "志",
+      "content": "内心的意向、情志。"
+    },
+    {
+      "term": "之",
+      "content": "“志之所之”末一“之”是动词，意为往、趋向。"
+    },
+    {
+      "term": "中",
+      "content": "内心。"
+    },
+    {
+      "term": "形于言",
+      "content": "通过言语表现出来。"
+    },
+    {
+      "term": "嗟叹",
+      "content": "因情感激动而叹息。"
+    },
+    {
+      "term": "永歌",
+      "content": "拉长声音歌唱；“永”有延长之意。"
+    }
+  ],
+  "background": "这段文字选自《毛诗序》，属于讨论诗歌性质与情感表达的理论文字。选段从“志”与“诗”的关系说起，继而描述情感由内心转为言语、叹息、歌唱和舞蹈的过程。材料没有提供作者及成文年代，不能据此确定其具体撰写者。",
+  "appreciation": "选段先以“志之所之”界定诗，将诗歌同人的内在意向联系起来；接着用“在心”与“发言”说明内蕴和外现的关系。第三段连续重复“不足”，使表达从言语递进到叹息、长歌，再到身体动作，形成情感不断突破原有形式的动态过程。“不知”尤其突出舞蹈的自然发生。简短论述因此不仅解释诗的来源，也展示了语言、音乐与舞蹈相通的情感基础。"
+}

@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-1e770bb55a34628fd030",
+  "version_id": "REF-1e770bb55a34628fd030:v1",
+  "title": "瑞鹧鸪·双银杏",
+  "canonical_body_sha256": "c73602607dfd7b5d48095a76ef7f05aaba9a9055a7a461c27413eabca26773ad",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "15b4dc2d4fd99f8caf4c2452ac4893aeed0d25dc54968b05b629fa2947359380",
+    "generated_at": "2026-10-25T09:56:43.885068+00:00",
+    "raw_result_sha256": "b454a1ac4b6edf9dbdfbdfd5a80b47df9f7d2912f5f211a0965073c3e617ccf0",
+    "batch_run": "batch-00060-15b4dc2d4fd9-o0gnnlti",
+    "original_sources": [
+      {
+        "title": "瑞鹧鸪·双银杏·原文底本",
+        "url": "https://haitang.app/works/637715",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "这银杏风姿雍容，虽不十分艳丽，在酒杯前，那甘美的橘子也只配给它做奴仆。谁怜惜它流落江湖？它那如玉的骨质、冰雪般的肌肤，始终不肯枯槁。",
+    "是谁让这一双银杏连着枝、并着蒂被摘下？它们相依的样子，仿佛醉后的唐明皇倚着杨太真。居士把它们掰开，实在别有用意，要吟咏它们各具新意的两种风味。"
+  ],
+  "annotations": [
+    {
+      "term": "都",
+      "content": "美盛、艳丽，读作dū。"
+    },
+    {
+      "term": "尊前",
+      "content": "酒杯之前，指饮酒品赏之际。“尊”同“樽”。"
+    },
+    {
+      "term": "玉骨冰肌",
+      "content": "用玉与冰形容银杏洁净坚实的质地，也赋予它清高的品格。"
+    },
+    {
+      "term": "并蒂",
+      "content": "两个果实的蒂连生在一起。"
+    },
+    {
+      "term": "太真",
+      "content": "杨贵妃的道号，词中以她和唐明皇相依的姿态比喻双银杏。"
+    },
+    {
+      "term": "擘开",
+      "content": "用手掰开。"
+    }
+  ],
+  "background": "这首咏物词以一双相连的银杏为对象，场景涉及酒前品赏和亲手掰开果实。作者先评其风姿与质地，再以唐明皇、杨太真的相依形象写双果的姿态，使寻常果品带上人物情味。具体作年、地点及是否另有寄托，所给材料不能确定。",
+  "appreciation": "上片先说“未甚都”，承认银杏不以艳丽取胜，继而让甘橘“为奴”，突出它雍容而独特的风韵。“流落江湖”与“未肯枯”又把果物人格化，在赏玩中添入自持的意味。下片转向“双”字，借明皇倚太真的姿态写出并蒂相依的亲密；末以“擘开”的小动作收束，将视觉上的成双推进到品味与吟咏，语气轻巧而含意不尽。"
+}

@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-0437d0ef55b19ee56ebe",
+  "version_id": "REF-0437d0ef55b19ee56ebe:v1",
+  "title": "与浩初上人同看山寄京华亲故",
+  "canonical_body_sha256": "17ee4cbd9e94d416543c624b623031d2dcc1c2fea5e1855d2265893918fd84bc",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "e8964264fdf635e13f789b87f19f9ea28311c03a6a5efd15bcfb6399c70db45e",
+    "generated_at": "2026-10-25T09:21:58.527256+00:00",
+    "raw_result_sha256": "3b2953634a0975be0421dc8f4628f640afc6ec5fba794ee017160178e63c7fce",
+    "batch_run": "batch-00034-e8964264fdf6-rcrr80wa",
+    "original_sources": [
+      {
+        "title": "与浩初上人同看山寄京华亲故·原文底本",
+        "url": "https://haitang.app/works/95200",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "海边尖峭的山峰像锋利的剑尖，秋天到来，它们仿佛处处都在割裂我满怀忧愁的心肠。",
+    "怎样才能把一个身子化作千千万万个，分散登上每一座峰顶，眺望故乡呢？"
+  ],
+  "annotations": [
+    {
+      "term": "海畔",
+      "content": "海边；诗中借以标示远方的山海环境。"
+    },
+    {
+      "term": "剑芒",
+      "content": "剑尖的锋芒，用来比喻山峰的尖峭。"
+    },
+    {
+      "term": "愁肠",
+      "content": "满怀忧愁的心，借“肠”表现内心的痛苦。"
+    },
+    {
+      "term": "若为",
+      "content": "怎样才能。"
+    },
+    {
+      "term": "千亿",
+      "content": "极言数量众多，并非精确计数。"
+    }
+  ],
+  "background": "题目说明诗人与浩初上人一同看山，并将诗寄给京城亲友。“上人”是对僧人的敬称。正文以尖山触发愁思，继而想象化身无数、登峰望乡，呈现身在远方的深切怀念。仅凭所给材料，不宜补定此次看山的具体年月及地点。",
+  "appreciation": "首句将尖山比作“剑芒”，不仅描摹形状，也为次句“割愁肠”蓄势：外在山形被转化为内心痛感，“处处”又使这种触动无从躲避。后两句忽发奇想，盼望化身千亿，散立峰头望乡。原本带来伤痛的山峰，由此变成寄托眺望的所在。全诗从尖锐的现实感受推进到夸张的愿望，用身体无法分化的事实反衬思念之强，也使寄给亲友的情意显得格外迫切。"
+}

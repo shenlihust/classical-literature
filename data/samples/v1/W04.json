@@ -1,0 +1,606 @@
+{
+  "id": "W04",
+  "title": "春望",
+  "author_ids": [
+    "P07"
+  ],
+  "kind": "poem",
+  "form": "五言律诗",
+  "tune": null,
+  "status": "draft",
+  "revision": 2,
+  "script": "Hans",
+  "composition_date": null,
+  "version": {
+    "id": "W04-v1",
+    "primary_source_id": "SW04",
+    "supporting_source_ids": [],
+    "display_text": "国破山河在，城春草木深。\n感时花溅泪，恨别鸟惊心。\n烽火连三月，家书抵万金。\n白头搔更短，浑欲不胜簪。",
+    "transform_note": "简体转写，标点和段落按阅读结构整理。采用城春而非城荒，原文保留不胜簪；胜按现代普通话读shèng。",
+    "review_status": "needs_editor_review"
+  },
+  "segments": [
+    {
+      "id": "W04-v1-title",
+      "version_id": "W04-v1",
+      "parent_id": null,
+      "kind": "title",
+      "ordinal": 0,
+      "text": "春望"
+    },
+    {
+      "id": "W04-v1-p1",
+      "version_id": "W04-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 1,
+      "text": "国破山河在，城春草木深。"
+    },
+    {
+      "id": "W04-v1-p1-s1",
+      "version_id": "W04-v1",
+      "parent_id": "W04-v1-p1",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "国破山河在，城春草木深。"
+    },
+    {
+      "id": "W04-v1-p2",
+      "version_id": "W04-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 2,
+      "text": "感时花溅泪，恨别鸟惊心。"
+    },
+    {
+      "id": "W04-v1-p2-s1",
+      "version_id": "W04-v1",
+      "parent_id": "W04-v1-p2",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "感时花溅泪，恨别鸟惊心。"
+    },
+    {
+      "id": "W04-v1-p3",
+      "version_id": "W04-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 3,
+      "text": "烽火连三月，家书抵万金。"
+    },
+    {
+      "id": "W04-v1-p3-s1",
+      "version_id": "W04-v1",
+      "parent_id": "W04-v1-p3",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "烽火连三月，家书抵万金。"
+    },
+    {
+      "id": "W04-v1-p4",
+      "version_id": "W04-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 4,
+      "text": "白头搔更短，浑欲不胜簪。"
+    },
+    {
+      "id": "W04-v1-p4-s1",
+      "version_id": "W04-v1",
+      "parent_id": "W04-v1-p4",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "白头搔更短，浑欲不胜簪。"
+    }
+  ],
+  "pronunciations": [
+    {
+      "segment_id": "W04-v1-title",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "ai_authored",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "春",
+          "reading": "chūn"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "望",
+          "reading": "wàng"
+        }
+      ]
+    },
+    {
+      "segment_id": "W04-v1-p1-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "国",
+          "reading": "guó"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "破",
+          "reading": "pò"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "山",
+          "reading": "shān"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "河",
+          "reading": "hé"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "在",
+          "reading": "zài"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "城",
+          "reading": "chéng"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "春",
+          "reading": "chūn"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "草",
+          "reading": "cǎo"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "木",
+          "reading": "mù"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "深",
+          "reading": "shēn"
+        }
+      ]
+    },
+    {
+      "segment_id": "W04-v1-p2-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "感",
+          "reading": "gǎn"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "时",
+          "reading": "shí"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "花",
+          "reading": "huā"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "溅",
+          "reading": "jiàn"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "泪",
+          "reading": "lèi"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "恨",
+          "reading": "hèn"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "别",
+          "reading": "bié"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "鸟",
+          "reading": "niǎo"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "惊",
+          "reading": "jīng"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "心",
+          "reading": "xīn"
+        }
+      ]
+    },
+    {
+      "segment_id": "W04-v1-p3-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "烽",
+          "reading": "fēng"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "火",
+          "reading": "huǒ"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "连",
+          "reading": "lián"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "三",
+          "reading": "sān"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "月",
+          "reading": "yuè"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "家",
+          "reading": "jiā"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "书",
+          "reading": "shū"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "抵",
+          "reading": "dǐ"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "万",
+          "reading": "wàn"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "金",
+          "reading": "jīn"
+        }
+      ]
+    },
+    {
+      "segment_id": "W04-v1-p4-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "白",
+          "reading": "bái"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "头",
+          "reading": "tóu"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "搔",
+          "reading": "sāo"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "更",
+          "reading": "gèng"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "短",
+          "reading": "duǎn"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "浑",
+          "reading": "hún"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "欲",
+          "reading": "yù"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "不",
+          "reading": "bù"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "胜",
+          "reading": "shèng"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "簪",
+          "reading": "zān"
+        }
+      ]
+    }
+  ],
+  "teaching": [
+    {
+      "id": "W04-v1-tr1",
+      "kind": "translation",
+      "content": "国都已遭战乱破坏，山河依然存在；春天来到城中，草木却长得荒深。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W04-v1-p1-s1",
+          "start": 0,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": "W04-v1-tr2",
+      "kind": "translation",
+      "content": "感伤时局，见花也不禁落泪；痛恨离别，闻鸟鸣也令人心惊。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W04-v1-p2-s1",
+          "start": 0,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": "W04-v1-tr3",
+      "kind": "translation",
+      "content": "战火接连不断，延续了三个月，一封家信显得比万金还珍贵。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W04-v1-p3-s1",
+          "start": 0,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": "W04-v1-tr4",
+      "kind": "translation",
+      "content": "忧愁中反复搔头，白发越发稀短，几乎连簪子也插不住了。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W04-v1-p4-s1",
+          "start": 0,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": "W04-v1-note1",
+      "kind": "annotation",
+      "term": "国",
+      "content": "这里指国都长安。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W04-v1-p1-s1",
+          "start": 0,
+          "end": 1
+        }
+      ]
+    },
+    {
+      "id": "W04-v1-note2",
+      "kind": "annotation",
+      "term": "感时",
+      "content": "感伤时局。花溅泪、鸟惊心也可理解为移情于花鸟。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W04-v1-p2-s1",
+          "start": 0,
+          "end": 2
+        }
+      ]
+    },
+    {
+      "id": "W04-v1-note3",
+      "kind": "annotation",
+      "term": "抵",
+      "content": "抵得上。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W04-v1-p3-s1",
+          "start": 8,
+          "end": 9
+        }
+      ]
+    },
+    {
+      "id": "W04-v1-note4",
+      "kind": "annotation",
+      "term": "浑欲",
+      "content": "简直快要。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W04-v1-p4-s1",
+          "start": 6,
+          "end": 8
+        }
+      ]
+    },
+    {
+      "id": "W04-v1-note5",
+      "kind": "annotation",
+      "term": "不胜簪",
+      "content": "头发稀少，几乎承受不住发簪；胜读shèng。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W04-v1-p4-s1",
+          "start": 8,
+          "end": 11
+        }
+      ]
+    },
+    {
+      "id": "W04-v1-guide",
+      "kind": "guide",
+      "content": "从破败的都城写到个人的白发，视线逐步收近。春日景物与忧乱思家的心境相互映照，家信的珍贵尤其具体地写出离乱中的牵挂。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W04-v1-p1",
+          "start": 0,
+          "end": 12
+        },
+        {
+          "segment_id": "W04-v1-p2",
+          "start": 0,
+          "end": 12
+        },
+        {
+          "segment_id": "W04-v1-p3",
+          "start": 0,
+          "end": 12
+        },
+        {
+          "segment_id": "W04-v1-p4",
+          "start": 0,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": "W04-v1-background",
+      "kind": "background",
+      "content": "《春望》作于757年春，杜甫身处安史之乱中被叛军占据的长安，与家人分离。标题的望是观看，也是无法安顿的牵挂：眼前是都城春景，心中却不断转向国家与家庭。知道长安当时的处境，才能理解为何花鸟这些通常带来愉悦的事物，在这里会引发泪与惊。\n\n这是一首五言律诗。它不铺陈战争经过，而选择城市景象、消息阻隔和身体动作来表现灾难。诗中的春天并没有停止，恰恰是自然照常生长与人间秩序受损的并置，让荒凉更强烈。",
+      "method": "ai_synthesized_from_chinese_references",
+      "status": "draft",
+      "source_ids": [
+        "EW04",
+        "EP07"
+      ],
+      "anchors": [
+        {
+          "segment_id": "W04-v1-title",
+          "start": 0,
+          "end": 2
+        }
+      ]
+    },
+    {
+      "id": "W04-v1-appreciation",
+      "kind": "appreciation",
+      "content": "国破山河在，把人的世界与自然放在同一句中：山河依旧，并不能安慰国家遭受破坏的人。草木深也不只是春色繁盛，在都城语境中，它使人想到人事凋敝后的失序。开篇的力量来自对照，而不是形容词的堆积。\n\n感时、恨别把公共忧虑与私人情感连起来。花溅泪、鸟惊心可以理解为诗人触景生情，也有人读作花鸟仿佛同样含悲；这两种阅读都指向情绪深入景物的效果，不必把拟人解释当作唯一答案。接着，烽火与家书形成鲜明关系：战争越久，普通消息就越难得，抵万金是情感价值的夸张。\n\n结尾突然缩小镜头，只剩一个搔头的老人。白发越来越稀，连簪子都似乎承受不住，前面的忧虑于是有了身体上的痕迹。全诗从山河都城走到头发与发簪，尺度不断收拢，时代灾难也因此不再遥远。\n\n读这首诗，不必把国愁与家愁分成两个互不相干的主题。家人不能团聚，正是战乱的后果；身体的衰弱，又是长久忧思的落点。个人生活与公共历史在八句中彼此贯通，是它格外深沉的原因。",
+      "method": "ai_synthesized_from_chinese_references",
+      "status": "draft",
+      "source_ids": [
+        "EW04",
+        "EP07"
+      ],
+      "anchors": [
+        {
+          "segment_id": "W04-v1-title",
+          "start": 0,
+          "end": 2
+        }
+      ]
+    }
+  ],
+  "proofreading": {
+    "status": "completed",
+    "reviewer_kind": "ai",
+    "reviewed_on": "2026-10-24",
+    "scope": [
+      "固定版本古代原文对照",
+      "全篇逐字拼音语境校读",
+      "逐段译文、注释和导读复核"
+    ],
+    "source_ids": [
+      "SW04"
+    ],
+    "notes": [
+      "采用城春而非城荒，原文保留不胜簪；胜按现代普通话读shèng。",
+      "注音初稿来自pypinyin 0.55.0，语境覆盖见editorial/pinyin-context-overrides.json；未经过人工终审。"
+    ],
+    "publication_status": "unpublished"
+  }
+}

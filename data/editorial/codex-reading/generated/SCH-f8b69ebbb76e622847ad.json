@@ -1,0 +1,66 @@
+{
+  "work_id": "SCH-f8b69ebbb76e622847ad",
+  "version_id": "SCH-f8b69ebbb76e622847ad:v1",
+  "title": "天末怀李白",
+  "canonical_body_sha256": "4a5b4576044b9ce3752188a123a38ed0182b37136ce33e0b78734d54b41a1bbd",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "5f9875da8e2ef9ed62e06e6e5dd85d9645ebb930d3353e94abe16884f5467b5d",
+    "generated_at": "2026-10-25T09:17:30.457586+00:00",
+    "raw_result_sha256": "ff38363bce242a80267a47f963df69d33f53bb2ea81bc0ca8be72c9a727beb00",
+    "batch_run": "batch-00030-5f9875da8e2e-5a01ahla",
+    "original_sources": [
+      {
+        "title": "天末怀李白·原文底本",
+        "url": "https://haitang.app/works/10541",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "凉风从天边吹起，远方的你，心情究竟怎样呢？",
+    "传信的鸿雁什么时候才能到来？江湖之间秋水浩荡，你的行程想必多有阻隔。",
+    "文章仿佛憎恶作者命运通达，山精鬼怪却喜欢乘人有过失时加以侵害。",
+    "你想必会与含冤的屈原之魂交谈，把诗投入汨罗江，赠给这位前贤。"
+  ],
+  "annotations": [
+    {
+      "term": "天末",
+      "content": "天的尽头，指遥远的地方。"
+    },
+    {
+      "term": "君子",
+      "content": "对所怀念的李白的敬称。"
+    },
+    {
+      "term": "鸿雁",
+      "content": "候鸟，这里兼有借雁传书、盼望音信的意味。"
+    },
+    {
+      "term": "命达",
+      "content": "命运顺遂、仕途通达。"
+    },
+    {
+      "term": "魑魅",
+      "content": "传说中的山林鬼怪，这里借指乘隙害人的邪恶力量。"
+    },
+    {
+      "term": "冤魂",
+      "content": "指屈原的魂灵。"
+    },
+    {
+      "term": "汨罗",
+      "content": "汨罗江，相传屈原投身于此。"
+    }
+  ],
+  "background": "这是一首杜甫怀念李白的诗。正文以秋风、鸿雁、江湖秋水营造远隔难通的情境，并由担心友人的处境，转向对才士命运和邪恶势力的感慨。末联借屈原与汨罗江寄托同情。所给材料不能确定写作的具体时间、地点及李白当时的确切行程。",
+  "appreciation": "首联不直接叙事，而从“凉风”引出“意如何”的遥问，关怀显得急切而克制。次联将盼信的鸿雁与浩荡秋水并置，一面等待消息，一面忧虑道路阻隔。第三联忽以“文章憎命达”发为不平，把对李白的惦念推向才士受困的共同命运；“魑魅”又使这种愤慨有了阴暗的对照。末联想象李白与屈原冤魂相语，以古今相通的精神知己收束，怀人之情因而带上深沉的悲愤。"
+}

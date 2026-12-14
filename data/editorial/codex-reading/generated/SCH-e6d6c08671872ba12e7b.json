@@ -1,0 +1,57 @@
+{
+  "work_id": "SCH-e6d6c08671872ba12e7b",
+  "version_id": "SCH-e6d6c08671872ba12e7b:v1",
+  "title": "子夜吴歌 · 冬歌",
+  "canonical_body_sha256": "8b59e913860294ca1ff2ceb7d5a5a1c93354204f4fae68ba9b0016e1ee0e2b59",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "3994682937ca084350e9b13e8155716a9cdd268512fced619f564a7b4b96cd49",
+    "generated_at": "2026-10-25T09:12:14.583666+00:00",
+    "raw_result_sha256": "029e96002c8ad76f7634fd3c3a663e6bae3462e22a1661547cb36226b11f33d8",
+    "batch_run": "batch-00028-3994682937ca-veyg0xyz",
+    "original_sources": [
+      {
+        "title": "子夜吴歌 · 冬歌·原文底本",
+        "url": "https://haitang.app/works/11186",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "明天早晨送信的驿使就要出发，我连夜给出征人的袍子絮上棉絮。",
+    "白皙的双手抽针缝衣已经冷得难受，哪里还经得起握着冰冷的剪刀。",
+    "把衣服裁好缝好，寄往遥远的边地，要过多少天才能送到临洮呢？"
+  ],
+  "annotations": [
+    {
+      "term": "驿使",
+      "content": "通过驿路传递文书、消息的使者，此处也是寄送衣物所托之人。"
+    },
+    {
+      "term": "絮征袍",
+      "content": "给出征者的袍衣填入棉絮等御寒材料。"
+    },
+    {
+      "term": "素手",
+      "content": "洁白的手，指缝衣女子的双手。"
+    },
+    {
+      "term": "那堪",
+      "content": "哪里承受得住。"
+    },
+    {
+      "term": "临洮",
+      "content": "诗中征人所在的边地。"
+    }
+  ],
+  "background": "题目标明这是一首采用乐府旧题的冬歌。正文以女子赶制征衣为中心：驿使将行，她彻夜缝制，并牵挂衣物何时能到边地。寒冷、远行与寄衣共同构成冬日思念的场景；具体作年及人物是否有所实指，材料不能确定。",
+  "appreciation": "首句“明朝”与次句“一夜”紧紧相扣，驿使的出发期限让缝衣带上急迫感。“抽针冷”“把剪刀”不直说忧苦，而从手指接触针剪的寒意写出劳作的艰难，也衬出关切之深。末句由眼前的缝制转向遥远的临洮，一个“几日”使完成衣物后的心仍悬着。全诗沿着赶制、忍寒、盼送达推进，以细小动作承载绵长的思念。"
+}

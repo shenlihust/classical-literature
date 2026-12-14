@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-194e9cfbd657c0c33e05",
+  "version_id": "REF-194e9cfbd657c0c33e05:v1",
+  "title": "宴桃源",
+  "canonical_body_sha256": "8f1824ac9c2768cd4970f5101218ba48eed34ba036e4c15f21c834973bb4cbbb",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "b49844e3a5eb25b1be5bb94eac4c92fc1e8f3f780a2b9ac5f5c54d1af86a89c0",
+    "generated_at": "2026-10-25T09:47:17.951421+00:00",
+    "raw_result_sha256": "1baf1e58680e7cbab650195121775d0a799450e9b981c54a14fd595f42975ea0",
+    "batch_run": "batch-00053-b49844e3a5eb-5rcmc6_e",
+    "original_sources": [
+      {
+        "title": "宴桃源·原文底本",
+        "url": "https://haitang.app/works/80815",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "上一次在开着小花的幽静庭院里相见，与平常的相逢很不一样。可是见过之后，事情又就此作罢，令人愁苦的是，竟这样轻易地分散了。",
+    "真叫人肝肠寸断，肝肠寸断！那金钗横斜、鬓发散乱的模样，一定要记在心里。"
+  ],
+  "annotations": [
+    {
+      "term": "前度",
+      "content": "上一次，指回忆中的那次相会。"
+    },
+    {
+      "term": "小花静院",
+      "content": "开着小花的幽静庭院，是词中追忆相会的场所。"
+    },
+    {
+      "term": "还休",
+      "content": "又就此作罢、结束，写相见后随即分离。"
+    },
+    {
+      "term": "等闲",
+      "content": "轻易、寻常地；这里含有对分散来得轻率而无奈的感受。"
+    },
+    {
+      "term": "肠断",
+      "content": "形容伤心到了极点。"
+    },
+    {
+      "term": "钗横鬓乱",
+      "content": "发钗横斜，鬓发散乱，写记忆中人物亲近而鲜明的姿态。"
+    }
+  ],
+  "background": "《宴桃源》以短小词体追忆一次幽静庭院中的相会，随后写分散后的愁苦与难忘。小花、静院及钗鬓的细节，使情感集中在私人记忆之中。所给题文没有说明相会者身份、分离原因或具体作年，不能据此补写成确定的爱情故事。",
+  "appreciation": "起句用“小花静院”安置回忆，景物细小，环境幽静，与下句“不比寻常”共同表明那次相见的特殊分量。“见了又还休”忽然缩短叙述，仿佛相聚尚未尽意便已结束；“等闲分散”又把郑重的记忆与轻易的离别并在一起，愁由此生。结尾连呼两次“肠断”，情绪从含蓄回忆转为直接迸发，最后却凝定在“钗横鬓乱”的具体形象上，以难忘的姿态承接难言的眷恋。"
+}

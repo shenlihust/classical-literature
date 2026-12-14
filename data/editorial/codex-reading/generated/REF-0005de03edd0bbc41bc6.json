@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-0005de03edd0bbc41bc6",
+  "version_id": "REF-0005de03edd0bbc41bc6:v1",
+  "title": "木兰花令",
+  "canonical_body_sha256": "e13d3a97d43cf612e7994a976c371195eaf31e6107bebae91ac2ee2585805791",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "1dcb0c17653ce3d8c90dcb055c06aa936aea32676cb0eda294a1fb95687c2d4f",
+    "generated_at": "2026-10-25T09:18:28.142449+00:00",
+    "raw_result_sha256": "06151c07add362367a2f95ad5827a1d48acbe431fc1c73478129f58e1f18ab2c",
+    "batch_run": "batch-00031-1dcb0c17653c-a9480ufr",
+    "original_sources": [
+      {
+        "title": "木兰花令·原文底本",
+        "url": "https://haitang.app/works/638683",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "庾郎像庾杲之那样清贫度日，却总是安然快乐；即使有万钱，也没有需要花用的地方。徐熙画的小鸭与水边花卉，还有清风明月，这些美好的享受都已尽情占有。",
+    "青春容颜已经衰老，心却仍像从前一样。世间万事，都罢了罢了，不必再说。眼前酒宴的欢乐不会等人，欧者起舞，梅者歌唱，您再喝一杯吧。"
+  ],
+  "annotations": [
+    {
+      "term": "庾郎三九",
+      "content": "借庾杲之清贫食韭的故事写安贫自适；“三九”谐指几种以韭菜制成的食物。"
+    },
+    {
+      "term": "使",
+      "content": "假使、即使。"
+    },
+    {
+      "term": "著",
+      "content": "安置、用在某处；这里指花用钱财。"
+    },
+    {
+      "term": "徐熙",
+      "content": "以花鸟画著称的画家，词中借其画中的小鸭、水花表现清雅的赏玩。"
+    },
+    {
+      "term": "见在",
+      "content": "眼前、当下，见同“现”。"
+    },
+    {
+      "term": "欧舞梅歌",
+      "content": "欧者起舞、梅者歌唱，写宴席上的歌舞助兴；仅据正文不能确定二人的具体身份。"
+    }
+  ],
+  "background": "这首《木兰花令》围绕清贫自适与樽前行乐展开，上片借古人清贫典故、花鸟画及清风明月写生活趣味，下片转到容颜衰老和当下宴饮。末句出现歌舞劝酒，可见宴席语境；受词者以及欧、梅二人的身份和具体作年，所给材料均不足确定。",
+  "appreciation": "上片以“常安乐”立意，把清贫与自足联系起来；“万钱无处著”带着夸张口吻，将价值从钱财转向画意、清风与明月。“都占却”写出精神上的富足。下片“朱颜老尽”忽然带入时间压力，“心如昨”又保持内心的热度。连续的“休休”“莫莫”像反复劝解，既见放下的决心，也透出曾经的牵挂。结尾落到歌舞与再酌，使看淡万事的议论转成眼前可把握的欢乐。"
+}

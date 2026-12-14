@@ -1,0 +1,61 @@
+{
+  "work_id": "SCH-f431f6000d8519074e58",
+  "version_id": "SCH-f431f6000d8519074e58:v1",
+  "title": "观书有感二首·其一",
+  "canonical_body_sha256": "c9cd3f8613fb0b953fb0bb260a1d9176f81e4cbdf39e774c558c110e6e7d5fdf",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "4b39dd93dce38686307d37cf962391530d34c71d7ad210717880f7b77baa3525",
+    "generated_at": "2026-10-25T09:14:14.485208+00:00",
+    "raw_result_sha256": "d39c0a5d1e5685cec6910a51f67483a7f2f08d9ec36730a248c51b59210e6ee0",
+    "batch_run": "batch-00029-4b39dd93dce3-926p2ejz",
+    "original_sources": [
+      {
+        "title": "观书有感二首·其一·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "半亩大小的方塘像一面展开的明镜，天光和云影一同在水中流动徘徊。",
+    "要问这方塘为什么能够这样清澈？",
+    "因为源头不断有流动的新水注入。"
+  ],
+  "annotations": [
+    {
+      "term": "鉴",
+      "content": "镜子，借以形容池水明净。"
+    },
+    {
+      "term": "徘徊",
+      "content": "来回移动，这里写天光云影在水面的变化。"
+    },
+    {
+      "term": "渠",
+      "content": "它，指方塘。"
+    },
+    {
+      "term": "那得",
+      "content": "怎么能够；“那”相当于“哪”。"
+    },
+    {
+      "term": "如许",
+      "content": "像这样，指池水如此清澈。"
+    },
+    {
+      "term": "活水",
+      "content": "流动而不断补充的水，结合题目也可喻指使认识保持活力的新知。"
+    }
+  ],
+  "background": "题目将诗中的方塘景象与读书感受联系起来。正文不直接讲解读书方法，而由清澈池水及其源头构成比喻，以问答点明持续补充的重要性，是借景说理的短诗。具体作年、方塘所在以及当时所读书目，所给材料不能确定。",
+  "appreciation": "首句以“鉴”写方塘的明净，次句让天光云影在其中“徘徊”，静水因此有了灵动的层次。后两句一问一答，把注意力从水面的清澈移向清澈得以保持的原因。“源头活水”既解释眼前景象，也在题目提示下转化为读书的启发：认识要保持明澈，需要不断获得滋养。诗中道理从具体水景自然生发，结尾虽点明原因，仍保留流动、清新的形象感。"
+}

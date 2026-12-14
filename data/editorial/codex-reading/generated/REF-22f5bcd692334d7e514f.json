@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-22f5bcd692334d7e514f",
+  "version_id": "REF-22f5bcd692334d7e514f:v1",
+  "title": "答李浣三首 其一",
+  "canonical_body_sha256": "a7dbbd290b1d1effb3461f87310651054674268c43a47d6ce0d25439f61f1e09",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "b9075b12bfdef4dbaf958c8eeb704da6dccb3a6ce5206bac5026efc3653ea047",
+    "generated_at": "2026-10-25T10:01:04.644311+00:00",
+    "raw_result_sha256": "ae5da2fd119194e3ae702abdfdd075c7d49a97fdffbc0c467eeb1069e65f2d6c",
+    "batch_run": "batch-00064-b9075b12bfde-qvdldzj4",
+    "original_sources": [
+      {
+        "title": "答李浣三首 其一·原文底本",
+        "url": "https://haitang.app/works/95551",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "我这孤独的异乡客，正逢暮春，把心中的情意封进书信，寄给旧日交游的朋友。",
+    "我身在海边偏远之地，送信的人还要走很远的路；等信到达洛阳，恐怕已经是秋天了。"
+  ],
+  "annotations": [
+    {
+      "term": "孤客",
+      "content": "独自羁居异乡的人，诗人用以自称。"
+    },
+    {
+      "term": "春暮",
+      "content": "春天将尽的时候。"
+    },
+    {
+      "term": "缄情",
+      "content": "把情意写入并封存在书信中。“缄”是封闭、封存。"
+    },
+    {
+      "term": "旧游",
+      "content": "过去一同交游的朋友，这里指收信人。"
+    },
+    {
+      "term": "海隅",
+      "content": "海边偏远的地方。"
+    },
+    {
+      "term": "人使",
+      "content": "传递书信的使者。"
+    }
+  ],
+  "background": "这首五言绝句是答李浣的组诗之一，以寄信的片刻写异地友谊。诗人自称“孤客”，从暮春落笔，设想书信到洛阳时已至秋季，以路途和时令表现相隔之远。李浣的具体身份及此次通信经过，所给材料未加说明。",
+  "appreciation": "首句把“孤客”与“春暮”相连，异乡的寂寞叠上季节将尽的怅惘；次句“缄情”将难以尽述的心绪收入一封信中。后两句没有直接倾诉思念，而由“海隅”推到“洛阳”，再由春暮推到秋天，以空间距离转换出漫长等待。“书到洛阳秋”是对未来的设想，却仿佛已看见友人展信时的秋色。全诗只写寄信一事，情感随信路延伸，含蓄而悠长。"
+}

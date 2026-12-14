@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-22b84cf1ea912d191c15",
+  "version_id": "REF-22b84cf1ea912d191c15:v1",
+  "title": "好事近·西湖",
+  "canonical_body_sha256": "42eaf669ab46ca965ea3e4667e0de28deccf3443372276db41323e8cc2b3881d",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "b9075b12bfdef4dbaf958c8eeb704da6dccb3a6ce5206bac5026efc3653ea047",
+    "generated_at": "2026-10-25T10:01:04.643100+00:00",
+    "raw_result_sha256": "40a33884f6a64bf57066242735f29667826b21978f55ed7a1f367d1d15095b80",
+    "batch_run": "batch-00064-b9075b12bfde-qvdldzj4",
+    "original_sources": [
+      {
+        "title": "好事近·西湖·原文底本",
+        "url": "https://haitang.app/works/468645",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "我每天经过西湖，清冷的湖水仿佛浸着一整片如寒玉般澄澈的天空。山色虽然常被说成像画一样，可真要画出来，想必又难以描摹。",
+    "前面的弦乐、后面的管乐，夹杂着歌声和钟声，才停下来又重新响起。荷花也快接连开放了，到时又会有多少精美的小船飞快地竞相追逐！"
+  ],
+  "annotations": [
+    {
+      "term": "一天",
+      "content": "满天，整个天空。"
+    },
+    {
+      "term": "寒玉",
+      "content": "清冷晶莹的美玉，用来形容湖天澄澈的光色。"
+    },
+    {
+      "term": "邈",
+      "content": "描摹，表现出景物的形貌神采。"
+    },
+    {
+      "term": "歌钟",
+      "content": "伴随歌唱的钟乐，文中与弦管合写游赏音乐。"
+    },
+    {
+      "term": "相次",
+      "content": "接着，陆续。"
+    },
+    {
+      "term": "兰舟",
+      "content": "对精美船只的美称。"
+    }
+  ],
+  "background": "本词以西湖游赏为题，从日常经过湖边所见写起，兼收山水清景与舟中乐声，结尾预想荷花开放后的竞舟情景。上下片分别偏重视觉与听觉、静景与游乐；所给材料未说明具体是哪一处西湖，也不足以确定作年。",
+  "appreciation": "“日日”写出与湖景相熟，“冷浸一天寒玉”却仍有初见般的惊艳：一个“浸”字把天空与湖水融成清澈整体。“如画”之后又说“难邈”，以转折突出自然景色超越笔墨。下片弦管歌钟接连而起，将上片的清冷静美转成热闹声场。“才断又重续”写声音不断，“几兰舟飞逐”再写舟行之快，结尾由眼前推进到荷花将开的想象，显出游兴未尽。"
+}

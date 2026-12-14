@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-0f1921fbdf4b70738cf7",
+  "version_id": "REF-0f1921fbdf4b70738cf7:v1",
+  "title": "忆王孙·番阳彭氏小楼作",
+  "canonical_body_sha256": "b4b74c51872f5a6401959883000ecbb233a88a689269e2bdaecec0b14831945a",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "58abf98b81a1578f1666853e9568ecad5f6bff7d7db10ba44de36767f10b4cb1",
+    "generated_at": "2026-10-25T09:37:00.423601+00:00",
+    "raw_result_sha256": "3e112ce17420c4ecaf9dadec259eed3baf1bf8e4e840a03164d4afc00d009567",
+    "batch_run": "batch-00045-58abf98b81a1-5vgdshdc",
+    "original_sources": [
+      {
+        "title": "忆王孙·番阳彭氏小楼作·原文底本",
+        "url": "https://haitang.app/works/485864",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "清冷的红叶一片片落入秋日池塘。我长久漂泊，仿佛与天上的流云同乘一叶船，流落江南，不能自主。",
+    "你我两人情意缠绵，彼此牵挂。料想你也像悲吟的孤鸾一样，夜夜为相思发愁。"
+  ],
+  "annotations": [
+    {
+      "term": "冷红",
+      "content": "带着清冷秋意的红叶。"
+    },
+    {
+      "term": "行云",
+      "content": "飘移的云，词中借以映照行踪不定的漂泊生活。"
+    },
+    {
+      "term": "零落",
+      "content": "漂泊失意、流落异地。"
+    },
+    {
+      "term": "绸缪",
+      "content": "情意缠绵深厚，彼此牵念。"
+    },
+    {
+      "term": "吟鸾",
+      "content": "悲鸣的鸾鸟形象，此处借指孤独相思的对方。"
+    }
+  ],
+  "background": "题目说明此词写于番阳彭氏小楼，正文从秋塘落叶转入江南漂泊及两地相思。篇幅虽短，却兼写身不由己的行旅生活和对远人的牵挂。彭氏具体身份、所怀对象以及写作年份，材料没有明确说明，不宜进一步补定。",
+  "appreciation": "“冷红”把颜色与寒意压在一起，“叶叶”又放慢落叶的过程，使秋塘景色带上飘零意味。第二句由叶转云、由塘转舟，视野扩大，漂泊者却仍无安定之处。“零落江南不自由”直陈处境，点破前面景物所含的身世感。短句“两绸缪”忽然收住行旅叙写，将重心转向两人的感情。结尾不说自己夜夜愁，而从想象中写对方如孤鸾悲吟，使一人的漂泊之苦成为两地共同承担的相思。"
+}

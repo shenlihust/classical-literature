@@ -1,0 +1,59 @@
+{
+  "work_id": "SCH-203d1186156b7a1af4a9",
+  "version_id": "SCH-203d1186156b7a1af4a9:v1",
+  "title": "潼关",
+  "canonical_body_sha256": "3ccd9fa2884528e50c0fa3f77743f6c019c88d40b1bfeb801d773cd3a87be25a",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "c4fd026e646e6b89ccd8f8e263ba145f4a300a2db58a4ca215c1f43874ee6033",
+    "generated_at": "2026-10-25T08:27:13.144273+00:00",
+    "raw_result_sha256": "da6830ade9b82d09480023cd88dc28ef7d862587f3e20bd168fa697ad2a4ef58",
+    "original_sources": [
+      {
+        "title": "潼关·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "自古以来，高空的云就簇拥着这座关城；秋风吹来，把行进中的马蹄声吹散到四方。",
+    "黄河流过广阔的原野，仿佛仍嫌受到束缚；群山进入潼关一带，依旧高低奔涌，全不懂得变得平缓。"
+  ],
+  "annotations": [
+    {
+      "term": "终古",
+      "content": "自古以来，历来。"
+    },
+    {
+      "term": "簇",
+      "content": "聚集、簇拥，写高云围绕关城。"
+    },
+    {
+      "term": "大野",
+      "content": "辽阔的原野。"
+    },
+    {
+      "term": "束",
+      "content": "束缚、拘束。"
+    },
+    {
+      "term": "不解",
+      "content": "不懂得，这里赋予山以人的性情。"
+    },
+    {
+      "term": "平",
+      "content": "平坦、平缓，指山势变得低平。"
+    }
+  ],
+  "background": "这首七言绝句以潼关的关城、云气、秋风与山河为描写对象，马蹄声提示了行旅中的观看角度。诗人借雄奇地势寄寓精神感受。材料没有提供行程与写作缘起，无法仅凭正文确定具体作年及此次经过潼关的背景。",
+  "appreciation": "首句以“终古”拉开时间纵深，高云“簇”城，使潼关显得高峻雄厚；次句引入秋风与马蹄声，静立的关城顿时有了行旅的动势。后两句将视野推向河流与群山，尤其“犹嫌束”“不解平”把自然山川写成不甘拘束、不肯低伏的生命。地势的奔腾起伏由此转化为鲜明的性格力量。全诗不直接陈述志向，而让情怀寄托在山河的强劲姿态之中，收尾仍保留向外伸展的气势。"
+}

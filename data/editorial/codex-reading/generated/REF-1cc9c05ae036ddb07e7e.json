@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-1cc9c05ae036ddb07e7e",
+  "version_id": "REF-1cc9c05ae036ddb07e7e:v1",
+  "title": "减字木兰花",
+  "canonical_body_sha256": "ea13a47f15da9c1bc9272a1d2276fad05aafd5af979c2bafe2e82a5086bf6cf8",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "e37b6d38415391ff37c7a14470d585aa7df7fdd66ab6628d50befc5415be828c",
+    "generated_at": "2026-10-25T09:52:57.356773+00:00",
+    "raw_result_sha256": "1d096c822cb2a5c4f06fa29f318ab0b8ebac75ad9ac0e8050f940b605fc445d9",
+    "batch_run": "batch-00058-e37b6d384153-1md_ag5s",
+    "original_sources": [
+      {
+        "title": "减字木兰花·原文底本",
+        "url": "https://haitang.app/works/440443",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "年岁渐高，人也衰老了。看我一会儿精神健旺，一会儿身体衰弱，你可不要笑我。在这明亮的青天白日之下，我的心情自觉比少年人还要畅快。",
+    "我仿佛已经超出凡俗，进入奇妙的境界，随心施展神通，想到哪里便到哪里。饮酒如圣，作诗如仙，即使驾着铁船，也能在虚空中挥桨遨游。"
+  ],
+  "annotations": [
+    {
+      "term": "矍铄",
+      "content": "形容老年人精神健旺的样子。"
+    },
+    {
+      "term": "支离",
+      "content": "这里形容年老体衰、形体不健全的状态。"
+    },
+    {
+      "term": "超凡入妙",
+      "content": "超越凡俗，进入精微奇妙的境界，写精神上的自在。"
+    },
+    {
+      "term": "游戏神通",
+      "content": "自在施展超常本领，带有佛道语汇色彩，此处表现不受拘束的精神状态。"
+    },
+    {
+      "term": "舞棹",
+      "content": "挥动船桨。"
+    }
+  ],
+  "background": "词中以老年人的口吻自述，先承认形体衰老，再申说心情与精神的旺盛。“酒圣诗仙”“虚空驾铁船”等语，使日常自嘲转入奇想，呈现旷达而诙谐的自我形象。材料未提供词序，具体作年、地点及对话对象无法确定。",
+  "appreciation": "“年衰人老”起笔直率，“矍铄支离”把健旺与衰弱并置，显出对自身老态的清醒和调侃。“君莫笑”带出交谈语气，紧接“心情胜少年”，将年龄上的衰退转为精神上的自信。下片进一步放大这种自由感，由“超凡入妙”推进到“驾铁船”的奇诡想象。沉重的铁船竟能行于虚空，正以不可能的画面写不受现实拘束的心境，结尾尤其轻快豪纵。"
+}

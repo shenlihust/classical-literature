@@ -1,0 +1,59 @@
+{
+  "work_id": "SCH-15972b422957177d95ce",
+  "version_id": "SCH-15972b422957177d95ce:v1",
+  "title": "题临安邸",
+  "canonical_body_sha256": "0dfffe452ef58a7fd1904072a6798912e5a1b973ecd6a08689d2da9ead7216ce",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "3eed71c12a30af2cbe943676efde09d885006665f1aa69991c492e052dd40d96",
+    "generated_at": "2026-10-25T08:16:34.572159+00:00",
+    "raw_result_sha256": "45e56616dc2771e9300a7030de300818d9ca0c48b063c5e91eadb179e46da162",
+    "original_sources": [
+      {
+        "title": "题临安邸·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "青山之外还有青山，楼阁之外还有楼阁，西湖边的歌舞究竟什么时候才肯停止？",
+    "暖洋洋的风把游乐的人熏得沉醉，他们简直把杭州当成了汴州。"
+  ],
+  "annotations": [
+    {
+      "term": "休",
+      "content": "停止，指西湖边的歌舞宴乐停止。"
+    },
+    {
+      "term": "暖风",
+      "content": "温暖的风，语境中又让人联想到使人沉迷的享乐气氛。"
+    },
+    {
+      "term": "熏",
+      "content": "吹拂、熏染，写暖风令人昏然沉醉。"
+    },
+    {
+      "term": "游人",
+      "content": "沉迷游赏宴乐的人，结合末句，讽刺意味主要指向忘却故都与国事的享乐者。"
+    },
+    {
+      "term": "直",
+      "content": "简直、竟然。"
+    },
+    {
+      "term": "汴州",
+      "content": "即汴京，北宋都城；诗中与杭州并举，形成故都与眼前游乐之地的对照。"
+    }
+  ],
+  "background": "这首七言绝句题写于临安旅舍，以西湖繁盛的楼台歌舞为眼前场景，借杭州与汴州的对照寄寓时事讽刺。其历史语境是南宋定都临安、故都汴京已经失去。提供材料未说明具体题写年月与旅舍名称，也不足以落实诗中所指的具体个人。",
+  "appreciation": "起句连用两个“外”字，写青山与楼台层层相接，繁华景象几乎没有尽头。第二句突然追问“几时休”，使赏景语气转为责问。第三句以“熏”连接暖风与沉醉，既有身体感受，也写精神上的昏迷。末句点出杭州、汴州的错置，揭破享乐者忘却故都的心态。“直把”语气峻切，使前面的山水楼台都染上讽刺意味，全诗由繁丽表象逐步逼近沉痛的现实。"
+}

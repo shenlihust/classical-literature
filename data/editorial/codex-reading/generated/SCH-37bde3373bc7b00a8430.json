@@ -1,0 +1,52 @@
+{
+  "work_id": "SCH-37bde3373bc7b00a8430",
+  "version_id": "SCH-37bde3373bc7b00a8430:v1",
+  "title": "行军九日思长安故园",
+  "canonical_body_sha256": "f67d107c99390b747f0240e5d23089f18af8a6775876607ed32b4fb6c86952f6",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "9f27e7c2a0c634c2727328a04e96297ac7fd96b6445bfd60063d49b599660a9c",
+    "generated_at": "2026-10-25T08:41:37.436325+00:00",
+    "raw_result_sha256": "87e351bae03c03defac14a5fdb58ba0531d378d412d7bd3739b609e14fbba1b4",
+    "batch_run": "batch-00002-9f27e7c2a0c6-8s9j52t4",
+    "original_sources": [
+      {
+        "title": "行军九日思长安故园·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "勉强想去登高，却没有人送酒过来。",
+    "我在远方怜惜故园的菊花，想来它们正挨着战场开放。"
+  ],
+  "annotations": [
+    {
+      "term": "强欲",
+      "content": "勉强想要，写出节日里难以振作的心情。"
+    },
+    {
+      "term": "登高",
+      "content": "重阳节登临高处的习俗。"
+    },
+    {
+      "term": "送酒",
+      "content": "暗用陶渊明重阳盼酒、有人送酒的故事。"
+    },
+    {
+      "term": "遥怜",
+      "content": "身在远处而怜惜、牵念。"
+    }
+  ],
+  "background": "题目点明诗人在行军途中度过重阳节，并思念长安故园。登高、饮酒、赏菊本是节日活动，正文却将这些习俗与无人相伴、故园成为战场的想象联系起来。具体写作时间及行军地点，仅凭所给材料不能确定。",
+  "appreciation": "首句“强欲”使登高带上勉强自遣的意味，次句“无人”又让节日的期待落空。后两句从眼前的孤独转向远方，以“遥怜”领起对故园菊花的想象。“应”表明战场边开花并非亲见，却更显牵挂。菊花仍按时开放，周围却有战事，节令的恒常与人世的动荡相碰，使个人乡愁扩展为对故园遭际的忧伤。"
+}

@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-1e1d348c934bad1ea97f",
+  "version_id": "REF-1e1d348c934bad1ea97f:v1",
+  "title": "清平乐·年年雪里",
+  "canonical_body_sha256": "893cc30697cc3359a979054e706ad6db22891e9697c106b102426d42bfdfda9b",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "8d1c05375baf249d0b6338b1c55de71e8d952bd017844c07d9b80226efbbbbab",
+    "generated_at": "2026-10-25T09:58:29.199834+00:00",
+    "raw_result_sha256": "d0deaeb6210ab485010dc0ff69a1a29028db9ae4d885314aa84e04384c876f75",
+    "batch_run": "batch-00059-8d1c05375baf-cfuybada",
+    "original_sources": [
+      {
+        "title": "清平乐·年年雪里·原文底本",
+        "url": "https://haitang.app/works/450567",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "从前年年在雪中，我常把梅花插在头上，饮酒至醉；后来把梅花揉弄尽了，也没有好心情，只落得清冷的泪水沾满衣裳！",
+    "今年我流落在天涯海角，稀疏的两鬓已经生出白发。看看傍晚刮起的风势，想来梅花也难以保全，很难再观赏了。"
+  ],
+  "annotations": [
+    {
+      "term": "挼",
+      "content": "用手揉搓、揉弄。"
+    },
+    {
+      "term": "无好意",
+      "content": "没有赏花的好心情，内心充满愁绪。"
+    },
+    {
+      "term": "赢得",
+      "content": "落得、只得到，含有失望意味。"
+    },
+    {
+      "term": "生华",
+      "content": "生出白发；“华”指花白。"
+    },
+    {
+      "term": "看取",
+      "content": "看看、留意看。"
+    },
+    {
+      "term": "故应",
+      "content": "本应、想必，表示推想。"
+    }
+  ],
+  "background": "这首词以赏梅经历组织身世感受。上片回望年年雪里簪梅、醉饮和揉花落泪，下片转写今年漂泊远方、两鬓生白的现状，梅花成为贯穿今昔的线索。正文可以确认漂泊与衰老之感，却不能据此独立确定具体作年、居处或相关事件。",
+  "appreciation": "上片看似都在追忆，情绪却有明显转折：“插梅花醉”尚有兴致，“挼尽梅花”已显烦乱，“满衣清泪”更把赏梅化为伤心。下片以“今年”承接“年年”，将反复的旧日经验收束到眼前漂泊。“萧萧两鬓”把岁月损耗落在身体上。末尾忽写风势，没有直陈心中忧惧，却让梅花面临摧折；人之衰残与花之难保彼此映照，使结句同时包含惜花、伤己与对未来的忧虑。"
+}

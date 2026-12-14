@@ -1,0 +1,62 @@
+{
+  "work_id": "SCH-0de6048c97d67fbf92d3",
+  "version_id": "SCH-0de6048c97d67fbf92d3:v1",
+  "title": "左迁至蓝关示侄孙湘",
+  "canonical_body_sha256": "ae0de36bfd5eff8d7793afa942bb0000605d30f07f12804f0b75d025efcd8799",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "3eed71c12a30af2cbe943676efde09d885006665f1aa69991c492e052dd40d96",
+    "generated_at": "2026-10-25T08:16:34.568446+00:00",
+    "raw_result_sha256": "48d9f59e2f70852782f0b1474efa9e0f34ab7a3f4774d0823324374f71a4433d",
+    "original_sources": [
+      {
+        "title": "左迁至蓝关示侄孙湘·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "早晨才把一封奏章呈给深宫中的皇帝，傍晚就被贬往潮阳，要走上八千里的遥远道路。",
+    "我本是想替朝廷革除弊政，哪里敢因为自己年老体衰，就顾惜剩下的岁月呢！",
+    "云层横遮着秦岭，我的家又在什么地方呢？",
+    "大雪堆满蓝关，连马也停住脚步，不肯向前。",
+    "我知道你从远处赶来，该是怀着一番心意；倘若我死在南方瘴气弥漫的江边，你就好好收殓我的遗骨吧。"
+  ],
+  "annotations": [
+    {
+      "term": "九重天",
+      "content": "本指极高的天空，这里借指皇帝居住的深宫。"
+    },
+    {
+      "term": "潮阳",
+      "content": "诗人被贬往的南方地方，诗中以路途遥远突出贬谪之苦。"
+    },
+    {
+      "term": "衰朽",
+      "content": "衰老而体弱，诗人对自己的谦称。"
+    },
+    {
+      "term": "蓝关",
+      "content": "蓝田关，诗人赴贬所途中经过的关隘。"
+    },
+    {
+      "term": "汝",
+      "content": "你，指题目中的侄孙湘。"
+    },
+    {
+      "term": "瘴江",
+      "content": "瘴气弥漫的江流，指向诗人所赴的南方贬谪之地。"
+    }
+  ],
+  "background": "这是一首贬谪途中写给侄孙湘的七言律诗。题目点出降职远行与蓝关相见，正文交代上奏、被贬、风雪阻路以及托付身后事。具体奏章内容与作年未由所给材料说明，可确定的是诗人将政治遭遇与亲人相逢写在同一行程之中。",
+  "appreciation": "首联用“朝奏”与“夕贬”压缩时间，以“九重天”与“路八千”拉开空间，突显命运骤变。第二联转为自白，“敢”字写出革除弊政的担当，也含有受罚后的不平。随后云横秦岭、雪拥蓝关，眼前阻隔与思家之情相互映照。“马不前”使困顿具体可见。末联由山关转向远来的侄孙，直说收骨，把坚决的政治态度与衰年远谪的悲凉并置，收束沉痛。"
+}

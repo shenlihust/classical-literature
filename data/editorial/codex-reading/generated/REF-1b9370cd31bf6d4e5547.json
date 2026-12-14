@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-1b9370cd31bf6d4e5547",
+  "version_id": "REF-1b9370cd31bf6d4e5547:v1",
+  "title": "阮郎归·呈郑王十二弟",
+  "canonical_body_sha256": "9bde732d8ba7ef058b46df9a243b864e2b910034a98d79793de08258d5ae6567",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "c9c9135bfd8b6a9b085c94ad215b7f4406a9a051a0600972510e91acd1060bd1",
+    "generated_at": "2026-10-25T09:51:48.636655+00:00",
+    "raw_result_sha256": "4c0387b3fc3a91ed2463cd30de7bbeec8fd3fe33fea6b39df9e87f6a3650339d",
+    "batch_run": "batch-00056-c9c9135bfd8b-igmcndjf",
+    "original_sources": [
+      {
+        "title": "阮郎归·呈郑王十二弟·原文底本",
+        "url": "https://haitang.app/works/90085",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "东风吹皱水面，夕阳贴着山头，春天到来后，总是这样闲闲度过。落花散乱满地，酒宴已近尾声，笙歌声仿佛浮荡在醉梦之间。",
+    "春日的一觉醒来，傍晚的妆容已经残乱，没有人来整理那乌黑的发髻。留恋眼前的春光，怜惜青春容颜，黄昏时独自倚着栏杆。"
+  ],
+  "annotations": [
+    {
+      "term": "日衔山",
+      "content": "太阳贴近山头，像被山含住，写日暮景象。"
+    },
+    {
+      "term": "狼藉",
+      "content": "散乱的样子，形容落花遍地。"
+    },
+    {
+      "term": "阑珊",
+      "content": "将尽、衰歇，这里指酒宴或酒兴渐近尾声。"
+    },
+    {
+      "term": "觉",
+      "content": "睡醒。"
+    },
+    {
+      "term": "翠鬟",
+      "content": "乌黑秀美的环形发髻。"
+    },
+    {
+      "term": "朱颜",
+      "content": "红润的容颜，借指青春年华。"
+    }
+  ],
+  "background": "题目表明此词呈给郑王十二弟，正文则以春日宴饮与闺中独处的场景抒情。作品写落花、酒阑、梦醒与黄昏倚栏，包含惜春惜年之意。不能仅据这些词句认定为作者某次生活实录，具体作年及呈赠缘由材料未明。",
+  "appreciation": "上片从东风水面和落日山头写起，春景虽柔美，却已带向晚意味。“落花狼藉酒阑珊”把花事与宴饮同时推向衰歇，笙歌也被罩进醉梦，繁华因而显得虚浮。下片由外界景物移入睡醒后的残妆与翠鬟，“无人”显出冷清，最后落在“独倚阑”的静态身影上。全词以暮色贯串，让春光难留、朱颜易逝的感伤从闲适表面缓缓透出。"
+}

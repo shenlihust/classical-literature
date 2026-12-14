@@ -1,0 +1,64 @@
+{
+  "work_id": "REF-10630e6505f3a932f50c",
+  "version_id": "REF-10630e6505f3a932f50c:v1",
+  "title": "减字木兰花·莺初解语",
+  "canonical_body_sha256": "67440e6bf89e2febdb3f13179fd69884c0bd7ee1db82bfe209eb52cad66312ac",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "a058c9965a4351cf05642ed96f9c186ea4eb86f769d2be710bb5f53b2a2321f9",
+    "generated_at": "2026-10-25T09:37:12.665982+00:00",
+    "raw_result_sha256": "47da97d8869edc2a20616d2d8eea48abc8e9fe6496ebe5418e9bb04acc786129",
+    "batch_run": "batch-00046-a058c9965a43-jkd0jpj1",
+    "original_sources": [
+      {
+        "title": "减字木兰花·莺初解语·原文底本",
+        "url": "https://haitang.app/works/11431",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "黄莺刚开始婉转鸣叫，眼下正是一年中春光最好的时候。细雨滋润得像酥油一般，草色从远处望去隐约泛绿，走近了却又看不出连成一片的绿色。",
+    "不要推辞喝酒，哪怕醉倒也无妨；花开的时候若不去观赏，人很容易就老了。不要等到春天归去，那时红花零乱地坠落，夹杂在绿色的苔藓之间。"
+  ],
+  "annotations": [
+    {
+      "term": "解语",
+      "content": "懂得说话，这里把黄莺初啼写成人开始学语。"
+    },
+    {
+      "term": "酥",
+      "content": "酥油，用来形容春雨滋润柔和。"
+    },
+    {
+      "term": "休辞",
+      "content": "不要推辞。"
+    },
+    {
+      "term": "春回",
+      "content": "春天归去，指春光消逝。"
+    },
+    {
+      "term": "颠倒",
+      "content": "此处形容花朵纷乱坠落、散布的状态。"
+    },
+    {
+      "term": "红英",
+      "content": "红色的花朵。"
+    },
+    {
+      "term": "间",
+      "content": "夹杂、错落其间。"
+    }
+  ],
+  "background": "这首词以早春赏景和劝饮惜春为内容。上片描摹莺声、细雨与初生草色，下片转向花期和年华的短暂。词中融入前人写早春的诗句，形成自然流动的词意。所给题目与正文不足以确认具体写作年月、地点及劝饮对象。",
+  "appreciation": "“莺初解语”从听觉写春，用拟人语气显出新生的活泼；“微雨如酥”接着写滋润之感，草色远近有无的变化则捕捉了早春最细微的视觉经验。下片忽然劝人“休辞醉倒”，由景物转入生活态度。“花不看开人易老”把花期与年华并置，催促及时赏春。结尾预想红花散落绿苔，以鲜明颜色写春归后的零乱，让眼前春好的可贵更加具体。"
+}

@@ -1,0 +1,62 @@
+{
+  "work_id": "SCH-a68ea0267833550d475d",
+  "version_id": "SCH-a68ea0267833550d475d:v1",
+  "title": "前出塞九首（其六）",
+  "canonical_body_sha256": "57f552bd169735663fa2e973edd072082b0784f17bbeb71da423e085e7d9a9cf",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "75647d0e950a6fa098b290a4ff25658579c2e02ab395a3f4ae771847dab421d9",
+    "generated_at": "2026-10-25T08:56:05.474733+00:00",
+    "raw_result_sha256": "d04bfe7c16386ea273511bcd2912b3138738b887bcd3b21f4fa69614feeb83df",
+    "batch_run": "batch-00017-75647d0e950a-6yish54d",
+    "original_sources": [
+      {
+        "title": "前出塞九首（其六）·原文底本",
+        "url": "https://haitang.app/works/11150",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "拉弓就应当拉强劲的弓，用箭就应当用长箭。",
+    "要射倒敌人，应先射倒他的战马；要擒拿敌军，应先擒住他们的首领。",
+    "杀人也应当有所限制，各国本来就各有自己的疆界。",
+    "只要能够制止侵犯，哪里在于多杀伤人命呢！"
+  ],
+  "annotations": [
+    {
+      "term": "挽",
+      "content": "拉开弓。"
+    },
+    {
+      "term": "强",
+      "content": "指需要较大力量才能拉开的硬弓。"
+    },
+    {
+      "term": "王",
+      "content": "指敌方的首领。"
+    },
+    {
+      "term": "列国",
+      "content": "各个国家。"
+    },
+    {
+      "term": "苟",
+      "content": "只要。"
+    },
+    {
+      "term": "侵陵",
+      "content": "侵犯、欺凌，指对别国疆土和人民的侵害。"
+    }
+  ],
+  "background": "本篇是杜甫《前出塞九首》的第六首，以出征作战为题材，通过近似军中经验谈的口吻讨论用兵。正文先讲兵器选择和制敌方法，继而提出战争应有边界，落脚于制止侵犯。所给材料不足以确定本篇的具体写作时间、地点及针对的战事。",
+  "appreciation": "前四句连续使用“当”“先”，语气果断，强弓、长箭、战马和首领组成紧凑的军事画面。“射人先射马，擒贼先擒王”突出抓住关键、迅速制敌的思路。第五句以“亦有限”陡然转折，将对作战效能的讨论引向对杀戮的约束；“列国自有疆”又为这种约束提供疆界依据。结尾用反问收束，明确用兵以制止侵害为目的，使全诗在刚健有力的节奏中显出对生命的珍惜。"
+}

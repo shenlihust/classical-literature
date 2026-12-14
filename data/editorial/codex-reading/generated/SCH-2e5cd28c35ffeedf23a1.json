@@ -1,0 +1,62 @@
+{
+  "work_id": "SCH-2e5cd28c35ffeedf23a1",
+  "version_id": "SCH-2e5cd28c35ffeedf23a1:v1",
+  "title": "房兵曹胡马",
+  "canonical_body_sha256": "ff9f747159326b795a557da18025843bdacf95193a30228c819c7d3657899268",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "46e28a357fe0c091bb9db3adce8c94ecf7fbb65529d49816ccf330a341be68c8",
+    "generated_at": "2026-10-25T08:38:02.982616+00:00",
+    "raw_result_sha256": "b4e45a0aa3a95731384ee6fbc90fac9efdf57677a20f6b675d4cdc43fe7c53a5",
+    "batch_run": "batch-00001-46e28a357fe0-5hrwvc6n",
+    "original_sources": [
+      {
+        "title": "房兵曹胡马·原文底本",
+        "url": "https://haitang.app/works/10988",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "这匹胡马出自以良马闻名的大宛，瘦健的骨架棱角分明，显得格外雄健。",
+    "两只耳朵像削出的竹片一样尖挺，四蹄奔跑轻捷，仿佛有风从蹄间掠过。",
+    "它奔向哪里，再辽阔的地方也能迅速驰过，真可以把生死安危托付给它。",
+    "有这样勇健腾跃的本领，便能纵横驰骋于万里之间。"
+  ],
+  "annotations": [
+    {
+      "term": "胡马",
+      "content": "来自西域等地的马，这里指所咏的骏马。"
+    },
+    {
+      "term": "大宛",
+      "content": "古代西域国名，以出产良马著称。"
+    },
+    {
+      "term": "锋棱",
+      "content": "棱角锐利分明的样子，形容马的骨相劲健。"
+    },
+    {
+      "term": "竹批",
+      "content": "像削劈出的竹片，形容马耳尖锐挺立。"
+    },
+    {
+      "term": "无空阔",
+      "content": "广阔的路程在它奔驰之下仿佛不成距离，突出奔跑迅疾。"
+    },
+    {
+      "term": "骁腾",
+      "content": "勇健而善于奔驰腾跃。"
+    }
+  ],
+  "background": "题目点出这是一首咏房兵曹所拥有的胡马的诗。“兵曹”是官职称谓，正文未交代此人的具体身份经历。全诗采用五言律诗形式，从马的骨相、耳形和步态写到可托生死的品格，并借万里驰骋展开昂扬的想象。",
+  "appreciation": "开头以“大宛”点出良种，以“锋棱瘦骨”突出筋骨力量，写瘦而不写弱。颔联将静态的双耳与动态的四蹄并置，“竹批”显其挺拔，“风入”显其轻快，寥寥数笔便使骏马跃然眼前。后半由外形转向能力和可靠性，“托死生”使赞美超出速度本身，带上对忠勇品质的肯定。末句“万里可横行”将空间推远，也让咏马之笔包含奋发有为的胸襟。"
+}

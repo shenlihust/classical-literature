@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-1fc59f1c63509527ba74",
+  "version_id": "REF-1fc59f1c63509527ba74:v1",
+  "title": "点绛唇·红杏飘香",
+  "canonical_body_sha256": "42ddf9dec24a4d7172c1b76a7a69c222ce51fcf9c1354bfd41e1f35a96e2f684",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "623e89426f6d89b50edcfdca00040572966e9a04bff65574b49c6ff97ae0bc30",
+    "generated_at": "2026-10-25T09:56:49.993376+00:00",
+    "raw_result_sha256": "45b4d11a3cd54892ce302375bf2bc2db6cd98d37bdd1f2c84ba9d476058e7963",
+    "batch_run": "batch-00061-623e89426f6d-xymd5ct7",
+    "original_sources": [
+      {
+        "title": "点绛唇·红杏飘香·原文底本",
+        "url": "https://haitang.app/works/12072",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "红杏散发着香气，翠绿的柳枝笼着烟霭，垂下一缕缕轻柔的枝条。水边朱红门户的人家，把帘幕全都卷起，迎着黄昏的细雨。",
+    "烛光在风中摇曳，枕上满是伤春的愁绪。想归去却不能归去，那华美的楼阁究竟在哪里？芳草连绵，迷蒙了归去的道路。"
+  ],
+  "annotations": [
+    {
+      "term": "烟翠",
+      "content": "烟霭笼罩中的翠绿色，形容柳色朦胧。"
+    },
+    {
+      "term": "轻缕",
+      "content": "轻细如丝的柳条。"
+    },
+    {
+      "term": "朱户",
+      "content": "朱红色的门户，这里指水边的人家。"
+    },
+    {
+      "term": "伤春",
+      "content": "因春景、春光流逝而触发感伤。"
+    },
+    {
+      "term": "凤楼",
+      "content": "华美的楼阁，在词中是心中眷恋而难以归到的居处。"
+    }
+  ],
+  "background": "这首词以红杏、烟柳和黄昏雨构成春日水边景象，下片转入烛下独卧、欲归不得的内心世界。它借伤春书写对远处居所或所念之人的眷恋。材料没有明确人物关系及写作地点，也不足以确定具体作年。",
+  "appreciation": "上片的“飘香”“拖轻缕”使春景兼有香气、色泽与柔缓姿态，水边朱户又添入人的生活气息。黄昏雨承接烟柳的迷蒙，也为下片情绪转暗作铺垫。“烛影摇风”把视线收进室内，“一枕”将广阔春景压缩为独卧者无法排遣的愁绪。末尾“归不去”直露心事，“凤楼何处”进一步写出距离与迷惘，芳草既是眼前春色，又成为归路难辨的情感投影。"
+}

@@ -1,0 +1,56 @@
+{
+  "work_id": "SCH-489172197541e5135833",
+  "version_id": "SCH-489172197541e5135833:v1",
+  "title": "村居",
+  "canonical_body_sha256": "f500c1938709c9420719514191433b6cde57e0cf20cc73ffd61cbbf49dc97340",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "b34452bc7723bfeb504d0246b42128d5d0202718921b4f59e6442a36c4476e8e",
+    "generated_at": "2026-10-25T08:37:37.884619+00:00",
+    "raw_result_sha256": "7ecbb4458aebb1f207e499407f1cbf8e91516996d7d4e6c4674d2305c9b64bb6",
+    "batch_run": "batch-00004-b34452bc7723-i43u3x1r",
+    "original_sources": [
+      {
+        "title": "村居·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "农历二月，青草生长，黄莺飞翔；堤岸上的杨柳轻拂，仿佛陶醉在春日的烟霭里。",
+    "孩子们放学后早早回到家，赶忙趁着东风放起风筝。"
+  ],
+  "annotations": [
+    {
+      "term": "二月天",
+      "content": "农历二月的春日。"
+    },
+    {
+      "term": "拂堤杨柳",
+      "content": "枝条低垂、轻轻拂着堤岸的杨柳。"
+    },
+    {
+      "term": "春烟",
+      "content": "春天水边朦胧如烟的雾气。"
+    },
+    {
+      "term": "散学",
+      "content": "放学，结束当天的学习。"
+    },
+    {
+      "term": "纸鸢",
+      "content": "风筝；鸢是一种鸟，风筝因形状及飞翔姿态而得名。"
+    }
+  ],
+  "background": "高鼎的《村居》是一首描绘乡村春景的七言绝句。诗中以农历二月为时令，先写堤边草木与飞鸟，再写儿童放学后放风筝的活动。题目和正文共同呈现村居生活的明快一面，具体作年、村落位置及写作缘由无法据此确定。",
+  "appreciation": "开篇“草长莺飞”把植物的生长与鸟儿的飞动并列，短短四字便写出春天的活力。“拂”“醉”又使杨柳有了轻柔而沉浸的姿态，将堤岸笼入朦胧春意。后两句由自然景物转向儿童，“归来早”引出“忙趁”，动作衔接紧凑，显出孩子们急切而欢快的心情。东风既承接前面的春景，又成为放纸鸢的条件，使景与人的活动自然相连。"
+}

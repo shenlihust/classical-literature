@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-1f654a0f05c0e5a70eb4",
+  "version_id": "REF-1f654a0f05c0e5a70eb4:v1",
+  "title": "山中杂诗",
+  "canonical_body_sha256": "fd4dcf43a7d0a2dc312df175c14e67b4fbdce64d60e7b4a598dc5222eb2b2fc5",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "15b4dc2d4fd99f8caf4c2452ac4893aeed0d25dc54968b05b629fa2947359380",
+    "generated_at": "2026-10-25T09:56:43.889066+00:00",
+    "raw_result_sha256": "0fe830dc94126581ba9506087dede51ac89dbf501316b2c5a16a36dd9aa6f0cf",
+    "batch_run": "batch-00060-15b4dc2d4fd9-o0gnnlti",
+    "original_sources": [
+      {
+        "title": "山中杂诗·原文底本",
+        "url": "https://haitang.app/works/11772",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "山边可以看见飘来的烟霭，透过竹林的空隙，望见正在西沉的太阳。",
+    "鸟儿朝屋檐上方飞去，云气仿佛从窗子里面飘了出来。"
+  ],
+  "annotations": [
+    {
+      "term": "山际",
+      "content": "山边，山与天空相接的地方。"
+    },
+    {
+      "term": "来烟",
+      "content": "飘来的烟霭，指山间浮动的雾气。"
+    },
+    {
+      "term": "窥",
+      "content": "从缝隙中看，此处指透过竹林看落日。"
+    },
+    {
+      "term": "檐",
+      "content": "屋顶向外伸出的边沿。"
+    },
+    {
+      "term": "窗里出",
+      "content": "云气经过窗前，望去仿佛从窗内飘出，写山居与云雾相近。"
+    }
+  ],
+  "background": "这首短诗以山中居处为观察中心，写傍晚烟霭、竹林落日、檐上飞鸟和窗前云气。题目“杂诗”提示它是即景寄兴的短章，正文着重呈现山居所见，不叙具体事件。写作年月、山居地点及当时生活缘由，材料均未明示。",
+  "appreciation": "四句依次点出烟、日、鸟、云，却由“山际”收近到竹中、屋檐和窗户，使远景渐渐进入居室。“窥”字让落日成为竹隙间的片段，带出观看者的位置；“云从窗里出”则借视角造成轻巧错觉，仿佛房屋已经融进云间。全诗少作修饰，也不直接说心情，仅以烟云流动和鸟儿飞翔表现山居的清幽，让静谧之境始终有轻微而自然的生机。"
+}

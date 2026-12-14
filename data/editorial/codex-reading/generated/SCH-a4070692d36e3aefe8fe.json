@@ -1,0 +1,61 @@
+{
+  "work_id": "SCH-a4070692d36e3aefe8fe",
+  "version_id": "SCH-a4070692d36e3aefe8fe:v1",
+  "title": "长亭送别（端正好）",
+  "canonical_body_sha256": "2f71be8d21d40e665c5108f873d2c43b3d1f2112f2d43af3952165e23f8bd435",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "889a20a029192dd84f9624429368aa6c6cd35a99e1c283be8877d5f2b7c079f9",
+    "generated_at": "2026-10-25T08:57:09.078714+00:00",
+    "raw_result_sha256": "e0ff88217211cf66744a231087f9e2975ec2ec84a89b19b052602c012bf32d19",
+    "batch_run": "batch-00016-889a20a02919-lsjs8w48",
+    "original_sources": [
+      {
+        "title": "长亭送别（端正好）·原文底本",
+        "url": "https://cdn.zizzs.com/zixunzhan/202310/8576844c-2ccb-47fd-be57-54603ad327c7.pdf",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "蓝天上浮着云，地上开着黄菊，西风吹得急，北方的大雁正向南飞。",
+    "清晨，是谁把经霜的树林染得像醉酒的脸一样红？",
+    "原来全是离别之人的眼泪把它染红的。"
+  ],
+  "annotations": [
+    {
+      "term": "黄花",
+      "content": "黄色的菊花，点明秋天的景象。"
+    },
+    {
+      "term": "紧",
+      "content": "急、猛烈，写秋风劲吹。"
+    },
+    {
+      "term": "北雁南飞",
+      "content": "北方的大雁向南迁飞，既写秋令，也牵动离别情绪。"
+    },
+    {
+      "term": "霜林",
+      "content": "经霜后叶色变红的树林。"
+    },
+    {
+      "term": "醉",
+      "content": "以醉酒后的红颜比拟秋林的红色。"
+    },
+    {
+      "term": "离人",
+      "content": "正在经历离别的人。"
+    }
+  ],
+  "background": "这段文字是王实甫杂剧《西厢记》长亭送别场景中的曲词，“端正好”为曲牌。曲中人物借深秋景色抒写离情，所给片段由写景转为设问与自答。这里只能据题目和正文说明送别情境，不能由此确定作品具体写作年月或现实送别地点。",
+  "appreciation": "开篇用短促而整齐的句子铺陈天、地、风、雁，碧色与黄色映照，画面鲜明而空阔。“西风紧”使静景有了逼人的寒意，“北雁南飞”又把视线带向远方，为离别蓄势。接着“谁染”突然设问，将霜林拟作醉颜；末句却把染红树林的力量归于“离人泪”。这一不合常理的想象，使不可计量的悲伤化作满林秋色，景物由眼前所见变成离情的外在形态。"
+}

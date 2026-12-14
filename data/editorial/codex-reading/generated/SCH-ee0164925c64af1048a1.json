@@ -1,0 +1,60 @@
+{
+  "work_id": "SCH-ee0164925c64af1048a1",
+  "version_id": "SCH-ee0164925c64af1048a1:v1",
+  "title": "赤壁",
+  "canonical_body_sha256": "d93bc713860e0c115058289676ef2d2b559cd3900b8705e49a726b1302314f7d",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "4b39dd93dce38686307d37cf962391530d34c71d7ad210717880f7b77baa3525",
+    "generated_at": "2026-10-25T09:14:14.483069+00:00",
+    "raw_result_sha256": "9fa723b6e52d281a234ccf442ed5fb39228f016adcde4c53637f68fc6c5fe6ec",
+    "batch_run": "batch-00029-4b39dd93dce3-926p2ejz",
+    "original_sources": [
+      {
+        "title": "赤壁·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "折断的战戟沉埋在沙里，铁质还没有完全锈蚀；我亲手将它磨洗，认出这是前代战争留下的遗物。",
+    "假如东风没有给周瑜提供便利，那么春意深浓的铜雀台中，恐怕就会关着大乔和小乔了。"
+  ],
+  "annotations": [
+    {
+      "term": "折戟",
+      "content": "折断的戟；戟是古代兵器。"
+    },
+    {
+      "term": "销",
+      "content": "销蚀、锈蚀。"
+    },
+    {
+      "term": "将",
+      "content": "拿、取，用于“自将磨洗”，指亲手拿来磨洗。"
+    },
+    {
+      "term": "周郎",
+      "content": "周瑜，赤壁之战中统率孙权一方军队的重要人物。"
+    },
+    {
+      "term": "铜雀",
+      "content": "铜雀台，曹操所建；这里借指曹操一方的宫台。"
+    },
+    {
+      "term": "二乔",
+      "content": "大乔和小乔，分别为孙策、周瑜之妻；诗中以她们的命运暗示东吴的存亡。"
+    }
+  ],
+  "background": "本篇借赤壁旧战场的遗物引发咏史议论。正文先写拾取、磨洗折戟，再设想东风若未助周瑜，战争及人物命运可能如何改变。它着重呈现诗人的历史感想，并非战争经过的记述；具体凭吊地点和写作年月，所给材料不能确定。",
+  "appreciation": "前两句把宏大的历史压缩到一件“折戟”上。“沉沙”写岁月埋没，“铁未销”又使往事仍有可触摸的痕迹，磨洗辨认的动作自然引出追想。后两句不正面铺写大战，而以“东风不与”的假设改变历史走向，再将后果落在“锁二乔”的具体画面中。由器物到战局，再到人物命运，诗意层层放大；对成败机缘的追问，也使怀古带有不甘只以结果评人的意味。"
+}

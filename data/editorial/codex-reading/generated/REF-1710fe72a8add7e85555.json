@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-1710fe72a8add7e85555",
+  "version_id": "REF-1710fe72a8add7e85555:v1",
+  "title": "蝶恋花",
+  "canonical_body_sha256": "910943370c202b582c023901516a4364c8d555b557bc4cfb04cf880d03eaab4c",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "f3c7caa0f779ec055ee9743cb9512de55f5ae67cb619ee5dd5b0afdffa1d826b",
+    "generated_at": "2026-10-25T09:43:43.049167+00:00",
+    "raw_result_sha256": "9093ad6bb7f5722213132bd7ceed2d3a0e8e750e26f3252b0fa6b6bb282373c8",
+    "batch_run": "batch-00051-f3c7caa0f779-kf4g_tfm",
+    "original_sources": [
+      {
+        "title": "蝶恋花·原文底本",
+        "url": "https://haitang.app/works/336870",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "窗外的绿荫又增添了多少啊，只剩下鲜红的樱桃，还像把最后一点春红挽留着。幼莺都已长大，却没有一声啼叫，只飞过来衔走了樱桃。",
+    "我坐着看画梁上的双燕哺育雏燕，它们呢喃低语，仿佛在怜惜人的年华迟暮。其实只是我自己在这样想，它们并不参与人的心事；人世间的人，总被自己的思虑耽误。"
+  ],
+  "annotations": [
+    {
+      "term": "朱樱",
+      "content": "红熟的樱桃。"
+    },
+    {
+      "term": "残红",
+      "content": "将尽的春日红色，这里借樱桃的红色牵连惜春之意。"
+    },
+    {
+      "term": "老尽莺雏",
+      "content": "幼莺都已经长成，暗示时光推移。"
+    },
+    {
+      "term": "乳",
+      "content": "哺育雏鸟。"
+    },
+    {
+      "term": "迟暮",
+      "content": "年岁渐老、生命进入晚境。"
+    },
+    {
+      "term": "渠不与",
+      "content": "它们并不参与；“渠”指燕子，“与”指参与、相关。"
+    }
+  ],
+  "background": "这首词以窗前观鸟为线索，写绿荫渐浓、樱桃成熟、幼鸟长大与双燕育雏的日常景象。词人由季节变化想到自身迟暮，又反省把个人心事投向鸟语的做法。具体写作时间和触发感慨的人事经历，所给材料无法确定。",
+  "appreciation": "上片从绿阴增加写到春红将尽，“系”字将樱桃写成挽留春色的纽结；但鸟儿随即衔走樱桃，这点挽留也落空。幼莺长成、燕子育雏，都以生命的自然进展暗示时间流逝。下片先说燕语“似惜人迟暮”，把自己的感伤寄托给鸟；旋即以“自是”翻转，承认这种怜惜出于自身思量。结尾由观物转为自省，使惜春伤老之外，又添上对人为何困于思虑的清醒追问。"
+}

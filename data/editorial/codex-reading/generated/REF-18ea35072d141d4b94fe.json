@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-18ea35072d141d4b94fe",
+  "version_id": "REF-18ea35072d141d4b94fe:v1",
+  "title": "对酒",
+  "canonical_body_sha256": "52f81098aa88a2d7a0b6ca5747c407c64ae1e94d4e41ac9b982e5bd28025603e",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "b49844e3a5eb25b1be5bb94eac4c92fc1e8f3f780a2b9ac5f5c54d1af86a89c0",
+    "generated_at": "2026-10-25T09:47:17.950076+00:00",
+    "raw_result_sha256": "4f17f5513f79f9fb59d3888bea2cf44c9503f2d20cd576e1f88ac214d6a98457",
+    "batch_run": "batch-00053-b49844e3a5eb-5rcmc6_e",
+    "original_sources": [
+      {
+        "title": "对酒·原文底本",
+        "url": "https://haitang.app/works/11397",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "在蜗牛角那么狭小的天地里，究竟有什么值得争夺呢？我们不过把这一生暂寄在石头碰击出的火光般短促的时间里。",
+    "无论贫穷还是富贵，姑且都让自己过得快乐些；不肯开口一笑，才是痴人啊。"
+  ],
+  "annotations": [
+    {
+      "term": "蜗牛角",
+      "content": "蜗牛触角；借用在蜗角上争战的寓言，形容所争的地盘与利益极其渺小。"
+    },
+    {
+      "term": "石火",
+      "content": "击石时迸出的火星，借喻人生短促。"
+    },
+    {
+      "term": "寄此身",
+      "content": "把自身暂时寄托于世，含有生命短暂的感慨。"
+    },
+    {
+      "term": "随贫随富",
+      "content": "无论身处贫穷还是富足的境况。"
+    },
+    {
+      "term": "痴人",
+      "content": "想不开、不能领会自得之道的人。"
+    }
+  ],
+  "background": "《对酒》从饮酒时的感慨写到处世态度，以蜗角和石火比照世间争夺与人生长短。诗中没有叙述具体酒宴，而以问答般的口吻劝人随境自适。所给题文不足以确定作年及触发感慨的具体事件。",
+  "appreciation": "首联同时缩小空间、压短时间：“蜗牛角”让人看见争夺对象的微小，“石火光”则使一生显得倏忽。反问“争何事”因而不是空泛劝诫，而有鲜明意象支撑。次联从认识转向选择，以“随贫随富”包举不同处境，把快乐的可能交还个人。“且”字留有暂时排遣的意味，末句又用“痴人”的诙谐口气收束。全诗将生命有限的感慨化为开口一笑的劝慰，语调浅近，意味却有转折。"
+}

@@ -1,0 +1,56 @@
+{
+  "work_id": "SCH-c77234bfa07293e1b409",
+  "version_id": "SCH-c77234bfa07293e1b409:v1",
+  "title": "遗爱寺",
+  "canonical_body_sha256": "484817a162d4ac6021cd209e4951a9e8da7536bc11ae0239cb926f11e9851ae9",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "9d9ed9a530d256c7bec6332b2d63ecd72f95deec735a493b96bd0bb260962ce1",
+    "generated_at": "2026-10-25T09:03:27.183609+00:00",
+    "raw_result_sha256": "cacd278edb9f68e18f79100c6c99c27c6bc5f542ac1247df7e4ff62a29fb5fae",
+    "batch_run": "batch-00023-9d9ed9a530d2-bq552xyf",
+    "original_sources": [
+      {
+        "title": "遗爱寺·原文底本",
+        "url": "https://haitang.app/works/635557",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "我把玩着石头，靠近溪水坐下；又为寻赏花朵，绕着寺院行走。",
+    "不时听见鸟儿鸣叫，走到哪里，都能听见泉水流淌的声音。"
+  ],
+  "annotations": [
+    {
+      "term": "弄石",
+      "content": "把玩、赏玩石头，表现游赏时的闲适。"
+    },
+    {
+      "term": "临溪",
+      "content": "靠近溪水，在溪水旁边。"
+    },
+    {
+      "term": "寻花",
+      "content": "寻找花朵，沿路赏花。"
+    },
+    {
+      "term": "鸟语",
+      "content": "鸟儿的鸣叫声。"
+    },
+    {
+      "term": "处处",
+      "content": "所到的各处，突出泉声在寺院周围随处可闻。"
+    }
+  ],
+  "background": "这首五言绝句以遗爱寺为游赏对象，描写诗人在溪旁赏石、绕寺寻花以及倾听鸟鸣泉声的经历。正文着重记录片刻游兴与环境感受，没有展开寺院沿革或个人遭际，因此具体游寺时间及相关背景无法仅凭材料确定。",
+  "appreciation": "前两句连用“弄”“临”“寻”“绕”，把游赏写成随兴展开的动作：先在溪边坐下，再绕寺行走，步调从容。后两句由人的活动转向耳中的声响，“时时”写鸟鸣间歇传来，“处处”写泉声随行可闻，分别从时间与空间扩展景境。诗中没有直接说幽静快乐，却让鸟语与泉声陪伴游人，使寺院的清幽富有生机，也让赏石寻花的闲情在声音中延续。"
+}

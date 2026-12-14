@@ -1,0 +1,64 @@
+{
+  "work_id": "REF-1f35b749607185ec63bc",
+  "version_id": "REF-1f35b749607185ec63bc:v1",
+  "title": "燕归梁",
+  "canonical_body_sha256": "35c38427b25b50a55fa4b93c11f01a5623e566e3ef6d762722e2091d7733f1c5",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "15b4dc2d4fd99f8caf4c2452ac4893aeed0d25dc54968b05b629fa2947359380",
+    "generated_at": "2026-10-25T09:56:43.888474+00:00",
+    "raw_result_sha256": "537f15c029c71a480b12d7df0a59aea3946ec92c9e940a6a3362ebf114adc66f",
+    "batch_run": "batch-00060-15b4dc2d4fd9-o0gnnlti",
+    "original_sources": [
+      {
+        "title": "燕归梁·原文底本",
+        "url": "https://haitang.app/works/610395",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "风吹动红藤，绣帘卷起。我懒得拿起镜子。太阳已经高了，什么时候才有心情梳洗呢？只把纤细的双手伸进金盆，拨弄盆里的水。",
+    "云一般的发髻任它松垂，头上的残花颜色也淡了；虽然仍带娇媚，人却瘦得厉害。离别的愁情又加上隔夜未消的酒意，只弄得自己病恹恹、无精打采。"
+  ],
+  "annotations": [
+    {
+      "term": "宝鉴",
+      "content": "镜子，带有华美意味的称呼。"
+    },
+    {
+      "term": "忺",
+      "content": "高兴、愿意，此处指有心情梳洗。"
+    },
+    {
+      "term": "纤纤",
+      "content": "细而柔美，此处代指女子的双手。"
+    },
+    {
+      "term": "谩亸",
+      "content": "任由松弛下垂，写发髻未经整理。"
+    },
+    {
+      "term": "瘦岩岩",
+      "content": "形容身体十分消瘦。"
+    },
+    {
+      "term": "宿酲",
+      "content": "前一夜饮酒后尚未消退的醉意与不适。"
+    },
+    {
+      "term": "病厌厌",
+      "content": "病弱无力、精神不振的样子。"
+    }
+  ],
+  "background": "这首词描写一位女子离别后的晨间情态，场景集中在帘幕、镜台与金盆之间。她迟迟无心梳洗，身体消瘦，又受宿酒困扰，离情通过日常举止显露。题目仅为词牌，不能据此确认人物身份、离别对象或作者具体的写作契机。",
+  "appreciation": "词从风动帘卷写起，外物轻轻活动，女子却“慵拈”宝镜，动静之间显出意兴低落。“日高”交代时间已晚，“几时忺”仍不肯落实梳洗，最后只剩弄水的小动作，把心不在焉写得细致。下片由发髻、残花移向消瘦的身体，逐层展示憔悴。直到“离情”与“宿酲”才点明原因，使前面的懒散都获得解释，结尾的病态也因此具有具体的情感重量。"
+}

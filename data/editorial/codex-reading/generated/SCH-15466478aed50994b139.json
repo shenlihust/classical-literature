@@ -1,0 +1,59 @@
+{
+  "work_id": "SCH-15466478aed50994b139",
+  "version_id": "SCH-15466478aed50994b139:v1",
+  "title": "奉和令公绿野堂种花",
+  "canonical_body_sha256": "86237a1588ac19eaca4921b0df31fc327e97bef57b986b5f9badf70267d18c28",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "3eed71c12a30af2cbe943676efde09d885006665f1aa69991c492e052dd40d96",
+    "generated_at": "2026-10-25T08:16:34.571917+00:00",
+    "raw_result_sha256": "1e167fb3ab7efdd1d519c2fc9a9f0b32716711fd9cc14c662121055f87bbaeb9",
+    "original_sources": [
+      {
+        "title": "奉和令公绿野堂种花·原文底本",
+        "url": "https://haitang.app/works/79597",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "绿野堂建成开敞，尽得自然景物的美好；过路的人指着说，这就是令公的家。",
+    "令公培养、提携的人才已经遍布天下，又何必在堂前另外栽种花木呢？"
+  ],
+  "annotations": [
+    {
+      "term": "绿野堂",
+      "content": "题目及诗中所咏的堂舍名称。"
+    },
+    {
+      "term": "占",
+      "content": "占有、尽得，这里赞美堂舍汇聚了美好景致。"
+    },
+    {
+      "term": "物华",
+      "content": "自然景物的美好风光。"
+    },
+    {
+      "term": "令公",
+      "content": "对所奉和者的尊称。"
+    },
+    {
+      "term": "桃李",
+      "content": "本指桃树、李树，这里比喻所培养和提携的人才，同时照应种花的题目。"
+    },
+    {
+      "term": "何用",
+      "content": "何必、哪里还需要。"
+    }
+  ],
+  "background": "这是一首因绿野堂种花而作的奉和诗。“奉和”表明诗人与对方唱和应答，正文以堂舍景致引出对主人育才之功的赞美。所给材料没有写明令公姓名、具体官职及唱和时间，因此不据题外知识补定受赠者身份与写作年月。",
+  "appreciation": "首句从绿野堂的风光写起，“占物华”把堂舍与自然佳景相连；次句借路人指点，写出主人声望。后两句忽由眼前花木转向“桃李满天下”，把植物名称变成人才的比喻，也把私人园圃扩展为天下范围。结句“何用”是带着赞意的反问：既有育才之盛，堂前种花便可轻轻带过。全诗紧扣种花题意完成转折，使颂扬通过双关和诙谐口吻自然传出。"
+}

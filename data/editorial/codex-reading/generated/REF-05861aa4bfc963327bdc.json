@@ -1,0 +1,55 @@
+{
+  "work_id": "REF-05861aa4bfc963327bdc",
+  "version_id": "REF-05861aa4bfc963327bdc:v1",
+  "title": "兵要",
+  "canonical_body_sha256": "f480d5c9feed1c9724da4edc6070b69327c8f6a8ae834ef03b2c04ee9c18e2c4",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "cb4d2423fe323146936a7998050a6f0fecce4507365f97634215c7fd8851759a",
+    "generated_at": "2026-10-25T09:22:39.008315+00:00",
+    "raw_result_sha256": "29ad4c54bea860a8011f22e6e6dbd360f6bdde5f5a40edaaf9d4427b89246431",
+    "batch_run": "batch-00035-cb4d2423fe32-a44stg5m",
+    "original_sources": [
+      {
+        "title": "兵要·原文底本",
+        "url": "https://haitang.app/works/640784",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "人拥有忠诚，就像鱼儿拥有可以生存的深水。鱼儿离开水就会死，人失去忠诚就会遭遇祸患。因此，优秀的将领要坚守忠诚，确立志向，从而使名声传扬。"
+  ],
+  "annotations": [
+    {
+      "term": "忠",
+      "content": "忠诚尽责的品德，是文中认为将领应坚守的根本。"
+    },
+    {
+      "term": "渊",
+      "content": "深水、深潭，指鱼儿赖以生存的环境。"
+    },
+    {
+      "term": "凶",
+      "content": "遭遇祸患，陷入不利结局。"
+    },
+    {
+      "term": "守之",
+      "content": "坚守它，“之”指前文所说的忠诚。"
+    },
+    {
+      "term": "志立",
+      "content": "志向确立，立身行事有了坚定方向。"
+    }
+  ],
+  "background": "这段文字题为《兵要》，以将领的品德修养为论述对象，把忠诚视作立志扬名的基础。它不谈阵法与战术，而通过鱼水关系说明从军者的立身原则。所给材料仅署诸葛亮，未提供篇章出处及成文背景，无法进一步确定。",
+  "appreciation": "短文先用“人之忠”与“鱼之有渊”建立对应，把抽象品德转化为生存所依赖的具体条件。接着“鱼失水则死，人失忠则凶”采用整齐的对举，从正面的依存关系推进到失去根本的严重后果。最后以“故”转出结论，将论述落实到“良将”，由守忠、立志而至扬名。全段语言简短，论证集中，强调军事人物的成就应从内在操守建立起来。"
+}

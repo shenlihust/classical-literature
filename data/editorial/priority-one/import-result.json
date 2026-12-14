@@ -1,0 +1,161 @@
+{
+  "status": "applied",
+  "added_works": 24,
+  "added_authors": 10,
+  "added_people": 11,
+  "confucius_relations": [
+    "SCH-0c48d4d2904a4a8d4c90",
+    "SCH-ad8b67fcd8503ed02f6f",
+    "SCH-e57a3009b128ce729a23"
+  ],
+  "decisions": [
+    {
+      "title": "行宫",
+      "state": "selected",
+      "work_id": "P1-687bb3cfc505c7b90c26"
+    },
+    {
+      "title": "遣悲怀·其一",
+      "state": "selected",
+      "work_id": "P1-ddaf68350bc9ea277e3a"
+    },
+    {
+      "title": "遣悲怀·其二",
+      "state": "selected",
+      "work_id": "P1-207325b8fde3eef86044"
+    },
+    {
+      "title": "遣悲怀·其三",
+      "state": "selected",
+      "work_id": "P1-850985ad1105e0cf5ddd"
+    },
+    {
+      "title": "临江仙·梦后楼台高锁",
+      "state": "selected",
+      "work_id": "P1-4776d258e7220cec5325"
+    },
+    {
+      "title": "鹧鸪天·彩袖殷勤捧玉钟",
+      "state": "selected",
+      "work_id": "P1-140a9d01759aeea24177"
+    },
+    {
+      "title": "清平乐·留人不住",
+      "state": "selected",
+      "work_id": "P1-a5c8325ee3d68af17f15"
+    },
+    {
+      "title": "墨池记",
+      "state": "selected",
+      "work_id": "P1-4677fb561c4016d8202e"
+    },
+    {
+      "title": "寄欧阳舍人书",
+      "state": "selected",
+      "work_id": "P1-bab16c0be89cf64bb1c7"
+    },
+    {
+      "title": "赠黎安二生序",
+      "state": "selected",
+      "work_id": "P1-d98e1ea865d6ca86d927"
+    },
+    {
+      "title": "天净沙·秋",
+      "state": "selected",
+      "work_id": "P1-242b22657763909012f4"
+    },
+    {
+      "title": "望月怀远",
+      "state": "selected",
+      "work_id": "P1-eaf8571501e68eadce5c"
+    },
+    {
+      "title": "感遇·兰叶春葳蕤",
+      "state": "selected",
+      "work_id": "P1-8240d3f62efc57763e2f"
+    },
+    {
+      "title": "感遇·幽林归独卧",
+      "state": "selected",
+      "work_id": "P1-6142554a8afad96b8b71"
+    },
+    {
+      "title": "感遇·江南有丹橘",
+      "state": "selected",
+      "work_id": "P1-adaf422a0d518349aa60"
+    },
+    {
+      "title": "感遇·孤鸿海上来",
+      "state": "selected",
+      "work_id": "P1-f0d828a04f67bd4b3016"
+    },
+    {
+      "title": "卜算子·我住长江头",
+      "state": "selected",
+      "work_id": "P1-7264c0ad5c38e5904a36"
+    },
+    {
+      "title": "青玉案·凌波不过横塘路",
+      "state": "selected",
+      "work_id": "P1-b7526811593f4884879e"
+    },
+    {
+      "title": "卖柑者言",
+      "state": "selected",
+      "work_id": "P1-d61f2ebe0ea9e2213665"
+    },
+    {
+      "title": "徐文长传",
+      "state": "selected",
+      "work_id": "P1-159947bec7c5bbd8f40e"
+    },
+    {
+      "title": "五人墓碑记",
+      "state": "selected",
+      "work_id": "P1-f239ab0eda88071c900a"
+    },
+    {
+      "title": "秋夜曲",
+      "state": "selected",
+      "work_id": "P1-8b38bb6c71493c2cc3ad"
+    },
+    {
+      "title": "哥舒歌",
+      "state": "selected",
+      "work_id": "P1-0c5f8fe7808fedd38a16"
+    },
+    {
+      "title": "杂诗·近寒食雨草萋萋",
+      "state": "selected",
+      "work_id": "P1-8499a11440bc77f29647"
+    }
+  ],
+  "existing_rows_preserved": true,
+  "target": {
+    "host": "127.0.0.1",
+    "port": 5433,
+    "database": "classical_literature",
+    "schema": "public"
+  },
+  "after_counts": {
+    "person": 157,
+    "author_profile": 155,
+    "work": 3434,
+    "work_version": 3434
+  },
+  "author_work_counts": {
+    "元稹": 4,
+    "晏几道": 3,
+    "曾巩": 3,
+    "白朴": 1,
+    "张九龄": 5,
+    "李之仪": 1,
+    "贺铸": 1,
+    "刘基": 1,
+    "袁宏道": 1,
+    "张溥": 1
+  },
+  "readback_verified": true,
+  "idempotent_verified": true,
+  "published_works": 0
+}

@@ -1,0 +1,68 @@
+{
+  "work_id": "REF-20fe4147cdf9d35bf417",
+  "version_id": "REF-20fe4147cdf9d35bf417:v1",
+  "title": "鹧鸪天",
+  "canonical_body_sha256": "57d764342b51ea7bce921b3a40e7e55d86a8c47054371695f69c7dc08b44e5b6",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "7bdb111a2103f0b71be87264c55f22c9ea2afeffe2c592bff98d9335539d09dc",
+    "generated_at": "2026-10-25T09:57:39.855163+00:00",
+    "raw_result_sha256": "e7421a444c9b55929903afd4f5b7bb67288fee8bdddf69588553775cd588f9e4",
+    "batch_run": "batch-00062-7bdb111a2103-lb9z1jzl",
+    "original_sources": [
+      {
+        "title": "鹧鸪天·原文底本",
+        "url": "https://haitang.app/works/485867",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "你原是京城洛邑间风姿无双的人，为何像随风飘散的柳絮，流落到了溪边渡口？浅浅的鞋口露出鸦头袜，一看便知道你有凌波而行般轻盈缥缈的身姿。",
+    "红润的面庞才露笑意，青黛的眉头却常常紧蹙；这可爱又可怜的春天，你能与谁一同度过？惯于成双的鸳鸯，哪里习惯独自栖宿？你的倩影仿佛化成了西楼上的一缕轻云。"
+  ],
+  "annotations": [
+    {
+      "term": "京洛",
+      "content": "京城与洛阳，词中泛指繁华都会。"
+    },
+    {
+      "term": "风絮",
+      "content": "随风飘荡的柳絮，比喻人物漂泊无依。"
+    },
+    {
+      "term": "溪津",
+      "content": "溪边的渡口。"
+    },
+    {
+      "term": "鸦头袜",
+      "content": "即丫头袜，袜头分叉的袜子。"
+    },
+    {
+      "term": "凌波",
+      "content": "踏波而行，借洛神的形象赞美女子体态轻盈。"
+    },
+    {
+      "term": "红乍笑",
+      "content": "以红指女子红润的面容，写她偶然露出笑意。"
+    },
+    {
+      "term": "绿长颦",
+      "content": "以绿指青黛眉色，写女子经常皱眉含愁。"
+    },
+    {
+      "term": "可怜",
+      "content": "可爱、值得怜惜，兼含春光与人物处境令人伤感之意。"
+    }
+  ],
+  "background": "本篇借《鹧鸪天》词调描写一位风姿出众而身世飘零的女子。正文以京洛与溪津对照其处境，再从服饰、步态写到笑颦和孤独，带有怜惜意味。所写人物的姓名、身份及与作者的关系均未明确，不能仅凭形象与典故加以落实。",
+  "appreciation": "“绝代人”极写风姿，“风絮落溪津”随即转出飘零处境，赞美之中已含怜惜。鞋袜的细节把视线落到足下，“凌波”又将具体身姿提升为缥缈的美感。下片“乍”与“长”对照，显示笑容短暂、愁眉常在；“与谁同度”由外貌进入无人相伴的内心。结尾用鸳鸯独宿强化失偶之感，再化为西楼轻云，人物由清晰可见转为难以把握，留下惆怅余韵。"
+}

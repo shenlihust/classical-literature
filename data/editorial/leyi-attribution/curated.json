@@ -1,0 +1,44 @@
+{
+  "checked_on": "2026-10-28",
+  "work_id": "REF-b767af23b3651ec47da8",
+  "work_title": "战国策·乐毅报燕王书",
+  "body_sha256": "7422b7150cfc227c7ece117aba19e088992c0ba322e5fef04a9ff1ff8d78ad31",
+  "compiler_id": "school-author:44c0fd6bda3a6745690d00b6",
+  "person": {
+    "name": "乐毅",
+    "dynasty": "战国",
+    "aliases": [],
+    "biography": "乐毅，战国时将领。曾以魏使身份入燕，为燕昭王任用，率联合军攻齐，后因燕惠王疑忌而奔赵，获封望诸君。传世《报燕王书》以他的口吻答复燕惠王，原文见于后世汇编，具体文字与传本仍须校考。",
+    "style": "《报燕王书》以书信申说出处和君臣关系，援引历史事例，层层阐明立场。",
+    "is_author": true,
+    "birth": null,
+    "death": null,
+    "source_note": "传统署名为草稿，古代史书传文不能视为现存原件；生卒确年未核定。望诸君、昌国君是封号，未作为唯一人物标识。",
+    "source": {
+      "page": "战国策·燕策二",
+      "revision": 2458645,
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2458645",
+      "locator": "燕策二·昌国君乐毅为燕昭王合五国之兵而攻齐",
+      "html_sha256": "e4a2d59a5543f8242dd7b2c30a34ed47636d7a2148dbfb26748cf4e2cf7bfc98"
+    },
+    "supporting_sources": [
+      {
+        "page": "史记·乐毅列传",
+        "revision": 11688152,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11688152",
+        "locator": "卷八十·乐毅列传",
+        "html_sha256": "c86fb53fdf74a5e9779355b854b7c5de319ee95b708cca1787ea9dfe045e1143"
+      },
+      {
+        "page": "国家图书馆出版社·战国策版本说明",
+        "revision": "2026-10-28",
+        "url": "https://www.nlcpress.com/ProductView.aspx?Id=13019",
+        "locator": "前言·刘向校定与高诱注姚宏校本",
+        "html_sha256": null
+      }
+    ]
+  },
+  "author_note": "本篇书信传统署乐毅；《战国策》和《史记》均传其书，但文字有异，不能据传文断定现存原件或完全等同亲笔。",
+  "compiler_note": "刘向为《战国策》的西汉校订编纂者；书信传统署乐毅，不能据选本编纂者姓名认定刘向为这封信的写作者。",
+  "source_review": "已有海棠底本只收书信正文；《古文观止》所选另有史传引言，与已有书信归一化相似度约98.6%。《战国策》燕策二和《史记》乐毅列传均存传文，底本和异文不相同。本次只核对关系，保留已有正文及版本。"
+}

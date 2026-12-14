@@ -1,0 +1,68 @@
+{
+  "work_id": "SCH-9e15ff533eedcb02388f",
+  "version_id": "SCH-9e15ff533eedcb02388f:v1",
+  "title": "渔家傲·天接云涛连晓雾",
+  "canonical_body_sha256": "0ff4ad41bfc97d446109da75d5cae0923df20f95d48264b37514e1b155d0f71e",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "930a0cc671cd3006bc9cb2ab805c096018bc84d6976d04a5928f28b14d846a81",
+    "generated_at": "2026-10-25T08:55:04.013751+00:00",
+    "raw_result_sha256": "32ae7c920192fb575a41780749984bdee4f440d38da1a919ee23eade2197e8e1",
+    "batch_run": "batch-00014-930a0cc671cd-g0two0_6",
+    "original_sources": [
+      {
+        "title": "渔家傲·天接云涛连晓雾·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "天空连接着波涛般的云层，又连着清晨的雾气；银河仿佛就要转动，无数船帆像在飞舞。",
+    "恍惚间，我的梦魂仿佛回到了天帝居住的地方。",
+    "我听见天帝的话语，他关切地问我，要回到哪里去。",
+    "我回答说：路途漫长，可叹天色已晚；我学习作诗，也只是徒然写出一些惊人的句子。",
+    "九万里高空中，大鹏正乘着强风奋起高飞。",
+    "风啊，不要停下来，把我的小船吹送到海上的三座仙山去吧！"
+  ],
+  "annotations": [
+    {
+      "term": "云涛",
+      "content": "像波涛一样翻涌的云层。"
+    },
+    {
+      "term": "星河",
+      "content": "银河。"
+    },
+    {
+      "term": "帝所",
+      "content": "天帝居住的地方。"
+    },
+    {
+      "term": "谩有",
+      "content": "徒然有、空有，表达才华无法实现愿望的感慨。"
+    },
+    {
+      "term": "鹏正举",
+      "content": "大鹏正在奋起高飞，化用大鹏乘风上升九万里的寓言。"
+    },
+    {
+      "term": "蓬舟",
+      "content": "像飞蓬一样轻的小船，突出随风远举的轻快。"
+    },
+    {
+      "term": "三山",
+      "content": "传说中的蓬莱、方丈、瀛洲三座海上仙山，这里是向往的理想去处。"
+    }
+  ],
+  "background": "这首词以海天相接的梦境展开，让抒情者与天帝对话，再借大鹏、仙山等想象表达对远方归宿的追寻。它将身世感慨融入壮阔奇幻的场景。所给正文未交代梦境对应的具体经历，不能确定作年或现实行程。",
+  "appreciation": "开篇“接”“连”将天、云、雾贯通，“转”“舞”又使银河与千帆一齐流动，梦境由此具有开阔而强烈的动势。天帝“殷勤”发问，为抒情者倾诉打开空间。“路长”“日暮”写追寻的艰难，“谩有惊人句”则把失望落在才华不能济世的感受上。情绪并未停在叹息：大鹏乘风的形象突然振起，末尾直接呼风不住，请它送舟至三山。全词从壮景进入苦闷，再转向主动追求理想归宿，收束得昂扬有力。"
+}

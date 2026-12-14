@@ -1,0 +1,66 @@
+{
+  "work_id": "SCH-74e66115b26a1e095b33",
+  "version_id": "SCH-74e66115b26a1e095b33:v1",
+  "title": "野望",
+  "canonical_body_sha256": "390e407d4ded73cd6d83ce535dd16fee91b5ebcd3a41e8be273a675e0f34c6f8",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "7961b007ce938f6ca0e45f317d80241873c5cfedc516d859a62a9fbdde9fdc62",
+    "generated_at": "2026-10-25T08:47:14.703901+00:00",
+    "raw_result_sha256": "4df4a125f3562b5b49d25595b2a756ce0a202981821337533ace21b45dcea503",
+    "batch_run": "batch-00009-7961b007ce93-_49mx_ns",
+    "original_sources": [
+      {
+        "title": "野望·原文底本",
+        "url": "https://haitang.app/works/10600",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "西山积着白雪，三城驻有守军；南面的水边，清澈江流经过万里桥。",
+    "天下战乱，使我与几个弟弟隔绝；我独自远在天涯，思念亲人，不禁流下眼泪。",
+    "只能让这衰老之身承受多种疾病，却未曾有丝毫功劳报答朝廷。",
+    "骑马来到郊外，时时放眼远望，实在难以忍受世事一天比一天衰败冷落。"
+  ],
+  "annotations": [
+    {
+      "term": "戍",
+      "content": "驻军防守。"
+    },
+    {
+      "term": "南浦",
+      "content": "南面的水边，浦指水滨。"
+    },
+    {
+      "term": "风尘",
+      "content": "这里指战乱。"
+    },
+    {
+      "term": "迟暮",
+      "content": "年岁已晚，指衰老的生命阶段。"
+    },
+    {
+      "term": "涓埃",
+      "content": "细流与微尘，比喻极微小的贡献。"
+    },
+    {
+      "term": "极目",
+      "content": "尽力向远处眺望。"
+    },
+    {
+      "term": "人事",
+      "content": "人间世事，兼含个人遭际与社会状况。"
+    }
+  ],
+  "background": "杜甫这首《野望》围绕骑马出郊、放眼远眺的情境展开。西山积雪、三城戍守与清江桥梁构成眼前景物，战乱中兄弟离散、衰病无功构成内心忧思。材料可见其忧时念亲的处境，但不足以据此补定具体作年及出游细节。",
+  "appreciation": "首联将“白雪”“清江”的明净景色与“三城戍”的军事意味并置，远望中已暗含时局不安。颔联由山川转入亲情，“海内”与“天涯”展开广大空间，反衬“一身”的孤独。颈联再收向自身，以迟暮、多病写无力，又以“未有涓埃”表达未能报国的愧憾。末联才点明跨马出郊的动作，使此前景情都有了着落；“日萧条”把个人悲苦与世事衰败汇为难以排遣的忧伤。"
+}

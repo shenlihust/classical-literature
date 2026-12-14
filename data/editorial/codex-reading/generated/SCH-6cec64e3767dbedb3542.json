@@ -1,0 +1,75 @@
+{
+  "work_id": "SCH-6cec64e3767dbedb3542",
+  "version_id": "SCH-6cec64e3767dbedb3542:v1",
+  "title": "雨霖铃·寒蝉凄切",
+  "canonical_body_sha256": "61b1c289b101b494f275dba09626d0ee667a4bfe18b21a6822384cadbda42759",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "ce1e48f59dd09753b578b3da59d146f9a2a8d7d21abf805425a1a2091f24633e",
+    "generated_at": "2026-10-25T08:46:16.471648+00:00",
+    "raw_result_sha256": "465cc7a29040e7958aec6195c51a26ef237fd2e833f4f8f1b3cc98a67376ed1f",
+    "batch_run": "batch-00008-ce1e48f59dd0-i0llkbhb",
+    "original_sources": [
+      {
+        "title": "雨霖铃·寒蝉凄切·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "秋蝉的叫声凄凉急切，面对长亭，天色已晚，一阵急雨刚刚停下。",
+    "在京城门外搭帐设宴送别，我却毫无饮酒的心绪；正依依留恋时，船上已经催促出发。",
+    "我们握着手，含泪相互望着，竟然哽咽得一句话也说不出来。",
+    "想到这一去将越走越远，面对的是千里烟波，暮色云气沉沉，南方的天空辽阔无边。",
+    "多情的人自古就为离别伤心，更何况是在这冷清萧瑟的深秋时节，怎么经受得住！",
+    "今天夜里，酒醒时我会身在何处？",
+    "大概是在杨柳掩映的岸边，迎着拂晓的凉风，对着将落的残月。",
+    "这一去，年复一年，即使遇到美好的时光和景色，想来也会如同白白摆在那里。",
+    "纵然心中有千般深情，又能向谁诉说呢？"
+  ],
+  "annotations": [
+    {
+      "term": "凄切",
+      "content": "声音凄凉而急切。"
+    },
+    {
+      "term": "帐饮",
+      "content": "在郊外搭起帐幕，设宴送别。"
+    },
+    {
+      "term": "无绪",
+      "content": "没有心情，此处指无心饮酒。"
+    },
+    {
+      "term": "兰舟",
+      "content": "对船的美称。"
+    },
+    {
+      "term": "凝噎",
+      "content": "喉咙哽住，说不出话。"
+    },
+    {
+      "term": "暮霭",
+      "content": "傍晚的云气、烟雾。"
+    },
+    {
+      "term": "经年",
+      "content": "经过一年或多年，此处表示离别时间长久。"
+    },
+    {
+      "term": "风情",
+      "content": "深挚的情意，此处主要指相思恋情。"
+    }
+  ],
+  "background": "这首词描写京城门外秋日送别，眼前有长亭、骤雨、饯别酒席与待发的船，随后想象夜航酒醒及长久别后的生活。它以抒情者的离愁为中心展开。所给材料没有说明离别双方的具体身份，也无法确定写作年月。",
+  "appreciation": "词从蝉声、晚亭和雨后景象起笔，先使离别带上清冷底色。“留恋处，兰舟催发”把主观的不愿离去与客观的催行相撞，情绪继而收紧到“无语凝噎”。“念去去”打开想象，由眼前转向千里水程。下片的“杨柳岸，晓风残月”以三个疏淡意象写酒醒后的孤独，最后再推向经年岁月：好景无人共赏，深情无人可诉，离愁遂从一时扩展为漫长的精神空缺。"
+}

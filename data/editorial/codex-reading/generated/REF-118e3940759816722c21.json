@@ -1,0 +1,64 @@
+{
+  "work_id": "REF-118e3940759816722c21",
+  "version_id": "REF-118e3940759816722c21:v1",
+  "title": "喜迁莺",
+  "canonical_body_sha256": "7fdc49093f262d8d5599908b52042c8890a5b47a0db1c51df1e5c2dfc396c88e",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "2313359f18ee99e1ce5a3d9120ca5daa6da555854d85cdf27fc0d34dc75a6da3",
+    "generated_at": "2026-10-25T09:41:10.297897+00:00",
+    "raw_result_sha256": "0c28d2a12dbd1e0c457ce808db2f9590679a9c6ab605759b97e1dc7175909ac0",
+    "batch_run": "batch-00047-2313359f18ee-de8vbbqb",
+    "original_sources": [
+      {
+        "title": "喜迁莺·原文底本",
+        "url": "https://haitang.app/works/502456",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "拂晓时银河低垂，斜挂的月亮光色淡薄，帘外的天气带着清晨的凉意。华美楼阁里，清亮的歌声伴着弦乐响起，余音飘入淡淡的烟霭。",
+    "脸上的红晕浅浅，眉上的翠色浓浓。将要起舞时，发钗和钿饰摇曳起来。人人都向炉中的香火祝祷，愿心意如意，祝寿者长享百千年的寿命。"
+  ],
+  "annotations": [
+    {
+      "term": "曙河",
+      "content": "拂晓时分的银河。"
+    },
+    {
+      "term": "朱弦",
+      "content": "红色的琴弦，这里借指伴奏的弦乐。"
+    },
+    {
+      "term": "疏烟",
+      "content": "稀薄的烟霭。"
+    },
+    {
+      "term": "脸霞",
+      "content": "面颊上的红晕，像霞光一般。"
+    },
+    {
+      "term": "眉翠",
+      "content": "眉上青翠浓重的妆色。"
+    },
+    {
+      "term": "钗钿",
+      "content": "发钗与金翠花饰等首饰。"
+    },
+    {
+      "term": "为寿",
+      "content": "祝寿，祝愿人长寿。"
+    }
+  ],
+  "background": "本篇以拂晓的银河、淡月和帘外凉意起笔，接写楼中歌舞与焚香祝寿，是一首带有宴饮祝颂色彩的词。正文能见歌者舞者的妆饰及集体祝愿，却未交代寿主身份、宴席地点和写作年月，不能据此附会某次具体宴会。",
+  "appreciation": "开篇“低”“淡”“凉”共同营造拂晓的轻清气氛，银河与斜月把空间推得很远，继而“玉楼清唱”将视听中心收回宴席。歌声的“馀韵入疏烟”，使声音仿佛也有了飘散的形态。下片由远景转到人物近貌，“脸霞轻”与“眉翠重”以浓淡相映，钗钿摇动则引出将舞未舞的瞬间。结尾从个体歌舞转向“人人”的焚香祝愿，情调由清美渐趋温暖喜庆，落实全词的祝寿主题。"
+}

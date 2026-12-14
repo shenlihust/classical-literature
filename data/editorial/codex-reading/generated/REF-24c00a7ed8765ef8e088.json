@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-24c00a7ed8765ef8e088",
+  "version_id": "REF-24c00a7ed8765ef8e088:v1",
+  "title": "点绛唇·闲倚胡床",
+  "canonical_body_sha256": "047678d3e5cae00a3cf5c9f79ad040a47812489e632ca57789135787b9dc9b37",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "2d8c907c873e7ecb340f34f5e26299ba379621f51dd90d8811e5905b6e2e215d",
+    "generated_at": "2026-10-25T10:05:53.970673+00:00",
+    "raw_result_sha256": "bc8425e1508dbffb5ba2cd809049c239f136f8585b9886769e0a54349a379809",
+    "batch_run": "batch-00066-2d8c907c873e-ldy6rxlw",
+    "original_sources": [
+      {
+        "title": "点绛唇·闲倚胡床·原文底本",
+        "url": "https://haitang.app/works/630549",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "我悠闲地倚着胡床，望见庾公楼外千峰簇拥，如同一朵朵花。和谁坐在一起呢？就是明月、清风，还有我。",
+    "别驾一来，有人吟唱，自然就该有人唱和。你还知道吗？自从添了你这一位，清风明月的乐趣便被分成两份，由我们共享了。"
+  ],
+  "annotations": [
+    {
+      "term": "胡床",
+      "content": "古代一种可以折叠的坐具。"
+    },
+    {
+      "term": "峰千朵",
+      "content": "把簇拥的山峰比作千朵花，写楼外群峰之美。"
+    },
+    {
+      "term": "别乘",
+      "content": "别驾的别称，古代地方长官的佐官，此处指来访的友人。"
+    },
+    {
+      "term": "和",
+      "content": "依照他人的歌吟或词作作答，指唱和。"
+    },
+    {
+      "term": "平分破",
+      "content": "分开而各得一半，带有轻快诙谐的口吻。"
+    }
+  ],
+  "background": "这首词写登楼闲坐与友人来访，庾公楼外群峰、清风和明月构成清朗环境。“别乘”表明来者有地方佐官身份，正文却未交代姓名。作品以问答和打趣组织情境，将独赏风月转为朋友共享，具体作年无从据此确定。",
+  "appreciation": "上片从“闲倚”写人的姿态，以“峰千朵”把楼外山景写得轻盈可亲。“与谁同坐”设问后，只列“明月清风我”，既显独处，也使自然成为同伴。下片“别乘一来”带动情境转换，唱和之乐进入画面。结尾把无形的风月说成可以“平分”的东西，仿佛埋怨友人分走一半，实际流露欢迎与亲近。全词借口语节奏，将清旷的山水趣味化成活泼的人情。"
+}

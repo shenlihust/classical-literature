@@ -1,0 +1,31 @@
+{
+  "author": "胡令能",
+  "id": "10420",
+  "url": "https://haitang.app/authors/10420",
+  "complete_page": true,
+  "reference_count": 2,
+  "reference_works": [
+    {
+      "title": "小儿垂钓",
+      "author": "胡令能",
+      "body": "蓬头稚子学垂纶，侧坐莓苔草映身。\n路人借问遥招手，怕得鱼惊不应人。",
+      "url": "https://haitang.app/works/12083",
+      "author_page": "https://haitang.app/authors/10420?page=1"
+    },
+    {
+      "title": "观郑州崔郎中诸妓绣样",
+      "author": "胡令能",
+      "body": "日暮堂前花蕊娇，争拈小笔上床描。\n绣成安向春园里，引得黄莺下柳条。",
+      "url": "https://haitang.app/works/12085",
+      "author_page": "https://haitang.app/authors/10420?page=1"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://haitang.app/authors/10420?page=1",
+      "page": 1,
+      "declared_total": 2,
+      "html_sha256": "049b4168a31f68c8ef633efca4f3aa01dfa7b1b83cb5fa17fd321d758fd0489f"
+    }
+  ]
+}

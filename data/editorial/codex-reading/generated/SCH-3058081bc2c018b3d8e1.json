@@ -1,0 +1,62 @@
+{
+  "work_id": "SCH-3058081bc2c018b3d8e1",
+  "version_id": "SCH-3058081bc2c018b3d8e1:v1",
+  "title": "与梦得沽酒闲饮且约后期",
+  "canonical_body_sha256": "cab6f4881fc6b56a80a644def9b6c6a21d2390d73e19bce2bb0c773fb068ea2b",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "46e28a357fe0c091bb9db3adce8c94ecf7fbb65529d49816ccf330a341be68c8",
+    "generated_at": "2026-10-25T08:38:02.983132+00:00",
+    "raw_result_sha256": "cb783322c09bf247940b8cc75951bf4becb73cfe69fe06d5d504643aa927c055",
+    "batch_run": "batch-00001-46e28a357fe0-5hrwvc6n",
+    "original_sources": [
+      {
+        "title": "与梦得沽酒闲饮且约后期·原文底本",
+        "url": "https://haitang.app/works/11941",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "年轻时尚且不为生计发愁，老了以后，谁还会舍不得花钱买酒呢？",
+    "我们一起拿出万钱买一斗好酒，相互看看，都离七十岁只差三年了。",
+    "闲饮时行起文雅的酒令，遍搜经书史籍里的典故；醉中听彼此清声吟诗，胜过欣赏管弦音乐。",
+    "再等到菊花金黄、家中酿的酒成熟时，我还要与你一起痛饮，一同沉浸在畅快愉悦之中。"
+  ],
+  "annotations": [
+    {
+      "term": "十千",
+      "content": "一万钱，这里借以写好酒价高、饮酒兴浓。"
+    },
+    {
+      "term": "沽",
+      "content": "买。"
+    },
+    {
+      "term": "七十欠三年",
+      "content": "离七十岁还差三年，即六十七岁。"
+    },
+    {
+      "term": "雅令",
+      "content": "以诗文、典故等为内容的文雅酒令。"
+    },
+    {
+      "term": "穷经史",
+      "content": "遍搜经史中的知识典故，用来行酒令。"
+    },
+    {
+      "term": "陶然",
+      "content": "舒畅愉悦、自在自得的样子。"
+    }
+  ],
+  "background": "题目写明诗人与梦得买酒闲饮，并约定以后再聚；梦得是刘禹锡的字。诗中“七十欠三年”点出两人同处暮年的情境。作品以七言律诗记录饮酒、行令、吟诗和相约赏菊，具体作地及其他交游细节，材料未予说明。",
+  "appreciation": "开篇以反问写出老来饮酒的爽快，语气近于席间谈笑。“共把”与“相看”把两位老友同时推到眼前，昂贵的酒和渐高的年岁并列，既有豪兴，也含惜时之意。颈联写酒令遍及经史、清吟胜过管弦，表明相聚的乐趣来自学识与知音。结尾由眼前闲饮转向菊黄酒熟的后约，让暮年之感没有停在伤老上，而化为对下一次相聚的期待，情味温厚而明朗。"
+}

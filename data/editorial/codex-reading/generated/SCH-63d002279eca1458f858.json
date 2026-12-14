@@ -1,0 +1,52 @@
+{
+  "work_id": "SCH-63d002279eca1458f858",
+  "version_id": "SCH-63d002279eca1458f858:v1",
+  "title": "紫薇花/直中书省",
+  "canonical_body_sha256": "c5c5de975af3da64643df157545ce99af2782f8bf0fc8cde39c30db3fd745c9a",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "aa8983cc41a66e8bab390e3b5239c707f357aac95a9ec493a5b855425bd4b503",
+    "generated_at": "2026-10-25T08:45:20.182721+00:00",
+    "raw_result_sha256": "5f4d41944f8b0ae9764db4ab30816547f361823073124c27c7f25332bb50e160",
+    "batch_run": "batch-00007-aa8983cc41a6-j7llc_ay",
+    "original_sources": [
+      {
+        "title": "紫薇花/直中书省·原文底本",
+        "url": "https://haitang.app/works/11328",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "草拟诏令的官署里，文书事务已经安静下来；钟鼓楼中的滴漏声声，使时光显得格外漫长。",
+    "黄昏独自坐着，谁来作伴呢？只有紫薇花，面对着我这个中书舍人。"
+  ],
+  "annotations": [
+    {
+      "term": "丝纶阁",
+      "content": "草拟皇帝诏令的官署，这里指中书省。"
+    },
+    {
+      "term": "刻漏",
+      "content": "古代滴水计时的器具，这里借指缓慢流逝的时间。"
+    },
+    {
+      "term": "紫薇花",
+      "content": "官署中的花木，也是诗人独坐时相对的对象。"
+    },
+    {
+      "term": "紫微郎",
+      "content": "中书舍人的别称，这里是诗人的自称。"
+    }
+  ],
+  "background": "题目“直中书省”提示在中书省值守的情境，“紫薇花”则点出陪伴独坐者的花木。诗写文书清静、滴漏悠长直到黄昏的官署生活，以花名和官称相映。材料未交代具体作年，也没有足够依据把这份清寂归结为某次政治遭遇。",
+  "appreciation": "前两句以“文书静”与“刻漏长”写官署的空闲：事务停止后，计时的声音反而让等待更可感。后两句从环境转入人物，“独坐黄昏谁是伴”把清静推向孤寂，随即让紫薇花成为回答。“紫薇花”与“紫微郎”音近相对，既点出眼前花木，也照应诗人的职官身份。结尾带着轻微的自我打趣，使寂寞不直露为怨叹，而停留在花与人无言相对的画面中。"
+}

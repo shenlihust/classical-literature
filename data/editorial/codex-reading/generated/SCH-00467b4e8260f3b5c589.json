@@ -1,0 +1,59 @@
+{
+  "work_id": "SCH-00467b4e8260f3b5c589",
+  "version_id": "SCH-00467b4e8260f3b5c589:v1",
+  "title": "己亥杂诗·其二百二十",
+  "canonical_body_sha256": "0dfaf70b51eb2692c4c2799c0631a7bee9381a31493b0f9ac7c2388c41b1f3f2",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "25b8e503e70e4c0bd66ab3bbd74978320cbde9f5c86bc7fc1d36518735a098ad",
+    "generated_at": "2026-10-25T08:05:15.252478+00:00",
+    "raw_result_sha256": "6981ed41eaf85092d60c3b635f7182d310d011e59b470aa276ab8bc623324261",
+    "original_sources": [
+      {
+        "title": "己亥杂诗·其二百二十·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "全国要焕发生机，须依靠风雷般的激荡；万马一齐沉默的局面，实在令人悲哀。",
+    "我劝上天重新振作精神，打破固定的标准，把各种各样的人才赐给人间。"
+  ],
+  "annotations": [
+    {
+      "term": "九州",
+      "content": "指全国。"
+    },
+    {
+      "term": "生气",
+      "content": "蓬勃向上的生命力与社会活力。"
+    },
+    {
+      "term": "恃",
+      "content": "依靠。"
+    },
+    {
+      "term": "万马齐喑",
+      "content": "万马都不出声，比喻人们普遍沉默、社会缺乏活力的局面。"
+    },
+    {
+      "term": "抖擞",
+      "content": "振作精神。"
+    },
+    {
+      "term": "不拘一格",
+      "content": "不受一种固定规格或标准限制。"
+    }
+  ],
+  "background": "这首诗题属龚自珍《己亥杂诗》，以议论入诗，关切全国的生机与人才问题。正文从沉默压抑的社会景象写到向天公发出呼告，表现出改变现状的强烈愿望。仅据所给材料，无法确定具体写作地点及直接触发事件。",
+  "appreciation": "首句用“风雷”表现足以唤醒社会的力量，气势骤起；次句转写“万马齐喑”，以群体性的沉默与前句的震动形成鲜明对照，“可哀”直接点出忧愤。后两句由感叹转为呼告，“重抖擞”使天公具有可被劝说的形象，也寄托作者不肯消沉的意志。结句把变革愿望落实为“不拘一格”的人才期待，使全诗从揭示沉闷推进到寻求出路，语言简短而有冲击力。"
+}

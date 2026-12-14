@@ -1,0 +1,7182 @@
+{
+  "schema_version": "0.1-sample",
+  "persons": [
+    {
+      "id": "P01",
+      "name": "苏轼",
+      "author_profile": {
+        "courtesy_name": "子瞻",
+        "art_name": "东坡居士",
+        "biography": "苏轼（1037—1101），字子瞻，号东坡居士，眉州眉山人，是北宋兼擅诗、词、散文、书法和绘画的文学家。他与父亲苏洵、弟弟苏辙合称三苏，三人都被列入唐宋八大家。认识苏轼，不能只记住豪放或乐观两个标签：他的作品既有面对山川的开阔想象，也有思念亲人的柔情，更有遭遇政治挫折时反复排遣的苦闷。\n\n苏轼成长于重视读书与品行的家庭。青年时与父弟离蜀赴京，1057年与苏辙同登进士，文章受到欧阳修赏识。此后他在朝廷和地方任职，既参与政治议论，也处理水利、灾荒等实际事务。文学对他不是与生活隔绝的技艺；旅行、交友、做官以及日常饮食，都可以进入诗文，成为观察社会和理解人生的材料。\n\n政治上的起伏改变了他的生活。苏轼对新法中的一些措施持批评意见，曾外任杭州、密州、徐州等地。1079年乌台诗案使他陷入牢狱，随后贬居黄州。失去正常施展抱负的机会后，他需要重新安排生计，也重新思考个人与世事的关系。东坡这一称号与黄州生活密切相关；《前赤壁赋》《记承天寺夜游》正适合放在这段经历中阅读。\n\n他后来又经历起用与贬谪，晚年远赴惠州、儋州，获准北归后于1101年去世。把这些经历串起来，才能理解苏轼为什么不断谈论得失、进退与安顿。他的旷达往往不是没有痛苦，而是在痛苦之后尝试换一个角度看待处境。作品中的自我宽慰也并不意味着他从此不再关心现实。\n\n苏轼的重要性还在于拓宽了文学的表达空间。他的词可以写怀古、出游、悼亡和人生思辨，散文能把叙事、写景与议论自然连接，诗中则经常从具体事物引出新鲜见解。他与黄庭坚并称苏黄，与辛弃疾并称苏辛；书法又属于后世所说的宋四家。不同称谓对应不同艺术领域，不能简单理解为只有一种豪迈风格。\n\n阅读他的作品，可以沿着三条线索进入：一是与苏辙等亲友的情感联系，二是外任和贬居中的人生转折，三是从山水日常中生发议论的习惯。《水调歌头》从中秋怀人通向对离合的理解，《题西林壁》从观察山形通向认识自身局限；两者都能看见感性体验与理性思考彼此推动。",
+        "representative_work_ids": [
+          "W08",
+          "W09",
+          "W10",
+          "W11"
+        ],
+        "style_note": "苏轼常在景物、情绪与议论之间转换，语言既能舒展奔放，也能清淡简洁。读他的旷达，应留意转折之前的悲伤、疑问或失意；读他的哲理，应先看它从怎样的具体生活经验中产生。",
+        "style_method": "editorial_interpretation"
+      },
+      "birth": {
+        "year_min": 1037,
+        "year_max": 1037,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "S04"
+      },
+      "death": {
+        "year_min": 1101,
+        "year_max": 1101,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "S05"
+      },
+      "source_ids": [
+        "S04",
+        "S05",
+        "EP01",
+        "EP01B",
+        "EP01C"
+      ],
+      "status": "draft",
+      "identity_match": "candidate_reviewed_by_ai",
+      "revision": 2,
+      "name_pinyin": "sū shì",
+      "dynasty": "北宋",
+      "proofreading": {
+        "status": "completed",
+        "reviewer_kind": "ai",
+        "reviewed_on": "2026-10-24",
+        "publication_status": "unpublished",
+        "scope": [
+          "字号和年代依据核对",
+          "生平摘要与事件来源核对",
+          "本批代表作关联"
+        ],
+        "note": "文风为基于本批作品的编辑解读；非史料原话。"
+      }
+    },
+    {
+      "id": "P02",
+      "name": "苏辙",
+      "author_profile": {
+        "courtesy_name": "子由",
+        "biography": "苏辙（1039—1112），字子由，眉州眉山人，晚年自号颍滨遗老，北宋文学家、政治家。他是苏洵之子、苏轼之弟，与父兄并称三苏，也是唐宋八大家之一。相比苏轼广为传诵的诗词，苏辙更容易被读者忽略；但他有自己的政治经历、文章主张和创作面貌，不能仅作为兄长传记中的配角。\n\n苏辙早年接受家庭教育，后来随父兄离蜀赴京，1057年与苏轼同登进士。离开家乡、经过名山大川、进入京城并接触文坛前辈，使他开始思考阅历与文章的关系。《上枢密韩太尉书》正保存了这种青年心态：他既希望获得接见，也试图说明，一个人的见识和内在修养如何转化为写作力量。\n\n进入仕途后，苏辙长期关注财政、用人和国家治理。他曾参与新法机构的工作，又对青苗法等措施提出异议。其政治判断并不能用兄弟同属一个派别来概括；阅读相关论说，更应注意他怎样分析制度实施之后的具体后果。北宋政局数度变化，他也经历在朝任职、外放和贬谪，官位与处境并不稳定。\n\n苏辙与苏轼的兄弟关系，是理解两人作品的重要线索。他们经常分处异地，以书信和诗词保持联系；苏轼《水调歌头》小序中的兼怀子由，指的就是苏辙。但这种亲密并不意味着性情相同。苏轼的文字常显得跳荡开阔，苏辙则更善于把问题分层展开，让判断在比较和推演中逐步显现。这个差别可以通过作品体会，不宜当作绝对的人格分类。\n\n他的散文尤其长于政论、史论，对古代人物和历史成败多有议论。传世《栾城集》保存了诗文等著述，晚年还有回顾自身经历的文字。苏辙所说的养气，既承接孟子一类的思想资源，也联系读书、远游和认识人物的经验；文章的气势在他看来不是外在辞藻的堆砌，而与作者自身的积累相关。\n\n读苏辙，可以从看似平稳的行文里寻找推进的力量。他往往先提出一个道理，再安排实例，最后回到眼前所要解决的问题。《上枢密韩太尉书》从论文转向求见，层次清楚却不生硬；青年人的自信、谦逊和有所期待，也同时保留在字里行间。了解这层交际背景，会比只把文章看成写作理论更容易读懂。",
+        "representative_work_ids": [
+          "W12"
+        ],
+        "style_note": "苏辙的散文通常结构清楚、论述稳健，善于将抽象道理与亲身阅历结合。阅读时可以追踪每一层论证如何为下一层铺路，尤其注意文章最终回到的现实目的。",
+        "style_method": "editorial_interpretation"
+      },
+      "birth": {
+        "year_min": 1039,
+        "year_max": 1039,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "S04"
+      },
+      "death": {
+        "year_min": 1112,
+        "year_max": 1112,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "S06"
+      },
+      "source_ids": [
+        "S04",
+        "S06",
+        "EP02",
+        "EP03B",
+        "EW12"
+      ],
+      "status": "draft",
+      "identity_match": "candidate_reviewed_by_ai",
+      "revision": 2,
+      "name_pinyin": "sū zhé",
+      "dynasty": "北宋",
+      "proofreading": {
+        "status": "completed",
+        "reviewer_kind": "ai",
+        "reviewed_on": "2026-10-24",
+        "publication_status": "unpublished",
+        "scope": [
+          "字号和年代依据核对",
+          "生平摘要与事件来源核对",
+          "本批代表作关联"
+        ],
+        "note": "文风为基于本批作品的编辑解读；非史料原话。"
+      }
+    },
+    {
+      "id": "P03",
+      "name": "苏洵",
+      "author_profile": {
+        "courtesy_name": "明允",
+        "biography": "苏洵（1009—1066），字明允，眉州眉山人，北宋散文家，与儿子苏轼、苏辙合称三苏，同列唐宋八大家。他最突出的创作领域是政论和史论：常从一个尖锐问题起笔，把历史事件组织成有方向的论证，借此讨论治国、用人和战争中的判断。传世文集为《嘉祐集》。\n\n后世常以较晚发愤读书来讲述苏洵的成长，相关故事在蒙学读物中尤其有名。比传奇化的年龄节点更值得关注的，是他长期阅读经典与史书，并通过反复思考形成自己的文章方法。他不满足于复述古人的结论，而希望解释事情为什么走向某种结果，哪些选择本来可能改变局面。\n\n苏洵也重视家庭教育。苏轼、苏辙的成长与他的读书、论事和作文训练密切相关，但三人的风格并不一样。嘉祐年间，他带二子赴京，文章受到欧阳修等人的赏识，声名由此扩大。苏洵并没有像两个儿子那样以同样的科举经历进入仕途，后来参与礼书编修等工作；理解三苏时，需要分清父亲与两位儿子的不同人生路径。\n\n他的文章常以历史为讨论现实的入口。《六国论》追问六国为什么败给秦，把赂秦设为论证中心，再分析不赂秦的国家为什么也未能独存。读者首先会感到论点鲜明，随后则看到作者怎样处理似乎与论点冲突的例子。这种安排使文章具有辩论性，也让历史材料服务于明确的劝诫目的。\n\n因此，苏洵的史论不宜直接当作现代历史研究的完整结论。他会为了突出问题而选择材料、集中因果，文章的力量来自这种聚焦，局限也与此相关。阅读时既可以欣赏其设问、对比和推演，也可以继续追问：还有哪些军事、制度与地理因素没有进入论证？把文本的说服目标与历史本身区分开，是读懂论说文的重要一步。\n\n苏洵的文学地位，也与北宋古文发展的环境有关。古文家主张文章能够明白、切实地讨论思想与世事，而不只追求辞藻和对偶。苏洵以简洁有力的语言承载政治关切，为这种写作提供了鲜明范例。他的句子常有紧迫感，情绪不是另起一段抒发，而是渗入论证的速度、反问和叹息之中。\n\n认识苏洵，最适合从他怎样提出问题开始。先找中心判断，再看材料如何分组，最后看作者把历史教训交给了谁。这样不仅能理解《六国论》的结构，也能看见一位没有显赫仕途的读书人，如何通过文章介入国家事务的讨论。",
+        "representative_work_ids": [
+          "W13"
+        ],
+        "style_note": "论点集中，善用设问、对比和假设推演，语言简劲而有气势。阅读时既要把握作者的劝诫对象，也要区分文章为说理而作的历史取舍与完整史实。",
+        "style_method": "editorial_interpretation"
+      },
+      "birth": {
+        "year_min": 1009,
+        "year_max": 1009,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "S07"
+      },
+      "death": {
+        "year_min": 1066,
+        "year_max": 1066,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "S04"
+      },
+      "source_ids": [
+        "S04",
+        "S07",
+        "EP03",
+        "EP03B",
+        "EW13"
+      ],
+      "status": "draft",
+      "identity_match": "candidate_reviewed_by_ai",
+      "revision": 2,
+      "name_pinyin": "sū xún",
+      "dynasty": "北宋",
+      "proofreading": {
+        "status": "completed",
+        "reviewer_kind": "ai",
+        "reviewed_on": "2026-10-24",
+        "publication_status": "unpublished",
+        "scope": [
+          "字号和年代依据核对",
+          "生平摘要与事件来源核对",
+          "本批代表作关联"
+        ],
+        "note": "文风为基于本批作品的编辑解读；非史料原话。"
+      },
+      "review_note": "老泉称号存在争议，本批不采为苏洵确定的号；1056、1060年事件据百科生平段，仍是二手证据。"
+    },
+    {
+      "id": "P04",
+      "name": "范仲淹",
+      "author_profile": {
+        "courtesy_name": "希文",
+        "biography": "范仲淹（989—1052），字希文，北宋政治家、文学家，世称范文正公。他在地方治理、边防和朝廷改革中都有重要经历。读者常先记住《岳阳楼记》的名句，但这些句子背后并不是抽象的道德姿态，而是一个长期面对民生、官政和战争问题的士大夫对自身责任的思考。\n\n范仲淹幼年丧父，母亲改嫁后，他一度使用朱姓，后来恢复本姓。青年时期刻苦求学，1015年进士及第，此后从地方官做起。他在不同任所关注水利、教育和百姓生计，也因直言议事多次遭遇政治挫折。关于他的成长，后世流传许多励志故事；阅读人物介绍时，应把能够核对的生平与经过加工的轶事分开。\n\n北宋与西夏的军事冲突，使范仲淹有了直接经营西北边防的经历。他需要处理防守、用兵与将士生活等问题。《渔家傲·秋思》放在这一背景下，便不只是泛泛的边塞想象：词中既有思乡，也有功业未成不能归去的压力，将帅与士卒被放在同一幅难眠的画面中。文学里的悲凉与政治责任在这里并存。\n\n1043年，范仲淹参与主持庆历新政，试图从官员考核等方面整顿政治。改革受到阻力，持续时间不长，他随后离开朝廷。此后的地方任职与政治失意，是理解《岳阳楼记》的重要背景。为贬居巴陵的友人滕子京作记时，他把个人进退转化为一个更大的问题：一个人应当怎样面对得失，又应当把谁的忧乐放在心上？\n\n范仲淹传世的词数量不多，却有鲜明的个性。他能把边地的声音、空间和人的心理压缩到很短的篇幅中；散文则常由具体事情进入公共伦理的讨论。《岳阳楼记》没有停留在楼台景色，而通过两种登楼心情，引出古仁人不同于迁客骚人的精神选择。读这类文字，需要注意作者如何逐步建立价值判断。\n\n他的影响也超出文学。兴学、救济与家族义庄等实践，使后世不断把他当作士大夫承担社会责任的典范。不过，欣赏其精神并不需要把人物写成毫无复杂性的完人。把他放回北宋政治与边防的具体难题，才能理解理想为什么艰难，以及作品中的忧为何不是一句轻巧口号。\n\n阅读范仲淹，可以把《渔家傲》的难归与《岳阳楼记》的先忧并置：前者让人看见承担责任时的情感代价，后者说明作者希望坚持的尺度。两篇互相照亮，会比孤立背诵名句更接近这个人的精神世界。",
+        "representative_work_ids": [
+          "W14",
+          "W15"
+        ],
+        "style_note": "散文常从现实事务转向责任与人格，论述清楚而情感充沛；词作则能把辽阔景象与个人愁绪压缩在一起。既要读出担当，也要读出担当背后的孤独与艰难。",
+        "style_method": "editorial_interpretation"
+      },
+      "birth": {
+        "year_min": 989,
+        "year_max": 989,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "S11"
+      },
+      "death": {
+        "year_min": 1052,
+        "year_max": 1052,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "S11"
+      },
+      "source_ids": [
+        "S03",
+        "S11",
+        "SA04E",
+        "EP04",
+        "EP04B",
+        "EW14",
+        "EW15"
+      ],
+      "review_note": "生卒与字号已核对教育局材料第2页；移除仅检索摘要作为主档案依据。",
+      "status": "draft",
+      "identity_match": "candidate_reviewed_by_ai",
+      "revision": 2,
+      "name_pinyin": "fàn zhòng yān",
+      "dynasty": "北宋",
+      "proofreading": {
+        "status": "completed",
+        "reviewer_kind": "ai",
+        "reviewed_on": "2026-10-24",
+        "publication_status": "unpublished",
+        "scope": [
+          "字号和年代依据核对",
+          "生平摘要与事件来源核对",
+          "本批代表作关联"
+        ],
+        "note": "文风为基于本批作品的编辑解读；非史料原话。"
+      }
+    },
+    {
+      "id": "P05",
+      "name": "程夫人",
+      "author_profile": null,
+      "birth": null,
+      "death": null,
+      "source_ids": [
+        "S05",
+        "S06",
+        "S07",
+        "S08"
+      ],
+      "review_note": "以苏洵之妻、苏轼苏辙之母定位身份；姓名不明不补造，暂不采纳来源不足条目的生卒年。",
+      "status": "draft",
+      "identity_match": "candidate_reviewed_by_ai",
+      "revision": 1
+    },
+    {
+      "id": "P06",
+      "name": "李白",
+      "name_pinyin": "lǐ bái",
+      "dynasty": "唐",
+      "author_profile": {
+        "courtesy_name": "太白",
+        "art_name": "青莲居士",
+        "biography": "李白（701—762），字太白，号青莲居士，唐代诗人，后世称为诗仙，与杜甫并称李杜。他的祖籍、出生地等问题存在不同说法，本项目保留相关异说，不把某一种传说写成定论。比较明确的是，他在蜀地成长，青年时期离蜀远游，此后漫游、交友和寻求政治机会贯穿了人生的大部分时间。\n\n认识李白，不能只想到饮酒与山水。他有强烈的自信，也希望自己的才能能够进入公共事务，获得施展的机会。远游既带来山川景物的刺激，也使他接触不同人物与社会环境。道家思想、游仙想象和任侠精神，都参与塑造了他的表达方式，使现实中的不满常被放大为冲天而起的情绪和超越日常尺度的画面。\n\n742年，李白奉召入长安，供奉翰林。这次经历看似接近理想，却没有使他获得期待中的政治作用；744年离开长安后，他继续漫游。读《将进酒》时，可以把这种理想与现实的落差作为理解线索，但诗的具体作年仍有争议，不宜把每一句都机械对应到一次宫廷事件。诗中的情绪比一份生平年表更加复杂。\n\n安史之乱爆发后，李白又卷入永王李璘的事件，遭受拘禁和流放，后来遇赦。晚年辗转生活，762年去世。这样的人生并不是一路无拘无束：自由的愿望与现实的限制反复碰撞，恰恰成为诗歌中强烈张力的来源。诗仙这一称号能概括他的想象力，却容易遮住他真实经历过的困顿。\n\n李白的艺术面貌十分丰富。长篇歌行常用呼告、夸张和突然转折推动情绪，句式舒展，仿佛一口气说到极处；绝句则可能极其清澈，只凭几件熟悉事物和几个动作便留下深长余味。《望庐山瀑布》把自然景观推向天际，《静夜思》却只写月光和举头、低头，两种写法都属于李白。\n\n他也大量借用乐府旧题，让传统题目承载自己的声音。《将进酒》的劝酒形式，在他笔下容纳了生命易逝、才能自信与不被理解的悲愤。因此，不能只把诗中的豪饮理解为生活习惯，也不能把夸张数字当作现实记录；它们首先是组织情绪、扩大境界的文学手段。\n\n初读李白，宜先感受节奏，再观察想象从哪里跃起。明明在看瀑布，为何会想到银河？明明在劝酒，为何忽然说到古来的圣贤？这些跳跃并非随意，它们让眼前的景物和聚会连接到更大的时间、空间与自我理想。跟随这些转换，才能读出豪放之外的清新、孤独和不平。",
+        "style_note": "以丰富想象、夸张和强烈节奏见长，也能写得自然明净。注意长篇中的情绪转折与短诗中的动作细节，不把诗仙或浪漫主义标签当作全部解释。",
+        "style_method": "editorial_interpretation",
+        "representative_work_ids": [
+          "W01",
+          "W02",
+          "W03"
+        ]
+      },
+      "birth": {
+        "year_min": 701,
+        "year_max": 701,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "SA06",
+        "certainty": "conventional_with_alternatives"
+      },
+      "death": {
+        "year_min": 762,
+        "year_max": 762,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "SA06",
+        "certainty": "conventional_with_alternatives"
+      },
+      "source_ids": [
+        "SA06",
+        "SA06N",
+        "SA06D",
+        "EP06",
+        "EP06B",
+        "EW03"
+      ],
+      "status": "draft",
+      "identity_match": "candidate_reviewed_by_ai",
+      "revision": 2,
+      "proofreading": {
+        "status": "completed",
+        "reviewer_kind": "ai",
+        "reviewed_on": "2026-10-24",
+        "publication_status": "unpublished",
+        "scope": [
+          "字号和年代依据核对",
+          "生平摘要与事件来源核对",
+          "本批代表作关联"
+        ],
+        "note": "文风为基于本批作品的编辑解读；非史料原话。"
+      },
+      "fact_evidence": [
+        {
+          "field": "birth_death",
+          "adopted": [
+            701,
+            762
+          ],
+          "source_id": "SA06",
+          "alternative": [
+            705,
+            766
+          ],
+          "alternative_source_id": "SA06D",
+          "note": "采用通行年表值；保留学术异说，不把离散主张合并成连续区间。"
+        }
+      ]
+    },
+    {
+      "id": "P07",
+      "name": "杜甫",
+      "name_pinyin": "dù fǔ",
+      "dynasty": "唐",
+      "author_profile": {
+        "courtesy_name": "子美",
+        "art_name": "少陵野老",
+        "biography": "杜甫（712—770），字子美，自号少陵野老，唐代诗人，后世又称杜少陵、杜工部，尊为诗圣。他与李白并称李杜，但创作道路和人生经验各有特点。杜甫的重要性，不只在记录了战乱中的社会，更在于把时代的压力写进了个人身体、家庭生活和极细微的感受。\n\n杜甫出生于有文学传统的家庭，祖父杜审言也是诗人。青年时期他有游历，也希望通过仕途实现抱负；求仕并不顺利，长期在长安困顿，使他逐渐接触到理想与现实之间的落差。他并非从一开始就只是苦难诗人，早年的交游与昂扬精神同样属于他的生命经验。\n\n安史之乱是其人生和创作的重要转折。战乱使家庭离散，也使国家秩序和百姓生活遭受破坏。杜甫一度陷于叛军占据的长安，《春望》便写于这一时期。春天仍然到来，城市却面目全非；家书的珍贵、头发的稀疏，在诗中都成为时代灾难能够触摸的后果。\n\n此后杜甫辗转各地，曾居成都，获得过相对安定的生活，也继续经历经济困难和离乱。离开成都后，他在夔州写下大量成熟作品，《登高》是其中的名篇。晚年又沿江漂泊，最终于770年去世。他的地理移动不是旅游式的景点串联，往往与战事、生计、身体状况和可以依靠的人有关。\n\n后人称杜诗为诗史，并不意味着每一首都是可以直接替代史书的客观记录。诗中有选择、有情绪、有艺术组织；它让读者感到的是历史如何落在人身上。《三吏》《三别》关注普通人的遭际，《茅屋为秋风所破歌》从自身居所受损推向更多人的安居愿望，体现了个人经验向公共关怀的扩展。\n\n杜甫在语言和格律上也极为用心。律诗的对仗、声律和篇章转折，在他手里能够承载复杂情感，而不是限制感情。读《登高》时，前半的江天秋景与后半的老病身世彼此照应；短短几个限定词，就把空间距离、漂泊时间和身体困境叠加起来。这种高度凝练，需要慢读才能体会。\n\n理解杜甫，不宜只用忧国忧民四个字替代阅读。他也写家人、朋友、草堂、花鸟和日常趣味。所谓沉郁顿挫，可以从具体文本进入：情绪往往很深，却通过景象、动作、句法停顿和前后转折逐步显露。先看他写了什么，再看为什么这样安排，作品就会从熟悉的名句重新变成有温度的生活。",
+        "style_note": "善于把个人处境与时代经验联系起来，语言凝练，章法严密。阅读律诗时留意对仗中的意义关系，以及景物描写怎样转向身体、家庭和现实忧虑。",
+        "style_method": "editorial_interpretation",
+        "representative_work_ids": [
+          "W04",
+          "W05"
+        ]
+      },
+      "birth": {
+        "year_min": 712,
+        "year_max": 712,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "SA07"
+      },
+      "death": {
+        "year_min": 770,
+        "year_max": 770,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "SA07"
+      },
+      "source_ids": [
+        "SA07",
+        "EP07",
+        "EP07B",
+        "EW04",
+        "EW05"
+      ],
+      "status": "draft",
+      "identity_match": "candidate_reviewed_by_ai",
+      "revision": 2,
+      "proofreading": {
+        "status": "completed",
+        "reviewer_kind": "ai",
+        "reviewed_on": "2026-10-24",
+        "publication_status": "unpublished",
+        "scope": [
+          "字号和年代依据核对",
+          "生平摘要与事件来源核对",
+          "本批代表作关联"
+        ],
+        "note": "文风为基于本批作品的编辑解读；非史料原话。"
+      }
+    },
+    {
+      "id": "P08",
+      "name": "王维",
+      "name_pinyin": "wáng wéi",
+      "dynasty": "唐",
+      "author_profile": {
+        "courtesy_name": "摩诘",
+        "art_name": null,
+        "biography": "王维，字摩诘，唐代诗人、画家，世称王右丞。其出生年有699年、701年等不同记载，卒于761年；本项目在年代资料中保留异说。他的名字与字同佛教经典《维摩诘经》有关，后世又称他为诗佛。但这个称号只能提示一种文化联系，不能把他的全部人生和诗作都解释为禅理的附属。\n\n王维不仅擅长诗文，也通音乐、绘画，青年时期就以才艺受到关注，721年进士及第。此后他长期在官场中任职，也经历贬官和政治变动。与完全离开仕途的隐士不同，他的山居生活与官员身份常常并存。理解其作品中的退隐愿望，要看到这种在仕与隐之间安排生活的实际处境。\n\n辋川别业是王维诗歌中重要的空间。他与友人围绕园林山水唱和，《辋川集》留下了一组以具体景点为题的短诗，《鹿柴》便属于这一组。这里的山林不是只有宏伟远景，也有声音、斜阳、青苔与人迹。诗人的注意力常落在很细小的变化上，让短暂一瞬获得独立的审美价值。\n\n安史之乱期间，王维被叛军控制并被迫接受伪职，战后经历处置而得以继续任官。这段复杂经历提醒读者：他的宁静诗境并不等于人生没有波折。介绍诗人时，也不宜把所有山水诗都归因于同一次政治创伤；具体作品的作年、场景和文本依据仍应分别判断。\n\n王维与孟浩然常被并称，二人的山水田园诗对后世影响很大。苏轼后来以诗中有画评价王维，抓住了其构图和视觉感受的一面；但王维诗并不是静止的图画。他对声音与光线尤其敏感，能够用人语、泉声、竹喧等细节，让读者感觉到空间的深浅与环境的安静。\n\n《山居秋暝》最能说明这种丰富性。清泉、明月之外，还有归来的浣女与行动的渔舟，山居之美包含劳动者的生活，并不是把人完全排除出去。《鹿柴》则更简约：人没有出现在视野里，声音却传来；林中幽暗，返照却照见青苔。宁静正是在这些变化和对照中被感知的。\n\n王维也写送别、边塞、相思等题材，不应只被固定为山林诗人。初读他的作品，可以放慢速度，依次问自己看见了什么、听见了什么、什么暂时不可见。把感官经验读清楚后，再讨论佛教思想或归隐意味，会更贴近诗句，也能避免把含蓄的作品过早化成单一哲理。",
+        "style_note": "善于组织光色、声音与动静关系，常以少量细节构成深远空间。诗中有画只是入口，还应听见画面中的声音，留意景物变化与人的活动。",
+        "style_method": "editorial_interpretation",
+        "representative_work_ids": [
+          "W06",
+          "W07"
+        ]
+      },
+      "birth": {
+        "year_min": 701,
+        "year_max": 701,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "SA08"
+      },
+      "death": {
+        "year_min": 761,
+        "year_max": 761,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "SA08"
+      },
+      "source_ids": [
+        "SA08",
+        "SA08E",
+        "EP08",
+        "EW06",
+        "EW07"
+      ],
+      "status": "draft",
+      "identity_match": "candidate_reviewed_by_ai",
+      "revision": 2,
+      "proofreading": {
+        "status": "completed",
+        "reviewer_kind": "ai",
+        "reviewed_on": "2026-10-24",
+        "publication_status": "unpublished",
+        "scope": [
+          "字号和年代依据核对",
+          "生平摘要与事件来源核对",
+          "本批代表作关联"
+        ],
+        "note": "文风为基于本批作品的编辑解读；非史料原话。"
+      }
+    },
+    {
+      "id": "P09",
+      "name": "欧阳修",
+      "name_pinyin": "ōu yáng xiū",
+      "dynasty": "北宋",
+      "author_profile": {
+        "courtesy_name": "永叔",
+        "art_name": "醉翁；六一居士",
+        "biography": "欧阳修（1007—1072），字永叔，号醉翁，晚年号六一居士，庐陵人，北宋文学家、史学家、政治家，唐宋八大家之一。他不仅留下许多名篇，也通过提倡古文、主持科举和奖掖后学，影响了一代文风。认识欧阳修，需要同时看到作家、官员和文坛前辈这几重身份。\n\n欧阳修幼年丧父，家境清寒，母亲承担了早期教育。1030年进士及第后，他在洛阳等地任职，与文人交游，逐步形成自己的文学主张。他推重韩愈，认为文章应当关切现实、表达有意义的思想，而不只追求华丽辞藻。这种主张既体现在评论中，也体现在他平易而有曲折的散文里。\n\n政治上的直言使他多次遇到挫折。他曾支持范仲淹，并因议论时政遭贬。庆历年间又外任滁州，《醉翁亭记》产生于这一阶段。文中写山水与宴游，看似轻松，却包含一位失意官员怎样重新理解地方治理与生活意义的问题。与民同乐因而既是文章主题，也与作者的官员身份相连。\n\n后来欧阳修回到朝廷，担任翰林学士、枢密副使、参知政事等职。他重视人才，1057年主持贡举时赏识苏轼等人的文章，对宋代文学的发展影响深远。他也与曾巩、王安石等文人有交往，文坛的形成在这里并非孤立天才的排列，而是阅读、推荐、辩论和制度机会共同作用的结果。\n\n史学是欧阳修的另一项重要工作。他参与修撰《新唐书》，独撰《新五代史》，也留意碑刻等材料。文学写作与历史研究在他身上并不分离：对人物行为、盛衰变迁和道德判断的关心，都能进入散文。不过，史家的价值判断仍需要放在其时代中理解，不能直接当作对历史人物的最终裁决。\n\n欧阳修的散文常有从容的节奏，用简洁词句反复回旋，逐步显出深意。《醉翁亭记》围绕乐字组织山水、百姓和太守，《秋声赋》则从听到声音转向对忧劳与衰老的追问。两篇都不是写景之后另贴一段道理，而是让叙事、感官经验和思考互相生长。\n\n六一居士的号体现了他晚年对读书、金石、琴棋与饮酒等生活趣味的自我描述。读欧阳修，既可以欣赏公共责任，也应注意闲适、忧思与自嘲。尤其在《秋声赋》中，熟悉的自然景物引出的是人的内心问题；把这位名臣重新看成会疲惫、会感叹的普通生命，文字会更容易亲近。",
+        "style_note": "语言平易流畅，常用反复、照应和舒缓转折积蓄情感。写景、叙事与议论相互贯通，既有公共关怀，也有细腻的自我省察。",
+        "style_method": "editorial_interpretation",
+        "representative_work_ids": [
+          "W16",
+          "W17"
+        ]
+      },
+      "birth": {
+        "year_min": 1007,
+        "year_max": 1007,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "SA09"
+      },
+      "death": {
+        "year_min": 1072,
+        "year_max": 1072,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "SA09"
+      },
+      "source_ids": [
+        "SA09",
+        "EP09",
+        "EP09B",
+        "EW16",
+        "EW17"
+      ],
+      "status": "draft",
+      "identity_match": "candidate_reviewed_by_ai",
+      "revision": 2,
+      "proofreading": {
+        "status": "completed",
+        "reviewer_kind": "ai",
+        "reviewed_on": "2026-10-24",
+        "publication_status": "unpublished",
+        "scope": [
+          "字号和年代依据核对",
+          "生平摘要与事件来源核对",
+          "本批代表作关联"
+        ],
+        "note": "文风为基于本批作品的编辑解读；非史料原话。"
+      }
+    },
+    {
+      "id": "P10",
+      "name": "陶渊明",
+      "name_pinyin": "táo yuān míng",
+      "dynasty": "东晋至刘宋",
+      "author_profile": {
+        "courtesy_name": "元亮",
+        "art_name": "五柳先生",
+        "biography": "陶渊明，名潜，字元亮，生活于东晋末年至刘宋初年，卒于427年，通常采用约365年的生年说，相关年代仍有异说。他与浔阳柴桑一带关系密切，后世称陶靖节、陶彭泽，是中国田园诗传统的重要开创者。读他的作品，最重要的并不是记住隐士称号，而是理解他如何在生计、理想与自我性情之间作出选择。\n\n陶渊明出身有仕宦背景的家庭，但生活并不富裕。他读书，也曾希望有所作为，先后担任过一些官职。后来做彭泽县令，任职不久便辞官归田，此后以田园生活为中心。后世不为五斗米折腰的故事强调他的志节；在作品中，我们还能看见更具体的矛盾：出仕可能改善生活，却可能违背自身意愿，归田获得自在，却不能消除贫困。\n\n因此，陶渊明笔下的田园不只是供人欣赏的风景。房舍、桑麻、鸡犬、邻里与耕作，都属于日常生活的组成部分。他把这些此前不够显眼的经验写入诗歌，让劳动、休息、交往和独处拥有文学价值。《归园田居》中的快乐，正与重新支配生活、摆脱不适应的社会关系有关。\n\n陶渊明经历了东晋末年的政治动荡与政权更替。面对这样的时代，他的退居并不等于对社会全无判断。《桃花源记》想象没有战乱侵扰、人人安居劳作的村落，可以放在这种现实环境中理解；但故事仍是文学创造，不能把它当成已经证实的真实地点，也不宜为每个细节指定一个政治人物或事件。\n\n他的诗语言看似平常，却经过精心组织。简单的景物排列能够形成远近层次，朴素的陈述能够承载强烈选择。所谓自然，并不是未经加工，而是把技巧化入顺畅的表达，让读者先感到生活本身。《归园田居》从误入尘网到复得返自然，前后的结构使田园景物获得了人格意义。\n\n陶渊明也不是始终安详无忧。他写饮酒、贫困、衰老和生死，既有平静，也有愤激和不甘。把他只读成远离现实的悠闲者，会忽略归隐的代价，也会削弱作品中坚持自我的分量。后世诗人不断与他对话，苏轼等人尤其重视其诗，说明这种生活与写作的选择具有长久影响。\n\n阅读陶渊明，可以先从最普通的事物开始：一片田、一间屋、邻人的来往、一声鸡鸣，再看这些事物为何使作者感到安心。《归园田居》写个人终于找到可安顿的生活，《桃花源记》把这种愿望扩大到一个共同生活的群体。两者之间既有联系，也有现实经验与理想叙事的区别。",
+        "style_note": "语言质朴，善写日常事物，情感与价值选择常藏在平淡叙述中。阅读时既要感受归田的自由，也要记住贫困、劳动和时代动荡构成的现实背景。",
+        "style_method": "editorial_interpretation",
+        "representative_work_ids": [
+          "W18",
+          "W19"
+        ]
+      },
+      "birth": {
+        "year_min": 365,
+        "year_max": 365,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "SA10",
+        "certainty": "approximate_with_alternatives"
+      },
+      "death": {
+        "year_min": 427,
+        "year_max": 427,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "SA10"
+      },
+      "source_ids": [
+        "SA10",
+        "SA10D",
+        "EP10",
+        "EP10B",
+        "EW18",
+        "EW19"
+      ],
+      "status": "draft",
+      "identity_match": "candidate_reviewed_by_ai",
+      "revision": 2,
+      "proofreading": {
+        "status": "completed",
+        "reviewer_kind": "ai",
+        "reviewed_on": "2026-10-24",
+        "publication_status": "unpublished",
+        "scope": [
+          "字号和年代依据核对",
+          "生平摘要与事件来源核对",
+          "本批代表作关联"
+        ],
+        "note": "文风为基于本批作品的编辑解读；非史料原话。"
+      },
+      "fact_evidence": [
+        {
+          "field": "birth",
+          "adopted": 365,
+          "source_id": "SA10",
+          "alternative": 352,
+          "alternative_source_id": "SA10D",
+          "note": "生年有争议，展示约365；年表约龄需同时显示采用值提示，不假装精确周岁。"
+        }
+      ]
+    },
+    {
+      "id": "P11",
+      "name": "韩愈",
+      "name_pinyin": "hán yù",
+      "dynasty": "唐",
+      "author_profile": {
+        "courtesy_name": "退之",
+        "art_name": null,
+        "biography": "韩愈（768—824），字退之，唐代文学家、思想家、官员，世称韩昌黎、韩文公，晚年曾任吏部侍郎，因而又称韩吏部。他与柳宗元同为唐代古文运动的重要倡导者，后世列入唐宋八大家。读韩愈，既要看到文章改革者，也要看到积极介入教育、政治和思想争论的人。\n\n韩愈幼年失去父亲，后由兄嫂抚养，成长中经历了家人去世和迁徙。青年时期多次应试，792年进士及第，仕途仍有曲折。这些经历使他的文字常带着强烈的自我陈述：希望被理解，希望获得施展才能的机会，也希望凭借学习与文章建立自己的位置。\n\n他提倡古文，并不是要求机械模仿古人的词句，而是反对只重形式、缺少真实思想的写作，重视文章所承载的道理及其表达力量。他推尊儒家传统，又强调语言应随内容形成，不落陈套。这种主张通过文章、书信和对后学的指导传播，对宋代欧阳修、苏轼等人的散文发展产生了深远影响。\n\n教育实践是理解《师说》的直接入口。韩愈愿意接引后学，讨论学习和为文的问题；在士大夫顾虑身份、不愿承认向他人学习的风气中，这种做法可能遭到讥笑。《师说》于是同时具有理论与现实针对性：它说明人为什么需要老师，也挑战把年龄、地位作为求学障碍的习惯。\n\n作为官员，韩愈曾参与平定淮西的军事行动，也因直言进谏遭贬。819年谏迎佛骨后被贬潮州，是其生平的重要事件。这一事件发生在《师说》写作之后，不能倒置为该文的创作原因。把不同阶段分开，有助于避免用最知名的故事解释作者所有作品。\n\n韩愈的文章风格并不单一。有些篇章雄健峻急，有些叙事曲折生动，也有像《祭十二郎文》那样深切动人的抒情文字。《师说》则以清楚的判断、层层对比和短促反问见长。它的说服力不仅来自格言，也来自作者准确指出了对方观念中的矛盾：既为孩子择师，自己却耻于从师；重视身份，却忽略真正需要学习的道理。\n\n他的思想带有鲜明的时代立场，其中对道统、佛教等问题的判断，应放在中唐语境中理解。今天阅读《师说》，可以重视其开放求学的启发，同时看清文中传道的具体文化含义。韩愈不是现代教育制度的设计者，但他对成见如何妨碍学习的揭示，仍能帮助读者反省自身。",
+        "style_note": "论说善用鲜明判断、层层对比和反问，叙事与抒情又各具变化。读《师说》时，应把名句放回论证过程，观察它如何回应具体社会成见。",
+        "style_method": "editorial_interpretation",
+        "representative_work_ids": [
+          "W20"
+        ]
+      },
+      "birth": {
+        "year_min": 768,
+        "year_max": 768,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "SA11"
+      },
+      "death": {
+        "year_min": 824,
+        "year_max": 824,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "SA11"
+      },
+      "source_ids": [
+        "SA11",
+        "EP11",
+        "EP11B",
+        "EW20"
+      ],
+      "status": "draft",
+      "identity_match": "candidate_reviewed_by_ai",
+      "revision": 2,
+      "proofreading": {
+        "status": "completed",
+        "reviewer_kind": "ai",
+        "reviewed_on": "2026-10-24",
+        "publication_status": "unpublished",
+        "scope": [
+          "字号和年代依据核对",
+          "生平摘要与事件来源核对",
+          "本批代表作关联"
+        ],
+        "note": "文风为基于本批作品的编辑解读；非史料原话。"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "R01",
+      "from_person_id": "P03",
+      "to_person_id": "P01",
+      "type": "father_of",
+      "directed": true,
+      "start_date": null,
+      "end_date": null,
+      "time_semantics": "kinship_not_terminated_by_death",
+      "certainty": "supported",
+      "status": "draft",
+      "evidence": [
+        {
+          "source_id": "S04",
+          "locator": "三苏祠的历史：出生、1066年丧父、1068年离蜀段",
+          "stance": "supports"
+        },
+        {
+          "source_id": "S05",
+          "locator": "人物信息框：字号、生卒、亲属",
+          "stance": "supports"
+        }
+      ]
+    },
+    {
+      "id": "R02",
+      "from_person_id": "P03",
+      "to_person_id": "P02",
+      "type": "father_of",
+      "directed": true,
+      "start_date": null,
+      "end_date": null,
+      "time_semantics": "kinship_not_terminated_by_death",
+      "certainty": "supported",
+      "status": "draft",
+      "evidence": [
+        {
+          "source_id": "S04",
+          "locator": "三苏祠的历史：出生、1066年丧父、1068年离蜀段",
+          "stance": "supports"
+        },
+        {
+          "source_id": "S06",
+          "locator": "人物信息框、导言、早年生平",
+          "stance": "supports"
+        }
+      ]
+    },
+    {
+      "id": "R03",
+      "from_person_id": "P01",
+      "to_person_id": "P02",
+      "type": "siblings",
+      "directed": false,
+      "start_date": null,
+      "end_date": null,
+      "time_semantics": "kinship_not_terminated_by_death",
+      "certainty": "supported",
+      "status": "draft",
+      "evidence": [
+        {
+          "source_id": "S06",
+          "locator": "人物信息框、导言、早年生平",
+          "stance": "supports"
+        }
+      ]
+    },
+    {
+      "id": "R04",
+      "from_person_id": "P05",
+      "to_person_id": "P01",
+      "type": "mother_of",
+      "directed": true,
+      "start_date": null,
+      "end_date": null,
+      "time_semantics": "kinship_not_terminated_by_death",
+      "certainty": "supported",
+      "status": "draft",
+      "evidence": [
+        {
+          "source_id": "S05",
+          "locator": "人物信息框：字号、生卒、亲属",
+          "stance": "supports"
+        }
+      ]
+    },
+    {
+      "id": "R05",
+      "from_person_id": "P05",
+      "to_person_id": "P02",
+      "type": "mother_of",
+      "directed": true,
+      "start_date": null,
+      "end_date": null,
+      "time_semantics": "kinship_not_terminated_by_death",
+      "certainty": "supported",
+      "status": "draft",
+      "evidence": [
+        {
+          "source_id": "S06",
+          "locator": "人物信息框、导言、早年生平",
+          "stance": "supports"
+        }
+      ]
+    },
+    {
+      "id": "R06",
+      "from_person_id": "P03",
+      "to_person_id": "P05",
+      "type": "spouses",
+      "directed": false,
+      "start_date": null,
+      "end_date": null,
+      "time_semantics": "historical_relationship_period_unknown",
+      "certainty": "supported",
+      "status": "draft",
+      "evidence": [
+        {
+          "source_id": "S07",
+          "locator": "人物信息框：字、生卒、妻、子",
+          "stance": "supports"
+        },
+        {
+          "source_id": "S08",
+          "locator": "导言、所列墓志铭参考",
+          "stance": "supports"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "E01",
+      "title": "兄弟同登进士",
+      "date": {
+        "year_min": 1057,
+        "year_max": 1057,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "S06"
+      },
+      "person_ids": [
+        "P01",
+        "P02"
+      ],
+      "source_ids": [
+        "S06"
+      ],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "E02",
+      "title": "苏洵去世，二子扶柩回川",
+      "date": {
+        "year_min": 1066,
+        "year_max": 1066,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "S04"
+      },
+      "person_ids": [
+        "P03",
+        "P01",
+        "P02"
+      ],
+      "source_ids": [
+        "S04"
+      ],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "E03",
+      "title": "苏轼、苏辙离蜀返京",
+      "date": {
+        "year_min": 1068,
+        "year_max": 1068,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "S04"
+      },
+      "person_ids": [
+        "P01",
+        "P02"
+      ],
+      "source_ids": [
+        "S04"
+      ],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "E04",
+      "title": "苏轼作水调歌头",
+      "date": {
+        "year_min": 1076,
+        "year_max": 1076,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "S02"
+      },
+      "person_ids": [
+        "P01"
+      ],
+      "source_ids": [
+        "S02"
+      ],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "E05",
+      "title": "范仲淹作岳阳楼记",
+      "date": {
+        "year_min": 1046,
+        "year_max": 1046,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "S03"
+      },
+      "person_ids": [
+        "P04"
+      ],
+      "source_ids": [
+        "S03"
+      ],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "E06",
+      "title": "苏洵携二子赴汴京",
+      "date": {
+        "year_min": 1056,
+        "year_max": 1056,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "S07"
+      },
+      "person_ids": [
+        "P03",
+        "P01",
+        "P02"
+      ],
+      "source_ids": [
+        "S07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S07",
+          "locator": "生平：嘉祐元年段"
+        }
+      ],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "E07",
+      "title": "苏洵任秘书省校书郎",
+      "date": {
+        "year_min": 1060,
+        "year_max": 1060,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "S07"
+      },
+      "person_ids": [
+        "P03"
+      ],
+      "source_ids": [
+        "S07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S07",
+          "locator": "生平：嘉祐五年段"
+        }
+      ],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "E08",
+      "title": "范仲淹进士及第",
+      "date": {
+        "year_min": 1015,
+        "year_max": 1015,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "SA04E"
+      },
+      "person_ids": [
+        "P04"
+      ],
+      "source_ids": [
+        "SA04E"
+      ],
+      "evidence": [
+        {
+          "source_id": "SA04E",
+          "locator": "1015年段"
+        }
+      ],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "E09",
+      "title": "范仲淹参与主持庆历新政",
+      "date": {
+        "year_min": 1043,
+        "year_max": 1043,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "SA04E"
+      },
+      "person_ids": [
+        "P04"
+      ],
+      "source_ids": [
+        "SA04E"
+      ],
+      "evidence": [
+        {
+          "source_id": "SA04E",
+          "locator": "1043年段"
+        }
+      ],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "E10",
+      "title": "李白供奉翰林",
+      "date": {
+        "year_min": 742,
+        "year_max": 742,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "SA06"
+      },
+      "person_ids": [
+        "P06"
+      ],
+      "source_ids": [
+        "SA06"
+      ],
+      "evidence": [
+        {
+          "source_id": "SA06",
+          "locator": "首段天宝初"
+        }
+      ],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "E11",
+      "title": "李白入永王璘幕",
+      "date": {
+        "year_min": 756,
+        "year_max": 756,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "SA06"
+      },
+      "person_ids": [
+        "P06"
+      ],
+      "source_ids": [
+        "SA06"
+      ],
+      "evidence": [
+        {
+          "source_id": "SA06",
+          "locator": "首段756年"
+        }
+      ],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "E12",
+      "title": "杜甫入蜀到成都",
+      "date": {
+        "year_min": 759,
+        "year_max": 759,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "SA07"
+      },
+      "person_ids": [
+        "P07"
+      ],
+      "source_ids": [
+        "SA07"
+      ],
+      "evidence": [
+        {
+          "source_id": "SA07",
+          "locator": "乾元二年暮冬段"
+        }
+      ],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "E13",
+      "title": "杜甫营建浣花溪草堂",
+      "date": {
+        "year_min": 760,
+        "year_max": 760,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "SA07"
+      },
+      "person_ids": [
+        "P07"
+      ],
+      "source_ids": [
+        "SA07"
+      ],
+      "evidence": [
+        {
+          "source_id": "SA07",
+          "locator": "759年次年春；只取建屋年份，不采后文秋风系年"
+        }
+      ],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "E14",
+      "title": "王维进士及第",
+      "date": {
+        "year_min": 721,
+        "year_max": 721,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "SA08E"
+      },
+      "person_ids": [
+        "P08"
+      ],
+      "source_ids": [
+        "SA08E"
+      ],
+      "evidence": [
+        {
+          "source_id": "SA08E",
+          "locator": "王维条开元九年"
+        }
+      ],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "E15",
+      "title": "王维出塞宣慰",
+      "date": {
+        "year_min": 737,
+        "year_max": 737,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "SA08E"
+      },
+      "person_ids": [
+        "P08"
+      ],
+      "source_ids": [
+        "SA08E"
+      ],
+      "evidence": [
+        {
+          "source_id": "SA08E",
+          "locator": "王维条开元二十五年"
+        }
+      ],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "E16",
+      "title": "欧阳修进士及第",
+      "date": {
+        "year_min": 1030,
+        "year_max": 1030,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "SA09"
+      },
+      "person_ids": [
+        "P09"
+      ],
+      "source_ids": [
+        "SA09"
+      ],
+      "evidence": [
+        {
+          "source_id": "SA09",
+          "locator": "为政德才兼备段"
+        }
+      ],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "E17",
+      "title": "欧阳修主持礼部贡举",
+      "date": {
+        "year_min": 1057,
+        "year_max": 1057,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "SA09"
+      },
+      "person_ids": [
+        "P09"
+      ],
+      "source_ids": [
+        "SA09"
+      ],
+      "evidence": [
+        {
+          "source_id": "SA09",
+          "locator": "1056年次年权知礼部贡举"
+        }
+      ],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "E18",
+      "title": "陶渊明任江州祭酒",
+      "date": {
+        "year_min": 393,
+        "year_max": 393,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "SA10"
+      },
+      "person_ids": [
+        "P10"
+      ],
+      "source_ids": [
+        "SA10"
+      ],
+      "evidence": [
+        {
+          "source_id": "SA10",
+          "locator": "太元十八年段"
+        }
+      ],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "E19",
+      "title": "陶渊明辞彭泽县令归田",
+      "date": {
+        "year_min": 405,
+        "year_max": 405,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "SA10"
+      },
+      "person_ids": [
+        "P10"
+      ],
+      "source_ids": [
+        "SA10"
+      ],
+      "evidence": [
+        {
+          "source_id": "SA10",
+          "locator": "义熙元年段"
+        }
+      ],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "E20",
+      "title": "韩愈贬阳山县令",
+      "date": {
+        "year_min": 803,
+        "year_max": 803,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "SA11"
+      },
+      "person_ids": [
+        "P11"
+      ],
+      "source_ids": [
+        "SA11"
+      ],
+      "evidence": [
+        {
+          "source_id": "SA11",
+          "locator": "贞元十九年段"
+        }
+      ],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "E21",
+      "title": "韩愈改任江陵法曹参军",
+      "date": {
+        "year_min": 805,
+        "year_max": 805,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "SA11"
+      },
+      "person_ids": [
+        "P11"
+      ],
+      "source_ids": [
+        "SA11"
+      ],
+      "evidence": [
+        {
+          "source_id": "SA11",
+          "locator": "永贞元年段"
+        }
+      ],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL001",
+      "title": "随父读书",
+      "description": "苏洵居家授学，兄弟同受教。早年经历只录有明确纪年的条目。",
+      "date": {
+        "year_min": 1048,
+        "year_max": 1048,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP01"
+      },
+      "person_ids": [
+        "P01"
+      ],
+      "source_ids": [
+        "TLP01"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP01",
+          "locator": "早年经历；1048年"
+        }
+      ],
+      "place_ids": [
+        "place:眉山"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL002",
+      "title": "母丧返乡",
+      "description": "程夫人去世，兄弟返蜀守丧。",
+      "date": {
+        "year_min": 1057,
+        "year_max": 1057,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP01"
+      },
+      "person_ids": [
+        "P01",
+        "P02"
+      ],
+      "source_ids": [
+        "TLP01"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP01",
+          "locator": "名动京师；1057年"
+        }
+      ],
+      "place_ids": [
+        "place:眉山"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL003",
+      "title": "制科入等，赴凤翔任职",
+      "description": "授大理评事、签书凤翔府判官。",
+      "date": {
+        "year_min": 1061,
+        "year_max": 1061,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP01"
+      },
+      "person_ids": [
+        "P01"
+      ],
+      "source_ids": [
+        "TLP01"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP01",
+          "locator": "名动京师；1061年"
+        }
+      ],
+      "place_ids": [
+        "place:凤翔"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL004",
+      "title": "任满还朝",
+      "description": "离开凤翔，后任直史馆。",
+      "date": {
+        "year_min": 1065,
+        "year_max": 1065,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP01"
+      },
+      "person_ids": [
+        "P01"
+      ],
+      "source_ids": [
+        "TLP01"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP01",
+          "locator": "名动京师；1065年"
+        }
+      ],
+      "place_ids": [
+        "place:汴京"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL005",
+      "title": "出任杭州通判",
+      "description": "因新法争议自请外任。",
+      "date": {
+        "year_min": 1071,
+        "year_max": 1071,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP01"
+      },
+      "person_ids": [
+        "P01"
+      ],
+      "source_ids": [
+        "TLP01"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP01",
+          "locator": "自请出京；1071年"
+        }
+      ],
+      "place_ids": [
+        "place:杭州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL006",
+      "title": "移知密州",
+      "description": "从杭州转赴密州。",
+      "date": {
+        "year_min": 1074,
+        "year_max": 1074,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP01"
+      },
+      "person_ids": [
+        "P01"
+      ],
+      "source_ids": [
+        "TLP01"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP01",
+          "locator": "自请出京；1074年"
+        }
+      ],
+      "place_ids": [
+        "place:密州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL007",
+      "title": "知徐州，组织抗洪",
+      "description": "在黄河决口后组织军民护城。",
+      "date": {
+        "year_min": 1077,
+        "year_max": 1077,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP01"
+      },
+      "person_ids": [
+        "P01"
+      ],
+      "source_ids": [
+        "TLP01"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP01",
+          "locator": "自请出京；1077年"
+        }
+      ],
+      "place_ids": [
+        "place:徐州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL008",
+      "title": "知湖州，遭乌台诗案",
+      "description": "赴任后被捕入京，岁末获贬黄州。",
+      "date": {
+        "year_min": 1079,
+        "year_max": 1079,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP01"
+      },
+      "person_ids": [
+        "P01"
+      ],
+      "source_ids": [
+        "TLP01"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP01",
+          "locator": "乌台诗案；1079年"
+        }
+      ],
+      "place_ids": [
+        "place:湖州",
+        "place:汴京"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL009",
+      "title": "抵达黄州",
+      "description": "先居定惠院，后迁临皋亭。",
+      "date": {
+        "year_min": 1080,
+        "year_max": 1080,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP01"
+      },
+      "person_ids": [
+        "P01"
+      ],
+      "source_ids": [
+        "TLP01"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP01",
+          "locator": "被贬黄州；1080年"
+        }
+      ],
+      "place_ids": [
+        "place:黄州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL010",
+      "title": "躬耕东坡",
+      "description": "开荒谋生，开始使用东坡居士之号。",
+      "date": {
+        "year_min": 1081,
+        "year_max": 1081,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP01"
+      },
+      "person_ids": [
+        "P01"
+      ],
+      "source_ids": [
+        "TLP01"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP01",
+          "locator": "被贬黄州；1081年"
+        }
+      ],
+      "place_ids": [
+        "place:黄州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL011",
+      "title": "离黄州，拟赴汝州",
+      "description": "奉调汝州，后获准暂居常州；不把未到任地点作为到访记录。",
+      "date": {
+        "year_min": 1084,
+        "year_max": 1084,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP01"
+      },
+      "person_ids": [
+        "P01"
+      ],
+      "source_ids": [
+        "TLP01"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP01",
+          "locator": "东山再起；1084年"
+        }
+      ],
+      "place_ids": [
+        "place:黄州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL012",
+      "title": "知登州后奉召还朝",
+      "description": "短期任职登州，继而重返朝廷。",
+      "date": {
+        "year_min": 1085,
+        "year_max": 1085,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP01"
+      },
+      "person_ids": [
+        "P01"
+      ],
+      "source_ids": [
+        "TLP01"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP01",
+          "locator": "东山再起；1085年"
+        }
+      ],
+      "place_ids": [
+        "place:登州",
+        "place:汴京"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL013",
+      "title": "再任杭州知州",
+      "description": "第二次在杭州任职。",
+      "date": {
+        "year_min": 1089,
+        "year_max": 1089,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP01"
+      },
+      "person_ids": [
+        "P01"
+      ],
+      "source_ids": [
+        "TLP01"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP01",
+          "locator": "再任杭州；1089年"
+        }
+      ],
+      "place_ids": [
+        "place:杭州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL014",
+      "title": "赈济杭州灾民",
+      "description": "施粥、给药，并推动病坊救治。",
+      "date": {
+        "year_min": 1090,
+        "year_max": 1090,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP01"
+      },
+      "person_ids": [
+        "P01"
+      ],
+      "source_ids": [
+        "TLP01"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP01",
+          "locator": "再任杭州；1090年"
+        }
+      ],
+      "place_ids": [
+        "place:杭州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL015",
+      "title": "出知颍州",
+      "description": "还朝后再次请求外任。",
+      "date": {
+        "year_min": 1091,
+        "year_max": 1091,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP01"
+      },
+      "person_ids": [
+        "P01"
+      ],
+      "source_ids": [
+        "TLP01"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP01",
+          "locator": "流落儋州；1091年"
+        }
+      ],
+      "place_ids": [
+        "place:颍州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL016",
+      "title": "知扬州，后任礼部尚书",
+      "description": "由地方召回中央任职。",
+      "date": {
+        "year_min": 1092,
+        "year_max": 1092,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP01"
+      },
+      "person_ids": [
+        "P01"
+      ],
+      "source_ids": [
+        "TLP01"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP01",
+          "locator": "流落儋州；1092年"
+        }
+      ],
+      "place_ids": [
+        "place:扬州",
+        "place:汴京"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL017",
+      "title": "出知定州",
+      "description": "高太后去世，新旧党争再起。",
+      "date": {
+        "year_min": 1093,
+        "year_max": 1093,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP01"
+      },
+      "person_ids": [
+        "P01"
+      ],
+      "source_ids": [
+        "TLP01"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP01",
+          "locator": "流落儋州；1093年"
+        }
+      ],
+      "place_ids": [
+        "place:定州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL018",
+      "title": "贬居惠州",
+      "description": "被贬宁远军节度副使。",
+      "date": {
+        "year_min": 1094,
+        "year_max": 1094,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP01"
+      },
+      "person_ids": [
+        "P01"
+      ],
+      "source_ids": [
+        "TLP01"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP01",
+          "locator": "流落儋州；1094年"
+        }
+      ],
+      "place_ids": [
+        "place:惠州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL019",
+      "title": "渡海贬居儋州",
+      "description": "在海南生活并授学。",
+      "date": {
+        "year_min": 1097,
+        "year_max": 1097,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP01"
+      },
+      "person_ids": [
+        "P01"
+      ],
+      "source_ids": [
+        "TLP01"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP01",
+          "locator": "流落儋州；1097年"
+        }
+      ],
+      "place_ids": [
+        "place:儋州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL020",
+      "title": "获赦北归",
+      "description": "离开海南，踏上北返之路。",
+      "date": {
+        "year_min": 1100,
+        "year_max": 1100,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP01"
+      },
+      "person_ids": [
+        "P01"
+      ],
+      "source_ids": [
+        "TLP01"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP01",
+          "locator": "身逝常州；1100年"
+        }
+      ],
+      "place_ids": [],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL021",
+      "title": "病逝常州",
+      "description": "北归途中去世。",
+      "date": {
+        "year_min": 1101,
+        "year_max": 1101,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP01"
+      },
+      "person_ids": [
+        "P01"
+      ],
+      "source_ids": [
+        "TLP01"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP01",
+          "locator": "身逝常州；1101年"
+        }
+      ],
+      "place_ids": [
+        "place:常州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL022",
+      "title": "受父亲教导",
+      "description": "苏洵闭户读书并教导二子。",
+      "date": {
+        "year_min": 1048,
+        "year_max": 1048,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP02"
+      },
+      "person_ids": [
+        "P02"
+      ],
+      "source_ids": [
+        "TLP02"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP02",
+          "locator": "三苏游京；1048年"
+        }
+      ],
+      "place_ids": [
+        "place:眉山"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL023",
+      "title": "与史氏成婚",
+      "description": "迎娶同乡史氏。",
+      "date": {
+        "year_min": 1055,
+        "year_max": 1055,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP02"
+      },
+      "person_ids": [
+        "P02"
+      ],
+      "source_ids": [
+        "TLP02"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP02",
+          "locator": "三苏游京；1055年"
+        }
+      ],
+      "place_ids": [
+        "place:眉山"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL024",
+      "title": "返京备考制科",
+      "description": "与苏轼在怀远驿读书。",
+      "date": {
+        "year_min": 1060,
+        "year_max": 1060,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP02"
+      },
+      "person_ids": [
+        "P02"
+      ],
+      "source_ids": [
+        "TLP02"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP02",
+          "locator": "三苏游京；1060年"
+        }
+      ],
+      "place_ids": [
+        "place:汴京"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL025",
+      "title": "参加制科，留京侍父",
+      "description": "获授商州军事推官，因侍父获准留京，未记作到任商州。",
+      "date": {
+        "year_min": 1061,
+        "year_max": 1061,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP02"
+      },
+      "person_ids": [
+        "P02"
+      ],
+      "source_ids": [
+        "TLP02"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP02",
+          "locator": "科举风波；1061年"
+        }
+      ],
+      "place_ids": [
+        "place:汴京"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL026",
+      "title": "任大名府推官",
+      "description": "出任地方职务。",
+      "date": {
+        "year_min": 1065,
+        "year_max": 1065,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP02"
+      },
+      "person_ids": [
+        "P02"
+      ],
+      "source_ids": [
+        "TLP02"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP02",
+          "locator": "科举风波；1065年"
+        }
+      ],
+      "place_ids": [
+        "place:大名府"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL027",
+      "title": "参与条例司，议青苗法",
+      "description": "与王安石意见不合，后外调。",
+      "date": {
+        "year_min": 1069,
+        "year_max": 1069,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP02"
+      },
+      "person_ids": [
+        "P02"
+      ],
+      "source_ids": [
+        "TLP02"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP02",
+          "locator": "建议新法、被贬出京；1069年"
+        }
+      ],
+      "place_ids": [
+        "place:汴京"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL028",
+      "title": "任陈州教授",
+      "description": "应张方平征辟。",
+      "date": {
+        "year_min": 1070,
+        "year_max": 1070,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP02"
+      },
+      "person_ids": [
+        "P02"
+      ],
+      "source_ids": [
+        "TLP02"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP02",
+          "locator": "被贬出京；1070年"
+        }
+      ],
+      "place_ids": [
+        "place:陈州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL029",
+      "title": "任齐州掌书记",
+      "description": "继续在地方任职。",
+      "date": {
+        "year_min": 1073,
+        "year_max": 1073,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP02"
+      },
+      "person_ids": [
+        "P02"
+      ],
+      "source_ids": [
+        "TLP02"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP02",
+          "locator": "被贬出京；1073年"
+        }
+      ],
+      "place_ids": [
+        "place:齐州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL030",
+      "title": "兄弟相聚徐州",
+      "description": "与苏轼相聚百余日，有唱和诗作。",
+      "date": {
+        "year_min": 1077,
+        "year_max": 1077,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP02"
+      },
+      "person_ids": [
+        "P02"
+      ],
+      "source_ids": [
+        "TLP02"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP02",
+          "locator": "被贬出京；1077年"
+        }
+      ],
+      "place_ids": [
+        "place:徐州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL031",
+      "title": "受诗案牵连贬筠州",
+      "description": "曾上书愿以官职为兄赎罪。",
+      "date": {
+        "year_min": 1079,
+        "year_max": 1079,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP02"
+      },
+      "person_ids": [
+        "P02"
+      ],
+      "source_ids": [
+        "TLP02"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP02",
+          "locator": "被贬出京；1079年"
+        }
+      ],
+      "place_ids": [
+        "place:筠州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL032",
+      "title": "访兄同游黄州",
+      "description": "与苏轼游黄州及对江山水。",
+      "date": {
+        "year_min": 1082,
+        "year_max": 1082,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP02"
+      },
+      "person_ids": [
+        "P02"
+      ],
+      "source_ids": [
+        "TLP02"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP02",
+          "locator": "被贬出京；1082年"
+        }
+      ],
+      "place_ids": [
+        "place:黄州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL033",
+      "title": "调任绩溪县令",
+      "description": "结束筠州时期的贬居生活。",
+      "date": {
+        "year_min": 1084,
+        "year_max": 1084,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP02"
+      },
+      "person_ids": [
+        "P02"
+      ],
+      "source_ids": [
+        "TLP02"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP02",
+          "locator": "被贬出京；1084年"
+        }
+      ],
+      "place_ids": [
+        "place:绩溪"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL034",
+      "title": "任右司谏",
+      "description": "参与元祐时期政事议论。",
+      "date": {
+        "year_min": 1086,
+        "year_max": 1086,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP02"
+      },
+      "person_ids": [
+        "P02"
+      ],
+      "source_ids": [
+        "TLP02"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP02",
+          "locator": "元祐执政；1086年"
+        }
+      ],
+      "place_ids": [
+        "place:汴京"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL035",
+      "title": "出使辽国",
+      "description": "以国信使身份出使；不将国名作为单个地理坐标。",
+      "date": {
+        "year_min": 1089,
+        "year_max": 1089,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP02"
+      },
+      "person_ids": [
+        "P02"
+      ],
+      "source_ids": [
+        "TLP02"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP02",
+          "locator": "元祐执政；1089年"
+        }
+      ],
+      "place_ids": [],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL036",
+      "title": "任御史中丞",
+      "description": "进入中央监察要职。",
+      "date": {
+        "year_min": 1090,
+        "year_max": 1090,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP02"
+      },
+      "person_ids": [
+        "P02"
+      ],
+      "source_ids": [
+        "TLP02"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP02",
+          "locator": "元祐执政；1090年"
+        }
+      ],
+      "place_ids": [
+        "place:汴京"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL037",
+      "title": "任尚书右丞",
+      "description": "位列执政。",
+      "date": {
+        "year_min": 1091,
+        "year_max": 1091,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP02"
+      },
+      "person_ids": [
+        "P02"
+      ],
+      "source_ids": [
+        "TLP02"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP02",
+          "locator": "元祐执政；1091年"
+        }
+      ],
+      "place_ids": [
+        "place:汴京"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL038",
+      "title": "升门下侍郎",
+      "description": "参与中枢政务。",
+      "date": {
+        "year_min": 1092,
+        "year_max": 1092,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP02"
+      },
+      "person_ids": [
+        "P02"
+      ],
+      "source_ids": [
+        "TLP02"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP02",
+          "locator": "元祐执政；1092年"
+        }
+      ],
+      "place_ids": [
+        "place:汴京"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL039",
+      "title": "罢执政，贬居筠州",
+      "description": "反对恢复新法后连遭降职。",
+      "date": {
+        "year_min": 1094,
+        "year_max": 1094,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP02"
+      },
+      "person_ids": [
+        "P02"
+      ],
+      "source_ids": [
+        "TLP02"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP02",
+          "locator": "连遭贬谪；1094年"
+        }
+      ],
+      "place_ids": [
+        "place:筠州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL040",
+      "title": "贬雷州，与兄诀别",
+      "description": "在南行途中再见苏轼，随后分别。",
+      "date": {
+        "year_min": 1097,
+        "year_max": 1097,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP02"
+      },
+      "person_ids": [
+        "P02"
+      ],
+      "source_ids": [
+        "TLP02"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP02",
+          "locator": "连遭贬谪；1097年"
+        }
+      ],
+      "place_ids": [
+        "place:藤州",
+        "place:雷州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL041",
+      "title": "移居循州",
+      "description": "继续贬居岭南。",
+      "date": {
+        "year_min": 1098,
+        "year_max": 1098,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP02"
+      },
+      "person_ids": [
+        "P02"
+      ],
+      "source_ids": [
+        "TLP02"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP02",
+          "locator": "连遭贬谪；1098年"
+        }
+      ],
+      "place_ids": [
+        "place:循州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL042",
+      "title": "定居颍川，筑遗老斋",
+      "description": "晚年读书著述，自号颍滨遗老。",
+      "date": {
+        "year_min": 1104,
+        "year_max": 1104,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP02"
+      },
+      "person_ids": [
+        "P02"
+      ],
+      "source_ids": [
+        "TLP02"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP02",
+          "locator": "潜居颍滨；1104年"
+        }
+      ],
+      "place_ids": [
+        "place:颍川"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL043",
+      "title": "撰颍滨遗老传",
+      "description": "回顾个人经历与仕途。",
+      "date": {
+        "year_min": 1106,
+        "year_max": 1106,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP02"
+      },
+      "person_ids": [
+        "P02"
+      ],
+      "source_ids": [
+        "TLP02"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP02",
+          "locator": "潜居颍滨；1106年"
+        }
+      ],
+      "place_ids": [
+        "place:颍川"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL044",
+      "title": "去世",
+      "description": "后葬于苏轼墓旁。",
+      "date": {
+        "year_min": 1112,
+        "year_max": 1112,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP02"
+      },
+      "person_ids": [
+        "P02"
+      ],
+      "source_ids": [
+        "TLP02"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP02",
+          "locator": "潜居颍滨；1112年"
+        }
+      ],
+      "place_ids": [
+        "place:颍川"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL045",
+      "title": "与程氏成婚",
+      "description": "程氏为眉山程文应之女。",
+      "date": {
+        "year_min": 1027,
+        "year_max": 1027,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP03"
+      },
+      "person_ids": [
+        "P03"
+      ],
+      "source_ids": [
+        "TLP03"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP03",
+          "locator": "青年游荡；1027年"
+        }
+      ],
+      "place_ids": [
+        "place:眉山"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL046",
+      "title": "发愤读书",
+      "description": "由早年漫游转向集中治学。",
+      "date": {
+        "year_min": 1035,
+        "year_max": 1035,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP03"
+      },
+      "person_ids": [
+        "P03"
+      ],
+      "source_ids": [
+        "TLP03"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP03",
+          "locator": "生儿育女；1035年"
+        }
+      ],
+      "place_ids": [
+        "place:眉山"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL047",
+      "title": "应进士试未中",
+      "description": "入京应试，未获录取。",
+      "date": {
+        "year_min": 1037,
+        "year_max": 1037,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP03"
+      },
+      "person_ids": [
+        "P03"
+      ],
+      "source_ids": [
+        "TLP03"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP03",
+          "locator": "生儿育女；1037年"
+        }
+      ],
+      "place_ids": [
+        "place:汴京"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL048",
+      "title": "探兄并东游",
+      "description": "探望任官的兄长苏涣，随后出峡游学。",
+      "date": {
+        "year_min": 1039,
+        "year_max": 1039,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP03"
+      },
+      "person_ids": [
+        "P03"
+      ],
+      "source_ids": [
+        "TLP03"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP03",
+          "locator": "增广见闻；1039年"
+        }
+      ],
+      "place_ids": [
+        "place:阆州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL049",
+      "title": "居家读书教子",
+      "description": "研读经史，教导苏轼。",
+      "date": {
+        "year_min": 1042,
+        "year_max": 1042,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP03"
+      },
+      "person_ids": [
+        "P03"
+      ],
+      "source_ids": [
+        "TLP03"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP03",
+          "locator": "教子读书；1042年"
+        }
+      ],
+      "place_ids": [
+        "place:眉山"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL050",
+      "title": "再度离家游学",
+      "description": "由眉州往嘉州及峨眉一带。",
+      "date": {
+        "year_min": 1045,
+        "year_max": 1045,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP03"
+      },
+      "person_ids": [
+        "P03"
+      ],
+      "source_ids": [
+        "TLP03"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP03",
+          "locator": "教子读书；1045年"
+        }
+      ],
+      "place_ids": [
+        "place:嘉州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL051",
+      "title": "居乡治学并教导二子",
+      "description": "此为阶段性经历，不能理解为连续居住、从未外出。",
+      "date": {
+        "year_min": 1047,
+        "year_max": 1055,
+        "month": null,
+        "day": null,
+        "precision": "range",
+        "calendar": "common_era_year",
+        "source_id": "TLP03"
+      },
+      "person_ids": [
+        "P03"
+      ],
+      "source_ids": [
+        "TLP03"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP03",
+          "locator": "教子读书；1047-1055年"
+        }
+      ],
+      "place_ids": [
+        "place:眉山"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL052",
+      "title": "辞谢朝廷召试",
+      "description": "以病辞赴舍人院考试。",
+      "date": {
+        "year_min": 1058,
+        "year_max": 1058,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP03"
+      },
+      "person_ids": [
+        "P03"
+      ],
+      "source_ids": [
+        "TLP03"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP03",
+          "locator": "三苏游京；1058年"
+        }
+      ],
+      "place_ids": [],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL053",
+      "title": "率家人沿江赴京",
+      "description": "经三峡东行；行程不展开为未经逐站核验的路线。",
+      "date": {
+        "year_min": 1059,
+        "year_max": 1059,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP03"
+      },
+      "person_ids": [
+        "P03"
+      ],
+      "source_ids": [
+        "TLP03"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP03",
+          "locator": "三苏游京；1059年"
+        }
+      ],
+      "place_ids": [],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL054",
+      "title": "参与编修太常因革礼",
+      "description": "与姚辟共同修礼书。",
+      "date": {
+        "year_min": 1061,
+        "year_max": 1061,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP03"
+      },
+      "person_ids": [
+        "P03"
+      ],
+      "source_ids": [
+        "TLP03"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP03",
+          "locator": "三苏游京；1061年"
+        }
+      ],
+      "place_ids": [
+        "place:汴京"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL055",
+      "title": "太常因革礼修成",
+      "description": "完成礼书编纂；去世与扶柩另见已有事件。",
+      "date": {
+        "year_min": 1066,
+        "year_max": 1066,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP03"
+      },
+      "person_ids": [
+        "P03"
+      ],
+      "source_ids": [
+        "TLP03"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP03",
+          "locator": "三苏游京；1066年"
+        }
+      ],
+      "place_ids": [
+        "place:汴京"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL056",
+      "title": "赴应天府求学",
+      "description": "离家求学，刻苦读书。",
+      "date": {
+        "year_min": 1011,
+        "year_max": 1011,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP04"
+      },
+      "person_ids": [
+        "P04"
+      ],
+      "source_ids": [
+        "TLP04"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP04",
+          "locator": "苦读及第；1011年"
+        }
+      ],
+      "place_ids": [
+        "place:应天府"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL057",
+      "title": "监泰州西溪盐仓",
+      "description": "开始关注沿海堤防问题。",
+      "date": {
+        "year_min": 1021,
+        "year_max": 1021,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP04"
+      },
+      "person_ids": [
+        "P04"
+      ],
+      "source_ids": [
+        "TLP04"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP04",
+          "locator": "泰州治堰；1021年"
+        }
+      ],
+      "place_ids": [
+        "place:泰州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL058",
+      "title": "任兴化县令，主持修堰",
+      "description": "负责捍海堤工程。",
+      "date": {
+        "year_min": 1025,
+        "year_max": 1025,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP04"
+      },
+      "person_ids": [
+        "P04"
+      ],
+      "source_ids": [
+        "TLP04"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP04",
+          "locator": "泰州治堰；1025年"
+        }
+      ],
+      "place_ids": [
+        "place:兴化"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL059",
+      "title": "在应天府执教",
+      "description": "居母丧期间参与书院教学。",
+      "date": {
+        "year_min": 1027,
+        "year_max": 1027,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP04"
+      },
+      "person_ids": [
+        "P04"
+      ],
+      "source_ids": [
+        "TLP04"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP04",
+          "locator": "执教兴学；1027年"
+        }
+      ],
+      "place_ids": [
+        "place:应天府"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL060",
+      "title": "上书议改革",
+      "description": "提出整顿吏治等主张。",
+      "date": {
+        "year_min": 1028,
+        "year_max": 1028,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP04"
+      },
+      "person_ids": [
+        "P04"
+      ],
+      "source_ids": [
+        "TLP04"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP04",
+          "locator": "执教兴学；1028年"
+        }
+      ],
+      "place_ids": [],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL061",
+      "title": "外任河中府通判",
+      "description": "离开京城任职。",
+      "date": {
+        "year_min": 1030,
+        "year_max": 1030,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP04"
+      },
+      "person_ids": [
+        "P04"
+      ],
+      "source_ids": [
+        "TLP04"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP04",
+          "locator": "秉公直言；1030年"
+        }
+      ],
+      "place_ids": [
+        "place:河中府"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL062",
+      "title": "改任陈州通判",
+      "description": "继续地方任职。",
+      "date": {
+        "year_min": 1031,
+        "year_max": 1031,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP04"
+      },
+      "person_ids": [
+        "P04"
+      ],
+      "source_ids": [
+        "TLP04"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP04",
+          "locator": "秉公直言；1031年"
+        }
+      ],
+      "place_ids": [
+        "place:陈州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL063",
+      "title": "入朝任右司谏",
+      "description": "仁宗亲政后奉召还朝。",
+      "date": {
+        "year_min": 1033,
+        "year_max": 1033,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP04"
+      },
+      "person_ids": [
+        "P04"
+      ],
+      "source_ids": [
+        "TLP04"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP04",
+          "locator": "秉公直言；1033年"
+        }
+      ],
+      "place_ids": [
+        "place:汴京"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL064",
+      "title": "知苏州，整治水患",
+      "description": "疏导地方水利。",
+      "date": {
+        "year_min": 1034,
+        "year_max": 1034,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP04"
+      },
+      "person_ids": [
+        "P04"
+      ],
+      "source_ids": [
+        "TLP04"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP04",
+          "locator": "景祐党争；1034年"
+        }
+      ],
+      "place_ids": [
+        "place:苏州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL065",
+      "title": "权知开封府",
+      "description": "由苏州调回京师。",
+      "date": {
+        "year_min": 1035,
+        "year_max": 1035,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP04"
+      },
+      "person_ids": [
+        "P04"
+      ],
+      "source_ids": [
+        "TLP04"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP04",
+          "locator": "景祐党争；1035年"
+        }
+      ],
+      "place_ids": [
+        "place:汴京"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL066",
+      "title": "因百官图之争贬饶州",
+      "description": "批评宰相用人，遭到贬黜。",
+      "date": {
+        "year_min": 1036,
+        "year_max": 1036,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP04"
+      },
+      "person_ids": [
+        "P04"
+      ],
+      "source_ids": [
+        "TLP04"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP04",
+          "locator": "景祐党争；1036年"
+        }
+      ],
+      "place_ids": [
+        "place:饶州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL067",
+      "title": "经略西北，知延州",
+      "description": "参与宋夏边防。",
+      "date": {
+        "year_min": 1040,
+        "year_max": 1040,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP04"
+      },
+      "person_ids": [
+        "P04"
+      ],
+      "source_ids": [
+        "TLP04"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP04",
+          "locator": "戍边西北；1040年"
+        }
+      ],
+      "place_ids": [
+        "place:延州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL068",
+      "title": "罢参知政事，出知邠州",
+      "description": "庆历新政受阻；同年获调邓州。",
+      "date": {
+        "year_min": 1045,
+        "year_max": 1045,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP04"
+      },
+      "person_ids": [
+        "P04"
+      ],
+      "source_ids": [
+        "TLP04"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP04",
+          "locator": "庆历新政；1045年"
+        }
+      ],
+      "place_ids": [
+        "place:邠州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL069",
+      "title": "到邓州，兴办书院",
+      "description": "在当地讲学；岳阳楼记创作另见已有事件。",
+      "date": {
+        "year_min": 1046,
+        "year_max": 1046,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP04"
+      },
+      "person_ids": [
+        "P04"
+      ],
+      "source_ids": [
+        "TLP04"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP04",
+          "locator": "高风亮节；1046年"
+        }
+      ],
+      "place_ids": [
+        "place:邓州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL070",
+      "title": "知杭州",
+      "description": "晚年继续担任地方长官。",
+      "date": {
+        "year_min": 1049,
+        "year_max": 1049,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP04"
+      },
+      "person_ids": [
+        "P04"
+      ],
+      "source_ids": [
+        "TLP04"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP04",
+          "locator": "高风亮节；1049年"
+        }
+      ],
+      "place_ids": [
+        "place:杭州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL071",
+      "title": "移知青州",
+      "description": "升户部侍郎并调任。",
+      "date": {
+        "year_min": 1051,
+        "year_max": 1051,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP04"
+      },
+      "person_ids": [
+        "P04"
+      ],
+      "source_ids": [
+        "TLP04"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP04",
+          "locator": "高风亮节；1051年"
+        }
+      ],
+      "place_ids": [
+        "place:青州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL072",
+      "title": "赴颍州途中病逝",
+      "description": "未把获授颍州职务记作已到任。",
+      "date": {
+        "year_min": 1052,
+        "year_max": 1052,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP04"
+      },
+      "person_ids": [
+        "P04"
+      ],
+      "source_ids": [
+        "TLP04"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP04",
+          "locator": "与世长辞；1052年"
+        }
+      ],
+      "place_ids": [],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL073",
+      "title": "出蜀远游",
+      "description": "离开故乡，开始长途游历。",
+      "date": {
+        "year_min": 725,
+        "year_max": 725,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP06"
+      },
+      "person_ids": [
+        "P06"
+      ],
+      "source_ids": [
+        "TLP06"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP06",
+          "locator": "辞亲远游；725年"
+        }
+      ],
+      "place_ids": [],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL074",
+      "title": "成婚并寓居安陆",
+      "description": "词条概述与年表系年不同，暂保留范围。",
+      "date": {
+        "year_min": 726,
+        "year_max": 727,
+        "month": null,
+        "day": null,
+        "precision": "range",
+        "calendar": "common_era_year",
+        "source_id": "TLP06"
+      },
+      "person_ids": [
+        "P06"
+      ],
+      "source_ids": [
+        "TLP06"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP06",
+          "locator": "概述、辞亲远游；726-727年"
+        }
+      ],
+      "place_ids": [
+        "place:安陆"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL075",
+      "title": "游江夏",
+      "description": "在江夏与孟浩然交游。",
+      "date": {
+        "year_min": 728,
+        "year_max": 728,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP06"
+      },
+      "person_ids": [
+        "P06"
+      ],
+      "source_ids": [
+        "TLP06"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP06",
+          "locator": "辞亲远游；728年"
+        }
+      ],
+      "place_ids": [
+        "place:江夏"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL076",
+      "title": "赴洛阳献赋",
+      "description": "向玄宗献明堂赋。",
+      "date": {
+        "year_min": 735,
+        "year_max": 735,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP06"
+      },
+      "person_ids": [
+        "P06"
+      ],
+      "source_ids": [
+        "TLP06"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP06",
+          "locator": "献赋谋仕；735年"
+        }
+      ],
+      "place_ids": [
+        "place:洛阳"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL077",
+      "title": "离开翰林院",
+      "description": "受赐金放还，再度远游。",
+      "date": {
+        "year_min": 744,
+        "year_max": 744,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP06"
+      },
+      "person_ids": [
+        "P06"
+      ],
+      "source_ids": [
+        "TLP06"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP06",
+          "locator": "李杜相识；744年"
+        }
+      ],
+      "place_ids": [
+        "place:长安"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL078",
+      "title": "李白、杜甫相识",
+      "description": "两人于洛阳相遇，继而同游梁宋。",
+      "date": {
+        "year_min": 744,
+        "year_max": 744,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP06"
+      },
+      "person_ids": [
+        "P06",
+        "P07"
+      ],
+      "source_ids": [
+        "TLP06"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP06",
+          "locator": "李杜相识；744年"
+        }
+      ],
+      "place_ids": [
+        "place:洛阳"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL079",
+      "title": "李杜在东鲁重逢",
+      "description": "饮酒赋诗，随后分别。",
+      "date": {
+        "year_min": 745,
+        "year_max": 745,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP06"
+      },
+      "person_ids": [
+        "P06",
+        "P07"
+      ],
+      "source_ids": [
+        "TLP06"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP06",
+          "locator": "李杜相识；745年"
+        }
+      ],
+      "place_ids": [
+        "place:东鲁"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL080",
+      "title": "战乱中南奔避难",
+      "description": "安史之乱爆发后与家人避乱。",
+      "date": {
+        "year_min": 755,
+        "year_max": 755,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP06"
+      },
+      "person_ids": [
+        "P06"
+      ],
+      "source_ids": [
+        "TLP06"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP06",
+          "locator": "安史入幕；755年"
+        }
+      ],
+      "place_ids": [],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL081",
+      "title": "永王败后被囚",
+      "description": "因参与永王幕府而获罪。",
+      "date": {
+        "year_min": 757,
+        "year_max": 757,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP06"
+      },
+      "person_ids": [
+        "P06"
+      ],
+      "source_ids": [
+        "TLP06"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP06",
+          "locator": "安史入幕；757年"
+        }
+      ],
+      "place_ids": [
+        "place:浔阳"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL082",
+      "title": "踏上流放途中",
+      "description": "向夜郎方向西行；未记作到达夜郎。",
+      "date": {
+        "year_min": 758,
+        "year_max": 758,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP06"
+      },
+      "person_ids": [
+        "P06"
+      ],
+      "source_ids": [
+        "TLP06"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP06",
+          "locator": "安史入幕；758年"
+        }
+      ],
+      "place_ids": [
+        "place:浔阳",
+        "place:江陵"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL083",
+      "title": "遇赦东归",
+      "description": "沿长江返回，免于继续流放。",
+      "date": {
+        "year_min": 759,
+        "year_max": 759,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP06"
+      },
+      "person_ids": [
+        "P06"
+      ],
+      "source_ids": [
+        "TLP06"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP06",
+          "locator": "赋歌而终；759年"
+        }
+      ],
+      "place_ids": [],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL084",
+      "title": "投奔当涂李阳冰",
+      "description": "晚年因病寻求亲属照料。",
+      "date": {
+        "year_min": 761,
+        "year_max": 761,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP06"
+      },
+      "person_ids": [
+        "P06"
+      ],
+      "source_ids": [
+        "TLP06"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP06",
+          "locator": "赋歌而终；761年"
+        }
+      ],
+      "place_ids": [
+        "place:当涂"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL085",
+      "title": "病逝当涂",
+      "description": "临终前将诗文手稿交付李阳冰。",
+      "date": {
+        "year_min": 762,
+        "year_max": 762,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP06"
+      },
+      "person_ids": [
+        "P06"
+      ],
+      "source_ids": [
+        "TLP06"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP06",
+          "locator": "赋歌而终；762年"
+        }
+      ],
+      "place_ids": [
+        "place:当涂"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL086",
+      "title": "游郇瑕",
+      "description": "青年时期的出游经历。",
+      "date": {
+        "year_min": 731,
+        "year_max": 731,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP07"
+      },
+      "person_ids": [
+        "P07"
+      ],
+      "source_ids": [
+        "TLP07"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP07",
+          "locator": "读书游历；731年"
+        }
+      ],
+      "place_ids": [
+        "place:郇瑕"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL087",
+      "title": "应进士试落第",
+      "description": "未获录取，继续漫游。",
+      "date": {
+        "year_min": 736,
+        "year_max": 736,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP07"
+      },
+      "person_ids": [
+        "P07"
+      ],
+      "source_ids": [
+        "TLP07"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP07",
+          "locator": "读书游历；736年"
+        }
+      ],
+      "place_ids": [
+        "place:洛阳"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL088",
+      "title": "赴长安求仕",
+      "description": "开始长期困居京城的生活。",
+      "date": {
+        "year_min": 746,
+        "year_max": 746,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP07"
+      },
+      "person_ids": [
+        "P07"
+      ],
+      "source_ids": [
+        "TLP07"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP07",
+          "locator": "困顿长安；746年"
+        }
+      ],
+      "place_ids": [
+        "place:长安"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL089",
+      "title": "参加诏试未获录用",
+      "description": "此次考试最终没有录取士人。",
+      "date": {
+        "year_min": 747,
+        "year_max": 747,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP07"
+      },
+      "person_ids": [
+        "P07"
+      ],
+      "source_ids": [
+        "TLP07"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP07",
+          "locator": "困顿长安；747年"
+        }
+      ],
+      "place_ids": [
+        "place:长安"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL090",
+      "title": "献三大礼赋",
+      "description": "天宝九载冬献赋，次年受试；保留跨年范围。",
+      "date": {
+        "year_min": 750,
+        "year_max": 751,
+        "month": null,
+        "day": null,
+        "precision": "range",
+        "calendar": "common_era_year",
+        "source_id": "TLP07"
+      },
+      "person_ids": [
+        "P07"
+      ],
+      "source_ids": [
+        "TLP07"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP07",
+          "locator": "困顿长安；750-751年"
+        }
+      ],
+      "place_ids": [
+        "place:长安"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL091",
+      "title": "获授兵曹参军",
+      "description": "在长安求仕多年后得到小官。",
+      "date": {
+        "year_min": 755,
+        "year_max": 755,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP07"
+      },
+      "person_ids": [
+        "P07"
+      ],
+      "source_ids": [
+        "TLP07"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP07",
+          "locator": "困顿长安；755年"
+        }
+      ],
+      "place_ids": [
+        "place:长安"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL092",
+      "title": "逃出长安，授左拾遗",
+      "description": "投奔肃宗，后因营救房琯受审。",
+      "date": {
+        "year_min": 757,
+        "year_max": 757,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP07"
+      },
+      "person_ids": [
+        "P07"
+      ],
+      "source_ids": [
+        "TLP07"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP07",
+          "locator": "入朝与被贬；757年"
+        }
+      ],
+      "place_ids": [
+        "place:凤翔"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL093",
+      "title": "贬华州司功参军",
+      "description": "离开朝廷到地方任职。",
+      "date": {
+        "year_min": 758,
+        "year_max": 758,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP07"
+      },
+      "person_ids": [
+        "P07"
+      ],
+      "source_ids": [
+        "TLP07"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP07",
+          "locator": "入朝与被贬；758年"
+        }
+      ],
+      "place_ids": [
+        "place:华州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL094",
+      "title": "弃官赴秦州",
+      "description": "在饥荒与动荡中携家离职。",
+      "date": {
+        "year_min": 759,
+        "year_max": 759,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP07"
+      },
+      "person_ids": [
+        "P07"
+      ],
+      "source_ids": [
+        "TLP07"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP07",
+          "locator": "四度行役；759年"
+        }
+      ],
+      "place_ids": [
+        "place:秦州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL095",
+      "title": "草堂遭秋风破坏",
+      "description": "屋舍受损，写下茅屋为秋风所破歌。",
+      "date": {
+        "year_min": 761,
+        "year_max": 761,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP07"
+      },
+      "person_ids": [
+        "P07"
+      ],
+      "source_ids": [
+        "TLP07"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP07",
+          "locator": "客居蜀中；761年"
+        }
+      ],
+      "place_ids": [
+        "place:成都"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL096",
+      "title": "重回成都，入严武幕",
+      "description": "任节度参谋，获检校工部员外郎衔。",
+      "date": {
+        "year_min": 764,
+        "year_max": 764,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP07"
+      },
+      "person_ids": [
+        "P07"
+      ],
+      "source_ids": [
+        "TLP07"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP07",
+          "locator": "客居蜀中；764年"
+        }
+      ],
+      "place_ids": [
+        "place:成都"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL097",
+      "title": "严武去世，离开成都",
+      "description": "失去依靠后携家东下。",
+      "date": {
+        "year_min": 765,
+        "year_max": 765,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP07"
+      },
+      "person_ids": [
+        "P07"
+      ],
+      "source_ids": [
+        "TLP07"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP07",
+          "locator": "漂泊南下；765年"
+        }
+      ],
+      "place_ids": [
+        "place:成都"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL098",
+      "title": "移居夔州",
+      "description": "在夔州继续大量写作。",
+      "date": {
+        "year_min": 766,
+        "year_max": 766,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP07"
+      },
+      "person_ids": [
+        "P07"
+      ],
+      "source_ids": [
+        "TLP07"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP07",
+          "locator": "漂泊南下；766年"
+        }
+      ],
+      "place_ids": [
+        "place:夔州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL099",
+      "title": "在瀼西购置果园",
+      "description": "经营园地，生活一度稍有改善。",
+      "date": {
+        "year_min": 767,
+        "year_max": 767,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP07"
+      },
+      "person_ids": [
+        "P07"
+      ],
+      "source_ids": [
+        "TLP07"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP07",
+          "locator": "漂泊南下；767年"
+        }
+      ],
+      "place_ids": [
+        "place:夔州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL100",
+      "title": "出峡南行",
+      "description": "告别夔州，乘舟离开三峡。",
+      "date": {
+        "year_min": 768,
+        "year_max": 768,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP07"
+      },
+      "person_ids": [
+        "P07"
+      ],
+      "source_ids": [
+        "TLP07"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP07",
+          "locator": "漂泊南下；768年"
+        }
+      ],
+      "place_ids": [],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL101",
+      "title": "漂泊潭州",
+      "description": "南行至潭州，游岳麓山。",
+      "date": {
+        "year_min": 769,
+        "year_max": 769,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP07"
+      },
+      "person_ids": [
+        "P07"
+      ],
+      "source_ids": [
+        "TLP07"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP07",
+          "locator": "漂泊南下；769年"
+        }
+      ],
+      "place_ids": [
+        "place:潭州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL102",
+      "title": "病逝湘江舟中",
+      "description": "晚年漂泊生活至此终结；不指定未经核验的精确位置。",
+      "date": {
+        "year_min": 770,
+        "year_max": 770,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP07"
+      },
+      "person_ids": [
+        "P07"
+      ],
+      "source_ids": [
+        "TLP07"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP07",
+          "locator": "舟中长逝；770年"
+        }
+      ],
+      "place_ids": [],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL103",
+      "title": "离家赴京求荐",
+      "description": "少年时期寻求举荐。",
+      "date": {
+        "year_min": 715,
+        "year_max": 715,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP08"
+      },
+      "person_ids": [
+        "P08"
+      ],
+      "source_ids": [
+        "TLP08"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP08",
+          "locator": "才华早显；715年"
+        }
+      ],
+      "place_ids": [
+        "place:长安"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL104",
+      "title": "参加京兆府试",
+      "description": "在京应试。",
+      "date": {
+        "year_min": 719,
+        "year_max": 719,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP08"
+      },
+      "person_ids": [
+        "P08"
+      ],
+      "source_ids": [
+        "TLP08"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP08",
+          "locator": "京城求仕；719年"
+        }
+      ],
+      "place_ids": [
+        "place:长安"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL105",
+      "title": "礼部试落第",
+      "description": "此前常与岐王等交游。",
+      "date": {
+        "year_min": 720,
+        "year_max": 720,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP08"
+      },
+      "person_ids": [
+        "P08"
+      ],
+      "source_ids": [
+        "TLP08"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP08",
+          "locator": "京城求仕；720年"
+        }
+      ],
+      "place_ids": [
+        "place:长安"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL106",
+      "title": "由太乐丞贬济州",
+      "description": "因属下违规演舞而受牵连。",
+      "date": {
+        "year_min": 721,
+        "year_max": 721,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP08"
+      },
+      "person_ids": [
+        "P08"
+      ],
+      "source_ids": [
+        "TLP08"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP08",
+          "locator": "京城求仕；721年"
+        }
+      ],
+      "place_ids": [
+        "place:济州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL107",
+      "title": "离济州任",
+      "description": "结束司仓参军任期。",
+      "date": {
+        "year_min": 726,
+        "year_max": 726,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP08"
+      },
+      "person_ids": [
+        "P08"
+      ],
+      "source_ids": [
+        "TLP08"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP08",
+          "locator": "半官半隐；726年"
+        }
+      ],
+      "place_ids": [
+        "place:济州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL108",
+      "title": "隐居淇上",
+      "description": "在仕隐之间辗转。",
+      "date": {
+        "year_min": 728,
+        "year_max": 728,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP08"
+      },
+      "person_ids": [
+        "P08"
+      ],
+      "source_ids": [
+        "TLP08"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP08",
+          "locator": "半官半隐；728年"
+        }
+      ],
+      "place_ids": [
+        "place:淇上"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL109",
+      "title": "献诗张九龄，隐居嵩山",
+      "description": "寻求举荐，同时寄居山中。",
+      "date": {
+        "year_min": 734,
+        "year_max": 734,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP08"
+      },
+      "person_ids": [
+        "P08"
+      ],
+      "source_ids": [
+        "TLP08"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP08",
+          "locator": "半官半隐；734年"
+        }
+      ],
+      "place_ids": [
+        "place:洛阳",
+        "place:嵩山"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL110",
+      "title": "任右拾遗",
+      "description": "离开嵩山赴东都任职。",
+      "date": {
+        "year_min": 735,
+        "year_max": 735,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP08"
+      },
+      "person_ids": [
+        "P08"
+      ],
+      "source_ids": [
+        "TLP08"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP08",
+          "locator": "半官半隐；735年"
+        }
+      ],
+      "place_ids": [
+        "place:洛阳"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL111",
+      "title": "自河西返长安",
+      "description": "继续担任监察御史。",
+      "date": {
+        "year_min": 738,
+        "year_max": 738,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP08"
+      },
+      "person_ids": [
+        "P08"
+      ],
+      "source_ids": [
+        "TLP08"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP08",
+          "locator": "半官半隐；738年"
+        }
+      ],
+      "place_ids": [
+        "place:长安"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL112",
+      "title": "因公务赴岭南",
+      "description": "由长安经襄阳等地南行。",
+      "date": {
+        "year_min": 740,
+        "year_max": 740,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP08"
+      },
+      "person_ids": [
+        "P08"
+      ],
+      "source_ids": [
+        "TLP08"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP08",
+          "locator": "半官半隐；740年"
+        }
+      ],
+      "place_ids": [],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL113",
+      "title": "经营辋川别业",
+      "description": "辋川成为重要居处和创作空间。",
+      "date": {
+        "year_min": 744,
+        "year_max": 744,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP08"
+      },
+      "person_ids": [
+        "P08"
+      ],
+      "source_ids": [
+        "TLP08"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP08",
+          "locator": "半官半隐；744年"
+        }
+      ],
+      "place_ids": [
+        "place:辋川"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL114",
+      "title": "母丧居辋川",
+      "description": "离朝守丧。",
+      "date": {
+        "year_min": 750,
+        "year_max": 750,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP08"
+      },
+      "person_ids": [
+        "P08"
+      ],
+      "source_ids": [
+        "TLP08"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP08",
+          "locator": "半官半隐；750年"
+        }
+      ],
+      "place_ids": [
+        "place:辋川"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL115",
+      "title": "服除，任吏部郎中",
+      "description": "守丧期满重返官场。",
+      "date": {
+        "year_min": 752,
+        "year_max": 752,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP08"
+      },
+      "person_ids": [
+        "P08"
+      ],
+      "source_ids": [
+        "TLP08"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP08",
+          "locator": "半官半隐；752年"
+        }
+      ],
+      "place_ids": [
+        "place:长安"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL116",
+      "title": "长安陷落，被俘至洛阳",
+      "description": "被迫接受叛军官职。",
+      "date": {
+        "year_min": 756,
+        "year_max": 756,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP08"
+      },
+      "person_ids": [
+        "P08"
+      ],
+      "source_ids": [
+        "TLP08"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP08",
+          "locator": "战乱被俘；756年"
+        }
+      ],
+      "place_ids": [
+        "place:长安",
+        "place:洛阳"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL117",
+      "title": "收复两京后获宽宥",
+      "description": "王缙请赎及凝碧池诗成为宽宥依据。",
+      "date": {
+        "year_min": 757,
+        "year_max": 757,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP08"
+      },
+      "person_ids": [
+        "P08"
+      ],
+      "source_ids": [
+        "TLP08"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP08",
+          "locator": "战乱被俘；757年"
+        }
+      ],
+      "place_ids": [
+        "place:长安"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL118",
+      "title": "任尚书右丞",
+      "description": "后世因此称王右丞。",
+      "date": {
+        "year_min": 760,
+        "year_max": 760,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP08"
+      },
+      "person_ids": [
+        "P08"
+      ],
+      "source_ids": [
+        "TLP08"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP08",
+          "locator": "晚年生活；760年"
+        }
+      ],
+      "place_ids": [
+        "place:长安"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL119",
+      "title": "上表荐弟，同年去世",
+      "description": "临终前仍致书亲友。",
+      "date": {
+        "year_min": 761,
+        "year_max": 761,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP08"
+      },
+      "person_ids": [
+        "P08"
+      ],
+      "source_ids": [
+        "TLP08"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP08",
+          "locator": "晚年生活；761年"
+        }
+      ],
+      "place_ids": [
+        "place:长安"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL120",
+      "title": "丧父，随母居随州",
+      "description": "投靠叔父欧阳晔。",
+      "date": {
+        "year_min": 1010,
+        "year_max": 1010,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP09"
+      },
+      "person_ids": [
+        "P09"
+      ],
+      "source_ids": [
+        "TLP09"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP09",
+          "locator": "早年经历；1010年"
+        }
+      ],
+      "place_ids": [
+        "place:随州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL121",
+      "title": "在随州应举",
+      "description": "少年文章开始受到关注。",
+      "date": {
+        "year_min": 1023,
+        "year_max": 1023,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP09"
+      },
+      "person_ids": [
+        "P09"
+      ],
+      "source_ids": [
+        "TLP09"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP09",
+          "locator": "早年经历；1023年"
+        }
+      ],
+      "place_ids": [
+        "place:随州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL122",
+      "title": "礼部试落第",
+      "description": "初次科举道路并不顺利。",
+      "date": {
+        "year_min": 1027,
+        "year_max": 1027,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP09"
+      },
+      "person_ids": [
+        "P09"
+      ],
+      "source_ids": [
+        "TLP09"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP09",
+          "locator": "早年经历；1027年"
+        }
+      ],
+      "place_ids": [],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL123",
+      "title": "谒见胥偃",
+      "description": "得到胥偃赏识。",
+      "date": {
+        "year_min": 1028,
+        "year_max": 1028,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP09"
+      },
+      "person_ids": [
+        "P09"
+      ],
+      "source_ids": [
+        "TLP09"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP09",
+          "locator": "早年经历；1028年"
+        }
+      ],
+      "place_ids": [
+        "place:汉阳"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL124",
+      "title": "国子监试居首",
+      "description": "在广文馆试、国学解试获第一。",
+      "date": {
+        "year_min": 1029,
+        "year_max": 1029,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP09"
+      },
+      "person_ids": [
+        "P09"
+      ],
+      "source_ids": [
+        "TLP09"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP09",
+          "locator": "早年经历；1029年"
+        }
+      ],
+      "place_ids": [
+        "place:汴京"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL125",
+      "title": "到任西京留守推官",
+      "description": "与当地文士交游。",
+      "date": {
+        "year_min": 1031,
+        "year_max": 1031,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP09"
+      },
+      "person_ids": [
+        "P09"
+      ],
+      "source_ids": [
+        "TLP09"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP09",
+          "locator": "初入官场；1031年"
+        }
+      ],
+      "place_ids": [
+        "place:洛阳"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL126",
+      "title": "为范仲淹辩，贬夷陵",
+      "description": "因批评高若讷而受贬。",
+      "date": {
+        "year_min": 1036,
+        "year_max": 1036,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP09"
+      },
+      "person_ids": [
+        "P09"
+      ],
+      "source_ids": [
+        "TLP09"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP09",
+          "locator": "仕途崎岖；1036年"
+        }
+      ],
+      "place_ids": [
+        "place:夷陵"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL127",
+      "title": "参与修成崇文总目",
+      "description": "从事馆阁目录整理。",
+      "date": {
+        "year_min": 1041,
+        "year_max": 1041,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP09"
+      },
+      "person_ids": [
+        "P09"
+      ],
+      "source_ids": [
+        "TLP09"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP09",
+          "locator": "仕途崎岖；1041年"
+        }
+      ],
+      "place_ids": [
+        "place:汴京"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL128",
+      "title": "知谏院，支持新政",
+      "description": "参与庆历时期政治改革。",
+      "date": {
+        "year_min": 1043,
+        "year_max": 1043,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP09"
+      },
+      "person_ids": [
+        "P09"
+      ],
+      "source_ids": [
+        "TLP09"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP09",
+          "locator": "仕途崎岖；1043年"
+        }
+      ],
+      "place_ids": [
+        "place:汴京"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL129",
+      "title": "贬知滁州",
+      "description": "庆历新政失败后外放。",
+      "date": {
+        "year_min": 1045,
+        "year_max": 1045,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP09"
+      },
+      "person_ids": [
+        "P09"
+      ],
+      "source_ids": [
+        "TLP09"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP09",
+          "locator": "仕途崎岖；1045年"
+        }
+      ],
+      "place_ids": [
+        "place:滁州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL130",
+      "title": "移知扬州",
+      "description": "结束滁州任职。",
+      "date": {
+        "year_min": 1048,
+        "year_max": 1048,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP09"
+      },
+      "person_ids": [
+        "P09"
+      ],
+      "source_ids": [
+        "TLP09"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP09",
+          "locator": "仕途崎岖；1048年"
+        }
+      ],
+      "place_ids": [
+        "place:扬州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL131",
+      "title": "移知颍州",
+      "description": "此地后来成为退居之所。",
+      "date": {
+        "year_min": 1049,
+        "year_max": 1049,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP09"
+      },
+      "person_ids": [
+        "P09"
+      ],
+      "source_ids": [
+        "TLP09"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP09",
+          "locator": "仕途崎岖；1049年"
+        }
+      ],
+      "place_ids": [
+        "place:颍州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL132",
+      "title": "知应天府",
+      "description": "兼南京留守司事。",
+      "date": {
+        "year_min": 1050,
+        "year_max": 1050,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP09"
+      },
+      "person_ids": [
+        "P09"
+      ],
+      "source_ids": [
+        "TLP09"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP09",
+          "locator": "仕途崎岖；1050年"
+        }
+      ],
+      "place_ids": [
+        "place:应天府"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL133",
+      "title": "因母丧离职",
+      "description": "为母亲守丧。",
+      "date": {
+        "year_min": 1052,
+        "year_max": 1052,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP09"
+      },
+      "person_ids": [
+        "P09"
+      ],
+      "source_ids": [
+        "TLP09"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP09",
+          "locator": "八载翰院；1052年"
+        }
+      ],
+      "place_ids": [],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL134",
+      "title": "出使辽朝",
+      "description": "奉命任国信使。",
+      "date": {
+        "year_min": 1055,
+        "year_max": 1055,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP09"
+      },
+      "person_ids": [
+        "P09"
+      ],
+      "source_ids": [
+        "TLP09"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP09",
+          "locator": "八载翰院；1055年"
+        }
+      ],
+      "place_ids": [],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL135",
+      "title": "新唐书修成",
+      "description": "随后升任枢密副使。",
+      "date": {
+        "year_min": 1060,
+        "year_max": 1060,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP09"
+      },
+      "person_ids": [
+        "P09"
+      ],
+      "source_ids": [
+        "TLP09"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP09",
+          "locator": "八载翰院、位列宰执；1060年"
+        }
+      ],
+      "place_ids": [
+        "place:汴京"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL136",
+      "title": "任参知政事",
+      "description": "进入宰执行列。",
+      "date": {
+        "year_min": 1061,
+        "year_max": 1061,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP09"
+      },
+      "person_ids": [
+        "P09"
+      ],
+      "source_ids": [
+        "TLP09"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP09",
+          "locator": "位列宰执；1061年"
+        }
+      ],
+      "place_ids": [
+        "place:汴京"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL137",
+      "title": "知蔡州",
+      "description": "晚年自请离开中央。",
+      "date": {
+        "year_min": 1070,
+        "year_max": 1070,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP09"
+      },
+      "person_ids": [
+        "P09"
+      ],
+      "source_ids": [
+        "TLP09"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP09",
+          "locator": "晚年生活；1070年"
+        }
+      ],
+      "place_ids": [
+        "place:蔡州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL138",
+      "title": "致仕退居颍州",
+      "description": "结束主要仕宦生涯。",
+      "date": {
+        "year_min": 1071,
+        "year_max": 1071,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP09"
+      },
+      "person_ids": [
+        "P09"
+      ],
+      "source_ids": [
+        "TLP09"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP09",
+          "locator": "晚年生活；1071年"
+        }
+      ],
+      "place_ids": [
+        "place:颍州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL139",
+      "title": "卒于颍州",
+      "description": "在退居之地去世。",
+      "date": {
+        "year_min": 1072,
+        "year_max": 1072,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP09"
+      },
+      "person_ids": [
+        "P09"
+      ],
+      "source_ids": [
+        "TLP09"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP09",
+          "locator": "晚年生活；1072年"
+        }
+      ],
+      "place_ids": [
+        "place:颍州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL140",
+      "title": "入桓玄幕",
+      "description": "为谋生再度出仕。",
+      "date": {
+        "year_min": 398,
+        "year_max": 398,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP10"
+      },
+      "person_ids": [
+        "P10"
+      ],
+      "source_ids": [
+        "TLP10"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP10",
+          "locator": "仕宦生涯；398年"
+        }
+      ],
+      "place_ids": [],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL141",
+      "title": "奉使入都，归途遇风",
+      "description": "归途中写诗表达思归之情。",
+      "date": {
+        "year_min": 400,
+        "year_max": 400,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP10"
+      },
+      "person_ids": [
+        "P10"
+      ],
+      "source_ids": [
+        "TLP10"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP10",
+          "locator": "仕宦生涯；400年"
+        }
+      ],
+      "place_ids": [
+        "place:规林"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL142",
+      "title": "因母丧归家",
+      "description": "回乡居丧。",
+      "date": {
+        "year_min": 401,
+        "year_max": 401,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP10"
+      },
+      "person_ids": [
+        "P10"
+      ],
+      "source_ids": [
+        "TLP10"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP10",
+          "locator": "仕宦生涯；401年"
+        }
+      ],
+      "place_ids": [
+        "place:浔阳"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL143",
+      "title": "任刘裕参军",
+      "description": "守丧期满后重新出仕。",
+      "date": {
+        "year_min": 404,
+        "year_max": 404,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP10"
+      },
+      "person_ids": [
+        "P10"
+      ],
+      "source_ids": [
+        "TLP10"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP10",
+          "locator": "仕宦生涯；404年"
+        }
+      ],
+      "place_ids": [],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL144",
+      "title": "任刘敬宣参军",
+      "description": "出使途中经过钱溪，有纪行诗。",
+      "date": {
+        "year_min": 405,
+        "year_max": 405,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP10"
+      },
+      "person_ids": [
+        "P10"
+      ],
+      "source_ids": [
+        "TLP10"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP10",
+          "locator": "仕宦生涯；405年"
+        }
+      ],
+      "place_ids": [
+        "place:钱溪"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL145",
+      "title": "居所遭火灾",
+      "description": "宅院烧毁，被迫迁居。",
+      "date": {
+        "year_min": 408,
+        "year_max": 408,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP10"
+      },
+      "person_ids": [
+        "P10"
+      ],
+      "source_ids": [
+        "TLP10"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP10",
+          "locator": "隐居生活；408年"
+        }
+      ],
+      "place_ids": [],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL146",
+      "title": "辞谢著作佐郎征召",
+      "description": "称病不就，继续归隐。",
+      "date": {
+        "year_min": 415,
+        "year_max": 415,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP10"
+      },
+      "person_ids": [
+        "P10"
+      ],
+      "source_ids": [
+        "TLP10"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP10",
+          "locator": "隐居生活；415年"
+        }
+      ],
+      "place_ids": [],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL147",
+      "title": "与王弘结交",
+      "description": "来源只记约在418年或稍后一二年，不强定一年。",
+      "date": {
+        "year_min": 418,
+        "year_max": 420,
+        "month": null,
+        "day": null,
+        "precision": "range",
+        "calendar": "common_era_year",
+        "source_id": "TLP10"
+      },
+      "person_ids": [
+        "P10"
+      ],
+      "source_ids": [
+        "TLP10"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP10",
+          "locator": "隐居生活；418-420年"
+        }
+      ],
+      "place_ids": [],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL148",
+      "title": "与颜延之交游",
+      "description": "颜延之任职途中来访。",
+      "date": {
+        "year_min": 424,
+        "year_max": 424,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP10"
+      },
+      "person_ids": [
+        "P10"
+      ],
+      "source_ids": [
+        "TLP10"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP10",
+          "locator": "隐居生活；424年"
+        }
+      ],
+      "place_ids": [
+        "place:浔阳"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL149",
+      "title": "卒于浔阳",
+      "description": "亲友私谥靖节。",
+      "date": {
+        "year_min": 427,
+        "year_max": 427,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP10"
+      },
+      "person_ids": [
+        "P10"
+      ],
+      "source_ids": [
+        "TLP10"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP10",
+          "locator": "隐居生活；427年"
+        }
+      ],
+      "place_ids": [
+        "place:浔阳"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL150",
+      "title": "离宣城赴长安",
+      "description": "开始在京求学应试。",
+      "date": {
+        "year_min": 786,
+        "year_max": 786,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP11"
+      },
+      "person_ids": [
+        "P11"
+      ],
+      "source_ids": [
+        "TLP11"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP11",
+          "locator": "科举之路；786年"
+        }
+      ],
+      "place_ids": [
+        "place:宣城",
+        "place:长安"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL151",
+      "title": "三试进士未第",
+      "description": "连续应试未中。",
+      "date": {
+        "year_min": 787,
+        "year_max": 789,
+        "month": null,
+        "day": null,
+        "precision": "range",
+        "calendar": "common_era_year",
+        "source_id": "TLP11"
+      },
+      "person_ids": [
+        "P11"
+      ],
+      "source_ids": [
+        "TLP11"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP11",
+          "locator": "科举之路；787-789年"
+        }
+      ],
+      "place_ids": [
+        "place:长安"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL152",
+      "title": "再试博学宏词科未中",
+      "description": "中进士后仍须谋求任官机会。",
+      "date": {
+        "year_min": 794,
+        "year_max": 794,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP11"
+      },
+      "person_ids": [
+        "P11"
+      ],
+      "source_ids": [
+        "TLP11"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP11",
+          "locator": "科举之路；794年"
+        }
+      ],
+      "place_ids": [
+        "place:长安"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL153",
+      "title": "入董晋幕府",
+      "description": "任宣武节度使观察推官。",
+      "date": {
+        "year_min": 796,
+        "year_max": 796,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP11"
+      },
+      "person_ids": [
+        "P11"
+      ],
+      "source_ids": [
+        "TLP11"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP11",
+          "locator": "两入幕府；796年"
+        }
+      ],
+      "place_ids": [
+        "place:汴州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL154",
+      "title": "离董晋幕，转入徐州幕府",
+      "description": "董晋去世后转投张建封。",
+      "date": {
+        "year_min": 799,
+        "year_max": 799,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP11"
+      },
+      "person_ids": [
+        "P11"
+      ],
+      "source_ids": [
+        "TLP11"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP11",
+          "locator": "两入幕府；799年"
+        }
+      ],
+      "place_ids": [
+        "place:徐州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL155",
+      "title": "任四门博士",
+      "description": "在国子监任教。",
+      "date": {
+        "year_min": 802,
+        "year_max": 802,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP11"
+      },
+      "person_ids": [
+        "P11"
+      ],
+      "source_ids": [
+        "TLP11"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP11",
+          "locator": "屡遭贬谪；802年"
+        }
+      ],
+      "place_ids": [
+        "place:长安"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL156",
+      "title": "任监察御史，后贬阳山",
+      "description": "因论旱饥等事受贬，次年到任。",
+      "date": {
+        "year_min": 803,
+        "year_max": 803,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP11"
+      },
+      "person_ids": [
+        "P11"
+      ],
+      "source_ids": [
+        "TLP11"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP11",
+          "locator": "屡遭贬谪；803年"
+        }
+      ],
+      "place_ids": [],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL157",
+      "title": "到任阳山县令",
+      "description": "在岭南任地方官。",
+      "date": {
+        "year_min": 804,
+        "year_max": 804,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP11"
+      },
+      "person_ids": [
+        "P11"
+      ],
+      "source_ids": [
+        "TLP11"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP11",
+          "locator": "屡遭贬谪；804年"
+        }
+      ],
+      "place_ids": [
+        "place:阳山"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL158",
+      "title": "获赦离开阳山",
+      "description": "结束阳山贬任。",
+      "date": {
+        "year_min": 805,
+        "year_max": 805,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP11"
+      },
+      "person_ids": [
+        "P11"
+      ],
+      "source_ids": [
+        "TLP11"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP11",
+          "locator": "屡遭贬谪；805年"
+        }
+      ],
+      "place_ids": [
+        "place:阳山"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL159",
+      "title": "奉召回长安",
+      "description": "权知国子博士。",
+      "date": {
+        "year_min": 806,
+        "year_max": 806,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP11"
+      },
+      "person_ids": [
+        "P11"
+      ],
+      "source_ids": [
+        "TLP11"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP11",
+          "locator": "屡遭贬谪；806年"
+        }
+      ],
+      "place_ids": [
+        "place:长安"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL160",
+      "title": "任河南县令",
+      "description": "在东都地区任官。",
+      "date": {
+        "year_min": 810,
+        "year_max": 810,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP11"
+      },
+      "person_ids": [
+        "P11"
+      ],
+      "source_ids": [
+        "TLP11"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP11",
+          "locator": "屡遭贬谪；810年"
+        }
+      ],
+      "place_ids": [
+        "place:河南县"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL161",
+      "title": "复任国子博士",
+      "description": "再次承担教学职务。",
+      "date": {
+        "year_min": 812,
+        "year_max": 812,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP11"
+      },
+      "person_ids": [
+        "P11"
+      ],
+      "source_ids": [
+        "TLP11"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP11",
+          "locator": "屡遭贬谪；812年"
+        }
+      ],
+      "place_ids": [
+        "place:长安"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL162",
+      "title": "作进学解",
+      "description": "借问答抒发仕途感慨。",
+      "date": {
+        "year_min": 813,
+        "year_max": 813,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP11"
+      },
+      "person_ids": [
+        "P11"
+      ],
+      "source_ids": [
+        "TLP11"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP11",
+          "locator": "屡遭贬谪；813年"
+        }
+      ],
+      "place_ids": [
+        "place:长安"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL163",
+      "title": "升中书舍人",
+      "description": "进入制诰职务。",
+      "date": {
+        "year_min": 815,
+        "year_max": 815,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP11"
+      },
+      "person_ids": [
+        "P11"
+      ],
+      "source_ids": [
+        "TLP11"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP11",
+          "locator": "屡遭贬谪；815年"
+        }
+      ],
+      "place_ids": [
+        "place:长安"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL164",
+      "title": "随裴度平淮西",
+      "description": "参与平定吴元济之役。",
+      "date": {
+        "year_min": 817,
+        "year_max": 817,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP11"
+      },
+      "person_ids": [
+        "P11"
+      ],
+      "source_ids": [
+        "TLP11"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP11",
+          "locator": "随征淮西；817年"
+        }
+      ],
+      "place_ids": [],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL165",
+      "title": "由潮州移袁州",
+      "description": "到任袁州，之后奉召还朝。",
+      "date": {
+        "year_min": 820,
+        "year_max": 820,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP11"
+      },
+      "person_ids": [
+        "P11"
+      ],
+      "source_ids": [
+        "TLP11"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP11",
+          "locator": "谏迎佛骨；820年"
+        }
+      ],
+      "place_ids": [
+        "place:袁州"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL166",
+      "title": "任兵部侍郎",
+      "description": "重新担任中央职务。",
+      "date": {
+        "year_min": 821,
+        "year_max": 821,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP11"
+      },
+      "person_ids": [
+        "P11"
+      ],
+      "source_ids": [
+        "TLP11"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP11",
+          "locator": "出使镇州；821年"
+        }
+      ],
+      "place_ids": [
+        "place:长安"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL167",
+      "title": "出使镇州，后任吏部侍郎",
+      "description": "奉命宣慰王庭凑。",
+      "date": {
+        "year_min": 822,
+        "year_max": 822,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP11"
+      },
+      "person_ids": [
+        "P11"
+      ],
+      "source_ids": [
+        "TLP11"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP11",
+          "locator": "出使镇州、晚年生活；822年"
+        }
+      ],
+      "place_ids": [
+        "place:镇州",
+        "place:长安"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL168",
+      "title": "任京兆尹",
+      "description": "兼御史大夫。",
+      "date": {
+        "year_min": 823,
+        "year_max": 823,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP11"
+      },
+      "person_ids": [
+        "P11"
+      ],
+      "source_ids": [
+        "TLP11"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP11",
+          "locator": "晚年生活；823年"
+        }
+      ],
+      "place_ids": [
+        "place:长安"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL169",
+      "title": "病逝长安",
+      "description": "因病告假后去世。",
+      "date": {
+        "year_min": 824,
+        "year_max": 824,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP11"
+      },
+      "person_ids": [
+        "P11"
+      ],
+      "source_ids": [
+        "TLP11"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP11",
+          "locator": "病逝于家；824年"
+        }
+      ],
+      "place_ids": [
+        "place:长安"
+      ],
+      "work_ids": [],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL170",
+      "title": "赤壁夜游与赋作",
+      "description": "前赤壁赋记壬戌之秋；这里是黄州赤壁。",
+      "date": {
+        "year_min": 1082,
+        "year_max": 1082,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "SW10"
+      },
+      "person_ids": [
+        "P01"
+      ],
+      "source_ids": [
+        "SW10"
+      ],
+      "evidence": [
+        {
+          "source_id": "SW10",
+          "locator": "正文壬戌之秋及创作背景；1082年"
+        }
+      ],
+      "place_ids": [
+        "place:黄州"
+      ],
+      "work_ids": [
+        "W10"
+      ],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL171",
+      "title": "夜游承天寺",
+      "description": "与张怀民步月，文中自记元丰六年。",
+      "date": {
+        "year_min": 1083,
+        "year_max": 1083,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "SW11"
+      },
+      "person_ids": [
+        "P01"
+      ],
+      "source_ids": [
+        "SW11"
+      ],
+      "evidence": [
+        {
+          "source_id": "SW11",
+          "locator": "正文元丰六年十月十二日夜；1083年"
+        }
+      ],
+      "place_ids": [
+        "place:黄州"
+      ],
+      "work_ids": [
+        "W11"
+      ],
+      "time_semantics": "event",
+      "status": "draft"
+    },
+    {
+      "id": "TL172",
+      "title": "上书韩琦",
+      "description": "进士及第后呈上上枢密韩太尉书。",
+      "date": {
+        "year_min": 1057,
+        "year_max": 1057,
+        "month": null,
+        "day": null,
+        "precision": "year",
+        "calendar": "common_era_year",
+        "source_id": "TLP02"
+      },
+      "person_ids": [
+        "P02"
+      ],
+      "source_ids": [
+        "TLP02"
+      ],
+      "evidence": [
+        {
+          "source_id": "TLP02",
+          "locator": "三苏游京：嘉祐二年；1057年"
+        }
+      ],
+      "place_ids": [
+        "place:汴京"
+      ],
+      "work_ids": [
+        "W12"
+      ],
+      "time_semantics": "event",
+      "status": "draft"
+    }
+  ],
+  "date_policy": "仅按公元年表达，本批不采用未经独立换历复核的精确月日；年差为约龄，不是周岁或虚岁。",
+  "places": [
+    {
+      "id": "place:眉山",
+      "historical_name": "眉山",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:凤翔",
+      "historical_name": "凤翔",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:汴京",
+      "historical_name": "汴京",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:杭州",
+      "historical_name": "杭州",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:密州",
+      "historical_name": "密州",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:徐州",
+      "historical_name": "徐州",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:湖州",
+      "historical_name": "湖州",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:黄州",
+      "historical_name": "黄州",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:登州",
+      "historical_name": "登州",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:颍州",
+      "historical_name": "颍州",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:扬州",
+      "historical_name": "扬州",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:定州",
+      "historical_name": "定州",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:惠州",
+      "historical_name": "惠州",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:儋州",
+      "historical_name": "儋州",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:常州",
+      "historical_name": "常州",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:大名府",
+      "historical_name": "大名府",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:陈州",
+      "historical_name": "陈州",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:齐州",
+      "historical_name": "齐州",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:筠州",
+      "historical_name": "筠州",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:绩溪",
+      "historical_name": "绩溪",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:藤州",
+      "historical_name": "藤州",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:雷州",
+      "historical_name": "雷州",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:循州",
+      "historical_name": "循州",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:颍川",
+      "historical_name": "颍川",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:阆州",
+      "historical_name": "阆州",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:嘉州",
+      "historical_name": "嘉州",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:应天府",
+      "historical_name": "应天府",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:泰州",
+      "historical_name": "泰州",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:兴化",
+      "historical_name": "兴化",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:河中府",
+      "historical_name": "河中府",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:苏州",
+      "historical_name": "苏州",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:饶州",
+      "historical_name": "饶州",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:延州",
+      "historical_name": "延州",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:邠州",
+      "historical_name": "邠州",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:邓州",
+      "historical_name": "邓州",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:青州",
+      "historical_name": "青州",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:安陆",
+      "historical_name": "安陆",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:江夏",
+      "historical_name": "江夏",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:洛阳",
+      "historical_name": "洛阳",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:长安",
+      "historical_name": "长安",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:东鲁",
+      "historical_name": "东鲁",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:浔阳",
+      "historical_name": "浔阳",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:江陵",
+      "historical_name": "江陵",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:当涂",
+      "historical_name": "当涂",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:郇瑕",
+      "historical_name": "郇瑕",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:华州",
+      "historical_name": "华州",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:秦州",
+      "historical_name": "秦州",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:成都",
+      "historical_name": "成都",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:夔州",
+      "historical_name": "夔州",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:潭州",
+      "historical_name": "潭州",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:济州",
+      "historical_name": "济州",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:淇上",
+      "historical_name": "淇上",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:嵩山",
+      "historical_name": "嵩山",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:辋川",
+      "historical_name": "辋川",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:随州",
+      "historical_name": "随州",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:汉阳",
+      "historical_name": "汉阳",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:夷陵",
+      "historical_name": "夷陵",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:滁州",
+      "historical_name": "滁州",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:蔡州",
+      "historical_name": "蔡州",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:规林",
+      "historical_name": "规林",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:钱溪",
+      "historical_name": "钱溪",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:宣城",
+      "historical_name": "宣城",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:汴州",
+      "historical_name": "汴州",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:阳山",
+      "historical_name": "阳山",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:河南县",
+      "historical_name": "河南县",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:袁州",
+      "historical_name": "袁州",
+      "modern_label": null,
+      "certainty": "text_attested"
+    },
+    {
+      "id": "place:镇州",
+      "historical_name": "镇州",
+      "modern_label": null,
+      "certainty": "text_attested"
+    }
+  ]
+}

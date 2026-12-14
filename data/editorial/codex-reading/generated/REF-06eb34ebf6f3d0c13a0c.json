@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-06eb34ebf6f3d0c13a0c",
+  "version_id": "REF-06eb34ebf6f3d0c13a0c:v1",
+  "title": "蝶恋花·京口得乡书",
+  "canonical_body_sha256": "1f28c5ab368af57fe24d3678e0fc9d8b2cc660e77b92eb9ec948af9349b2ef5a",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "a7692e8690d9d6a0ed1a8225a83924c643d37b7b8d7ed0b47c745eb99411ed3e",
+    "generated_at": "2026-10-25T09:27:01.040468+00:00",
+    "raw_result_sha256": "df82dd269dcff77a5a1cf3b0f8b0f77693778e41e7b4f8533fd103c0905176a5",
+    "batch_run": "batch-00037-a7692e8690d9-t14e86e0",
+    "original_sources": [
+      {
+        "title": "蝶恋花·京口得乡书·原文底本",
+        "url": "https://haitang.app/works/11741",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "雨后的春景清新而更加明丽。只有漂泊在外的人，心底的离恨始终难以洗去。北固山前，江水三面环绕；碧玉般的水流仿佛一把梳子，拥着山峰那青螺般的发髻。",
+    "一封家乡的书信从万里之外寄来，问我究竟哪一年，才能真正定下回乡的打算。回头望着将逝的春光，我索性豁出去痛饮一醉；东风吹来，吹散了脸上纵横的千行泪水。"
+  ],
+  "annotations": [
+    {
+      "term": "离人",
+      "content": "离开家乡、客居在外的人，词中指抒情者自己。"
+    },
+    {
+      "term": "北固山",
+      "content": "京口的山名，是上片描写的眼前景物。"
+    },
+    {
+      "term": "碧琼梳",
+      "content": "碧玉制的梳子，这里比喻环绕山峰的清碧水流。"
+    },
+    {
+      "term": "青螺髻",
+      "content": "形似青螺的发髻，这里比喻北固山的青翠山形。"
+    },
+    {
+      "term": "真个",
+      "content": "当真，确实。"
+    },
+    {
+      "term": "拚",
+      "content": "豁出去，甘愿不顾一切地去做。"
+    }
+  ],
+  "background": "题目交代苏轼在京口收到家书，词中北固山与三面江水构成眼前的山川景象。书信询问归期，引出客居者的乡愁与送春之感。所给材料不能确定家书寄件人、具体年月以及未能归乡的原因，不宜据此补写具体仕宦经历。",
+  "appreciation": "开头写雨后春色愈发明净，紧接“只有离人”，把可以洗净的景物与不能洗去的幽恨对照起来。北固山被写成青螺发髻，江水化作碧玉梳，山川之美细腻可亲，却更显客子的孤独。下片由“一纸乡书”揭开愁绪的来由，“何年”与“真个”使归期的不确定格外沉重。结尾从打算借酒排遣推进到泪水难收，东风既送走春光，又触动乡思，情绪终于突破上片含蓄的景物描写而直接流露。"
+}

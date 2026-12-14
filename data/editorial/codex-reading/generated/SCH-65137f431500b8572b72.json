@@ -1,0 +1,62 @@
+{
+  "work_id": "SCH-65137f431500b8572b72",
+  "version_id": "SCH-65137f431500b8572b72:v1",
+  "title": "闻官军收河南河北",
+  "canonical_body_sha256": "bf501c17cf6ff2fc0cbdfb9f614eea04feddc91f2fb62a452ff2e616cad989df",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "aa8983cc41a66e8bab390e3b5239c707f357aac95a9ec493a5b855425bd4b503",
+    "generated_at": "2026-10-25T08:45:20.183512+00:00",
+    "raw_result_sha256": "4e2635cb6176c7c0187b0e0a3e87f7ebf6b0a0c4896993e7f5a57954976505b7",
+    "batch_run": "batch-00007-aa8983cc41a6-j7llc_ay",
+    "original_sources": [
+      {
+        "title": "闻官军收河南河北·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "剑门关以南的蜀地忽然传来收复蓟北的消息，刚听到时，激动的泪水就沾满了衣裳。",
+    "回头看看妻子和孩子，他们哪里还有愁容？我随手卷起诗书，欢喜得简直要发狂。",
+    "在明亮的白昼里，我要放声歌唱，痛快饮酒；有美好的春光作伴，正好返回故乡。",
+    "我仿佛立即就能从巴峡穿过巫峡，顺流到襄阳，再奔向洛阳。"
+  ],
+  "annotations": [
+    {
+      "term": "剑外",
+      "content": "剑门关以南的蜀地，诗人听到消息时所在的区域。"
+    },
+    {
+      "term": "蓟北",
+      "content": "蓟州一带的北方地区，这里指官军收复的失地。"
+    },
+    {
+      "term": "却看",
+      "content": "回过头看。"
+    },
+    {
+      "term": "妻子",
+      "content": "妻子和儿女。"
+    },
+    {
+      "term": "漫卷",
+      "content": "随手卷起，表现兴奋时无心整理的动作。"
+    },
+    {
+      "term": "青春",
+      "content": "明媚的春光。"
+    }
+  ],
+  "background": "题目点明诗因听到官军收复河南、河北而作。正文写诗人在蜀地骤闻捷报，从流泪、看家人到卷书、放歌，进而设想返乡路线。作品呈现战乱中漂泊者的归乡愿望；仅凭所给材料不必另补具体作日与居住城镇。",
+  "appreciation": "“忽传”写消息来得突然，“初闻”紧接“涕泪”，使喜悦首先以泪水迸出。第二联从自己转看妻儿，再以“漫卷诗书”捕捉兴奋得顾不上收拾的动作，情绪迅速升高。“白日放歌”把欢喜推向声音与行动，“青春作伴”则让返乡有了明朗的季节背景。尾联连用“即”“便”，把巴峡、巫峡、襄阳、洛阳接成飞驰的想象路线，尚未动身，心已经奔回故乡。"
+}

@@ -1,0 +1,20 @@
+{
+  "checked_on":"2026-10-25",
+  "policy":"项目确定开源，可能公开访问并保留未来模型服务收费的可能；接受署名和相同方式共享义务；只将许可明确的现代阅读内容纳入主库。质量校订状态与许可状态分别记录。",
+  "sources":[
+    {"id":"codex-original-reading","url":"https://developers.openai.com/codex/noninteractive/","license":"CC-BY-SA-4.0","status":"selected","scope":"用户明确指定由Codex依据本库原文独立整理剩余阅读稿；使用gpt-6.1-sol，逐篇记录模型、提示词版本、原文哈希与生成时间；校验通过后仍为草稿。","attribution":"古诗文项目贡献者（Codex 辅助整理）"},
+    {"id":"haitang","url":"https://haitang.app/terms","license":"public-domain ancient text; modern commentary permission not established","status":"original_text_and_fact_reference_only","scope":"古代正文用于底本核对；古人评注逐条核对公版后方可采用。现代译文、注释与赏析未取得批量转载许可，作为参考不直接复制。"},
+    {"id":"baidu-baike","url":"https://wapbaike.baidu.com/item/百度百科用户协议","license":"not an open-content license","status":"fact_reference_only","scope":"用于核对可验证事实并追踪参考文献；不将现代条目原文、译注或赏析直接纳入开放内容库；署名不替代必要授权。"},
+    {"id":"guwenguanzhi","url":"https://github.com/niuniu-869/guwenguanzhi","revision":"3f20cb23c0e14eeeffb405bc19d32c43b7f6e5b6","license":"MIT","license_evidence":"https://github.com/niuniu-869/guwenguanzhi/blob/3f20cb23c0e14eeeffb405bc19d32c43b7f6e5b6/LICENSE","status":"selected","scope":"原文匹配的10篇古文阅读资料；AI生成、草稿","attribution":"Copyright (c) 2026 古文观止 AI","candidate_file":"guwenguanzhi-candidates.json","audit_file":"guwenguanzhi-audit.json"},
+    {"id":"shiyi-original-editorial","url":"https://github.com/Kua-Fu/shiyi-yike","revision":"9150eb49be1a935e16a4325cce5f54fcdca3e68e","license":"MIT","license_evidence":"https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/CONTENT_LICENSE_AUDIT.md","status":"selected","scope":"仅项目明确原创的51篇精读背景、注释与章法说明；不含配套第三方译文","attribution":"Copyright (c) 2026 thewind","candidate_file":"shiyi-candidates.json","audit_file":"shiyi-audit.json"},
+    {"id":"project-original-reading","url":null,"license":"CC-BY-SA-4.0","license_evidence":"CONTENT_LICENSE.md","status":"selected","scope":"初始20篇、本项目独立整理的64篇阅读稿及本轮51篇独立译文；AI辅助、草稿","attribution":"古诗文项目贡献者（AI 辅助整理）"},
+    {"id":"ChinesePoetryLibrary","url":"https://github.com/byj233/ChinesePoetryLibrary","license":"MPL-2.0 plus conflicting custom restrictions","status":"not_selected_license_conflict","reason":"README另称只允许学习、商用需联系授权，与标准MPL表述不一致；未当作明确可商用或可再分发资料采用。"},
+    {"id":"seq-monkey-data","url":"https://github.com/mobvoi/seq-monkey-data","license":"Apache-2.0","status":"not_selected_quality","reason":"古诗今译抽查有明显误译；现仅保留未审核候选，不自动导入。"},
+    {"id":"shiyi-third-party-translations","url":"https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/CONTENT_LICENSE_AUDIT.md","license":"upstream claims CC0-1.0 or MIT; modern translation rights unresolved","status":"not_selected_upstream_rights","reason":"其自有许可审计明确记录Papersnake/gushiwen与yht050511/gushiwen现代译文上游授权仍待核，未复制这些译文。"},
+    {"id":"yxcs-poems-db","url":"https://github.com/yxcs/poems-db","license":"unverified for third-party modern commentary","status":"not_selected_upstream_rights","reason":"说明现代译注采集自古诗文网站；整理者自行声明可以使用不足以证明第三方译注已获授权。"},
+    {"id":"aopao-chinese-gushiwen","url":"https://github.com/aopao/chinese-gushiwen","license":"not established","status":"not_selected_license_missing","reason":"可找到现代翻译注释赏析，但未取得覆盖其内容的明确许可。"},
+    {"id":"chinese-poetry-md","url":"https://github.com/daichangya/chinese-poetry-md","license":"not established for modern commentary","status":"not_selected_license_missing","reason":"README可确认资料结构与生成方式，未确认现代译注字段适用的开放许可。"},
+    {"id":"xunshi","url":"https://github.com/liuwave/xunshi/blob/main/DATA-LICENSE.md","license":"MIT explicitly excludes data body; AI commentary conditional","status":"not_selected_license_conditional","reason":"项目明确说明聚合数据许可尚未整体明确，AI解说再分发亦附上游授权确认条件；未将其统一标记MIT。"},
+    {"id":"Ancient_Chinese_Study_252k","url":"https://huggingface.co/datasets/TroyeML/Ancient_Chinese_Study_252k","revision":"fcb5b55cc9b1d934063d833f31923b7e8acfc62d","license":"Apache-2.0 dataset-card claim","status":"not_selected_scope_and_quality","reason":"数据卡说明混合FireFly和COIG等上游，示例翻译与输入明显不对应；不作为逐篇完整阅读资料直接导入。"}
+  ]
+}

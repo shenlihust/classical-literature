@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-0ef44dacc4ce418f0823",
+  "version_id": "REF-0ef44dacc4ce418f0823:v1",
+  "title": "添字丑奴儿·窗前谁种芭蕉树",
+  "canonical_body_sha256": "400082071012af9072b2462d45ebc10986e64102a4d00a617dcd9dfc018d042e",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "58abf98b81a1578f1666853e9568ecad5f6bff7d7db10ba44de36767f10b4cb1",
+    "generated_at": "2026-10-25T09:37:00.423245+00:00",
+    "raw_result_sha256": "aa26ca27785752b63421a40ac5940dd40df8044aa18853272ba3db8aaff91b36",
+    "batch_run": "batch-00045-58abf98b81a1-5vgdshdc",
+    "original_sources": [
+      {
+        "title": "添字丑奴儿·窗前谁种芭蕉树·原文底本",
+        "url": "https://haitang.app/works/634412",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "是谁在窗前种下了芭蕉树，浓荫铺满整个庭院。浓荫铺满整个庭院，一片片叶子、一层层卷着的叶心，舒展开来或卷拢着，都带着不尽的清凉。",
+    "三更时分，枕上听雨，令人伤心，雨点滴滴答答，连绵不止。雨点滴滴答答，连绵不止，把我这个北方来的人愁苦坏了；不习惯这样的雨声，只得起来听着。"
+  ],
+  "annotations": [
+    {
+      "term": "中庭",
+      "content": "庭院中央，也泛指庭院之内。"
+    },
+    {
+      "term": "叶叶心心",
+      "content": "一片片蕉叶和一层层尚未展开的蕉心。"
+    },
+    {
+      "term": "馀清",
+      "content": "不尽的清凉之意。"
+    },
+    {
+      "term": "霖霪",
+      "content": "雨水连绵不止。"
+    },
+    {
+      "term": "北人",
+      "content": "来自北方的人，词中是抒情者的自称。"
+    },
+    {
+      "term": "愁损",
+      "content": "愁苦到了极点，仿佛身心受到损伤。"
+    }
+  ],
+  "background": "这首词围绕窗前芭蕉展开，上片写庭院蕉阴，下片写深夜雨声。词中自称“北人”，又说“不惯”，可见异地生活中的感受差异，并由此引出孤寂愁情。具体作年、居住地点与相关遭际，所给材料不足以落实，不宜将每一景物都对应到某次生平事件。",
+  "appreciation": "起句“谁种”似随口发问，却已把人与芭蕉的关系写得微妙。上片反复“阴满中庭”，让蕉阴逐渐充满视野；“叶叶心心”兼写舒叶与卷心，细致而富有生机。“馀清”原本可供欣赏，下片却因三更雨声转为伤心。同样的叠句形式从“阴满”换成“点滴霖霪”，视觉的清凉变成听觉的缠扰。“北人”点出不适的根由，末句“起来听”将愁落实为夜不能安枕的动作，情绪因此格外真切。"
+}

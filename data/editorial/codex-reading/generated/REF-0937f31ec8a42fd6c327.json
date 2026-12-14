@@ -1,0 +1,62 @@
+{
+  "work_id": "REF-0937f31ec8a42fd6c327",
+  "version_id": "REF-0937f31ec8a42fd6c327:v1",
+  "title": "宿九仙山",
+  "canonical_body_sha256": "8b3b12137aa430ee931ff2b44c52273a0fe4040f0b53dd3364a24d7a73b5fb6e",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "5890b318a006251af2818273173f952fcdcc357333244beaae70ec120037697c",
+    "generated_at": "2026-10-25T09:26:39.083261+00:00",
+    "raw_result_sha256": "f66b07f3f1bef5bfcced0b8e318b0ad8dab27d78da369e6028ce57bcbcd01956",
+    "batch_run": "batch-00039-5890b318a006-6h0uzwz7",
+    "original_sources": [
+      {
+        "title": "宿九仙山·原文底本",
+        "url": "https://haitang.app/works/627850",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "风度高雅的王、谢二位古代仙人，一去之后，这空山已经度过了五百个春秋。",
+    "玉室金堂般的仙境里，仿佛还留着汉代仙人的踪迹；桃花随着流水远去，却已找不到那避秦隐居的人。",
+    "我困倦地睡在一张床榻上，香气凝聚在帐中；梦魂萦绕千重山岩，寒意直逼身体。",
+    "半夜，老僧叫醒我这位客人，只见云峰缺开的地方，涌出一轮冰盘般皎洁的明月。"
+  ],
+  "annotations": [
+    {
+      "term": "王谢",
+      "content": "此处指与山中仙迹相关的王、谢二位人物；仅凭所给诗文不能确指其生平。"
+    },
+    {
+      "term": "仙真",
+      "content": "仙人。"
+    },
+    {
+      "term": "玉室金堂",
+      "content": "以美玉黄金形容华美的神仙居所。"
+    },
+    {
+      "term": "秦人",
+      "content": "借桃花源中避秦隐居者的故事，指隐居于世外的人。"
+    },
+    {
+      "term": "香凝帐",
+      "content": "香气凝聚在床帐之中。"
+    },
+    {
+      "term": "冰轮",
+      "content": "以晶莹的圆轮比喻明月。"
+    }
+  ],
+  "background": "本诗题为“宿九仙山”，正文围绕山中留宿展开：前半追想仙踪与隐逸世界，后半写困眠、梦冷以及老僧夜半唤客观月。九仙山的具体所在和“王谢”相关传说，所给材料不足以确证，不能补写详细游踪或人物事迹。",
+  "appreciation": "开头以仙人远去、空山历春营造悠远感，“玉室金堂”与“桃花流水”又把山景引向可望难寻的仙境。前半多用“空”“馀”“失”，写追寻中的缺憾；颈联忽然落到一榻困眠，香气与寒意把感受拉回身体。末联由老僧呼唤打破沉睡，“涌”字使月亮穿出云峰的过程充满力量。古仙虽不可见，眼前月色却真切到来，诗的情绪也从寻迹的空茫转为骤见奇景的清醒与惊喜。"
+}

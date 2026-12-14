@@ -1,0 +1,62 @@
+{
+  "work_id": "REF-1f5129c5734d71026d06",
+  "version_id": "REF-1f5129c5734d71026d06:v1",
+  "title": "和子由渑池怀旧",
+  "canonical_body_sha256": "fe9b8852514e7410b0e00bb36fdbf8127b2f370ca6f0850b861b283da54949ad",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "15b4dc2d4fd99f8caf4c2452ac4893aeed0d25dc54968b05b629fa2947359380",
+    "generated_at": "2026-10-25T09:56:43.888759+00:00",
+    "raw_result_sha256": "86f1993318db4830321563057d6d1d39bbc351c65f45a37bb3a07f60cfee3b31",
+    "batch_run": "batch-00060-15b4dc2d4fd9-o0gnnlti",
+    "original_sources": [
+      {
+        "title": "和子由渑池怀旧·原文底本",
+        "url": "https://haitang.app/works/10152",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "人生四处奔走，究竟像什么呢？应当像飞鸿在带雪的泥地上落脚。",
+    "泥上只是偶然留下了脚爪的痕迹，鸿雁飞走后，哪里还顾得上这痕迹留在东方还是西方。",
+    "老和尚已经去世，新建的塔安置着他的身后遗存；当年题诗的墙壁已经损坏，再也无法看到旧日题字。",
+    "从前那段崎岖的旅程，你还记得吗？路途漫长，人已疲惫，跛脚的驴子不住嘶叫。"
+  ],
+  "annotations": [
+    {
+      "term": "雪泥",
+      "content": "带雪的湿泥地，用来承受鸿雁暂时留下的足迹。"
+    },
+    {
+      "term": "指爪",
+      "content": "鸟足的趾和爪，此处指鸿雁留下的脚印。"
+    },
+    {
+      "term": "计东西",
+      "content": "计较、顾念脚印留在何处。"
+    },
+    {
+      "term": "新塔",
+      "content": "老僧去世后为安置其遗存所建的塔。"
+    },
+    {
+      "term": "旧题",
+      "content": "从前题写在墙上的诗文。"
+    },
+    {
+      "term": "蹇驴",
+      "content": "跛脚或行走不便的驴，写旅途中坐骑的困顿。"
+    }
+  ],
+  "background": "题目说明这是苏轼回应弟弟子由渑池怀旧之作的和诗。正文追忆两人旧日行旅及寺院题壁，面对老僧已逝、旧题难寻的变化，思索人生足迹与记忆的关系。具体作年及此次唱和的行程背景，不能仅凭所给材料落实。",
+  "appreciation": "前四句先设问，再以飞鸿踏雪泥作答，把人生行迹写成偶然留下、终将消退的爪印。“鸿飞”进一步推出向前而行的旷达态度。后四句却没有停在议论上，而以老僧、新塔、坏壁落实人事变迁，怀旧之情重新涌出。结尾尤其鲜活：不取宏大场面，只问弟弟是否记得人困驴嘶的旅途。哲理由共同经历生发，也被亲切记忆温柔地牵住。"
+}

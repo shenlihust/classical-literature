@@ -1,0 +1,54 @@
+{
+  "work_id": "SCH-61d8a87cc0cec629e0da",
+  "version_id": "SCH-61d8a87cc0cec629e0da:v1",
+  "title": "相见欢·无言独上西楼",
+  "canonical_body_sha256": "622738f48ed1e87657f5b37bbea4f9dddc2addf61bc161cb0aaed61680a4e532",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "aa8983cc41a66e8bab390e3b5239c707f357aac95a9ec493a5b855425bd4b503",
+    "generated_at": "2026-10-25T08:45:20.182400+00:00",
+    "raw_result_sha256": "43f4d1e10cbb78bc5697e732852517469ebde6232b80a1bc6f941d881cfee91a",
+    "batch_run": "batch-00007-aa8983cc41a6-j7llc_ay",
+    "original_sources": [
+      {
+        "title": "相见欢·无言独上西楼·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "默默无言，独自登上西楼，天边的月亮像一弯钩。",
+    "寂静的梧桐立在深深的庭院里，仿佛把清冷的秋意也锁在其中。",
+    "剪也剪不断，越整理越纷乱，这就是离别的愁苦。",
+    "另有一种难以说清的滋味，萦绕在心头。"
+  ],
+  "annotations": [
+    {
+      "term": "月如钩",
+      "content": "月亮像弯钩，写所见的残月形状。"
+    },
+    {
+      "term": "清秋",
+      "content": "清冷的秋天，这里兼有凄清的感受。"
+    },
+    {
+      "term": "理",
+      "content": "整理、理顺；以整理乱丝比喻排遣愁绪。"
+    },
+    {
+      "term": "一般",
+      "content": "一种。"
+    }
+  ],
+  "background": "这首词以独登西楼所见的月色、梧桐和深院为背景，抒写难以排解的离愁。上片写登楼与秋景，下片直接摹写内心感受。所给正文没有点明离别对象及具体处境，不能仅凭这些景物确定作年或某一生平事件。",
+  "appreciation": "开头“无言”“独上”先写人的沉默与孤单，“月如钩”再以残缺的月形呼应心境。“锁”字使深院、梧桐与清秋仿佛一同被封闭，空间的幽深转为心理的困守。下片用剪丝、理丝的动作把抽象离愁变成可触的乱结；“剪不断”写无法割舍，“理还乱”写越想排解越纠缠。末句不再强作解释，以“一般滋味”留下难以命名的切身苦感。"
+}

@@ -1,0 +1,51 @@
+{
+  "work_id": "REF-00b7c0bbe9682f832f74",
+  "version_id": "REF-00b7c0bbe9682f832f74:v1",
+  "title": "将苑·卷一·将刚",
+  "canonical_body_sha256": "8d279e122bf22a94c396da8a8681b91b5fe252043fb326953e03e6d3c3d6b886",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "ced71f5c72b31eae5a7631d183a092c32e6d1d723bb0997f63e41bf29e14cc36",
+    "generated_at": "2026-10-25T09:17:50.185103+00:00",
+    "raw_result_sha256": "7a5cecb3a6df994d9bdb9134518a11868748ffe80e2028964f5ceccfaaf6db28",
+    "batch_run": "batch-00032-ced71f5c72b3-r6sspf6f",
+    "original_sources": [
+      {
+        "title": "将苑·卷一·将刚·原文底本",
+        "url": "https://haitang.app/works/645951",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "善于统兵的将领，刚强时不可挫折，柔韧时也不可任人卷曲摆布，所以能够以弱制强，以柔制刚。一味柔弱，势力必然削减；一味刚强，势力必然败亡；不偏于柔，也不偏于刚，才符合用兵之道的常理。"
+  ],
+  "annotations": [
+    {
+      "term": "善将者",
+      "content": "善于统率军队、指挥作战的人。"
+    },
+    {
+      "term": "卷",
+      "content": "卷曲，指受到外力摆布、屈服。"
+    },
+    {
+      "term": "削",
+      "content": "削弱，指军事实力或形势日益衰减。"
+    },
+    {
+      "term": "不柔不刚",
+      "content": "不偏执于柔弱或刚强，能够协调运用二者。"
+    }
+  ],
+  "background": "本篇题为“将刚”，属于讨论将领素养与统兵原则的兵家短论，材料署名诸葛亮。全文围绕刚柔关系展开，以极简的判断说明将领应有的韧性与应变能力。所给材料不足以确定具体写作时间及现实军事背景。",
+  "appreciation": "开篇用“其刚不可折，其柔不可卷”并举刚柔，突出优秀将领既有坚守，也有韧性。“故”字随即引出以弱制强、以柔制刚，使品格要求落实为制胜方法。后文以“纯柔纯弱”与“纯刚纯强”形成整齐对照，分别指出衰削与败亡的后果，否定对任何一端的固守。末句“不柔不刚”承接前文，意在消除偏执，而非取消刚柔，全文由正面立论转入反面警戒，最终归于适度应变。"
+}

@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-173d43dc9ced685a1281",
+  "version_id": "REF-173d43dc9ced685a1281:v1",
+  "title": "点绛唇·咏风兰",
+  "canonical_body_sha256": "06d0be82cdcc59ac63052eb68cde345f98affc3e8094512d1eee805053e22f44",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "f3c7caa0f779ec055ee9743cb9512de55f5ae67cb619ee5dd5b0afdffa1d826b",
+    "generated_at": "2026-10-25T09:43:43.049408+00:00",
+    "raw_result_sha256": "d98171b853459d752bb3653f93db2ebc15abdfce9a4393398645f5399d6fbdca",
+    "batch_run": "batch-00051-f3c7caa0f779-kf4g_tfm",
+    "original_sources": [
+      {
+        "title": "点绛唇·咏风兰·原文底本",
+        "url": "https://haitang.app/works/375581",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "你自有一种与众不同的清幽芬芳，开花之处也没有浓艳的花朵来催促争妍。你像踏波而行的仙子，仿佛就要离去，却暂且为东风停留。",
+    "你的姿态实在太清疏了，怎么经受得住这样深重的秋意？还是留住那半缕清冷的香气吧，尤其留住湘江烟雨中那一份独特的幽韵。"
+  ],
+  "annotations": [
+    {
+      "term": "幽芬",
+      "content": "清幽淡雅的香气。"
+    },
+    {
+      "term": "凌波",
+      "content": "踏波而行，借水上仙子的姿态形容风兰的轻盈。"
+    },
+    {
+      "term": "忒煞",
+      "content": "太、过分，表示程度很深。"
+    },
+    {
+      "term": "萧疏",
+      "content": "疏淡清瘦，兼有寂寥的意味。"
+    },
+    {
+      "term": "冷香",
+      "content": "清冷淡雅的香气，表现风兰的幽洁。"
+    },
+    {
+      "term": "湘江雨",
+      "content": "湘江烟雨的意象，与兰草相映，增添清幽而凄迷的意味。"
+    }
+  ],
+  "background": "题目点明这是一首咏风兰的词。正文围绕幽芬、清疏姿态和冷香展开，并借凌波仙子与湘江烟雨赋予花木以人格和情绪。东风与秋意共同构成留恋、忧惜的表达，不能据此径定写作季节；具体作年及寄托对象亦无从确定。",
+  "appreciation": "开篇“别样幽芬”先从香气立意，“更无浓艳”进一步写出风兰幽独的格调。“凌波欲去”将花写成轻盈欲行的仙子，“且为东风住”又使其带上依恋。下片由赞美转为忧惜，“怎耐秋如许”让清疏之美显出容易受伤的一面。“还留取”承接上片的挽留，却只求留下“半缕”冷香，愿望愈小，怜惜愈深。最后融入湘江雨意，花的幽洁与词人的惆怅交织为一体。"
+}

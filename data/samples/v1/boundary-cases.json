@@ -1,0 +1,148 @@
+{
+  "test_only": true,
+  "publication_allowed": false,
+  "age_cases": [
+    {
+      "person_id": "P01",
+      "year": 1057,
+      "expected": {
+        "state": "alive",
+        "approx_age": 20
+      }
+    },
+    {
+      "person_id": "P02",
+      "year": 1057,
+      "expected": {
+        "state": "alive",
+        "approx_age": 18
+      }
+    },
+    {
+      "person_id": "P03",
+      "year": 1057,
+      "expected": {
+        "state": "alive",
+        "approx_age": 48
+      }
+    },
+    {
+      "person_id": "P01",
+      "year": 1036,
+      "expected": {
+        "state": "not_born",
+        "approx_age": null
+      }
+    },
+    {
+      "person_id": "P01",
+      "year": 1101,
+      "expected": {
+        "state": "death_year_uncertain",
+        "approx_age": 64
+      }
+    },
+    {
+      "person_id": "P01",
+      "year": 1102,
+      "expected": {
+        "state": "deceased",
+        "approx_age": null
+      }
+    },
+    {
+      "person_id": "P05",
+      "year": 1057,
+      "expected": {
+        "state": "unknown",
+        "approx_age": null
+      }
+    }
+  ],
+  "synthetic_persons": [
+    {
+      "id": "TEST-P01",
+      "name": "测试同名",
+      "birth": null,
+      "death": {
+        "year_min": 1100,
+        "year_max": 1100
+      }
+    },
+    {
+      "id": "TEST-P02",
+      "name": "测试同名",
+      "birth": {
+        "year_min": 1000,
+        "year_max": 1005
+      },
+      "death": null
+    }
+  ],
+  "range_age_case": {
+    "person_id": "TEST-P02",
+    "year": 1050,
+    "expected_range": [
+      45,
+      50
+    ],
+    "label": "约45—50岁"
+  },
+  "conflicting_birth_facts": {
+    "person_id": "TEST-P03",
+    "adopted": null,
+    "candidates": [
+      {
+        "year": 1000,
+        "evidence": "TEST-E01"
+      },
+      {
+        "year": 1002,
+        "evidence": "TEST-E02"
+      }
+    ],
+    "certainty": "disputed"
+  },
+  "multiple_relations": [
+    {
+      "from": "TEST-P01",
+      "to": "TEST-P02",
+      "type": "siblings"
+    },
+    {
+      "from": "TEST-P01",
+      "to": "TEST-P02",
+      "type": "correspondence"
+    }
+  ],
+  "contemporary_without_relation": {
+    "persons": [
+      "P01",
+      "P04"
+    ],
+    "expected_relation_count": 0
+  },
+  "idempotency_cases": [
+    {
+      "source": "S01",
+      "revision": "8732088",
+      "record_key": "poem-body",
+      "hash": "TEST-HASH-A",
+      "expected_action": "create"
+    },
+    {
+      "source": "S01",
+      "revision": "8732088",
+      "record_key": "poem-body",
+      "hash": "TEST-HASH-A",
+      "expected_action": "reuse"
+    },
+    {
+      "source": "S01",
+      "revision": "TEST-new-version",
+      "record_key": "poem-body",
+      "hash": "TEST-HASH-B",
+      "expected_action": "new_candidate_keep_reviewed"
+    }
+  ]
+}

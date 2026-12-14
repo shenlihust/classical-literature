@@ -1,0 +1,52 @@
+{
+  "work_id": "SCH-e09d026989251362d150",
+  "version_id": "SCH-e09d026989251362d150:v1",
+  "title": "山中与幽人对酌",
+  "canonical_body_sha256": "b1380dc07aa4050a0689f840c7e0641ce6f636b5233a20166a574ef016e86d89",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "dcedca87a7135502a23331f110b058113725004cfbd4b05e570ceeffcde0c6af",
+    "generated_at": "2026-10-25T09:13:16.278251+00:00",
+    "raw_result_sha256": "cb7d5e77452cdf84db73b88220503b67e6f3475f073eb21f1825640f62411904",
+    "batch_run": "batch-00027-dcedca87a713-duqqv_f3",
+    "original_sources": [
+      {
+        "title": "山中与幽人对酌·原文底本",
+        "url": "https://haitang.app/works/11849",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "山花盛开，我们两人相对饮酒，一杯接着一杯，又是一杯。",
+    "我已经醉了，想要睡觉，你暂且回去吧；明天若有兴致，就抱着琴再来。"
+  ],
+  "annotations": [
+    {
+      "term": "对酌",
+      "content": "两人相对饮酒。"
+    },
+    {
+      "term": "复",
+      "content": "又，再，表现饮酒接连不断。"
+    },
+    {
+      "term": "卿",
+      "content": "对朋友的亲切称呼，这里指与诗人对饮的人。"
+    },
+    {
+      "term": "有意",
+      "content": "有兴致，有来访的心意。"
+    }
+  ],
+  "background": "本诗写李白与幽居之人在山中饮酒，环境只有盛开的山花，交往内容则是饮酒、醉眠与相约携琴再来。七言绝句采用近似当面说话的口吻，呈现不拘礼节的友谊与随兴自适的生活趣味。对饮者的姓名及具体作时，所给材料不能确定。",
+  "appreciation": "“山花开”以极少笔墨点出明丽而自在的环境，“两人对酌”则使画面集中于知己相会。第二句三叠“一杯”，把饮酒的节奏直接化为诗句节奏，显出兴致不断。后两句忽转为对朋友说话，醉后欲眠便坦然请其离去，又以“明朝”“抱琴来”延续交情。暂别与再会相接，语气直率却亲密，展现彼此无需客套的信任，也使饮酒之乐自然通向琴声之乐。"
+}

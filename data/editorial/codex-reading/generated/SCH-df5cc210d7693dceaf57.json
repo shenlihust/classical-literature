@@ -1,0 +1,62 @@
+{
+  "work_id": "SCH-df5cc210d7693dceaf57",
+  "version_id": "SCH-df5cc210d7693dceaf57:v1",
+  "title": "菩萨蛮·书江西造口壁",
+  "canonical_body_sha256": "53fb8f710cbc46b33e28a3c368b06c1c1f5659e787bdce75308710a230e2e66a",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "dcedca87a7135502a23331f110b058113725004cfbd4b05e570ceeffcde0c6af",
+    "generated_at": "2026-10-25T09:13:16.276050+00:00",
+    "raw_result_sha256": "25a453f99f937bcb0a44f3771eddf754b0e04fe8dd5a5b86b0c93ceca245dddd",
+    "batch_run": "batch-00027-dcedca87a713-duqqv_f3",
+    "original_sources": [
+      {
+        "title": "菩萨蛮·书江西造口壁·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "郁孤台下清江的流水，其中融入了多少行路之人的眼泪。",
+    "向西北遥望长安，可惜眼前隔着重重数不清的山。",
+    "青山终究挡不住江水，江水毕竟仍向东流去。",
+    "江边暮色降临，正使我忧愁；深山里又传来鹧鸪的啼声。"
+  ],
+  "annotations": [
+    {
+      "term": "郁孤台",
+      "content": "台名，词中登临望水、寄托感慨的地标。"
+    },
+    {
+      "term": "行人泪",
+      "content": "行旅之人的眼泪，在此带有流离忧患的意味。"
+    },
+    {
+      "term": "长安",
+      "content": "古都名，此处借指词人所遥望、牵念的政治中心。"
+    },
+    {
+      "term": "可怜",
+      "content": "可惜，表达视线被群山阻隔的遗憾。"
+    },
+    {
+      "term": "愁余",
+      "content": "使我忧愁；余，指词人自己。"
+    },
+    {
+      "term": "鹧鸪",
+      "content": "一种鸟，其啼声在诗词中常引发旅愁与归思。"
+    }
+  ],
+  "background": "题目表明这是一首题写在江西造口墙壁上的词。词中由郁孤台下的江水想到行人泪水，又转向西北遥望，以山川阻隔、江流不息和暮闻鹧鸪组织情绪，显出忧时与羁旅之感。具体题写年月、行人所指及相关事件，单凭所给材料不能确定。",
+  "appreciation": "开篇将清江水与“行人泪”相连，使自然景物承载众人的悲苦。接着“西北望长安”点出情感方向，“无数山”把遥望变为受阻。下片紧承青山，却以“遮不住”“毕竟”突然振起，江水东流表现出阻隔之中仍有不可遏止的力量。末句又回到个人的黄昏处境，鹧鸪声从深山传来，使昂扬语势重新沉入愁思，形成回旋而不直露的情感层次。"
+}

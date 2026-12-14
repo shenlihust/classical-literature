@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-18e1fa85e7c7d740c206",
+  "version_id": "REF-18e1fa85e7c7d740c206:v1",
+  "title": "喜晴",
+  "canonical_body_sha256": "5931c9457b39d572faf2cb8fcfe633634ae84e264b38a15730d6359ff8089520",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "b49844e3a5eb25b1be5bb94eac4c92fc1e8f3f780a2b9ac5f5c54d1af86a89c0",
+    "generated_at": "2026-10-25T09:47:17.949533+00:00",
+    "raw_result_sha256": "ecc9de06691fecdfd28200cab025702096ace60695ea4268ddf20369a6a6a458",
+    "batch_run": "batch-00053-b49844e3a5eb-5rcmc6_e",
+    "original_sources": [
+      {
+        "title": "喜晴·原文底本",
+        "url": "https://haitang.app/works/635033",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "窗前的梅子已经成熟，从果蒂处脱落；墙下的竹笋也长成了新竹，高高伸出竹林。",
+    "接连下雨，竟没察觉春天已经过去；等到天气一放晴，才发现夏意已经很深了。"
+  ],
+  "annotations": [
+    {
+      "term": "落蒂",
+      "content": "果实成熟后从果蒂处脱落。"
+    },
+    {
+      "term": "笋成",
+      "content": "竹笋已经长成新竹。"
+    },
+    {
+      "term": "出林",
+      "content": "新竹长高，伸出原有竹林之上。"
+    },
+    {
+      "term": "连雨",
+      "content": "接连多日下雨。"
+    },
+    {
+      "term": "夏深",
+      "content": "夏季已渐深入，夏天的气息已经浓厚。"
+    }
+  ],
+  "background": "《喜晴》写连雨之后放晴所见的庭院物候。梅子成熟、新竹长高，让诗人忽然察觉季节已经由春入夏。全诗以近处小景记录日常感受，题中的喜悦与正文中的惊觉相连；具体作年、居处及连雨时长均无从由题文确定。",
+  "appreciation": "诗先摆出“梅熟落蒂”“笋成出林”两种成熟、长成的景象，让季节变化有了可以看见的凭据。“窗间”与“墙下”限定了亲近的观察范围，笔墨虽少，庭院生机却很充实。后两句才点明连雨与初晴，把眼前景物转化为时间感受：“不知”写雨中浑然未觉，“方觉”写放晴后的突然领悟。题为“喜晴”，喜意没有直接喊出，而从重新看见草木、发现夏深的清新感中自然流露。"
+}

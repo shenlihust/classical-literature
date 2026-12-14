@@ -1,0 +1,62 @@
+{
+  "work_id": "SCH-785665860792d9c83b1b",
+  "version_id": "SCH-785665860792d9c83b1b:v1",
+  "title": "赠孟浩然",
+  "canonical_body_sha256": "217f4ba3aa8d47a00cb791b8a837601fa514e65211d857b8f188799e1a8bc42b",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "2dc3e66ef16e844cc19aa808224080f79158012bd063559f0868e7633268cb7c",
+    "generated_at": "2026-10-25T08:48:25.662973+00:00",
+    "raw_result_sha256": "e9918f62e626ecbcaaa4a4b434f5e3cf4ecbc06414c93b1cb026b0243dc5f487",
+    "batch_run": "batch-00010-2dc3e66ef16e-k8_hrviv",
+    "original_sources": [
+      {
+        "title": "赠孟浩然·原文底本",
+        "url": "https://haitang.app/works/10532",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "我敬爱孟先生，他洒脱高雅的风度天下闻名。",
+    "年轻时便舍弃仕宦荣华，直到白头仍安卧在松林云气之间。",
+    "他常在月下饮酒，频频喝醉；流连花间，不去侍奉君王。",
+    "他的品格如高山一般，我哪里能够企及？只能在这里向他清美的德行作揖致敬。"
+  ],
+  "annotations": [
+    {
+      "term": "孟夫子",
+      "content": "对孟浩然的尊称。"
+    },
+    {
+      "term": "风流",
+      "content": "这里指洒脱高雅的风度与才情。"
+    },
+    {
+      "term": "轩冕",
+      "content": "高车与冠冕，借指官位和仕宦荣华。"
+    },
+    {
+      "term": "卧松云",
+      "content": "卧居松林云气之间，形容隐逸生活。"
+    },
+    {
+      "term": "中圣",
+      "content": "酒醉的别称，诗中指饮清酒而醉。"
+    },
+    {
+      "term": "清芬",
+      "content": "清美的芳香，比喻高洁的品德。"
+    }
+  ],
+  "background": "这是一首赠给孟浩然的五言律诗。诗中以直接称赞开篇，继而描绘远离仕途、亲近松云花月的生活，表达李白对友人才情与品格的敬慕。所给材料未交代赠诗的具体时间、地点，也不宜把诗中概括性的赞语逐句当作生平实录。",
+  "appreciation": "“吾爱”开门见山，情感鲜明，随后“天下闻”把个人敬爱推向公认的声望。“红颜”与“白首”构成时间跨度，“轩冕”与“松云”则形成两种人生选择的对照。颈联以醉月、迷花写出人物的自由情态，使高洁不流于抽象说教。末联再以“高山”抬高精神境界，以“揖”落实敬意。全诗由赞其风度到写其生活，再归于仰慕品格，语气热烈而自然。"
+}

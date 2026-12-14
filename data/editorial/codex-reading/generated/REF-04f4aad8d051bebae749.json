@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-04f4aad8d051bebae749",
+  "version_id": "REF-04f4aad8d051bebae749:v1",
+  "title": "乌夜啼·纨扇婵娟素月",
+  "canonical_body_sha256": "d601789d52368b03f76b85de65b5fea5d322cbaed016b35783562488dc7c3b05",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "cb4d2423fe323146936a7998050a6f0fecce4507365f97634215c7fd8851759a",
+    "generated_at": "2026-10-25T09:22:39.004078+00:00",
+    "raw_result_sha256": "1608822007e4233343f8d901f6104f2ddb462aeb7e534f6e6bcfed78e4b309ea",
+    "batch_run": "batch-00035-cb4d2423fe32-a44stg5m",
+    "original_sources": [
+      {
+        "title": "乌夜啼·纨扇婵娟素月·原文底本",
+        "url": "https://haitang.app/works/635452",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "洁白的细绢团扇，像一轮美好的素月；轻薄的纱巾，仿佛飘忽的淡烟。高高的槐树叶子渐渐长大，树阴刚刚连成一片，雨后的天气清新而润泽。",
+    "随手挥笔，写下行列略斜的小草书；把帘子钩起，带着几分酒意悠闲入睡。再没有一点尘世的纷扰来到身边，只在枕上听着初起的蝉鸣。"
+  ],
+  "annotations": [
+    {
+      "term": "纨扇",
+      "content": "用洁白细绢制成的团扇。"
+    },
+    {
+      "term": "婵娟",
+      "content": "美好的样子，此处形容团扇如明月般秀美。"
+    },
+    {
+      "term": "雨馀",
+      "content": "雨后。"
+    },
+    {
+      "term": "小草",
+      "content": "一种较为简约、笔势连贯的草书。"
+    },
+    {
+      "term": "尘埃",
+      "content": "这里兼指尘土和尘世的纷扰。"
+    },
+    {
+      "term": "新蝉",
+      "content": "入夏后刚开始鸣叫的蝉。"
+    }
+  ],
+  "background": "这首词围绕初夏雨后的闲居生活展开，以团扇、纱巾、槐阴点出清润时节，再写弄笔、钩帘与醉眠。全篇着重表现暂离纷扰的日常意趣。材料没有交代具体作年、作地，不能据此确定其对应的生平阶段。",
+  "appreciation": "开篇把团扇比作素月、纱巾比作轻烟，既写物件的颜色与质地，也带出轻柔清雅的氛围。“叶长”“阴初合”细写季节变化，“清润”则收拢雨后触感。下片从景物转到人的活动，弄笔不求整饬，浅醉便可闲眠，动作舒缓而自在。末句不以全然无声收尾，而让“新蝉”进入枕畔：外界仍有生命的声息，尘世烦扰却仿佛远去，静意因此更深。"
+}

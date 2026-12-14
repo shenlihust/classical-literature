@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-0adc790288c65ced5687",
+  "version_id": "REF-0adc790288c65ced5687:v1",
+  "title": "宫词一百首（其九十）",
+  "canonical_body_sha256": "8efd319b0d7436ff6a1b457b150c862bf2f474ad885585fb37e684717c800eec",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "a9c0ff319091d0a859a5b496cfdec9e6dfee7fa5cf83b1beb47fe8b22665fabf",
+    "generated_at": "2026-10-25T09:30:49.713883+00:00",
+    "raw_result_sha256": "bc7e7b0474446e44aee7b8ae82bb0ceb8899863e235d8e58f9eda79bc81e2e4e",
+    "batch_run": "batch-00041-a9c0ff319091-6poxq2mb",
+    "original_sources": [
+      {
+        "title": "宫词一百首（其九十）·原文底本",
+        "url": "https://haitang.app/works/76667",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "在树梢和树下寻找残存的桃花，只见花瓣一片向西飞，一片向东飘。",
+    "原来是桃花自己急着结出果实，才纷纷凋落，却让人错把怨恨落在五更时分的风上。"
+  ],
+  "annotations": [
+    {
+      "term": "觅",
+      "content": "寻找，表现对残花的留恋。"
+    },
+    {
+      "term": "残红",
+      "content": "将尽或凋落的花朵，这里指桃花。"
+    },
+    {
+      "term": "自是",
+      "content": "本来就是、原来是，引出对落花原因的另一个解释。"
+    },
+    {
+      "term": "贪结子",
+      "content": "一心想要结成果实，把桃花写得像有欲望的人。"
+    },
+    {
+      "term": "错教",
+      "content": "使人误会，以致错误地归怨。"
+    },
+    {
+      "term": "五更风",
+      "content": "天将亮时吹来的风，被惜花人视为吹落花瓣的力量。"
+    }
+  ],
+  "background": "本篇题为《宫词一百首》中的第九十首，以寻找残花、埋怨晓风的细小情境写惜春心绪。诗没有直接铺陈宫殿或宫人生活，而把情意寄托于桃花飘落与结实的关系。仅凭题目和正文，不能落实具体人物、事件及创作年月。",
+  "appreciation": "开头“树头树底”写视线反复搜寻，“觅”字把惜花人的不舍放在动作里；紧接着“一片西飞一片东”，花瓣四散，越寻越显留不住。后两句忽然翻转：花落不是风的过错，而是桃花“贪结子”。这一拟人化解释既俏皮，又点出花开花落自有生命的进程。“错教人恨”仍保留人的惆怅，使明白事理与难舍春光两种心情同时存在。"
+}

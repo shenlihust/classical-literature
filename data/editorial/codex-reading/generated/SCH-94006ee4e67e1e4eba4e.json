@@ -1,0 +1,56 @@
+{
+  "work_id": "SCH-94006ee4e67e1e4eba4e",
+  "version_id": "SCH-94006ee4e67e1e4eba4e:v1",
+  "title": "夜雪",
+  "canonical_body_sha256": "ffecba5929d42af2698e0cd944b4d72f4a37ecac516814d0dd39019e800793cf",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "45f2daedba982016143e52df5167fdcead05301193205e898212872fb91748e5",
+    "generated_at": "2026-10-25T08:52:14.701781+00:00",
+    "raw_result_sha256": "ac3fccb3f6547278e96d33e60291bc0b0cbd7f50d8f49fe1e109d54e746362f9",
+    "batch_run": "batch-00013-45f2daedba98-lol0umkr",
+    "original_sources": [
+      {
+        "title": "夜雪·原文底本",
+        "url": "https://haitang.app/works/10430",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "已经惊讶被子和枕头变得寒冷，又看见门窗映得明亮。",
+    "夜深时知道雪下得很大，因为不时听到积雪压断竹子的声音。"
+  ],
+  "annotations": [
+    {
+      "term": "讶",
+      "content": "感到惊讶，指察觉寝具异常寒冷。"
+    },
+    {
+      "term": "衾枕",
+      "content": "被子和枕头，泛指床上寝具。"
+    },
+    {
+      "term": "明",
+      "content": "明亮，指积雪反光映亮门窗。"
+    },
+    {
+      "term": "雪重",
+      "content": "积雪厚重，分量足以压折竹子。"
+    },
+    {
+      "term": "时闻",
+      "content": "不时听见。"
+    }
+  ],
+  "background": "这首五言绝句写人在深夜室内感知降雪的过程。诗中没有正面铺写雪花，而是通过寝具的寒冷、窗户的亮光和竹子折断的声音判断雪势。题目点明“夜雪”，正文则始终贴近夜间感官。材料不足以确定具体写作年月和地点。",
+  "appreciation": "全诗按感知次序展开：“已讶”先从身体的冷意起笔，“复见”转到视觉，门窗反常的明亮暗示雪已积起。后两句再由听觉确认雪势，“折竹声”使看不见的积雪获得了重量。冷、明、声三种线索逐步汇合，直到“雪重”才显出所写对象的分量。诗人始终置身室内，让读者跟随他的察觉接近夜雪；偶尔传来的断竹声又衬出深夜的安静，使寒意与幽寂都十分具体。"
+}

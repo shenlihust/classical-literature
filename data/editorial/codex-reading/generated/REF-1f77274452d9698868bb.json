@@ -1,0 +1,58 @@
+{
+  "work_id": "REF-1f77274452d9698868bb",
+  "version_id": "REF-1f77274452d9698868bb:v1",
+  "title": "蜀先主庙",
+  "canonical_body_sha256": "cad9f2908475e0c1e5094262fabb5dfe427142b67b52e4c687e47919291f0068",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "623e89426f6d89b50edcfdca00040572966e9a04bff65574b49c6ff97ae0bc30",
+    "generated_at": "2026-10-25T09:56:49.990215+00:00",
+    "raw_result_sha256": "8eb7d07a89cae3aade0a60f789676d1f50c2a3eaa4fc1d41798a1c719e82ec21",
+    "batch_run": "batch-00061-623e89426f6d-xymd5ct7",
+    "original_sources": [
+      {
+        "title": "蜀先主庙·原文底本",
+        "url": "https://haitang.app/works/10569",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "你的英雄气概充塞天地，历经千年，仍然使人肃然起敬。",
+    "你建立的政权与另外两国如鼎的三足分立，又以恢复汉家制度、重铸五铢钱来延续汉室事业。",
+    "你得到贤明的丞相，能够开创国家；生下的儿子却不能效法先人的贤德。",
+    "令人凄凉的是，蜀国昔日的宫廷歌舞女子，后来竟到魏国宫殿前献舞。"
+  ],
+  "annotations": [
+    {
+      "term": "三足鼎",
+      "content": "以鼎的三只脚比喻魏、蜀、吴三国分立的局势。"
+    },
+    {
+      "term": "五铢钱",
+      "content": "汉代钱币。这里借恢复汉代货币制度，表现刘备继承汉室的政治事业。"
+    },
+    {
+      "term": "得相",
+      "content": "指刘备得到诸葛亮辅佐。"
+    },
+    {
+      "term": "不象贤",
+      "content": "不能效法先人的贤德，指刘禅不能继承父业。"
+    },
+    {
+      "term": "故妓",
+      "content": "旧时的宫廷歌舞女子；“妓”在这里指乐舞艺人。"
+    }
+  ],
+  "background": "这是一首题咏蜀先主刘备庙宇的怀古诗。诗人面对庙中所纪念的英雄，从三国鼎立、贤相辅佐写到后嗣失国，以兴亡对照寄托历史感慨。题目与正文未交代具体写作时间，也不足以确定此次凭吊的具体经过。",
+  "appreciation": "首联以“天地”“千秋”扩展空间与时间，先树立刘备英雄气概长存的形象。颔联用“三足鼎”“五铢钱”概括立国与继汉之业，语言凝练而有分量。颈联“得相”与“生儿”、“能”与“不”相对，把开创之功转向继承之失。末联不直说亡国悲痛，只写蜀中旧日歌舞女子在魏宫献舞，使宏大的历史坠入具体而屈辱的场景，“凄凉”由此有了可见的形状。"
+}

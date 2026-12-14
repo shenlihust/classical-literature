@@ -1,0 +1,64 @@
+{
+  "work_id": "REF-0c91c770935da10ea949",
+  "version_id": "REF-0c91c770935da10ea949:v1",
+  "title": "菩萨蛮",
+  "canonical_body_sha256": "1473625d6fcccb5818efa5a4a01cbc25a178722f8aa8da2ff999f1efee3f26ec",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "1bcad901f3ed64cb5266b49b0ebb3fa8f3e042c8a6306aa76c53b05b216d7711",
+    "generated_at": "2026-10-25T09:32:35.429646+00:00",
+    "raw_result_sha256": "933461d4a1b1c66914efcdd855849f3bbf74aecc5cb47251f652413d56b6f69f",
+    "batch_run": "batch-00043-1bcad901f3ed-y1mbp2db",
+    "original_sources": [
+      {
+        "title": "菩萨蛮·原文底本",
+        "url": "https://haitang.app/works/11665",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "明月照着华美的楼阁，我长久地思念着你；柳丝轻柔摇曳，仿佛也被春意困得无力。门外芳草茂盛，送你离去时，耳边响起了马儿的嘶鸣。",
+    "彩绘的罗帐上装饰着金色的翡翠鸟纹样，芳香的蜡烛渐渐燃尽，烛油流成泪滴。花儿凋落，杜鹃啼叫；碧绿窗前，残余的梦境仍迷离不清。"
+  ],
+  "annotations": [
+    {
+      "term": "玉楼",
+      "content": "华美的楼阁。"
+    },
+    {
+      "term": "袅娜",
+      "content": "柔软细长、轻轻摇曳的样子。"
+    },
+    {
+      "term": "萋萋",
+      "content": "草木茂盛的样子。"
+    },
+    {
+      "term": "画罗",
+      "content": "有彩绘纹样的丝罗，这里指闺房中的罗帐一类陈设。"
+    },
+    {
+      "term": "金翡翠",
+      "content": "金色的翡翠鸟装饰纹样。"
+    },
+    {
+      "term": "子规",
+      "content": "杜鹃鸟，其啼声常引发思归与离愁。"
+    },
+    {
+      "term": "残梦",
+      "content": "将醒或醒后仍留存的零碎梦境。"
+    }
+  ],
+  "background": "这首《菩萨蛮》以楼中人的相思为中心，写明月、春柳、芳草、烛泪与残梦。送行时的马嘶和独处时的闺房景象相互穿插，构成离别后的心理空间。正文没有交代人物姓名、离别缘由与具体年代，应按词中抒情情境理解。",
+  "appreciation": "“长相忆”先点出贯穿全篇的思念，接着用“春无力”把人的倦怠移到柳丝上。门外芳草与马嘶将画面推回送别时刻，视觉之外又添入声音，使记忆格外鲜明。下片转入罗帐、香烛等近景，华美陈设反衬独处的寂寞；烛油成泪，更使物态带上人的悲情。花落与子规啼把暮春将尽的感受引入窗前，最终停在“残梦迷”，相思始终未能得到清醒的解脱。"
+}

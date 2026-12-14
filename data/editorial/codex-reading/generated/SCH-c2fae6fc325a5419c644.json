@@ -1,0 +1,70 @@
+{
+  "work_id": "SCH-c2fae6fc325a5419c644",
+  "version_id": "SCH-c2fae6fc325a5419c644:v1",
+  "title": "琴茶",
+  "canonical_body_sha256": "3c63034bd08522176dbdbc3316f093b052e8f19efc5c2efc5dcbd00274e493cd",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "6eb7be3ea2bd7cd07a71bcdbc8db42c20e95e16e9ce075b2dd8e0350f81a6cc5",
+    "generated_at": "2026-10-25T09:05:08.909196+00:00",
+    "raw_result_sha256": "201f5852dafac7c55c47fbbfc3e0675d718473943db353a4188d145c9c3be56b",
+    "batch_run": "batch-00022-6eb7be3ea2bd-h3cdxfwo",
+    "original_sources": [
+      {
+        "title": "琴茶·原文底本",
+        "url": "https://haitang.app/works/78692",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "我安然将此身寄托在万物活动的天地间，一生随顺自己的性情，过得和乐自在。",
+    "自从放下官职以后，春日里常常饮酒至醉；不再埋头读书，到了老年就更加清闲。",
+    "琴曲中我熟悉的知音只有《渌水》，茶叶中相交已久的老友便是蒙山茶。",
+    "无论处境困顿还是顺达，无论出行还是安居，琴与茶总是陪伴着我；谁说我如今没有朋友往来呢？"
+  ],
+  "annotations": [
+    {
+      "term": "兀兀",
+      "content": "安然自守的样子，这里写置身世间而不为外物奔忙的状态。"
+    },
+    {
+      "term": "群动",
+      "content": "天地间活动变化的万物，也包含纷繁的人世活动。"
+    },
+    {
+      "term": "陶陶",
+      "content": "和乐舒畅的样子。"
+    },
+    {
+      "term": "知闻",
+      "content": "熟悉相知的人，这里把熟悉的琴曲当作知音。"
+    },
+    {
+      "term": "渌水",
+      "content": "古琴曲名。"
+    },
+    {
+      "term": "蒙山",
+      "content": "这里指蒙山出产的茶，以产地代称茶叶。"
+    },
+    {
+      "term": "穷通",
+      "content": "处境困厄与仕途通达，泛指人生境遇的顺逆。"
+    },
+    {
+      "term": "行止",
+      "content": "出行与停居，也含人生进退之意。"
+    }
+  ],
+  "background": "诗题并举琴与茶，正文从放下官职后的生活写起，表现老年闲居时以音乐、饮茶自娱的心境。诗把琴曲和名茶视作旧交，回应外人可能对其生活寂寞的看法。仅据本篇可知其自述的生活状态，无法确定具体作年、居处或辞官经过。",
+  "appreciation": "首联以“兀兀”“陶陶”定下安然自适的基调，颔联再用饮酒、不读书等日常举动，把清闲落实为可感的生活。颈联紧扣题目，将《渌水》称作“知闻”，把蒙山茶当作“故旧”，使无言之物具有朋友般的亲近感。末联由眼前生活推向“穷通行止”的种种境遇，强调琴茶相伴的长久。最后的反问轻松而坚定，既回应无人往来的寂寞印象，也表明诗人已能在自选的生活中获得精神交游。"
+}

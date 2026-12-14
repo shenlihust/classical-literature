@@ -1,0 +1,24 @@
+{
+  "author": "曾几",
+  "id": "31589",
+  "url": "https://haitang.app/authors/31589",
+  "complete_page": true,
+  "reference_count": 1,
+  "reference_works": [
+    {
+      "title": "三衢道中",
+      "author": "曾几",
+      "body": "梅子黄时日日晴，小溪泛尽却山行。\n绿阴不减来时路，添得黄鹂四五声。",
+      "url": "https://haitang.app/works/555752",
+      "author_page": "https://haitang.app/authors/31589?page=1"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://haitang.app/authors/31589?page=1",
+      "page": 1,
+      "declared_total": 1,
+      "html_sha256": "8ae9a8666a40f61fd9356c4fecb16cece3b0dd7c3988b7139e80492347fb57be"
+    }
+  ]
+}

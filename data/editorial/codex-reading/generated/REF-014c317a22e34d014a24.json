@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-014c317a22e34d014a24",
+  "version_id": "REF-014c317a22e34d014a24:v1",
+  "title": "蓦山溪",
+  "canonical_body_sha256": "e62bb4a4f820d41ad66ad40de95a486b90e4bea929d0581f44be6059c79ab4db",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "ced71f5c72b31eae5a7631d183a092c32e6d1d723bb0997f63e41bf29e14cc36",
+    "generated_at": "2026-10-25T09:17:50.189581+00:00",
+    "raw_result_sha256": "8bd4334aab2eeea0a5373a346ba2c14ab9e971e7e79bb15bc82ccf844571c32b",
+    "batch_run": "batch-00032-ced71f5c72b3-r6sspf6f",
+    "original_sources": [
+      {
+        "title": "蓦山溪·原文底本",
+        "url": "https://haitang.app/works/473043",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "楼前有几株稀疏的柳树，柳树外是伸向无尽远方的道路。苍翠的颜色从四面天边垂下，高城视野开阔的地方，显出几座青山。漂泊江湖而疲病的双眼，偏偏看这座山看得分外清楚。我满怀愁绪，默默无言，只是久久站立凝望；一对对乌鸦在暮色中飞去。",
+    "旧日歌楼所在的街巷，往事纷纷如飘落的花雨。隔了十年重新归来，已经倦于追寻酒旗招展、戏鼓喧响的热闹。幸好今晚还有一位如明月般美好的人，举起绚丽的衣袖，把酒杯斟得满满，唱上一曲《黄金缕》。"
+  ],
+  "annotations": [
+    {
+      "term": "凝伫",
+      "content": "久久站立，凝神望着。"
+    },
+    {
+      "term": "平康巷陌",
+      "content": "借指歌妓居处和歌楼所在的街巷。"
+    },
+    {
+      "term": "却归来",
+      "content": "重新归来。"
+    },
+    {
+      "term": "婵娟",
+      "content": "姿容美好，此处形容眼前女子。"
+    },
+    {
+      "term": "霞袖",
+      "content": "色彩绚丽如云霞的衣袖。"
+    },
+    {
+      "term": "黄金缕",
+      "content": "词中所唱的曲名。"
+    }
+  ],
+  "background": "本词将登楼望远与重来旧游之地的感受相连，写漂泊者的疲惫和对往事的追忆。上片主要是城外山色与暮鸦，下片转入街巷旧事和今宵歌酒。材料未交代所写城市、席间人物及具体作年。",
+  "appreciation": "上片由楼前疏柳推向柳外长路，再展开四面翠色与远峰，视线越放越远，人的孤独也随之加深。“病眼”偏能看清此山，使山色成为情绪聚焦之处；“愁无语”“空凝伫”以短句顿住，末见双双暮鸦，更衬独立之人。下片用“十载”点出今昔距离，“倦追寻”说明旧日繁华已难重温。“幸有”带来眼前慰藉，举袖、注酒、唱曲使场景重新流动，但这片刻温暖仍笼罩在归来后的疲惫中。"
+}

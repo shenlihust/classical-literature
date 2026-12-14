@@ -1,0 +1,48 @@
+{
+  "work_id": "SCH-d36cfd77502a7803ce27",
+  "version_id": "SCH-d36cfd77502a7803ce27:v1",
+  "title": "江上渔者",
+  "canonical_body_sha256": "8ca118ba5f6d7c2692b662d9c9457ce650e207950c7eb1953f18de29743da0a7",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "cc8245230530e09b81f54efa58f164f556b518ecd93b59872ed8ef23fa8ea0eb",
+    "generated_at": "2026-10-25T09:10:04.581430+00:00",
+    "raw_result_sha256": "39b8f761a354bb42f5adc0032f36147cce220a57aaa17cde1d83523c2c9dea0c",
+    "batch_run": "batch-00026-cc8245230530-lnm0fwel",
+    "original_sources": [
+      {
+        "title": "江上渔者·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "江上来来往往的人，只喜爱鲈鱼的鲜美滋味。",
+    "请你看看那一叶小船，正在风浪里时隐时现。"
+  ],
+  "annotations": [
+    {
+      "term": "但",
+      "content": "只，仅仅。"
+    },
+    {
+      "term": "一叶舟",
+      "content": "像一片树叶那样的小船，突出船的轻小。"
+    },
+    {
+      "term": "出没",
+      "content": "时而显露，时而隐没，写小船随风浪起伏。"
+    }
+  ],
+  "background": "这首五言绝句以江上捕鱼为题材，把往来食鱼的人与风浪中谋生的渔者并置。正文没有交代具体作年、江流名称或写作缘起；可以确定的是，诗人关注鲜美食物背后劳动者所承担的危险。",
+  "appreciation": "前两句从往来人的口味写起，“但爱”点出他们的注意只停留在鲈鱼鲜美上。后两句以“君看”转换视线，把读者引向风浪中的小船。“一叶”显出船体微小，“出没”呈现捕鱼的惊险，两者共同突出渔者生计的艰难。全诗不直接说教，而让享用者的安逸与劳动者的危险形成对照，关切之情寓于简洁的画面之中。"
+}

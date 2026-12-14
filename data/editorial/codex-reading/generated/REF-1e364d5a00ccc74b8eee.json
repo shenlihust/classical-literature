@@ -1,0 +1,64 @@
+{
+  "work_id": "REF-1e364d5a00ccc74b8eee",
+  "version_id": "REF-1e364d5a00ccc74b8eee:v1",
+  "title": "点绛唇·屏却相思",
+  "canonical_body_sha256": "e4743f85826f1c0ee370e44024bccf38c90322653632db5ce10e408c9c744730",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "8d1c05375baf249d0b6338b1c55de71e8d952bd017844c07d9b80226efbbbbab",
+    "generated_at": "2026-10-25T09:58:29.200783+00:00",
+    "raw_result_sha256": "639ae4803a7439b6a4cc45aaca458a65a2f46c08f148d86ff765a1e13a94b193",
+    "batch_run": "batch-00059-8d1c05375baf-cfuybada",
+    "original_sources": [
+      {
+        "title": "点绛唇·屏却相思·原文底本",
+        "url": "https://haitang.app/works/336816",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "想把相思排除掉，近来已经明白，这样的思念全无益处。可终究不能把它抛开，在梦里还是不断寻觅那个人。",
+    "醒来以后，眼前楼台的影像仿佛同梦境一起，时而清楚，时而隐去。西窗已经泛白，清冷的月光纷纷洒落，满院丁香像一片白雪。"
+  ],
+  "annotations": [
+    {
+      "term": "屏却",
+      "content": "排除、摒弃。"
+    },
+    {
+      "term": "不成",
+      "content": "不能、终究无法。"
+    },
+    {
+      "term": "抛掷",
+      "content": "抛开、舍弃，指放下相思。"
+    },
+    {
+      "term": "相觅",
+      "content": "寻觅所思念的人；“相”在这里偏指对方。"
+    },
+    {
+      "term": "明灭",
+      "content": "时明时暗、时现时隐，写醒后楼台与梦影交织的感受。"
+    },
+    {
+      "term": "凉月",
+      "content": "清冷的月色。"
+    },
+    {
+      "term": "丁香雪",
+      "content": "丁香花洁白如雪，兼写满院花光与清冷气氛。"
+    }
+  ],
+  "background": "本词围绕相思难以排遣展开，上片写有意断念却仍在梦中寻觅，下片落到梦醒后的楼台、西窗、月色与丁香。词中所思对象没有具名，情感关系及具体写作时间也未交代，适宜从梦与醒、意志与情感的冲突理解其情境。",
+  "appreciation": "开篇“屏却相思”像是已下决心，“知道都无益”又给这决心补上理性理由；但“不成抛掷”立即推翻自我劝解，梦中的寻觅暴露出情感仍在持续。下片不再解释相思，而写醒后楼台“与梦俱明灭”，使现实也染上梦境的不确定。“西窗白”三字忽然截出清明的视觉瞬间，随后月光与丁香交映成雪。结尾没有再提那个人，满院清冷却承接了全部失落，余情留在静景之中。"
+}

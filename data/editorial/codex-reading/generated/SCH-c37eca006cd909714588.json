@@ -1,0 +1,60 @@
+{
+  "work_id": "SCH-c37eca006cd909714588",
+  "version_id": "SCH-c37eca006cd909714588:v1",
+  "title": "夜书所见",
+  "canonical_body_sha256": "7ee93a9e3f3edd7f63baa355bad664d4cf81f2e11f39a1f5b2d1ad5e689b8451",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "6eb7be3ea2bd7cd07a71bcdbc8db42c20e95e16e9ce075b2dd8e0350f81a6cc5",
+    "generated_at": "2026-10-25T09:05:08.910148+00:00",
+    "raw_result_sha256": "3ed1ca080b55529e2ffdb0a86f5cfc8c0dc523612352922d0d270caeb1b38b53",
+    "batch_run": "batch-00022-6eb7be3ea2bd-h3cdxfwo",
+    "original_sources": [
+      {
+        "title": "夜书所见·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "梧桐叶被风吹得萧萧作响，送来带着寒意的声音；江上的秋风触动了我客居他乡的愁思。",
+    "料想是有孩子正在挑逗、捕捉蟋蟀，因为夜已经深了，篱笆旁还亮着一盏灯。"
+  ],
+  "annotations": [
+    {
+      "term": "萧萧",
+      "content": "风吹树叶发出的声音。"
+    },
+    {
+      "term": "寒声",
+      "content": "使人感到寒意的风声、叶声，带有听者的主观感受。"
+    },
+    {
+      "term": "客情",
+      "content": "客居异乡时的情怀，这里主要指秋夜引起的羁旅愁思。"
+    },
+    {
+      "term": "挑",
+      "content": "用细物拨动，引逗蟋蟀出来。"
+    },
+    {
+      "term": "促织",
+      "content": "蟋蟀的别名。"
+    },
+    {
+      "term": "篱落",
+      "content": "篱笆。"
+    }
+  ],
+  "background": "这首七言绝句写客居者在江边秋夜的所闻所见：风吹梧叶引发客愁，篱旁灯火又使人想到儿童捕捉蟋蟀。题中“书”是写下的意思，点明随见随记的性质。正文未说明所客何地，也不足以确定具体作年及此次行旅的缘由。",
+  "appreciation": "前两句从听觉落笔，“萧萧”写叶声，“寒声”把声音化为身体感受，随后“动客情”直接点出秋风触发的羁旅心绪。后两句忽然转向篱旁灯火，画面由空阔江面收至一个明亮的小点。“知有”表明儿童的活动是从灯光推知的，既写眼前所见，也容纳想象。孩子深夜捉蟋蟀的兴致，与客人的清冷感受相映，使秋夜不止有萧瑟，还含着对日常温暖的眷恋，愁情因此更为含蓄。"
+}

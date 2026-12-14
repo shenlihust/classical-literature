@@ -1,0 +1,60 @@
+{
+  "work_id": "SCH-a487e51dbeba08f9ab5f",
+  "version_id": "SCH-a487e51dbeba08f9ab5f:v1",
+  "title": "竹石",
+  "canonical_body_sha256": "bcc2fb0d46391676578b54cfddffa91145c63be2ab059446fa4a42dad4eef090",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "889a20a029192dd84f9624429368aa6c6cd35a99e1c283be8877d5f2b7c079f9",
+    "generated_at": "2026-10-25T08:57:09.079476+00:00",
+    "raw_result_sha256": "5be72ddd57e9d83d1229307f4c63d2036fdba649ac550d8db9218e2e170cc5e5",
+    "batch_run": "batch-00016-889a20a02919-lsjs8w48",
+    "original_sources": [
+      {
+        "title": "竹石·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "竹子紧紧咬住青山，丝毫不肯放松，它的根原本就扎在裂开的岩石之中。",
+    "经受千般磨折、万般打击，仍然坚韧挺拔，任凭你从东、西、南、北哪一面吹来狂风。"
+  ],
+  "annotations": [
+    {
+      "term": "咬定",
+      "content": "以拟人手法写竹根牢牢攀附山石，毫不松脱。"
+    },
+    {
+      "term": "立根",
+      "content": "扎根。"
+    },
+    {
+      "term": "破岩",
+      "content": "裂开的岩石，指竹根所扎的石缝。"
+    },
+    {
+      "term": "千磨万击",
+      "content": "无数次磨折与打击，极言所受考验之多。"
+    },
+    {
+      "term": "坚劲",
+      "content": "坚韧强劲；“劲”读jìng。"
+    },
+    {
+      "term": "任尔",
+      "content": "任凭你，“尔”在此指向吹来的风。"
+    }
+  ],
+  "background": "这首七言绝句围绕题目中的竹与石展开，以竹根扎入岩隙、承受四方风力的形象寄寓人格志向，具有咏物言志的特点。正文着重写生长环境与坚韧姿态，没有交代具体作画、题赠或写作经过，因此不能据此补定年月及赠送对象。",
+  "appreciation": "首句“咬定”把竹写得有意志、有力量，“不放松”随即强化其坚守。第二句落笔“破岩中”，既交代根基，也显示生长条件艰难，使坚韧有了具体依凭。后两句将考验从岩缝扩展到无数磨击和四方风力，“还”字强调历经摧折而本性未改，“任尔”则带出从容坚定的口气。全诗由根写到风，由静态立足写到动态承受，竹的形象因此自然转化为不屈人格的象征。"
+}

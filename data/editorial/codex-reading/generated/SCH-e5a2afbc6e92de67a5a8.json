@@ -1,0 +1,62 @@
+{
+  "work_id": "SCH-e5a2afbc6e92de67a5a8",
+  "version_id": "SCH-e5a2afbc6e92de67a5a8:v1",
+  "title": "泰山梁甫行",
+  "canonical_body_sha256": "49d758f474cf64c45e5792f8f4c2ad55745a529382349c96d8fc55bd8d9f4992",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "dcedca87a7135502a23331f110b058113725004cfbd4b05e570ceeffcde0c6af",
+    "generated_at": "2026-10-25T09:13:16.281081+00:00",
+    "raw_result_sha256": "7ba4a0b73ea643f84d3b6b660f5344a4da0d8574571061a09395df849a86dad6",
+    "batch_run": "batch-00027-dcedca87a713-duqqv_f3",
+    "original_sources": [
+      {
+        "title": "泰山梁甫行·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "四面八方的气候各不相同，相隔千里，风雨情形也有差别。",
+    "海边的百姓多么困苦，只能寄居在荒野的草屋里。",
+    "妻子儿女的生活如同禽兽，行走与停留都依傍险阻的山林。",
+    "柴门前是多么冷落荒凉，狐狸、野兔在我的屋舍间来往奔窜。"
+  ],
+  "annotations": [
+    {
+      "term": "异气",
+      "content": "气候不同。"
+    },
+    {
+      "term": "剧",
+      "content": "严重、厉害，这里形容百姓生活极其困苦。"
+    },
+    {
+      "term": "草墅",
+      "content": "荒野中的简陋草屋。"
+    },
+    {
+      "term": "妻子",
+      "content": "妻子和儿女。"
+    },
+    {
+      "term": "林阻",
+      "content": "险阻的山林。"
+    },
+    {
+      "term": "翔",
+      "content": "回旋往来，这里形容狐兔在屋舍间奔窜。"
+    }
+  ],
+  "background": "《泰山梁甫行》采用乐府旧题，正文着重描写海边百姓的困苦生活，并未具体铺写泰山景色。诗从地域气候差异引向草屋、山林与荒凉门户，表达对民生处境的关注。具体作年、观察地点及百姓陷入困境的确切事件，所给材料没有交代。",
+  "appreciation": "开头“八方”“千里”以广阔尺度写地域差异，为转入边海生活蓄势。“剧哉”直接发出痛惜之声，随后的“寄身”表明草屋也只是勉强栖止之所。“妻子象禽兽”措辞沉痛，以人被迫依山林而活，显出生活条件的恶劣。结尾不继续议论，而让狐兔进入人的屋宇，以野兽往来反衬居所荒凉。“我宇”的口吻使苦难仿佛由受困者亲自诉出，增强了切身感。"
+}

@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-0f31d6e78855601ec0ce",
+  "version_id": "REF-0f31d6e78855601ec0ce:v1",
+  "title": "题祀山烽树赠乔十二侍御",
+  "canonical_body_sha256": "f0b5244efdfb5a3b6027acb141269f5e6cb8a624657a82c4880fb61b42bde6cb",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "58abf98b81a1578f1666853e9568ecad5f6bff7d7db10ba44de36767f10b4cb1",
+    "generated_at": "2026-10-25T09:37:00.424471+00:00",
+    "raw_result_sha256": "6056540093b2d41f38fad95b68d47d4c58635fb64be85968ebf4212842e86d67",
+    "batch_run": "batch-00045-58abf98b81a1-5vgdshdc",
+    "original_sources": [
+      {
+        "title": "题祀山烽树赠乔十二侍御·原文底本",
+        "url": "https://haitang.app/works/98174",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "朝廷让善于钻营的官员享受荣耀，却在记功显名之处轻视守边立下的功劳。",
+    "可叹你这位执法的御史，即使到了白头，又是为谁奋勇效力呢？"
+  ],
+  "annotations": [
+    {
+      "term": "汉庭",
+      "content": "字面指汉代朝廷，诗中借古代称谓指称所议论的朝廷。"
+    },
+    {
+      "term": "巧宦",
+      "content": "善于逢迎钻营、谋取官位的人。"
+    },
+    {
+      "term": "云阁",
+      "content": "指与表彰功臣相关的高阁意象，此处代指朝廷记功显名之所。"
+    },
+    {
+      "term": "骢马使",
+      "content": "御史的代称，诗中用来称呼受赠的乔十二侍御。"
+    },
+    {
+      "term": "可怜",
+      "content": "可叹、值得怜惜。"
+    }
+  ],
+  "background": "这是一首赠给乔十二侍御的短诗，题目兼有祀山烽树这一题写对象，正文则集中批评朝廷重钻营、轻边功，并为受赠者的处境不平。题中场景的具体地点、乔十二的事迹以及写作时间，所给材料都不足以进一步确定。",
+  "appreciation": "全诗仅四句，却把制度性的失衡与个人命运紧紧连接。开头“荣巧宦”与“薄边功”对举，一荣一薄，不平不在人才不足，而在褒贬尺度倒置。“汉庭”“云阁”借古代朝廷和记功之所发言，使讽意凝练。后两句转向“骢马使”，由普遍议论落到受赠者身上；“白首”拉长其效力的岁月，“为谁雄”则以反问收束。诗不铺叙具体遭遇，却让长期奋勉与功业被轻的冲突清晰显现。"
+}

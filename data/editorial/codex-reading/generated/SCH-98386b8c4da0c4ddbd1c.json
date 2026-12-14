@@ -1,0 +1,66 @@
+{
+  "work_id": "SCH-98386b8c4da0c4ddbd1c",
+  "version_id": "SCH-98386b8c4da0c4ddbd1c:v1",
+  "title": "归园田居·其三",
+  "canonical_body_sha256": "cfcd1cd6811d3d19cdcf2021c8c5bb6c9b3f4d2969e8755cf042cbd291d42b26",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "45f2daedba982016143e52df5167fdcead05301193205e898212872fb91748e5",
+    "generated_at": "2026-10-25T08:52:14.704803+00:00",
+    "raw_result_sha256": "df243bf303328b7b9fdbd12662aad6a144702b28d1384ebe6d470d9bde99642e",
+    "batch_run": "batch-00013-45f2daedba98-lol0umkr",
+    "original_sources": [
+      {
+        "title": "归园田居·其三·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "我在南山脚下种豆，杂草长得茂盛，豆苗却很稀疏。",
+    "清早起来清除田里的杂草，直到月亮出来，才扛着锄头回家。",
+    "道路狭窄，草木长得高密，夜晚的露水沾湿了我的衣服。",
+    "衣服湿了不值得惋惜，只要自己的心愿没有被违背就好。"
+  ],
+  "annotations": [
+    {
+      "term": "晨兴",
+      "content": "清晨起床。"
+    },
+    {
+      "term": "理荒秽",
+      "content": "清理田间丛生的杂草。"
+    },
+    {
+      "term": "带月",
+      "content": "披着月光，表示劳动到月亮升起才归来。"
+    },
+    {
+      "term": "荷锄",
+      "content": "扛着锄头；“荷”指肩负。"
+    },
+    {
+      "term": "草木长",
+      "content": "草木长得高而茂密。"
+    },
+    {
+      "term": "但使",
+      "content": "只要。"
+    },
+    {
+      "term": "愿无违",
+      "content": "自己的心愿不受违背，指能够按照归田躬耕的志愿生活。"
+    }
+  ],
+  "background": "这首诗属于《归园田居》组诗，以南山种豆、早出晚归的劳动生活为内容。正文既写杂草繁盛、道路狭窄等实际困难，也明确表达守住归田心愿的选择。所给材料不足以确定具体写作年月和“南山”的地理所指，不宜补入未经说明的生平细节。",
+  "appreciation": "开篇坦然写“草盛豆苗稀”，没有把田园生活装点成轻松丰足的图景。“晨兴”与“带月”相接，显出一整天的辛劳，而月下荷锄又使日常劳动具有清朗的诗意。接着以狭路、长草、夕露把归途写得贴近身体，为末尾“衣沾不足惜”留下具体承接。结句从衣服湿这一小事转到“愿无违”的生活原则：辛苦确实存在，但能够自主选择生活，使这些辛苦有了可以承担的意义。"
+}

@@ -1,0 +1,56 @@
+{
+  "work_id": "SCH-acdee94909c256bb861b",
+  "version_id": "SCH-acdee94909c256bb861b:v1",
+  "title": "山泉煎茶有怀",
+  "canonical_body_sha256": "c73c3e9be19ffa03419dff7b819347d62dc770c17d1387555220b11c0738221d",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "93ce12b691b9f1ccd187e7b4c1278c53f51fd065350ac74f87b93e651f437c20",
+    "generated_at": "2026-10-25T09:00:47.716478+00:00",
+    "raw_result_sha256": "b13c0d3bedee7a1f0116430b7fe3d903da9017ce04a9f6cc15f13e53bf168ebf",
+    "batch_run": "batch-00018-93ce12b691b9-1lqsij_e",
+    "original_sources": [
+      {
+        "title": "山泉煎茶有怀·原文底本",
+        "url": "https://haitang.app/works/11295",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "坐下来舀取清凉的山泉水，看着碧绿的茶末在水中煎煮。",
+    "却没有办法把这一碗茶送去，寄给那位爱茶的人。"
+  ],
+  "annotations": [
+    {
+      "term": "酌",
+      "content": "舀取、斟取，此处指取山泉水来煎茶。"
+    },
+    {
+      "term": "泠泠",
+      "content": "形容泉水清凉，也带出水声清越的感觉。"
+    },
+    {
+      "term": "瑟瑟尘",
+      "content": "碧绿色的细茶末。“瑟瑟”在这里形容颜色，“尘”形容茶末细碎。"
+    },
+    {
+      "term": "无由",
+      "content": "没有途径，没有办法。"
+    },
+    {
+      "term": "爱茶人",
+      "content": "喜欢饮茶的人，是诗中思念、希望与之分享茶味的对象，具体身份本文未明。"
+    }
+  ],
+  "background": "此诗以山泉煎茶为眼前情境，由取水、观茶转到怀人。题目中的“有怀”点明独自品茶时生出的牵念，正文没有交代所怀之人的姓名、关系，也无法据此确定作年作地。全诗篇幅短小，以日常清事承载分享而不得的心意。",
+  "appreciation": "前两句以“坐酌”“看煎”写连续而舒缓的动作：清凉的泉水与碧绿的茶末相映，煎茶的过程显得安静可亲。诗意到“无由”忽然转折，眼前虽有一碗好茶，却无法送到所念之人手中。“一碗”把思念收束为可以捧持的具体事物，“爱茶人”又让怀念落在共同的趣味上。诗不铺写离愁，只写不能分享的遗憾，情意因而格外自然。"
+}

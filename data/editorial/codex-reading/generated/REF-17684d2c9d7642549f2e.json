@@ -1,0 +1,62 @@
+{
+  "work_id": "REF-17684d2c9d7642549f2e",
+  "version_id": "REF-17684d2c9d7642549f2e:v1",
+  "title": "秦中感秋寄远上人",
+  "canonical_body_sha256": "969e186b17991a470ee375eb32f6d2711267962ba13f35cea2df678227343dca",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "f3c7caa0f779ec055ee9743cb9512de55f5ae67cb619ee5dd5b0afdffa1d826b",
+    "generated_at": "2026-10-25T09:43:43.049879+00:00",
+    "raw_result_sha256": "830616b92cb69005c754a6fbf17e1d181dfe9200f02db0c795b9d1ea4c4401d5",
+    "batch_run": "batch-00051-f3c7caa0f779-kf4g_tfm",
+    "original_sources": [
+      {
+        "title": "秦中感秋寄远上人·原文底本",
+        "url": "https://haitang.app/works/10552",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "我常常想在一处山丘上隐居，却苦于没有资财置办一所退居的园宅。",
+    "留在北方并不是我的心愿，我怀念东林中的你这位师友。",
+    "这里生活费用昂贵，钱财已耗用殆尽，胸中的壮志也随着岁月一年年衰减。",
+    "傍晚凉风吹来，听见蝉鸣，只使我的悲愁更加深重。"
+  ],
+  "annotations": [
+    {
+      "term": "一丘",
+      "content": "一处山丘，借指可以退居的山林。"
+    },
+    {
+      "term": "三径",
+      "content": "隐居者园宅中的小径，借指退隐的住所。"
+    },
+    {
+      "term": "北土",
+      "content": "北方地区，在本诗中指题目所说的秦中。"
+    },
+    {
+      "term": "东林",
+      "content": "寺院意象，这里指所怀念的僧友所在之处。"
+    },
+    {
+      "term": "黄金燃桂尽",
+      "content": "借柴贵如桂、用钱如燃烧般迅速的意思，写客居费用高昂、资财耗尽。"
+    },
+    {
+      "term": "日夕",
+      "content": "傍晚时分。"
+    }
+  ],
+  "background": "题目表明诗人身在秦中，因秋日感怀而寄诗给僧人远上人。正文呈现想要退隐却缺乏资财、客居北方而思念僧友的困境，并写生活消耗与壮志衰减。具体作年、远上人的详细身份和此次客居经过，所给材料不足以确定。",
+  "appreciation": "首联用“常欲”与“苦无”相对，开篇便把退隐愿望与现实窘迫并置。颔联进一步交代情感方向：对北土无所留恋，对东林师友则深怀思念。颈联从钱财耗尽写到壮志逐年衰退，外在生计的压力转成内在精神的消磨，悲意随之加深。末联才落到秋景，凉风与蝉声都不是闲适的点缀；“但益悲”表明眼前声息只会加重已有的愁绪，也使寄给友人的倾诉收得低沉而真切。"
+}

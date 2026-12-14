@@ -1,0 +1,63 @@
+{
+  "work_id": "SCH-2359efe77451b66c2623",
+  "version_id": "SCH-2359efe77451b66c2623:v1",
+  "title": "虞美人·春花秋月何时了",
+  "canonical_body_sha256": "4fc6b0da4ee8007c4214dfd3215c7d15706b7728d0dd0a9ff97aefa96429fc0d",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "c4fd026e646e6b89ccd8f8e263ba145f4a300a2db58a4ca215c1f43874ee6033",
+    "generated_at": "2026-10-25T08:27:13.145949+00:00",
+    "raw_result_sha256": "26c1b3f8e85a51d4617a9ec1f00f9e800705ec808df200d54cbd23f894902d1b",
+    "original_sources": [
+      {
+        "title": "虞美人·春花秋月何时了·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems_highschool.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "春花开放、秋月明亮，这样的岁月循环什么时候才会结束？",
+    "回想过去，不知有多少往事涌上心头。",
+    "昨夜小楼又吹来了春风，在这明亮的月色中，我实在不忍回想故国。",
+    "那些雕饰精美的栏杆、玉石般华美的台阶，想来应该还在，只是人的青春容颜已经改变。",
+    "要问你心里究竟有多少忧愁？",
+    "正像满江的春水，不停地向东流去。"
+  ],
+  "annotations": [
+    {
+      "term": "了",
+      "content": "完结、终止。"
+    },
+    {
+      "term": "东风",
+      "content": "春风，提示春天再次到来。"
+    },
+    {
+      "term": "故国",
+      "content": "昔日的国家与家园；结合李煜的身份，指其旧日所属的南唐。"
+    },
+    {
+      "term": "雕栏玉砌",
+      "content": "雕饰华美的栏杆和玉石般精美的台阶，代指旧日宫苑建筑。"
+    },
+    {
+      "term": "朱颜",
+      "content": "青春红润的容颜，这里寄寓人事与处境已经改变的感慨。"
+    },
+    {
+      "term": "几多",
+      "content": "多少。"
+    }
+  ],
+  "background": "这首词以“虞美人”为词牌，通过小楼、明月与旧日宫苑，抒写对故国和往事的深切追怀。正文反复对照自然循环与人事改变，呈现失去旧日生活后的哀痛。所给材料未载具体作年与写作经过，不据此补述临终情节或其他生平传闻。",
+  "appreciation": "开篇追问春花秋月何时结束，把通常可赏的美景写成反复触动悲愁的力量。“又东风”的“又”承接岁月循环，而“不堪回首”说明往事越清晰，现实越难承受。下片以“应犹在”遥想宫苑，用“只是朱颜改”将景物留存与人事变迁骤然对照。末尾自问自答，以一江春水表现愁的深广、绵延和无法挽回。全词从问岁月、忆往事推进到直面内心，最终让抽象的悲痛获得流动不息的形态。"
+}

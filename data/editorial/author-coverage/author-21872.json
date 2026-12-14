@@ -1,0 +1,31 @@
+{
+  "author": "查慎行",
+  "id": "21872",
+  "url": "https://haitang.app/authors/21872",
+  "complete_page": true,
+  "reference_count": 2,
+  "reference_works": [
+    {
+      "title": "三闾祠",
+      "author": "查慎行",
+      "body": "平远江山极目回，古祠漠漠背城开。\n莫嫌举世无知己，未有庸人不忌才。\n放逐肯消亡国恨？岁时犹动楚人哀！\n湘兰沅芷年年绿，想见吟魂自往来。",
+      "url": "https://haitang.app/works/367238",
+      "author_page": "https://haitang.app/authors/21872?page=1"
+    },
+    {
+      "title": "舟夜书所见",
+      "author": "查慎行",
+      "body": "月黑见渔灯，孤光一点萤。\n微微风簇浪，散作满河星。",
+      "url": "https://haitang.app/works/367303",
+      "author_page": "https://haitang.app/authors/21872?page=1"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://haitang.app/authors/21872?page=1",
+      "page": 1,
+      "declared_total": 2,
+      "html_sha256": "3dd61798376560675541132574570861e83079f23d1c822f5d6745781364ad56"
+    }
+  ]
+}

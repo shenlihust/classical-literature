@@ -1,0 +1,58 @@
+{
+  "work_id": "SCH-fd02a8f15da6058e44ce",
+  "version_id": "SCH-fd02a8f15da6058e44ce:v1",
+  "title": "狂夫",
+  "canonical_body_sha256": "b662f0ad84c54c260ed8990e17977f706a3213198768c0cf91c4f1d1856c4681",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "1dcb0c17653ce3d8c90dcb055c06aa936aea32676cb0eda294a1fb95687c2d4f",
+    "generated_at": "2026-10-25T09:18:28.139519+00:00",
+    "raw_result_sha256": "7ffcc32f311fa87a26d33c592bfd5bb28db105b2fb0423ac23b755509304a4e0",
+    "batch_run": "batch-00031-1dcb0c17653c-a9480ufr",
+    "original_sources": [
+      {
+        "title": "狂夫·原文底本",
+        "url": "https://haitang.app/works/83776",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "万里桥西有我居住的一座草堂，百花潭的流水便是我可以寄托隐逸情怀的沧浪之水。",
+    "风轻轻吹拂着翠绿的细竹，显得秀美洁净；雨水润湿红色的荷花，送来阵阵清香。",
+    "享着优厚俸禄的老朋友已经断了书信，常常挨饿的小孩子脸色凄苦。",
+    "即使穷困得快要死在沟壑里，我仍然这样疏狂放达；自己也笑这个狂人，越老反倒越狂。"
+  ],
+  "annotations": [
+    {
+      "term": "沧浪",
+      "content": "水名，这里借隐者濯缨的文化意象，把百花潭视为寄托高洁自适之情的地方。"
+    },
+    {
+      "term": "翠筿",
+      "content": "青翠的细竹；筿同“筱”。"
+    },
+    {
+      "term": "裛",
+      "content": "沾湿、润湿，写雨水滋润荷花。"
+    },
+    {
+      "term": "填沟壑",
+      "content": "尸身落入沟壑，指穷困而死。"
+    },
+    {
+      "term": "疏放",
+      "content": "不受拘束、任性自适，指诗人在困境中仍保持的精神姿态。"
+    }
+  ],
+  "background": "这首七言律诗以草堂生活为题材，正文明确写到万里桥、百花潭及竹荷风雨。安静明丽的居住环境，与故人断信、孩子挨饿的现实并置，形成诗人自称“狂夫”的具体处境。仅据本篇，不能进一步确定具体作年与故人的身份。",
+  "appreciation": "首联以桥、草堂和潭水安顿居处，“即沧浪”又使眼前水景带上自守的意味。颔联写风中翠竹、雨里红荷，色泽清润，气息舒缓。颈联忽然转到“书断绝”“恒饥”，使前面的美景无法遮住生计的窘迫。末联把处境推至“欲填沟壑”，却以“唯疏放”回应；“自笑”既含苦涩，也保存着不肯屈服的力量。诗中的“狂”由此成为贫困压力下仍要守住的性情。"
+}

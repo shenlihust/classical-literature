@@ -1,0 +1,63 @@
+{
+  "work_id": "SCH-5457473d1f72a1328383",
+  "version_id": "SCH-5457473d1f72a1328383:v1",
+  "title": "拟行路难·其四",
+  "canonical_body_sha256": "cbcae68776f31e9bf1eed34d2885977c87342405f56624efc4fd8ef60364ea27",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "dee5987a65c0e24aba25bd9bf5648b97a291249eded8420ed17a9897a4281f92",
+    "generated_at": "2026-10-25T08:42:34.268299+00:00",
+    "raw_result_sha256": "0ab2f2ba1b27baaa5996354bc87dfec6ace7b7ff3b0010d2d358f01dc099ef78",
+    "batch_run": "batch-00005-dee5987a65c0-jk1opqgi",
+    "original_sources": [
+      {
+        "title": "拟行路难·其四·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems_highschool.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "把水倾倒在平地上，水便各自向东、西、南、北流去。",
+    "人生也各有命运，怎么能走着叹气、坐着又发愁呢？",
+    "斟酒来宽慰自己，举起酒杯，暂且中断吟唱悲叹道路艰难的歌。",
+    "人心又不是木头石块，怎么会没有感触呢？",
+    "只好强忍着悲声，徘徊不前，不敢把心里话说出来。"
+  ],
+  "annotations": [
+    {
+      "term": "泻水",
+      "content": "把水倾倒出来。"
+    },
+    {
+      "term": "安能",
+      "content": "怎么能够，带有反问语气。"
+    },
+    {
+      "term": "自宽",
+      "content": "宽慰自己，试着排遣心中的忧愁。"
+    },
+    {
+      "term": "断绝",
+      "content": "中断、停止，这里指举杯暂时止住歌唱。"
+    },
+    {
+      "term": "吞声",
+      "content": "把悲愤的声音强忍下去。"
+    },
+    {
+      "term": "踯躅",
+      "content": "徘徊不前，表现内心犹疑而郁结。"
+    }
+  ],
+  "background": "《拟行路难·其四》是鲍照借乐府题意抒写人生困顿的诗篇。正文以水流方向不同起兴，继而写认命自解、饮酒宽怀与欲言又止。诗中没有交代某次具体遭遇，作年、作地也不能由所给材料确定，理解时应着眼于处境受限与内心不平的冲突。",
+  "appreciation": "“泻水置平地”以日常现象引出命运分殊，紧接着“人生亦有命”仿佛已经看开，但“安能”反问更像强行自劝。饮酒、停歌都是压住愁绪的动作，却被“心非木石岂无感”一下冲破。诗的情感因此经历认命、排遣、反抗的起伏，最后又落在“不敢言”。这个“敢”字揭出沉默背后的压力，使结尾虽无激烈言辞，仍含着难以平复的悲愤。"
+}

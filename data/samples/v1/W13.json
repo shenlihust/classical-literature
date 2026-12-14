@@ -1,0 +1,4272 @@
+{
+  "id": "W13",
+  "title": "六国论",
+  "author_ids": [
+    "P03"
+  ],
+  "kind": "prose",
+  "form": "论",
+  "tune": null,
+  "status": "draft",
+  "revision": 2,
+  "script": "Hans",
+  "composition_date": null,
+  "version": {
+    "id": "W13-v1",
+    "primary_source_id": "SW13",
+    "supporting_source_ids": [
+      "SP13"
+    ],
+    "display_text": "六国破灭，非兵不利，战不善，弊在赂秦。赂秦而力亏，破灭之道也。或曰：“六国互丧，率赂秦耶？”曰：“不赂者以赂者丧，盖失强援，不能独完，故曰弊在赂秦也。”\n秦以攻取之外，小则获邑，大则得城，较秦之所得，与战胜而得者，其实百倍；诸侯之所亡，与战败而亡者，其实亦百倍。则秦之所大欲，诸侯之所大患，固不在战矣。思厥先祖父，暴霜露，斩荆棘，以有尺寸之地。子孙视之不甚惜，举以予人，如弃草芥。今日割五城，明日割十城，然后得一夕安寝。起视四境，而秦兵又至矣。然则诸侯之地有限，暴秦之欲无厌，奉之弥繁，侵之愈急，故不战而强弱胜负已判矣。至于颠覆，理固宜然。古人云：“以地事秦，犹抱薪救火，薪不尽，火不灭。”此言得之。\n齐人未尝赂秦，终继五国迁灭，何哉？与嬴而不助五国也。五国既丧，齐亦不免矣。燕、赵之君，始有远略，能守其土，义不赂秦。是故燕虽小国而后亡，斯用兵之效也。至丹以荆卿为计，始速祸焉。赵尝五战于秦，二败而三胜。后秦击赵者再，李牧连却之。洎牧以谗诛，邯郸为郡；惜其用武而不终也。且燕、赵处秦革灭殆尽之际，可谓智力孤危，战败而亡，诚不得已。向使三国各爱其地，齐人勿附于秦，刺客不行，良将犹在，则胜负之数，存亡之理，当与秦相较，或未易量。\n呜呼！以赂秦之地，封天下之谋臣；以事秦之心，礼天下之奇才；并力西向，则吾恐秦人食之不得下咽也。悲夫！有如此之势，而为秦人积威之所劫，日削月割，以趋于亡，为国者无使为积威之所劫哉！\n夫六国与秦皆诸侯，其势弱于秦，而犹有可以不赂而胜之之势；苟以天下之大，而从六国破亡之故事，是又在六国下矣！",
+    "transform_note": "简体转写，标点和段落按阅读结构整理。采用主底本，合并燕赵论述为一段，形成五段结构；保留暴霜露、无厌、当与秦相较、故事等古义用字。",
+    "review_status": "needs_editor_review"
+  },
+  "segments": [
+    {
+      "id": "W13-v1-title",
+      "version_id": "W13-v1",
+      "parent_id": null,
+      "kind": "title",
+      "ordinal": 0,
+      "text": "六国论"
+    },
+    {
+      "id": "W13-v1-p1",
+      "version_id": "W13-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 1,
+      "text": "六国破灭，非兵不利，战不善，弊在赂秦。赂秦而力亏，破灭之道也。或曰：“六国互丧，率赂秦耶？”曰：“不赂者以赂者丧，盖失强援，不能独完，故曰弊在赂秦也。”"
+    },
+    {
+      "id": "W13-v1-p1-s1",
+      "version_id": "W13-v1",
+      "parent_id": "W13-v1-p1",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "六国破灭，非兵不利，战不善，弊在赂秦。"
+    },
+    {
+      "id": "W13-v1-p1-s2",
+      "version_id": "W13-v1",
+      "parent_id": "W13-v1-p1",
+      "kind": "sentence",
+      "ordinal": 2,
+      "text": "赂秦而力亏，破灭之道也。"
+    },
+    {
+      "id": "W13-v1-p1-s3",
+      "version_id": "W13-v1",
+      "parent_id": "W13-v1-p1",
+      "kind": "sentence",
+      "ordinal": 3,
+      "text": "或曰：“六国互丧，率赂秦耶？”"
+    },
+    {
+      "id": "W13-v1-p1-s4",
+      "version_id": "W13-v1",
+      "parent_id": "W13-v1-p1",
+      "kind": "sentence",
+      "ordinal": 4,
+      "text": "曰：“不赂者以赂者丧，盖失强援，不能独完，故曰弊在赂秦也。”"
+    },
+    {
+      "id": "W13-v1-p2",
+      "version_id": "W13-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 2,
+      "text": "秦以攻取之外，小则获邑，大则得城，较秦之所得，与战胜而得者，其实百倍；诸侯之所亡，与战败而亡者，其实亦百倍。则秦之所大欲，诸侯之所大患，固不在战矣。思厥先祖父，暴霜露，斩荆棘，以有尺寸之地。子孙视之不甚惜，举以予人，如弃草芥。今日割五城，明日割十城，然后得一夕安寝。起视四境，而秦兵又至矣。然则诸侯之地有限，暴秦之欲无厌，奉之弥繁，侵之愈急，故不战而强弱胜负已判矣。至于颠覆，理固宜然。古人云：“以地事秦，犹抱薪救火，薪不尽，火不灭。”此言得之。"
+    },
+    {
+      "id": "W13-v1-p2-s1",
+      "version_id": "W13-v1",
+      "parent_id": "W13-v1-p2",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "秦以攻取之外，小则获邑，大则得城，较秦之所得，与战胜而得者，其实百倍；诸侯之所亡，与战败而亡者，其实亦百倍。"
+    },
+    {
+      "id": "W13-v1-p2-s2",
+      "version_id": "W13-v1",
+      "parent_id": "W13-v1-p2",
+      "kind": "sentence",
+      "ordinal": 2,
+      "text": "则秦之所大欲，诸侯之所大患，固不在战矣。"
+    },
+    {
+      "id": "W13-v1-p2-s3",
+      "version_id": "W13-v1",
+      "parent_id": "W13-v1-p2",
+      "kind": "sentence",
+      "ordinal": 3,
+      "text": "思厥先祖父，暴霜露，斩荆棘，以有尺寸之地。"
+    },
+    {
+      "id": "W13-v1-p2-s4",
+      "version_id": "W13-v1",
+      "parent_id": "W13-v1-p2",
+      "kind": "sentence",
+      "ordinal": 4,
+      "text": "子孙视之不甚惜，举以予人，如弃草芥。"
+    },
+    {
+      "id": "W13-v1-p2-s5",
+      "version_id": "W13-v1",
+      "parent_id": "W13-v1-p2",
+      "kind": "sentence",
+      "ordinal": 5,
+      "text": "今日割五城，明日割十城，然后得一夕安寝。"
+    },
+    {
+      "id": "W13-v1-p2-s6",
+      "version_id": "W13-v1",
+      "parent_id": "W13-v1-p2",
+      "kind": "sentence",
+      "ordinal": 6,
+      "text": "起视四境，而秦兵又至矣。"
+    },
+    {
+      "id": "W13-v1-p2-s7",
+      "version_id": "W13-v1",
+      "parent_id": "W13-v1-p2",
+      "kind": "sentence",
+      "ordinal": 7,
+      "text": "然则诸侯之地有限，暴秦之欲无厌，奉之弥繁，侵之愈急，故不战而强弱胜负已判矣。"
+    },
+    {
+      "id": "W13-v1-p2-s8",
+      "version_id": "W13-v1",
+      "parent_id": "W13-v1-p2",
+      "kind": "sentence",
+      "ordinal": 8,
+      "text": "至于颠覆，理固宜然。"
+    },
+    {
+      "id": "W13-v1-p2-s9",
+      "version_id": "W13-v1",
+      "parent_id": "W13-v1-p2",
+      "kind": "sentence",
+      "ordinal": 9,
+      "text": "古人云：“以地事秦，犹抱薪救火，薪不尽，火不灭。”"
+    },
+    {
+      "id": "W13-v1-p2-s10",
+      "version_id": "W13-v1",
+      "parent_id": "W13-v1-p2",
+      "kind": "sentence",
+      "ordinal": 10,
+      "text": "此言得之。"
+    },
+    {
+      "id": "W13-v1-p3",
+      "version_id": "W13-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 3,
+      "text": "齐人未尝赂秦，终继五国迁灭，何哉？与嬴而不助五国也。五国既丧，齐亦不免矣。燕、赵之君，始有远略，能守其土，义不赂秦。是故燕虽小国而后亡，斯用兵之效也。至丹以荆卿为计，始速祸焉。赵尝五战于秦，二败而三胜。后秦击赵者再，李牧连却之。洎牧以谗诛，邯郸为郡；惜其用武而不终也。且燕、赵处秦革灭殆尽之际，可谓智力孤危，战败而亡，诚不得已。向使三国各爱其地，齐人勿附于秦，刺客不行，良将犹在，则胜负之数，存亡之理，当与秦相较，或未易量。"
+    },
+    {
+      "id": "W13-v1-p3-s1",
+      "version_id": "W13-v1",
+      "parent_id": "W13-v1-p3",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "齐人未尝赂秦，终继五国迁灭，何哉？"
+    },
+    {
+      "id": "W13-v1-p3-s2",
+      "version_id": "W13-v1",
+      "parent_id": "W13-v1-p3",
+      "kind": "sentence",
+      "ordinal": 2,
+      "text": "与嬴而不助五国也。"
+    },
+    {
+      "id": "W13-v1-p3-s3",
+      "version_id": "W13-v1",
+      "parent_id": "W13-v1-p3",
+      "kind": "sentence",
+      "ordinal": 3,
+      "text": "五国既丧，齐亦不免矣。"
+    },
+    {
+      "id": "W13-v1-p3-s4",
+      "version_id": "W13-v1",
+      "parent_id": "W13-v1-p3",
+      "kind": "sentence",
+      "ordinal": 4,
+      "text": "燕、赵之君，始有远略，能守其土，义不赂秦。"
+    },
+    {
+      "id": "W13-v1-p3-s5",
+      "version_id": "W13-v1",
+      "parent_id": "W13-v1-p3",
+      "kind": "sentence",
+      "ordinal": 5,
+      "text": "是故燕虽小国而后亡，斯用兵之效也。"
+    },
+    {
+      "id": "W13-v1-p3-s6",
+      "version_id": "W13-v1",
+      "parent_id": "W13-v1-p3",
+      "kind": "sentence",
+      "ordinal": 6,
+      "text": "至丹以荆卿为计，始速祸焉。"
+    },
+    {
+      "id": "W13-v1-p3-s7",
+      "version_id": "W13-v1",
+      "parent_id": "W13-v1-p3",
+      "kind": "sentence",
+      "ordinal": 7,
+      "text": "赵尝五战于秦，二败而三胜。"
+    },
+    {
+      "id": "W13-v1-p3-s8",
+      "version_id": "W13-v1",
+      "parent_id": "W13-v1-p3",
+      "kind": "sentence",
+      "ordinal": 8,
+      "text": "后秦击赵者再，李牧连却之。"
+    },
+    {
+      "id": "W13-v1-p3-s9",
+      "version_id": "W13-v1",
+      "parent_id": "W13-v1-p3",
+      "kind": "sentence",
+      "ordinal": 9,
+      "text": "洎牧以谗诛，邯郸为郡；惜其用武而不终也。"
+    },
+    {
+      "id": "W13-v1-p3-s10",
+      "version_id": "W13-v1",
+      "parent_id": "W13-v1-p3",
+      "kind": "sentence",
+      "ordinal": 10,
+      "text": "且燕、赵处秦革灭殆尽之际，可谓智力孤危，战败而亡，诚不得已。"
+    },
+    {
+      "id": "W13-v1-p3-s11",
+      "version_id": "W13-v1",
+      "parent_id": "W13-v1-p3",
+      "kind": "sentence",
+      "ordinal": 11,
+      "text": "向使三国各爱其地，齐人勿附于秦，刺客不行，良将犹在，则胜负之数，存亡之理，当与秦相较，或未易量。"
+    },
+    {
+      "id": "W13-v1-p4",
+      "version_id": "W13-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 4,
+      "text": "呜呼！以赂秦之地，封天下之谋臣；以事秦之心，礼天下之奇才；并力西向，则吾恐秦人食之不得下咽也。悲夫！有如此之势，而为秦人积威之所劫，日削月割，以趋于亡，为国者无使为积威之所劫哉！"
+    },
+    {
+      "id": "W13-v1-p4-s1",
+      "version_id": "W13-v1",
+      "parent_id": "W13-v1-p4",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "呜呼！"
+    },
+    {
+      "id": "W13-v1-p4-s2",
+      "version_id": "W13-v1",
+      "parent_id": "W13-v1-p4",
+      "kind": "sentence",
+      "ordinal": 2,
+      "text": "以赂秦之地，封天下之谋臣；以事秦之心，礼天下之奇才；并力西向，则吾恐秦人食之不得下咽也。"
+    },
+    {
+      "id": "W13-v1-p4-s3",
+      "version_id": "W13-v1",
+      "parent_id": "W13-v1-p4",
+      "kind": "sentence",
+      "ordinal": 3,
+      "text": "悲夫！"
+    },
+    {
+      "id": "W13-v1-p4-s4",
+      "version_id": "W13-v1",
+      "parent_id": "W13-v1-p4",
+      "kind": "sentence",
+      "ordinal": 4,
+      "text": "有如此之势，而为秦人积威之所劫，日削月割，以趋于亡，为国者无使为积威之所劫哉！"
+    },
+    {
+      "id": "W13-v1-p5",
+      "version_id": "W13-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 5,
+      "text": "夫六国与秦皆诸侯，其势弱于秦，而犹有可以不赂而胜之之势；苟以天下之大，而从六国破亡之故事，是又在六国下矣！"
+    },
+    {
+      "id": "W13-v1-p5-s1",
+      "version_id": "W13-v1",
+      "parent_id": "W13-v1-p5",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "夫六国与秦皆诸侯，其势弱于秦，而犹有可以不赂而胜之之势；苟以天下之大，而从六国破亡之故事，是又在六国下矣！"
+    }
+  ],
+  "pronunciations": [
+    {
+      "segment_id": "W13-v1-title",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "ai_authored",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "六",
+          "reading": "liù"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "国",
+          "reading": "guó"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "论",
+          "reading": "lùn"
+        }
+      ]
+    },
+    {
+      "segment_id": "W13-v1-p1-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "六",
+          "reading": "liù"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "国",
+          "reading": "guó"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "破",
+          "reading": "pò"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "灭",
+          "reading": "miè"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "非",
+          "reading": "fēi"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "兵",
+          "reading": "bīng"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "不",
+          "reading": "bù"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "利",
+          "reading": "lì"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "战",
+          "reading": "zhàn"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "不",
+          "reading": "bù"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "善",
+          "reading": "shàn"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "弊",
+          "reading": "bì"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "char": "在",
+          "reading": "zài"
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "char": "赂",
+          "reading": "lù"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "char": "秦",
+          "reading": "qín"
+        }
+      ]
+    },
+    {
+      "segment_id": "W13-v1-p1-s2",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "赂",
+          "reading": "lù"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "秦",
+          "reading": "qín"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "力",
+          "reading": "lì"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "亏",
+          "reading": "kuī"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "破",
+          "reading": "pò"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "灭",
+          "reading": "miè"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "道",
+          "reading": "dào"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "也",
+          "reading": "yě"
+        }
+      ]
+    },
+    {
+      "segment_id": "W13-v1-p1-s3",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "或",
+          "reading": "huò"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "曰",
+          "reading": "yuē"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "六",
+          "reading": "liù"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "国",
+          "reading": "guó"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "互",
+          "reading": "hù"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "丧",
+          "reading": "sàng"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "率",
+          "reading": "shuài"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "赂",
+          "reading": "lù"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "秦",
+          "reading": "qín"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "耶",
+          "reading": "yé"
+        }
+      ]
+    },
+    {
+      "segment_id": "W13-v1-p1-s4",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "曰",
+          "reading": "yuē"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "不",
+          "reading": "bù"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "赂",
+          "reading": "lù"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "者",
+          "reading": "zhě"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "以",
+          "reading": "yǐ"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "赂",
+          "reading": "lù"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "者",
+          "reading": "zhě"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "丧",
+          "reading": "sàng"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "盖",
+          "reading": "gài"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "失",
+          "reading": "shī"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "强",
+          "reading": "qiáng"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "援",
+          "reading": "yuán"
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "char": "不",
+          "reading": "bù"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "char": "能",
+          "reading": "néng"
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "char": "独",
+          "reading": "dú"
+        },
+        {
+          "start": 19,
+          "end": 20,
+          "char": "完",
+          "reading": "wán"
+        },
+        {
+          "start": 21,
+          "end": 22,
+          "char": "故",
+          "reading": "gù"
+        },
+        {
+          "start": 22,
+          "end": 23,
+          "char": "曰",
+          "reading": "yuē"
+        },
+        {
+          "start": 23,
+          "end": 24,
+          "char": "弊",
+          "reading": "bì"
+        },
+        {
+          "start": 24,
+          "end": 25,
+          "char": "在",
+          "reading": "zài"
+        },
+        {
+          "start": 25,
+          "end": 26,
+          "char": "赂",
+          "reading": "lù"
+        },
+        {
+          "start": 26,
+          "end": 27,
+          "char": "秦",
+          "reading": "qín"
+        },
+        {
+          "start": 27,
+          "end": 28,
+          "char": "也",
+          "reading": "yě"
+        }
+      ]
+    },
+    {
+      "segment_id": "W13-v1-p2-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "秦",
+          "reading": "qín"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "以",
+          "reading": "yǐ"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "攻",
+          "reading": "gōng"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "取",
+          "reading": "qǔ"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "外",
+          "reading": "wài"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "小",
+          "reading": "xiǎo"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "则",
+          "reading": "zé"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "获",
+          "reading": "huò"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "邑",
+          "reading": "yì"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "大",
+          "reading": "dà"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "则",
+          "reading": "zé"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "得",
+          "reading": "dé"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "char": "城",
+          "reading": "chéng"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "char": "较",
+          "reading": "jiào"
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "char": "秦",
+          "reading": "qín"
+        },
+        {
+          "start": 19,
+          "end": 20,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 20,
+          "end": 21,
+          "char": "所",
+          "reading": "suǒ"
+        },
+        {
+          "start": 21,
+          "end": 22,
+          "char": "得",
+          "reading": "dé"
+        },
+        {
+          "start": 23,
+          "end": 24,
+          "char": "与",
+          "reading": "yǔ"
+        },
+        {
+          "start": 24,
+          "end": 25,
+          "char": "战",
+          "reading": "zhàn"
+        },
+        {
+          "start": 25,
+          "end": 26,
+          "char": "胜",
+          "reading": "shèng"
+        },
+        {
+          "start": 26,
+          "end": 27,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 27,
+          "end": 28,
+          "char": "得",
+          "reading": "dé"
+        },
+        {
+          "start": 28,
+          "end": 29,
+          "char": "者",
+          "reading": "zhě"
+        },
+        {
+          "start": 30,
+          "end": 31,
+          "char": "其",
+          "reading": "qí"
+        },
+        {
+          "start": 31,
+          "end": 32,
+          "char": "实",
+          "reading": "shí"
+        },
+        {
+          "start": 32,
+          "end": 33,
+          "char": "百",
+          "reading": "bǎi"
+        },
+        {
+          "start": 33,
+          "end": 34,
+          "char": "倍",
+          "reading": "bèi"
+        },
+        {
+          "start": 35,
+          "end": 36,
+          "char": "诸",
+          "reading": "zhū"
+        },
+        {
+          "start": 36,
+          "end": 37,
+          "char": "侯",
+          "reading": "hóu"
+        },
+        {
+          "start": 37,
+          "end": 38,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 38,
+          "end": 39,
+          "char": "所",
+          "reading": "suǒ"
+        },
+        {
+          "start": 39,
+          "end": 40,
+          "char": "亡",
+          "reading": "wáng"
+        },
+        {
+          "start": 41,
+          "end": 42,
+          "char": "与",
+          "reading": "yǔ"
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "char": "战",
+          "reading": "zhàn"
+        },
+        {
+          "start": 43,
+          "end": 44,
+          "char": "败",
+          "reading": "bài"
+        },
+        {
+          "start": 44,
+          "end": 45,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 45,
+          "end": 46,
+          "char": "亡",
+          "reading": "wáng"
+        },
+        {
+          "start": 46,
+          "end": 47,
+          "char": "者",
+          "reading": "zhě"
+        },
+        {
+          "start": 48,
+          "end": 49,
+          "char": "其",
+          "reading": "qí"
+        },
+        {
+          "start": 49,
+          "end": 50,
+          "char": "实",
+          "reading": "shí"
+        },
+        {
+          "start": 50,
+          "end": 51,
+          "char": "亦",
+          "reading": "yì"
+        },
+        {
+          "start": 51,
+          "end": 52,
+          "char": "百",
+          "reading": "bǎi"
+        },
+        {
+          "start": 52,
+          "end": 53,
+          "char": "倍",
+          "reading": "bèi"
+        }
+      ]
+    },
+    {
+      "segment_id": "W13-v1-p2-s2",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "则",
+          "reading": "zé"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "秦",
+          "reading": "qín"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "所",
+          "reading": "suǒ"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "大",
+          "reading": "dà"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "欲",
+          "reading": "yù"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "诸",
+          "reading": "zhū"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "侯",
+          "reading": "hóu"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "所",
+          "reading": "suǒ"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "大",
+          "reading": "dà"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "患",
+          "reading": "huàn"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "固",
+          "reading": "gù"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "char": "不",
+          "reading": "bù"
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "char": "在",
+          "reading": "zài"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "char": "战",
+          "reading": "zhàn"
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "char": "矣",
+          "reading": "yǐ"
+        }
+      ]
+    },
+    {
+      "segment_id": "W13-v1-p2-s3",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "思",
+          "reading": "sī"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "厥",
+          "reading": "jué"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "先",
+          "reading": "xiān"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "祖",
+          "reading": "zǔ"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "父",
+          "reading": "fù"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "暴",
+          "reading": "pù"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "霜",
+          "reading": "shuāng"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "露",
+          "reading": "lù"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "斩",
+          "reading": "zhǎn"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "荆",
+          "reading": "jīng"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "棘",
+          "reading": "jí"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "以",
+          "reading": "yǐ"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "char": "有",
+          "reading": "yǒu"
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "char": "尺",
+          "reading": "chǐ"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "char": "寸",
+          "reading": "cùn"
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 19,
+          "end": 20,
+          "char": "地",
+          "reading": "dì"
+        }
+      ]
+    },
+    {
+      "segment_id": "W13-v1-p2-s4",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "子",
+          "reading": "zǐ"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "孙",
+          "reading": "sūn"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "视",
+          "reading": "shì"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "不",
+          "reading": "bù"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "甚",
+          "reading": "shèn"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "惜",
+          "reading": "xī"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "举",
+          "reading": "jǔ"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "以",
+          "reading": "yǐ"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "予",
+          "reading": "yǔ"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "人",
+          "reading": "rén"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "如",
+          "reading": "rú"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "弃",
+          "reading": "qì"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "char": "草",
+          "reading": "cǎo"
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "char": "芥",
+          "reading": "jiè"
+        }
+      ]
+    },
+    {
+      "segment_id": "W13-v1-p2-s5",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "今",
+          "reading": "jīn"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "日",
+          "reading": "rì"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "割",
+          "reading": "gē"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "五",
+          "reading": "wǔ"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "城",
+          "reading": "chéng"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "明",
+          "reading": "míng"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "日",
+          "reading": "rì"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "割",
+          "reading": "gē"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "十",
+          "reading": "shí"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "城",
+          "reading": "chéng"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "然",
+          "reading": "rán"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "后",
+          "reading": "hòu"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "得",
+          "reading": "dé"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "char": "一",
+          "reading": "yī"
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "char": "夕",
+          "reading": "xī"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "char": "安",
+          "reading": "ān"
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "char": "寝",
+          "reading": "qǐn"
+        }
+      ]
+    },
+    {
+      "segment_id": "W13-v1-p2-s6",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "起",
+          "reading": "qǐ"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "视",
+          "reading": "shì"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "四",
+          "reading": "sì"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "境",
+          "reading": "jìng"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "秦",
+          "reading": "qín"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "兵",
+          "reading": "bīng"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "又",
+          "reading": "yòu"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "至",
+          "reading": "zhì"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "矣",
+          "reading": "yǐ"
+        }
+      ]
+    },
+    {
+      "segment_id": "W13-v1-p2-s7",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "然",
+          "reading": "rán"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "则",
+          "reading": "zé"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "诸",
+          "reading": "zhū"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "侯",
+          "reading": "hóu"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "地",
+          "reading": "dì"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "有",
+          "reading": "yǒu"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "限",
+          "reading": "xiàn"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "暴",
+          "reading": "bào"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "秦",
+          "reading": "qín"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "欲",
+          "reading": "yù"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "无",
+          "reading": "wú"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "厌",
+          "reading": "yàn"
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "char": "奉",
+          "reading": "fèng"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "char": "弥",
+          "reading": "mí"
+        },
+        {
+          "start": 19,
+          "end": 20,
+          "char": "繁",
+          "reading": "fán"
+        },
+        {
+          "start": 21,
+          "end": 22,
+          "char": "侵",
+          "reading": "qīn"
+        },
+        {
+          "start": 22,
+          "end": 23,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 23,
+          "end": 24,
+          "char": "愈",
+          "reading": "yù"
+        },
+        {
+          "start": 24,
+          "end": 25,
+          "char": "急",
+          "reading": "jí"
+        },
+        {
+          "start": 26,
+          "end": 27,
+          "char": "故",
+          "reading": "gù"
+        },
+        {
+          "start": 27,
+          "end": 28,
+          "char": "不",
+          "reading": "bù"
+        },
+        {
+          "start": 28,
+          "end": 29,
+          "char": "战",
+          "reading": "zhàn"
+        },
+        {
+          "start": 29,
+          "end": 30,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 30,
+          "end": 31,
+          "char": "强",
+          "reading": "qiáng"
+        },
+        {
+          "start": 31,
+          "end": 32,
+          "char": "弱",
+          "reading": "ruò"
+        },
+        {
+          "start": 32,
+          "end": 33,
+          "char": "胜",
+          "reading": "shèng"
+        },
+        {
+          "start": 33,
+          "end": 34,
+          "char": "负",
+          "reading": "fù"
+        },
+        {
+          "start": 34,
+          "end": 35,
+          "char": "已",
+          "reading": "yǐ"
+        },
+        {
+          "start": 35,
+          "end": 36,
+          "char": "判",
+          "reading": "pàn"
+        },
+        {
+          "start": 36,
+          "end": 37,
+          "char": "矣",
+          "reading": "yǐ"
+        }
+      ]
+    },
+    {
+      "segment_id": "W13-v1-p2-s8",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "至",
+          "reading": "zhì"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "于",
+          "reading": "yú"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "颠",
+          "reading": "diān"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "覆",
+          "reading": "fù"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "理",
+          "reading": "lǐ"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "固",
+          "reading": "gù"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "宜",
+          "reading": "yí"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "然",
+          "reading": "rán"
+        }
+      ]
+    },
+    {
+      "segment_id": "W13-v1-p2-s9",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "古",
+          "reading": "gǔ"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "人",
+          "reading": "rén"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "云",
+          "reading": "yún"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "以",
+          "reading": "yǐ"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "地",
+          "reading": "dì"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "事",
+          "reading": "shì"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "秦",
+          "reading": "qín"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "犹",
+          "reading": "yóu"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "抱",
+          "reading": "bào"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "薪",
+          "reading": "xīn"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "救",
+          "reading": "jiù"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "火",
+          "reading": "huǒ"
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "char": "薪",
+          "reading": "xīn"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "char": "不",
+          "reading": "bù"
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "char": "尽",
+          "reading": "jìn"
+        },
+        {
+          "start": 20,
+          "end": 21,
+          "char": "火",
+          "reading": "huǒ"
+        },
+        {
+          "start": 21,
+          "end": 22,
+          "char": "不",
+          "reading": "bù"
+        },
+        {
+          "start": 22,
+          "end": 23,
+          "char": "灭",
+          "reading": "miè"
+        }
+      ]
+    },
+    {
+      "segment_id": "W13-v1-p2-s10",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "此",
+          "reading": "cǐ"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "言",
+          "reading": "yán"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "得",
+          "reading": "dé"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "之",
+          "reading": "zhī"
+        }
+      ]
+    },
+    {
+      "segment_id": "W13-v1-p3-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "齐",
+          "reading": "qí"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "人",
+          "reading": "rén"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "未",
+          "reading": "wèi"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "尝",
+          "reading": "cháng"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "赂",
+          "reading": "lù"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "秦",
+          "reading": "qín"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "终",
+          "reading": "zhōng"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "继",
+          "reading": "jì"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "五",
+          "reading": "wǔ"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "国",
+          "reading": "guó"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "迁",
+          "reading": "qiān"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "灭",
+          "reading": "miè"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "何",
+          "reading": "hé"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "char": "哉",
+          "reading": "zāi"
+        }
+      ]
+    },
+    {
+      "segment_id": "W13-v1-p3-s2",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "与",
+          "reading": "yǔ"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "嬴",
+          "reading": "yíng"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "不",
+          "reading": "bù"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "助",
+          "reading": "zhù"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "五",
+          "reading": "wǔ"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "国",
+          "reading": "guó"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "也",
+          "reading": "yě"
+        }
+      ]
+    },
+    {
+      "segment_id": "W13-v1-p3-s3",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "五",
+          "reading": "wǔ"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "国",
+          "reading": "guó"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "既",
+          "reading": "jì"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "丧",
+          "reading": "sàng"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "齐",
+          "reading": "qí"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "亦",
+          "reading": "yì"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "不",
+          "reading": "bù"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "免",
+          "reading": "miǎn"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "矣",
+          "reading": "yǐ"
+        }
+      ]
+    },
+    {
+      "segment_id": "W13-v1-p3-s4",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "燕",
+          "reading": "yān"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "赵",
+          "reading": "zhào"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "君",
+          "reading": "jūn"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "始",
+          "reading": "shǐ"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "有",
+          "reading": "yǒu"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "远",
+          "reading": "yuǎn"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "略",
+          "reading": "lüè"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "能",
+          "reading": "néng"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "守",
+          "reading": "shǒu"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "其",
+          "reading": "qí"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "土",
+          "reading": "tǔ"
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "char": "义",
+          "reading": "yì"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "char": "不",
+          "reading": "bù"
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "char": "赂",
+          "reading": "lù"
+        },
+        {
+          "start": 19,
+          "end": 20,
+          "char": "秦",
+          "reading": "qín"
+        }
+      ]
+    },
+    {
+      "segment_id": "W13-v1-p3-s5",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "是",
+          "reading": "shì"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "故",
+          "reading": "gù"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "燕",
+          "reading": "yān"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "虽",
+          "reading": "suī"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "小",
+          "reading": "xiǎo"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "国",
+          "reading": "guó"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "后",
+          "reading": "hòu"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "亡",
+          "reading": "wáng"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "斯",
+          "reading": "sī"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "用",
+          "reading": "yòng"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "兵",
+          "reading": "bīng"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "效",
+          "reading": "xiào"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "char": "也",
+          "reading": "yě"
+        }
+      ]
+    },
+    {
+      "segment_id": "W13-v1-p3-s6",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "至",
+          "reading": "zhì"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "丹",
+          "reading": "dān"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "以",
+          "reading": "yǐ"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "荆",
+          "reading": "jīng"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "卿",
+          "reading": "qīng"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "为",
+          "reading": "wéi"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "计",
+          "reading": "jì"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "始",
+          "reading": "shǐ"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "速",
+          "reading": "sù"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "祸",
+          "reading": "huò"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "焉",
+          "reading": "yān"
+        }
+      ]
+    },
+    {
+      "segment_id": "W13-v1-p3-s7",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "赵",
+          "reading": "zhào"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "尝",
+          "reading": "cháng"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "五",
+          "reading": "wǔ"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "战",
+          "reading": "zhàn"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "于",
+          "reading": "yú"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "秦",
+          "reading": "qín"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "二",
+          "reading": "èr"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "败",
+          "reading": "bài"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "三",
+          "reading": "sān"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "胜",
+          "reading": "shèng"
+        }
+      ]
+    },
+    {
+      "segment_id": "W13-v1-p3-s8",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "后",
+          "reading": "hòu"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "秦",
+          "reading": "qín"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "击",
+          "reading": "jī"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "赵",
+          "reading": "zhào"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "者",
+          "reading": "zhě"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "再",
+          "reading": "zài"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "李",
+          "reading": "lǐ"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "牧",
+          "reading": "mù"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "连",
+          "reading": "lián"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "却",
+          "reading": "què"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "之",
+          "reading": "zhī"
+        }
+      ]
+    },
+    {
+      "segment_id": "W13-v1-p3-s9",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "洎",
+          "reading": "jì"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "牧",
+          "reading": "mù"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "以",
+          "reading": "yǐ"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "谗",
+          "reading": "chán"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "诛",
+          "reading": "zhū"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "邯",
+          "reading": "hán"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "郸",
+          "reading": "dān"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "为",
+          "reading": "wéi"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "郡",
+          "reading": "jùn"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "惜",
+          "reading": "xī"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "其",
+          "reading": "qí"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "用",
+          "reading": "yòng"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "武",
+          "reading": "wǔ"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "char": "不",
+          "reading": "bù"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "char": "终",
+          "reading": "zhōng"
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "char": "也",
+          "reading": "yě"
+        }
+      ]
+    },
+    {
+      "segment_id": "W13-v1-p3-s10",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "且",
+          "reading": "qiě"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "燕",
+          "reading": "yān"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "赵",
+          "reading": "zhào"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "处",
+          "reading": "chǔ"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "秦",
+          "reading": "qín"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "革",
+          "reading": "gé"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "灭",
+          "reading": "miè"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "殆",
+          "reading": "dài"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "尽",
+          "reading": "jìn"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "际",
+          "reading": "jì"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "可",
+          "reading": "kě"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "谓",
+          "reading": "wèi"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "char": "智",
+          "reading": "zhì"
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "char": "力",
+          "reading": "lì"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "char": "孤",
+          "reading": "gū"
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "char": "危",
+          "reading": "wēi"
+        },
+        {
+          "start": 20,
+          "end": 21,
+          "char": "战",
+          "reading": "zhàn"
+        },
+        {
+          "start": 21,
+          "end": 22,
+          "char": "败",
+          "reading": "bài"
+        },
+        {
+          "start": 22,
+          "end": 23,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 23,
+          "end": 24,
+          "char": "亡",
+          "reading": "wáng"
+        },
+        {
+          "start": 25,
+          "end": 26,
+          "char": "诚",
+          "reading": "chéng"
+        },
+        {
+          "start": 26,
+          "end": 27,
+          "char": "不",
+          "reading": "bù"
+        },
+        {
+          "start": 27,
+          "end": 28,
+          "char": "得",
+          "reading": "dé"
+        },
+        {
+          "start": 28,
+          "end": 29,
+          "char": "已",
+          "reading": "yǐ"
+        }
+      ]
+    },
+    {
+      "segment_id": "W13-v1-p3-s11",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "向",
+          "reading": "xiàng"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "使",
+          "reading": "shǐ"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "三",
+          "reading": "sān"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "国",
+          "reading": "guó"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "各",
+          "reading": "gè"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "爱",
+          "reading": "ài"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "其",
+          "reading": "qí"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "地",
+          "reading": "dì"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "齐",
+          "reading": "qí"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "人",
+          "reading": "rén"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "勿",
+          "reading": "wù"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "附",
+          "reading": "fù"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "于",
+          "reading": "yú"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "秦",
+          "reading": "qín"
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "char": "刺",
+          "reading": "cì"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "char": "客",
+          "reading": "kè"
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "char": "不",
+          "reading": "bù"
+        },
+        {
+          "start": 19,
+          "end": 20,
+          "char": "行",
+          "reading": "xíng"
+        },
+        {
+          "start": 21,
+          "end": 22,
+          "char": "良",
+          "reading": "liáng"
+        },
+        {
+          "start": 22,
+          "end": 23,
+          "char": "将",
+          "reading": "jiàng"
+        },
+        {
+          "start": 23,
+          "end": 24,
+          "char": "犹",
+          "reading": "yóu"
+        },
+        {
+          "start": 24,
+          "end": 25,
+          "char": "在",
+          "reading": "zài"
+        },
+        {
+          "start": 26,
+          "end": 27,
+          "char": "则",
+          "reading": "zé"
+        },
+        {
+          "start": 27,
+          "end": 28,
+          "char": "胜",
+          "reading": "shèng"
+        },
+        {
+          "start": 28,
+          "end": 29,
+          "char": "负",
+          "reading": "fù"
+        },
+        {
+          "start": 29,
+          "end": 30,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 30,
+          "end": 31,
+          "char": "数",
+          "reading": "shù"
+        },
+        {
+          "start": 32,
+          "end": 33,
+          "char": "存",
+          "reading": "cún"
+        },
+        {
+          "start": 33,
+          "end": 34,
+          "char": "亡",
+          "reading": "wáng"
+        },
+        {
+          "start": 34,
+          "end": 35,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 35,
+          "end": 36,
+          "char": "理",
+          "reading": "lǐ"
+        },
+        {
+          "start": 37,
+          "end": 38,
+          "char": "当",
+          "reading": "tǎng"
+        },
+        {
+          "start": 38,
+          "end": 39,
+          "char": "与",
+          "reading": "yǔ"
+        },
+        {
+          "start": 39,
+          "end": 40,
+          "char": "秦",
+          "reading": "qín"
+        },
+        {
+          "start": 40,
+          "end": 41,
+          "char": "相",
+          "reading": "xiāng"
+        },
+        {
+          "start": 41,
+          "end": 42,
+          "char": "较",
+          "reading": "jiào"
+        },
+        {
+          "start": 43,
+          "end": 44,
+          "char": "或",
+          "reading": "huò"
+        },
+        {
+          "start": 44,
+          "end": 45,
+          "char": "未",
+          "reading": "wèi"
+        },
+        {
+          "start": 45,
+          "end": 46,
+          "char": "易",
+          "reading": "yì"
+        },
+        {
+          "start": 46,
+          "end": 47,
+          "char": "量",
+          "reading": "liáng"
+        }
+      ]
+    },
+    {
+      "segment_id": "W13-v1-p4-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "呜",
+          "reading": "wū"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "呼",
+          "reading": "hū"
+        }
+      ]
+    },
+    {
+      "segment_id": "W13-v1-p4-s2",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "以",
+          "reading": "yǐ"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "赂",
+          "reading": "lù"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "秦",
+          "reading": "qín"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "地",
+          "reading": "dì"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "封",
+          "reading": "fēng"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "天",
+          "reading": "tiān"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "下",
+          "reading": "xià"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "谋",
+          "reading": "móu"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "臣",
+          "reading": "chén"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "以",
+          "reading": "yǐ"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "事",
+          "reading": "shì"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "char": "秦",
+          "reading": "qín"
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "char": "心",
+          "reading": "xīn"
+        },
+        {
+          "start": 19,
+          "end": 20,
+          "char": "礼",
+          "reading": "lǐ"
+        },
+        {
+          "start": 20,
+          "end": 21,
+          "char": "天",
+          "reading": "tiān"
+        },
+        {
+          "start": 21,
+          "end": 22,
+          "char": "下",
+          "reading": "xià"
+        },
+        {
+          "start": 22,
+          "end": 23,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 23,
+          "end": 24,
+          "char": "奇",
+          "reading": "qí"
+        },
+        {
+          "start": 24,
+          "end": 25,
+          "char": "才",
+          "reading": "cái"
+        },
+        {
+          "start": 26,
+          "end": 27,
+          "char": "并",
+          "reading": "bìng"
+        },
+        {
+          "start": 27,
+          "end": 28,
+          "char": "力",
+          "reading": "lì"
+        },
+        {
+          "start": 28,
+          "end": 29,
+          "char": "西",
+          "reading": "xī"
+        },
+        {
+          "start": 29,
+          "end": 30,
+          "char": "向",
+          "reading": "xiàng"
+        },
+        {
+          "start": 31,
+          "end": 32,
+          "char": "则",
+          "reading": "zé"
+        },
+        {
+          "start": 32,
+          "end": 33,
+          "char": "吾",
+          "reading": "wú"
+        },
+        {
+          "start": 33,
+          "end": 34,
+          "char": "恐",
+          "reading": "kǒng"
+        },
+        {
+          "start": 34,
+          "end": 35,
+          "char": "秦",
+          "reading": "qín"
+        },
+        {
+          "start": 35,
+          "end": 36,
+          "char": "人",
+          "reading": "rén"
+        },
+        {
+          "start": 36,
+          "end": 37,
+          "char": "食",
+          "reading": "shí"
+        },
+        {
+          "start": 37,
+          "end": 38,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 38,
+          "end": 39,
+          "char": "不",
+          "reading": "bù"
+        },
+        {
+          "start": 39,
+          "end": 40,
+          "char": "得",
+          "reading": "dé"
+        },
+        {
+          "start": 40,
+          "end": 41,
+          "char": "下",
+          "reading": "xià"
+        },
+        {
+          "start": 41,
+          "end": 42,
+          "char": "咽",
+          "reading": "yàn"
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "char": "也",
+          "reading": "yě"
+        }
+      ]
+    },
+    {
+      "segment_id": "W13-v1-p4-s3",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "悲",
+          "reading": "bēi"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "夫",
+          "reading": "fú"
+        }
+      ]
+    },
+    {
+      "segment_id": "W13-v1-p4-s4",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "有",
+          "reading": "yǒu"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "如",
+          "reading": "rú"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "此",
+          "reading": "cǐ"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "势",
+          "reading": "shì"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "为",
+          "reading": "wéi"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "秦",
+          "reading": "qín"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "人",
+          "reading": "rén"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "积",
+          "reading": "jī"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "威",
+          "reading": "wēi"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "所",
+          "reading": "suǒ"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "劫",
+          "reading": "jié"
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "char": "日",
+          "reading": "rì"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "char": "削",
+          "reading": "xuē"
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "char": "月",
+          "reading": "yuè"
+        },
+        {
+          "start": 19,
+          "end": 20,
+          "char": "割",
+          "reading": "gē"
+        },
+        {
+          "start": 21,
+          "end": 22,
+          "char": "以",
+          "reading": "yǐ"
+        },
+        {
+          "start": 22,
+          "end": 23,
+          "char": "趋",
+          "reading": "qū"
+        },
+        {
+          "start": 23,
+          "end": 24,
+          "char": "于",
+          "reading": "yú"
+        },
+        {
+          "start": 24,
+          "end": 25,
+          "char": "亡",
+          "reading": "wáng"
+        },
+        {
+          "start": 26,
+          "end": 27,
+          "char": "为",
+          "reading": "wéi"
+        },
+        {
+          "start": 27,
+          "end": 28,
+          "char": "国",
+          "reading": "guó"
+        },
+        {
+          "start": 28,
+          "end": 29,
+          "char": "者",
+          "reading": "zhě"
+        },
+        {
+          "start": 29,
+          "end": 30,
+          "char": "无",
+          "reading": "wú"
+        },
+        {
+          "start": 30,
+          "end": 31,
+          "char": "使",
+          "reading": "shǐ"
+        },
+        {
+          "start": 31,
+          "end": 32,
+          "char": "为",
+          "reading": "wéi"
+        },
+        {
+          "start": 32,
+          "end": 33,
+          "char": "积",
+          "reading": "jī"
+        },
+        {
+          "start": 33,
+          "end": 34,
+          "char": "威",
+          "reading": "wēi"
+        },
+        {
+          "start": 34,
+          "end": 35,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 35,
+          "end": 36,
+          "char": "所",
+          "reading": "suǒ"
+        },
+        {
+          "start": 36,
+          "end": 37,
+          "char": "劫",
+          "reading": "jié"
+        },
+        {
+          "start": 37,
+          "end": 38,
+          "char": "哉",
+          "reading": "zāi"
+        }
+      ]
+    },
+    {
+      "segment_id": "W13-v1-p5-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "夫",
+          "reading": "fú"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "六",
+          "reading": "liù"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "国",
+          "reading": "guó"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "与",
+          "reading": "yǔ"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "秦",
+          "reading": "qín"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "皆",
+          "reading": "jiē"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "诸",
+          "reading": "zhū"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "侯",
+          "reading": "hóu"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "其",
+          "reading": "qí"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "势",
+          "reading": "shì"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "弱",
+          "reading": "ruò"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "于",
+          "reading": "yú"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "秦",
+          "reading": "qín"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "char": "犹",
+          "reading": "yóu"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "char": "有",
+          "reading": "yǒu"
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "char": "可",
+          "reading": "kě"
+        },
+        {
+          "start": 19,
+          "end": 20,
+          "char": "以",
+          "reading": "yǐ"
+        },
+        {
+          "start": 20,
+          "end": 21,
+          "char": "不",
+          "reading": "bù"
+        },
+        {
+          "start": 21,
+          "end": 22,
+          "char": "赂",
+          "reading": "lù"
+        },
+        {
+          "start": 22,
+          "end": 23,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 23,
+          "end": 24,
+          "char": "胜",
+          "reading": "shèng"
+        },
+        {
+          "start": 24,
+          "end": 25,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 25,
+          "end": 26,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 26,
+          "end": 27,
+          "char": "势",
+          "reading": "shì"
+        },
+        {
+          "start": 28,
+          "end": 29,
+          "char": "苟",
+          "reading": "gǒu"
+        },
+        {
+          "start": 29,
+          "end": 30,
+          "char": "以",
+          "reading": "yǐ"
+        },
+        {
+          "start": 30,
+          "end": 31,
+          "char": "天",
+          "reading": "tiān"
+        },
+        {
+          "start": 31,
+          "end": 32,
+          "char": "下",
+          "reading": "xià"
+        },
+        {
+          "start": 32,
+          "end": 33,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 33,
+          "end": 34,
+          "char": "大",
+          "reading": "dà"
+        },
+        {
+          "start": 35,
+          "end": 36,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 36,
+          "end": 37,
+          "char": "从",
+          "reading": "cóng"
+        },
+        {
+          "start": 37,
+          "end": 38,
+          "char": "六",
+          "reading": "liù"
+        },
+        {
+          "start": 38,
+          "end": 39,
+          "char": "国",
+          "reading": "guó"
+        },
+        {
+          "start": 39,
+          "end": 40,
+          "char": "破",
+          "reading": "pò"
+        },
+        {
+          "start": 40,
+          "end": 41,
+          "char": "亡",
+          "reading": "wáng"
+        },
+        {
+          "start": 41,
+          "end": 42,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "char": "故",
+          "reading": "gù"
+        },
+        {
+          "start": 43,
+          "end": 44,
+          "char": "事",
+          "reading": "shì"
+        },
+        {
+          "start": 45,
+          "end": 46,
+          "char": "是",
+          "reading": "shì"
+        },
+        {
+          "start": 46,
+          "end": 47,
+          "char": "又",
+          "reading": "yòu"
+        },
+        {
+          "start": 47,
+          "end": 48,
+          "char": "在",
+          "reading": "zài"
+        },
+        {
+          "start": 48,
+          "end": 49,
+          "char": "六",
+          "reading": "liù"
+        },
+        {
+          "start": 49,
+          "end": 50,
+          "char": "国",
+          "reading": "guó"
+        },
+        {
+          "start": 50,
+          "end": 51,
+          "char": "下",
+          "reading": "xià"
+        },
+        {
+          "start": 51,
+          "end": 52,
+          "char": "矣",
+          "reading": "yǐ"
+        }
+      ]
+    }
+  ],
+  "teaching": [
+    {
+      "id": "W13-v1-tr1",
+      "kind": "translation",
+      "content": "六国灭亡，并非兵器不锋利、作战不擅长，弊病在于拿土地贿赂秦国。贿赂秦国使自身力量亏损，这就是走向灭亡的原因。有人问：六国相继灭亡，难道全都贿赂过秦国吗？回答是：不贿赂的国家也因贿赂者灭亡而失去强有力的援助，不能独自保全，所以说弊病在贿赂秦国。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W13-v1-p1-s1",
+          "start": 0,
+          "end": 19
+        },
+        {
+          "segment_id": "W13-v1-p1-s2",
+          "start": 0,
+          "end": 12
+        },
+        {
+          "segment_id": "W13-v1-p1-s3",
+          "start": 0,
+          "end": 15
+        },
+        {
+          "segment_id": "W13-v1-p1-s4",
+          "start": 0,
+          "end": 30
+        }
+      ]
+    },
+    {
+      "id": "W13-v1-tr2",
+      "kind": "translation",
+      "content": "秦国在作战夺取之外，还能得到诸侯割让的土地，小的有邑，大的有城；把这些所得与战胜所得相比，实际要多百倍。诸侯割让的土地与战败损失的相比，也同样要多百倍。因此秦国最想要的、诸侯最担忧的，本来就不在交战所得的胜负上。想想他们的祖辈父辈，冒着霜露，砍除荆棘，才取得一点点土地。子孙却不珍惜，全部拿来送人，像丢掉草芥。今天割五城，明天割十城，才换得一夜安睡；起来看看边境，秦军却又到了。诸侯土地有限，强暴秦国的欲望没有满足的时候，送得越频繁，侵逼越急，所以尚未作战，强弱胜负便已分明，最终灭亡也就成为必然。古人说，拿土地侍奉秦国，如同抱柴救火，柴不烧尽，火不会灭。这话说中了。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W13-v1-p2-s1",
+          "start": 0,
+          "end": 54
+        },
+        {
+          "segment_id": "W13-v1-p2-s2",
+          "start": 0,
+          "end": 20
+        },
+        {
+          "segment_id": "W13-v1-p2-s3",
+          "start": 0,
+          "end": 21
+        },
+        {
+          "segment_id": "W13-v1-p2-s4",
+          "start": 0,
+          "end": 18
+        },
+        {
+          "segment_id": "W13-v1-p2-s5",
+          "start": 0,
+          "end": 20
+        },
+        {
+          "segment_id": "W13-v1-p2-s6",
+          "start": 0,
+          "end": 12
+        },
+        {
+          "segment_id": "W13-v1-p2-s7",
+          "start": 0,
+          "end": 38
+        },
+        {
+          "segment_id": "W13-v1-p2-s8",
+          "start": 0,
+          "end": 10
+        },
+        {
+          "segment_id": "W13-v1-p2-s9",
+          "start": 0,
+          "end": 25
+        },
+        {
+          "segment_id": "W13-v1-p2-s10",
+          "start": 0,
+          "end": 5
+        }
+      ]
+    },
+    {
+      "id": "W13-v1-tr3",
+      "kind": "translation",
+      "content": "齐国没有贿赂秦国，最终却跟随五国灭亡，为什么？因为它亲附秦国而不援助五国。五国已亡，齐国也难幸免。燕赵国君起初有长远谋略，守卫国土，坚持不贿赂秦国。因此燕国虽小却较晚灭亡，这就是抵抗的效果。直到太子丹采取荆轲刺秦的计策，才招来祸患。赵国曾与秦国交战五次，两败三胜；后来秦国又两次攻赵，李牧接连击退秦军。等到李牧因谗言被杀，邯郸也沦为秦的郡，可惜抵抗没有坚持到底。而燕赵处于其他国家几乎被秦消灭的时候，智谋力量孤立，处境危险，战败灭亡实在无可奈何。假如韩魏楚各自珍惜土地，齐国不依附秦国，刺客不出发，良将仍健在，那么胜负存亡的命运，倘若与秦国较量，也许还不容易估量。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W13-v1-p3-s1",
+          "start": 0,
+          "end": 17
+        },
+        {
+          "segment_id": "W13-v1-p3-s2",
+          "start": 0,
+          "end": 9
+        },
+        {
+          "segment_id": "W13-v1-p3-s3",
+          "start": 0,
+          "end": 11
+        },
+        {
+          "segment_id": "W13-v1-p3-s4",
+          "start": 0,
+          "end": 21
+        },
+        {
+          "segment_id": "W13-v1-p3-s5",
+          "start": 0,
+          "end": 17
+        },
+        {
+          "segment_id": "W13-v1-p3-s6",
+          "start": 0,
+          "end": 13
+        },
+        {
+          "segment_id": "W13-v1-p3-s7",
+          "start": 0,
+          "end": 13
+        },
+        {
+          "segment_id": "W13-v1-p3-s8",
+          "start": 0,
+          "end": 13
+        },
+        {
+          "segment_id": "W13-v1-p3-s9",
+          "start": 0,
+          "end": 20
+        },
+        {
+          "segment_id": "W13-v1-p3-s10",
+          "start": 0,
+          "end": 30
+        },
+        {
+          "segment_id": "W13-v1-p3-s11",
+          "start": 0,
+          "end": 48
+        }
+      ]
+    },
+    {
+      "id": "W13-v1-tr4",
+      "kind": "translation",
+      "content": "唉！如果把贿赂秦国的土地封给天下谋臣，把侍奉秦国的心意用于礼遇奇才，合力向西抵抗，那么恐怕秦国人连饭也咽不下去。可悲啊！原本有这样的有利条件，却被秦国积累的威势胁迫，天天削地、月月割地，走向灭亡。治理国家的人，不要让自己受到这种威势的胁迫啊！",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W13-v1-p4-s1",
+          "start": 0,
+          "end": 3
+        },
+        {
+          "segment_id": "W13-v1-p4-s2",
+          "start": 0,
+          "end": 44
+        },
+        {
+          "segment_id": "W13-v1-p4-s3",
+          "start": 0,
+          "end": 3
+        },
+        {
+          "segment_id": "W13-v1-p4-s4",
+          "start": 0,
+          "end": 39
+        }
+      ]
+    },
+    {
+      "id": "W13-v1-tr5",
+      "kind": "translation",
+      "content": "六国与秦国同为诸侯，力量虽弱于秦国，尚且有不贿赂它而战胜它的条件。假如拥有整个天下这样大的国土，却还沿袭六国灭亡的旧事，那就比六国更差了。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W13-v1-p5-s1",
+          "start": 0,
+          "end": 53
+        }
+      ]
+    },
+    {
+      "id": "W13-v1-note1",
+      "kind": "annotation",
+      "term": "兵",
+      "content": "这里指兵器。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W13-v1-p1-s1",
+          "start": 6,
+          "end": 7
+        }
+      ]
+    },
+    {
+      "id": "W13-v1-note2",
+      "kind": "annotation",
+      "term": "率",
+      "content": "全、都，读shuài。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W13-v1-p1-s3",
+          "start": 9,
+          "end": 10
+        }
+      ]
+    },
+    {
+      "id": "W13-v1-note3",
+      "kind": "annotation",
+      "term": "先祖父",
+      "content": "祖辈和父辈，不是单指祖父。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W13-v1-p2-s3",
+          "start": 2,
+          "end": 5
+        }
+      ]
+    },
+    {
+      "id": "W13-v1-note4",
+      "kind": "annotation",
+      "term": "暴",
+      "content": "冒着、暴露在外，读pù。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W13-v1-p2-s3",
+          "start": 6,
+          "end": 7
+        }
+      ]
+    },
+    {
+      "id": "W13-v1-note5",
+      "kind": "annotation",
+      "term": "无厌",
+      "content": "没有满足，厌同餍。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W13-v1-p2-s7",
+          "start": 13,
+          "end": 15
+        }
+      ]
+    },
+    {
+      "id": "W13-v1-note6",
+      "kind": "annotation",
+      "term": "与嬴",
+      "content": "亲附秦国，与读yǔ，嬴代指秦国。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W13-v1-p3-s2",
+          "start": 0,
+          "end": 2
+        }
+      ]
+    },
+    {
+      "id": "W13-v1-note7",
+      "kind": "annotation",
+      "term": "速祸",
+      "content": "招致祸患。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W13-v1-p3-s6",
+          "start": 9,
+          "end": 11
+        }
+      ]
+    },
+    {
+      "id": "W13-v1-note8",
+      "kind": "annotation",
+      "term": "洎",
+      "content": "等到，读jì。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W13-v1-p3-s9",
+          "start": 0,
+          "end": 1
+        }
+      ]
+    },
+    {
+      "id": "W13-v1-note9",
+      "kind": "annotation",
+      "term": "当",
+      "content": "此处通倘，读tǎng。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W13-v1-p3-s11",
+          "start": 37,
+          "end": 38
+        }
+      ]
+    },
+    {
+      "id": "W13-v1-note10",
+      "kind": "annotation",
+      "term": "故事",
+      "content": "过去的事情、旧例，不是现代所谓故事。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W13-v1-p5-s1",
+          "start": 42,
+          "end": 44
+        }
+      ]
+    },
+    {
+      "id": "W13-v1-guide",
+      "kind": "guide",
+      "content": "文章以赂秦为中心组织六国史事，层层论证后转向对现实治国者的劝诫。阅读时应区分作者为了论辩所作的历史解释与完整的战国史因果，不把单一论点当作全部历史结论。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W13-v1-p1",
+          "start": 0,
+          "end": 76
+        },
+        {
+          "segment_id": "W13-v1-p2",
+          "start": 0,
+          "end": 223
+        },
+        {
+          "segment_id": "W13-v1-p3",
+          "start": 0,
+          "end": 212
+        },
+        {
+          "segment_id": "W13-v1-p4",
+          "start": 0,
+          "end": 89
+        },
+        {
+          "segment_id": "W13-v1-p5",
+          "start": 0,
+          "end": 53
+        }
+      ]
+    },
+    {
+      "id": "W13-v1-background",
+      "kind": "background",
+      "content": "这里收录的是苏洵的《六国论》，不要与苏轼、苏辙的同题文章混淆。它以战国六国败于秦为题，中心判断是弊在赂秦。北宋长期面对辽、西夏等外部压力，相关教学解释常将文章理解为借古警今；但这种联系属于理解写作意图的线索，不能把宋代外交与战国割地逐项等同。\n\n本文是有鲜明劝诫目标的史论，不是对秦统一原因的全面研究。作者通过选择和安排历史材料，集中讨论短期退让怎样削弱自身，以及各国命运为什么相互关联。阅读时既要把握论证力量，也要保留对历史复杂性的认识。",
+      "method": "ai_synthesized_from_chinese_references",
+      "status": "draft",
+      "source_ids": [
+        "EW13",
+        "EW13B"
+      ],
+      "anchors": [
+        {
+          "segment_id": "W13-v1-title",
+          "start": 0,
+          "end": 3
+        }
+      ]
+    },
+    {
+      "id": "W13-v1-appreciation",
+      "kind": "appreciation",
+      "content": "开头用连续否定排除常见答案，再给出赂秦这一核心，迅速建立争论焦点。接着设问：没有赂秦的国家为什么也灭亡？作者主动提出潜在反例，再以失强援、不能独完解释，使文章从单个国家的选择转向整体力量的变化。\n\n写割地时，先人得地的艰难与子孙弃地的轻易形成强烈对照。暴霜露、斩荆棘等动作把土地从抽象资源变成积累的成果；一夕安寝又说明退让换来的安全何其短暂。抱薪救火的比喻把这种恶性循环压缩为直观图景。\n\n对齐、燕、赵的分析，则各有差别：依附、用计失当、不能坚持等因素被纳入共同框架。末尾的假设重新安排资源与人才，说明作者认为仍有别的选择。文章的紧迫感来自这里：失败并非被写成完全不可避免，而与可以反省的决策有关。\n\n最终转向为国者，才把读史的目的说透。今天阅读，可同时问两类问题：作为文章，它怎样说服人；作为历史解释，它又省略了什么。这样既不会把名篇当作不可讨论的结论，也不会因其有所取舍而忽略论说艺术。",
+      "method": "ai_synthesized_from_chinese_references",
+      "status": "draft",
+      "source_ids": [
+        "EW13",
+        "EW13B"
+      ],
+      "anchors": [
+        {
+          "segment_id": "W13-v1-title",
+          "start": 0,
+          "end": 3
+        }
+      ]
+    }
+  ],
+  "proofreading": {
+    "status": "completed",
+    "reviewer_kind": "ai",
+    "reviewed_on": "2026-10-24",
+    "scope": [
+      "固定版本古代原文对照",
+      "全篇逐字拼音语境校读",
+      "逐段译文、注释和导读复核"
+    ],
+    "source_ids": [
+      "SW13",
+      "SP13"
+    ],
+    "notes": [
+      "采用主底本，合并燕赵论述为一段，形成五段结构；保留暴霜露、无厌、当与秦相较、故事等古义用字。",
+      "注音初稿来自pypinyin 0.55.0，语境覆盖见editorial/pinyin-context-overrides.json；未经过人工终审。",
+      "已核对教育局普通话拼音PDF；标点、异文沿用主底本；一、不使用本调，非语流变调。",
+      "当与秦相较的当按通倘释义采用tǎng；教育局参考版本为dāng，保留此读音差异。教育局良将标jiāng，本批按将领义采用jiàng。"
+    ],
+    "publication_status": "unpublished"
+  }
+}

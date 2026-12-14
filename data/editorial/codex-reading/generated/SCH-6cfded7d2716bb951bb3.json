@@ -1,0 +1,60 @@
+{
+  "work_id": "SCH-6cfded7d2716bb951bb3",
+  "version_id": "SCH-6cfded7d2716bb951bb3:v1",
+  "title": "书湖阴先生壁·其二",
+  "canonical_body_sha256": "c37b8fbe57acf86d29a8fbc76c926da7119b695d52197565b58e690a272b3ee6",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "ce1e48f59dd09753b578b3da59d146f9a2a8d7d21abf805425a1a2091f24633e",
+    "generated_at": "2026-10-25T08:46:16.472059+00:00",
+    "raw_result_sha256": "f40b3fabd975c190c960ddc1149943424450fd72d3cb4a291c175a3ed19f3194",
+    "batch_run": "batch-00008-ce1e48f59dd0-i0llkbhb",
+    "original_sources": [
+      {
+        "title": "书湖阴先生壁·其二·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "桑树枝条显得疏落，楝树的花却开得繁密；风收拢花间余香，悄悄送过院墙。",
+    "黄莺的几声啼叫打断了午后的梦，醒来还恍惚以为自己身在半山园中。"
+  ],
+  "annotations": [
+    {
+      "term": "索漠",
+      "content": "疏落、空疏的样子，此处形容桑条。"
+    },
+    {
+      "term": "楝花",
+      "content": "楝树的花，通常呈淡紫色。"
+    },
+    {
+      "term": "敛",
+      "content": "收拢、聚集，此处写风把花香聚拢送来。"
+    },
+    {
+      "term": "垣",
+      "content": "院墙。"
+    },
+    {
+      "term": "残午梦",
+      "content": "使午睡的梦中断；“残”在此有打断、破坏之意。"
+    },
+    {
+      "term": "半山园",
+      "content": "诗人熟悉的园居，诗中作为梦醒后误认身在之处。"
+    }
+  ],
+  "background": "题目说明这是一首题写在湖阴先生墙壁上的诗，列为其二。正文写庭院花木、隔墙香气与午睡梦醒，呈现闲静的园居气息。半山园是诗中引起联想的另一处园居；材料不足以确定题壁的具体日期和此次来访经过。",
+  "appreciation": "首句将桑条的“索漠”与楝花的“繁”并置，疏密相间，庭院便有了层次。次句从视觉转向嗅觉，“暗度垣”写香气越墙而来，轻微得不着痕迹。后两句又以黄鸟数声引入听觉，打破午梦，也揭出此前景物与梦境交融的状态。“尚疑”抓住初醒片刻的恍惚，使眼前庭院与半山园重叠，含蓄表现诗人对此地幽静环境的亲近与喜爱。"
+}

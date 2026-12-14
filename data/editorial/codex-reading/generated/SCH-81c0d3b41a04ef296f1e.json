@@ -1,0 +1,57 @@
+{
+  "work_id": "SCH-81c0d3b41a04ef296f1e",
+  "version_id": "SCH-81c0d3b41a04ef296f1e:v1",
+  "title": "春思",
+  "canonical_body_sha256": "4606d12946f9c3f494d94e4852eaf97ea253f34d82ee125e5d72803658669673",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "bf37062e191084073b03cd64064ecb2eb8c18aab1cbaf92e52dc4b454915d778",
+    "generated_at": "2026-10-25T08:50:35.120351+00:00",
+    "raw_result_sha256": "ea8ecc22fc8018091525b871f9190caed535a5e6e75184f258008a409800ce1b",
+    "batch_run": "batch-00011-bf37062e1910-whyd9y4i",
+    "original_sources": [
+      {
+        "title": "春思·原文底本",
+        "url": "https://haitang.app/works/10465",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "燕地的春草像碧绿的丝线，秦地的桑树绿叶繁茂，压低了枝条。",
+    "当你心中想要归来的时候，正是我思念你而痛苦欲绝的时候。",
+    "春风啊，你与我素不相识，为什么吹进我的丝罗床帐？"
+  ],
+  "annotations": [
+    {
+      "term": "燕草",
+      "content": "燕地的春草，诗中对应远人的所在。"
+    },
+    {
+      "term": "秦桑",
+      "content": "秦地的桑树，诗中对应思妇所在的地方。"
+    },
+    {
+      "term": "妾",
+      "content": "古代女子自称，这里是妻子对丈夫说话时的自称。"
+    },
+    {
+      "term": "断肠",
+      "content": "形容思念所带来的极度悲伤。"
+    },
+    {
+      "term": "罗帏",
+      "content": "用丝罗制成的床帐。"
+    }
+  ],
+  "background": "这首《春思》以女子的口吻写春日怀念远方丈夫。燕草与秦桑将两地春景并列，暗示夫妻分处异地；末句再由室外春色转入床帐之内。诗中没有交代离别缘由与具体时间，不能据此确定人物经历或作者行踪。",
+  "appreciation": "开篇以“碧丝”般的燕草和“低绿枝”的秦桑并置两地春色，一处初生纤细，一处繁茂低垂，使空间阻隔具体可感。“当君”与“是妾”隔句相应，把想象中丈夫的归心与眼前自己的痛楚连在一起。结尾突然向春风发问，以“不相识”的口气把无形的风写成闯入者。看似埋怨春风，实则显出独处者对亲人归来的期待，收束含蓄而富有个性。"
+}

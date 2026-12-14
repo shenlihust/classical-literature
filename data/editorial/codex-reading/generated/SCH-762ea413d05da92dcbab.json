@@ -1,0 +1,59 @@
+{
+  "work_id": "SCH-762ea413d05da92dcbab",
+  "version_id": "SCH-762ea413d05da92dcbab:v1",
+  "title": "江畔独步寻花",
+  "canonical_body_sha256": "6ff7f1bbacc455c9cf8d903a30b17024ca80e054feb1594200759a4c443f9631",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "7961b007ce938f6ca0e45f317d80241873c5cfedc516d859a62a9fbdde9fdc62",
+    "generated_at": "2026-10-25T08:47:14.704893+00:00",
+    "raw_result_sha256": "bf3c4e6d3c6b132dfb772480b359ef4048cbdca650f8d79e349eac0d1a8722d4",
+    "batch_run": "batch-00009-7961b007ce93-_49mx_ns",
+    "original_sources": [
+      {
+        "title": "江畔独步寻花·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "黄师塔前，江水向东流去。春光使人慵懒困倦，我倚着微风稍作休息。一簇桃花自在盛开，仿佛没有主人；真惹人喜爱，我究竟更爱深红的，还是更爱浅红的呢？"
+  ],
+  "annotations": [
+    {
+      "term": "黄师塔",
+      "content": "诗中江边的一处塔，名称与黄师有关；正文未交代其具体身份。"
+    },
+    {
+      "term": "懒困",
+      "content": "慵懒困倦，写人在春日中的身体感受。"
+    },
+    {
+      "term": "倚",
+      "content": "倚靠，这里写迎着、依傍微风休憩的姿态。"
+    },
+    {
+      "term": "一簇",
+      "content": "聚在一起的一丛或一团。"
+    },
+    {
+      "term": "无主",
+      "content": "没有主人，这里写桃花自然开放、无人管领的情态。"
+    },
+    {
+      "term": "可",
+      "content": "在末句中带有疑问语气，引出对深红、浅红桃花的选择。"
+    }
+  ],
+  "background": "这首诗写杜甫独自在江边寻花，行至黄师塔前，看见一簇深浅相间的桃花。所给正文虽未标点，仍可辨出江水、春日困意、微风与赏花设问的层次。材料没有说明黄师身份及此次出游的具体年月，不宜自行补定。",
+  "appreciation": "诗先以江水东流铺开背景，再用“懒困”写春光作用于身体的感受，寻花因此带着闲适随意的步调。“一簇”忽然收拢视线，桃花成为目光停驻之处；“无主”又让这份美显得天然自在。末句在“深红”“浅红”之间反复用“爱”，仿佛一时难以选择。这个没有回答的问题并非真要判定高下，而是把赏花时处处可爱的惊喜写活，使慵懒的春游转成兴味盎然的凝望。"
+}

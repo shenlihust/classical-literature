@@ -1,0 +1,61 @@
+{
+  "work_id": "SCH-ad8b67fcd8503ed02f6f",
+  "version_id": "SCH-ad8b67fcd8503ed02f6f:v1",
+  "title": "论语读书三则",
+  "canonical_body_sha256": "0e8f5b6467325c81791d6c35be5a4845e4f359e4cbd066e530d5cc5f0925beac",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "93ce12b691b9f1ccd187e7b4c1278c53f51fd065350ac74f87b93e651f437c20",
+    "generated_at": "2026-10-25T09:00:47.718090+00:00",
+    "raw_result_sha256": "3d44ac3f876ec36aeb564bdeafa7d5a05748d7559a63549ef2458887e17a7cfd",
+    "batch_run": "batch-00018-93ce12b691b9-1lqsij_e",
+    "original_sources": [
+      {
+        "title": "论语读书三则·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "聪敏而且爱好学习，不把向地位或学问不如自己的人请教看作羞耻。",
+    "知道的就承认知道，不知道的就承认不知道，这才是明智的态度。",
+    "把所学的知识默默记在心里，学习而不觉得满足，教导别人而不感到疲倦。"
+  ],
+  "annotations": [
+    {
+      "term": "敏",
+      "content": "聪敏，领悟事理较快。"
+    },
+    {
+      "term": "不耻下问",
+      "content": "不以向地位或学问低于自己的人请教为羞耻。"
+    },
+    {
+      "term": "是知也",
+      "content": "这才是明智。“是”指这种实事求是的态度，末一“知”通“智”。"
+    },
+    {
+      "term": "识",
+      "content": "读zhì，记住，此处指把所学默记于心。"
+    },
+    {
+      "term": "厌",
+      "content": "满足，指对学习不轻易自满。"
+    },
+    {
+      "term": "诲",
+      "content": "教导。"
+    }
+  ],
+  "background": "题为“论语读书三则”的材料，选取三段有关学习、求知与教人的语录，侧重谦虚请教、诚实自知和持久用功。三则各自成义，合读可见相通的修养要求；所给文字未列篇章出处及具体问答情境，不宜补造统一的谈话背景。",
+  "appreciation": "三则都用简短对举说明求学态度。第一则将“敏”与“好学”相连，又以“不耻下问”限制聪敏者可能产生的自满。第二则反复使用“知”与“不知”，把求知的起点落在诚实承认自身界限上，末句提升为明智的判断。第三则以“默而识之”“学而不厌”“诲人不倦”形成递进节奏，从个人积累推向持续学习和教导他人，使谦逊、自知与实践相互贯通。"
+}

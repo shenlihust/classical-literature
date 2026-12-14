@@ -1,0 +1,51 @@
+{
+  "work_id": "REF-126d18c470500f57c263",
+  "version_id": "REF-126d18c470500f57c263:v1",
+  "title": "江城子·咏史",
+  "canonical_body_sha256": "16de49ce189be63a8d7a8725ea6e7258415a1c7f4465f1d593a0bdb053cd6c0a",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "c2746ff6897d4150985e4a42e32271b4d83ea443fa31d9a572fa35a842f6d6bf",
+    "generated_at": "2026-10-25T09:38:54.641632+00:00",
+    "raw_result_sha256": "1e55b4838a825a3d0e994046a76db16a94c55dd3a56697a8f0d62fb12179fde4",
+    "batch_run": "batch-00048-c2746ff6897d-prt40ns0",
+    "original_sources": [
+      {
+        "title": "江城子·咏史·原文底本",
+        "url": "https://haitang.app/works/636698",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "饱含水气的云层整个压下来，使几座山峰显得低矮。山影凄清迷蒙，远望时恍惚难辨。那既不像雾，也不像烟的景象，仿佛正是神女将要出现的时候。若问这一生的经历，原来不过是一场梦；除了在梦里，便没有人知晓。"
+  ],
+  "annotations": [
+    {
+      "term": "湿云",
+      "content": "饱含水气、显得浓重的云。"
+    },
+    {
+      "term": "凄迷",
+      "content": "凄清迷蒙，景象模糊难辨。"
+    },
+    {
+      "term": "神女",
+      "content": "指巫山神女，关联古代神女入梦的传说。"
+    },
+    {
+      "term": "生涯",
+      "content": "一生的经历与境遇。"
+    }
+  ],
+  "background": "这首题为“咏史”的词，从低云压峰的景象写入巫山神女的梦境传说，再转为对人生如梦的感叹。历史传说与个人感受在篇中交叠。材料未明确指出所咏的具体人物，也未提供作年、作地，不能进一步坐实。",
+  "appreciation": "“湿云全压数峰低”用“压”字赋予云层沉重力量，山峰也随之低伏，奠定幽暗基调。“影凄迷，望中疑”由所见推进到观看者的迟疑，“非雾非烟”又使景象愈加难以把握。神女将来而未至，恰与这种朦胧相应。后半从神女之梦转到“生涯原是梦”，把传说引向人生体认；结尾“除梦里，没人知”更将梦写成孤独心事唯一的容身之处。"
+}

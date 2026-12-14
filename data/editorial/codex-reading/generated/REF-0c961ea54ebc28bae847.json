@@ -1,0 +1,67 @@
+{
+  "work_id": "REF-0c961ea54ebc28bae847",
+  "version_id": "REF-0c961ea54ebc28bae847:v1",
+  "title": "竹扇赋",
+  "canonical_body_sha256": "a4c71d7c0c86790bc651bba80f3c97ec5f1d4d8bc86bfc4c86e6534bc3d28d72",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "1bcad901f3ed64cb5266b49b0ebb3fa8f3e042c8a6306aa76c53b05b216d7711",
+    "generated_at": "2026-10-25T09:32:35.430832+00:00",
+    "raw_result_sha256": "76a0c955ac4a31c2ffc429c4c3ad10e5d36d0e4f6e10a45f4f0916233a9ecde7",
+    "batch_run": "batch-00043-1bcad901f3ed-y1mbp2db",
+    "original_sources": [
+      {
+        "title": "竹扇赋·原文底本",
+        "url": "https://haitang.app/works/640824",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "青青的竹子，形貌挺拔端直，花叶秀美，长长的竹秆繁茂充实，枝叶如翼展开。幽深的细竹丛生在水边湿地，疾风不时吹来，竹叶纷纷作响。把竹子削制成扇，器物精美，进奉君王使用，供给时令所需。扇子的大小、形制各随喜好，有圆的，也有方的；摇动便引来清风，驱散暑气，送来清凉。它使身体安适、精神安定，让气息流通，调节寒暑。历代君王相传使用，都依靠它的功用，得以长寿安康，福泽绵延无穷。"
+  ],
+  "annotations": [
+    {
+      "term": "筱",
+      "content": "细小的竹子。"
+    },
+    {
+      "term": "萧飒",
+      "content": "风吹竹叶发出的声响。"
+    },
+    {
+      "term": "扇翣",
+      "content": "扇子，指用竹材制成的纳凉器物。"
+    },
+    {
+      "term": "托御",
+      "content": "托身于君王身边，供其使用。"
+    },
+    {
+      "term": "度量",
+      "content": "器物的大小、尺寸。"
+    },
+    {
+      "term": "消息",
+      "content": "消减与增长，语中与气息流通、寒暑调节有关。"
+    },
+    {
+      "term": "寿考",
+      "content": "长寿。"
+    },
+    {
+      "term": "累万亿",
+      "content": "积累至无穷之数，是祝颂长久的夸张说法。"
+    }
+  ],
+  "background": "这篇赋以竹扇为描写对象，先写竹材生长的环境与姿态，再写削竹成扇、进奉使用，最后赞美它纳凉安神的功效。篇幅短小，兼有咏物与祝颂性质。原文个别用语较为古奥，所给材料未附异文及说明，不能据此确定具体写作缘起。",
+  "appreciation": "全篇依照竹材、制器、使用、颂功的顺序展开，使寻常竹扇获得完整的叙述过程。开头的“青青”“丛生”写出自然生机，“纷纷萧飒”则以风声预示扇子与清风的联系。中间由“削”字完成从植物到器物的转折，圆方形制与“辟暑致清凉”突出实用价值。结尾从身体安适推至君王康宁，祝颂意味逐渐增强，体现赋体善于铺陈物性并扩大其功用的写法。"
+}

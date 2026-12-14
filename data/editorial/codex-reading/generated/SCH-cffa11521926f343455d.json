@@ -1,0 +1,60 @@
+{
+  "work_id": "SCH-cffa11521926f343455d",
+  "version_id": "SCH-cffa11521926f343455d:v1",
+  "title": "乡村四月",
+  "canonical_body_sha256": "f24342b7f20b70d16be990942d3b657b18c2f82276a4fae1580ffb5d80248345",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "f17893b7edaa0f04527ab66f079c344f8e2604a9020d518446f1f96c6e500c03",
+    "generated_at": "2026-10-25T09:08:15.830115+00:00",
+    "raw_result_sha256": "6a30686299db7486a92e30f5479ddc873e6f4664c54c9ea10cd9ea92877bc5bd",
+    "batch_run": "batch-00025-f17893b7edaa-xv_yeo_8",
+    "original_sources": [
+      {
+        "title": "乡村四月·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "山坡和平野到处一片碧绿，水光铺满田间；杜鹃声声啼叫，细雨像烟雾一样迷蒙。",
+    "乡村到了农历四月，很少有人闲着，刚忙完养蚕采桑，又赶着下田插秧。"
+  ],
+  "annotations": [
+    {
+      "term": "山原",
+      "content": "山坡与平野。"
+    },
+    {
+      "term": "白满川",
+      "content": "田野间水色明亮，一片白光；“川”指平地、田野。"
+    },
+    {
+      "term": "子规",
+      "content": "杜鹃鸟。"
+    },
+    {
+      "term": "才了",
+      "content": "刚刚做完。"
+    },
+    {
+      "term": "蚕桑",
+      "content": "养蚕、采桑等相关农事。"
+    },
+    {
+      "term": "插田",
+      "content": "在水田里插秧。"
+    }
+  ],
+  "background": "这首诗以乡村农历四月的景物和劳动为题材，写山野新绿、田间水色、杜鹃与烟雨，以及养蚕插秧接续进行的农忙生活。它把季节风光与生产节奏放在同一画面中。正文未交代具体村落和作年，不宜补定一次特定的田园行旅。",
+  "appreciation": "前两句先以“绿遍”“白满”铺开大面积色彩，山原的绿与田水的白相互映照，再用子规啼声和烟雨增添听觉与朦胧质感。后两句从风景转向人事，“闲人少”总写忙碌，“才了”“又”紧接，显出农活接连而至、几乎没有停歇。诗中没有展开单个人的劳动，却通过农时之间的衔接写出整个乡村的节奏，使清润景色中含有劳作的紧张与辛勤。"
+}

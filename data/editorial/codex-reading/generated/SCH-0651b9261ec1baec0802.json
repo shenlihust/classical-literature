@@ -1,0 +1,55 @@
+{
+  "work_id": "SCH-0651b9261ec1baec0802",
+  "version_id": "SCH-0651b9261ec1baec0802:v1",
+  "title": "舟中读元九诗",
+  "canonical_body_sha256": "d5c9b0374f95c64652ffaffb2914fc0685c5681be3a47a436065aafa5c3ef4ac",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "25b8e503e70e4c0bd66ab3bbd74978320cbde9f5c86bc7fc1d36518735a098ad",
+    "generated_at": "2026-10-25T08:05:15.255746+00:00",
+    "raw_result_sha256": "4e6a8263594cfea38f176e08466b7e64b8de79e606b8d06aa9c88da8f81ef339",
+    "original_sources": [
+      {
+        "title": "舟中读元九诗·原文底本",
+        "url": "https://haitang.app/works/79249",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "我拿着你的诗卷在灯前阅读，诗已经读完，灯火也将燃尽，天却还没有亮。",
+    "眼睛读得疼了，熄灭灯后仍在黑暗中坐着，听着迎面而来的风掀起波浪拍打船身的声音。"
+  ],
+  "annotations": [
+    {
+      "term": "把",
+      "content": "拿着。"
+    },
+    {
+      "term": "诗尽",
+      "content": "诗卷已经读完。"
+    },
+    {
+      "term": "灯残",
+      "content": "灯火将要燃尽。"
+    },
+    {
+      "term": "犹",
+      "content": "仍然。"
+    },
+    {
+      "term": "闇坐",
+      "content": "在黑暗中坐着。“闇”同“暗”。"
+    }
+  ],
+  "background": "这首诗以舟中夜读元九诗作为中心场景，元九即诗人的友人元稹。正文写从灯前读诗到灭灯静坐的过程，以夜航中的风浪声烘托心境。仅凭题目与诗句，不能确定这次舟行的具体年月、路线及读到的诗篇。",
+  "appreciation": "“把君诗卷”以直接称呼拉近友人，夜读的专注随后由“诗尽灯残天未明”表现出来：诗卷读罢、灯火将尽，漫长夜色却仍未退去。“眼痛”将情意落实为身体感受，“犹闇坐”又写出阅读停止而思绪未止。末句只呈现风浪拍船的声音，没有说明所思所感，使空寂船舱与外部风浪相互映衬。全诗从视觉转入听觉，由有灯有诗转入独坐无言，思念因而愈见深沉。"
+}

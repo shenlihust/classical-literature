@@ -1,0 +1,66 @@
+{
+  "work_id": "SCH-96ff40ec8b952b3a9daa",
+  "version_id": "SCH-96ff40ec8b952b3a9daa:v1",
+  "title": "太常引·建康中秋夜为吕叔潜赋",
+  "canonical_body_sha256": "22e814be7a242ee8ba3f57ab893f03dca522558890cbf99c0e27a8b7b7ae4700",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "45f2daedba982016143e52df5167fdcead05301193205e898212872fb91748e5",
+    "generated_at": "2026-10-25T08:52:14.703688+00:00",
+    "raw_result_sha256": "bbd439d01f101836bec512daf7c492ac5f0d8088683b19e4811fd921ea35c847",
+    "batch_run": "batch-00013-45f2daedba98-lol0umkr",
+    "original_sources": [
+      {
+        "title": "太常引·建康中秋夜为吕叔潜赋·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "一轮秋月移动着，流转出金色的光波，仿佛空中飞悬的明镜又被重新磨亮。",
+    "我举起酒杯问嫦娥：“白发这样欺侮人，让人衰老，该怎么办呢？”",
+    "真想乘风飞去，飞上万里长空，从高处径直俯看大地山河。",
+    "砍掉月中那枝叶纷披的桂树，人们说，这样月亮的清光就会更多。"
+  ],
+  "annotations": [
+    {
+      "term": "秋影",
+      "content": "秋夜的月亮。"
+    },
+    {
+      "term": "金波",
+      "content": "金色波光，这里形容流动闪耀的月光。"
+    },
+    {
+      "term": "飞镜",
+      "content": "把悬在空中的圆月比作飞悬的明镜。"
+    },
+    {
+      "term": "姮娥",
+      "content": "即嫦娥，神话中的月中仙女。"
+    },
+    {
+      "term": "直下",
+      "content": "径直向下，指从高空俯视。"
+    },
+    {
+      "term": "斫",
+      "content": "砍、砍去。"
+    },
+    {
+      "term": "桂婆娑",
+      "content": "枝叶纷披的月中桂树；“婆娑”形容枝叶舒展的样子。"
+    }
+  ],
+  "background": "题目说明，这首词是在建康中秋之夜为吕叔潜而作，属于借节令与友人交流情怀的作品。正文从赏月饮酒写到白发之忧，再以飞天、俯瞰山河和斫桂展开想象。材料未提供具体作年及吕叔潜身份，不宜补入确定的交游与时事细节。",
+  "appreciation": "开篇用“金波”“飞镜”写圆月的流光与明净，先建立明亮开阔的夜景。把酒问姮娥时，“白发”忽然把目光拉回人生，月色长新与人渐衰老形成张力。下片不继续低徊，而以“乘风”“长空万里”陡然飞扬，将个人忧思扩展到对山河的俯视。最后“斫去”一语富于行动力量，要除去遮光之物，使清光普照。由此可读出不甘衰老、希望扫除阻碍的进取精神，但具体象征所指仍应保留解释余地。"
+}

@@ -1,0 +1,62 @@
+{
+  "work_id": "SCH-686369cfa7e40784b851",
+  "version_id": "SCH-686369cfa7e40784b851:v1",
+  "title": "商山早行",
+  "canonical_body_sha256": "840079040f4016ea86bce33a38e96599f8c96ff5ef743ba1479d797e741e261f",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "ce1e48f59dd09753b578b3da59d146f9a2a8d7d21abf805425a1a2091f24633e",
+    "generated_at": "2026-10-25T08:46:16.466825+00:00",
+    "raw_result_sha256": "ba95a326ef0e1c6902abc79939724c99f7e9a66d7488e73a22036005a4e87b12",
+    "batch_run": "batch-00008-ce1e48f59dd0-i0llkbhb",
+    "original_sources": [
+      {
+        "title": "商山早行·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "清晨起身赶路，车马的铃铛响了起来；远行在外的旅人，不禁悲伤地思念故乡。",
+    "鸡鸣声中，茅草客店上方还挂着月亮；木板桥的白霜上，已经留下行人的足迹。",
+    "槲树的落叶铺在山路上，枳树的白花映亮了驿站的墙壁。",
+    "这使我想起梦中的杜陵：成群的野鸭和大雁，布满曲折的池塘。"
+  ],
+  "annotations": [
+    {
+      "term": "征铎",
+      "content": "远行车马上悬挂的铃铛。"
+    },
+    {
+      "term": "槲叶",
+      "content": "槲树的叶子；此处写山路上的落叶。"
+    },
+    {
+      "term": "枳花",
+      "content": "枳树开的白花。"
+    },
+    {
+      "term": "杜陵",
+      "content": "地名，在今西安一带；诗中是旅人思念的故园所在。"
+    },
+    {
+      "term": "凫雁",
+      "content": "野鸭和大雁。"
+    },
+    {
+      "term": "回塘",
+      "content": "岸线曲折的池塘。"
+    }
+  ],
+  "background": "这首五言律诗写商山途中清晨出发的见闻。客店、板桥、山路和驿墙共同构成旅途场景，末尾转入对杜陵的梦忆。作品以早行所见寄托羁旅乡思；所给材料不能确定具体写作年月及此次出行的缘由。",
+  "appreciation": "开篇以铃声点出启程，以“悲故乡”定下情感基调。“鸡声茅店月，人迹板桥霜”几乎全用名词组合，声音、月色与霜上足迹相互映照，让早行的寒意和匆促自然显现。“明”字又使枳花在幽暗旅途中格外醒目。结尾由眼前山路转入杜陵梦境，曲塘中凫雁聚集的安适，与旅人独自奔波形成映衬，乡思因而更深。"
+}

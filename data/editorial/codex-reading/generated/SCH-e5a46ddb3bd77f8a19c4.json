@@ -1,0 +1,66 @@
+{
+  "work_id": "SCH-e5a46ddb3bd77f8a19c4",
+  "version_id": "SCH-e5a46ddb3bd77f8a19c4:v1",
+  "title": "登金陵凤凰台",
+  "canonical_body_sha256": "b9edddd844d08680638f1f8f6c0bb839a47697d0dced90e0aceb04895472b26a",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "dcedca87a7135502a23331f110b058113725004cfbd4b05e570ceeffcde0c6af",
+    "generated_at": "2026-10-25T09:13:16.281344+00:00",
+    "raw_result_sha256": "6bd3268b2a8e1d20aaef1c1c0b83bb8015c170e5f23297ac1feb3447fc807862",
+    "batch_run": "batch-00027-dcedca87a713-duqqv_f3",
+    "original_sources": [
+      {
+        "title": "登金陵凤凰台·原文底本",
+        "url": "https://haitang.app/works/10219",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "凤凰台上曾有凤凰游憩，如今凤凰飞去，高台空留，只有江水依旧流淌。",
+    "吴国宫殿中的花草掩埋了幽深的小径，晋代显贵人物也早已化作古老的坟丘。",
+    "三山若隐若现，仿佛半落在青天之外；江水被白鹭洲从中分开，形成两道水流。",
+    "总是因为浮云能够遮住太阳，望不见长安，使人心中忧愁。"
+  ],
+  "annotations": [
+    {
+      "term": "江自流",
+      "content": "江水独自照常流淌，突出人事变迁而自然依旧。"
+    },
+    {
+      "term": "吴宫",
+      "content": "吴国的宫殿，这里指金陵旧都的历史遗迹。"
+    },
+    {
+      "term": "衣冠",
+      "content": "借指当时的显贵人物。"
+    },
+    {
+      "term": "三山",
+      "content": "山名，诗中登台远眺所见。"
+    },
+    {
+      "term": "二水",
+      "content": "被白鹭洲分隔的两道江流。"
+    },
+    {
+      "term": "浮云能蔽日",
+      "content": "表层写云遮日，也可寓指蒙蔽政治视听、阻隔君臣的力量。"
+    },
+    {
+      "term": "长安",
+      "content": "唐代都城，此处也是诗人政治牵念所指向的地方。"
+    }
+  ],
+  "background": "这首七言律诗以登临金陵凤凰台为线索，把凤凰传说、吴晋遗迹与眼前江山联结起来。前半凭吊历史，后半从远眺景色转入对长安的牵念，兼具怀古与感时意味。所给材料不足以确定具体登台年月，也不能将“浮云”落实为某个特定人物。",
+  "appreciation": "首联连用“凤凰”，随即以“凤去台空”写传说消歇，“江自流”衬出自然长存。颔联由传说落到吴晋历史，“埋”“成”使昔日宫廷与显贵一同归于荒凉。颈联忽然展开青天、三山与江洲，清旷远景暂时舒缓怀古的沉重。末联又从望景转为望都，“浮云蔽日”使自然遮蔽带上政治意味；“长安不见”将历史兴亡之感收束到诗人眼前的忧愁，形成景与情的回折。"
+}

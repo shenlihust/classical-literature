@@ -1,0 +1,62 @@
+{
+  "work_id": "SCH-2f6a055f7b2bd7b7798e",
+  "version_id": "SCH-2f6a055f7b2bd7b7798e:v1",
+  "title": "江楼夕望招客",
+  "canonical_body_sha256": "c498a9a6093d39115733e1a8cf19e0fe62da4e8538672f1e975312338ce41c21",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "46e28a357fe0c091bb9db3adce8c94ecf7fbb65529d49816ccf330a341be68c8",
+    "generated_at": "2026-10-25T08:38:02.982895+00:00",
+    "raw_result_sha256": "022b9bd280b27228433ebc4b507ba5a95a489e50b51253949bb37b21fa40d702",
+    "batch_run": "batch-00001-46e28a357fe0-5hrwvc6n",
+    "original_sources": [
+      {
+        "title": "江楼夕望招客·原文底本",
+        "url": "https://haitang.app/works/11898",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "向东遥望海天相接的地方，暮色苍茫；山势开阔，江流绵长。",
+    "城的四周亮起了万家灯火，一道银河的影子映在江水中央。",
+    "风吹古树，晴朗的天空下却响起了雨声；月光照着平坦的沙地，夏夜里仿佛铺上了一层白霜。",
+    "你能到江楼来消暑吗？这里比你的茅屋还要清凉些。"
+  ],
+  "annotations": [
+    {
+      "term": "夕茫茫",
+      "content": "傍晚暮色苍茫，远处景物渐趋朦胧。"
+    },
+    {
+      "term": "四畔",
+      "content": "四周。"
+    },
+    {
+      "term": "星河",
+      "content": "银河，这里写它在江中的倒影。"
+    },
+    {
+      "term": "晴天雨",
+      "content": "晴天里如雨的声响，指风吹古木发出的声音。"
+    },
+    {
+      "term": "夏夜霜",
+      "content": "夏夜里像霜一样的白色景象，指月照平沙。"
+    },
+    {
+      "term": "就",
+      "content": "前来，到江楼来。"
+    }
+  ],
+  "background": "这首七言律诗以江楼夏夜的眺望为主体，并在结尾向友人发出消暑之邀。题中的“夕望”与“招客”彼此照应：前六句描写眼前景色，末两句说明邀请之意。正文未点明受邀者姓名，也不足以单独确定具体作年。",
+  "appreciation": "首联以海天、山川铺开广远视野，颔联则让城中灯火与江中银河相映，将人间烟火和天空星光连成一幅夜景。颈联最富新意：“晴天雨”从听觉写风，“夏夜霜”从视觉写月，借雨声、霜色传达清凉，却不改变晴朗夏夜的实景。末联用亲切的问话收住壮阔景象，先前的层层描写也随之成为邀客的理由。全诗由远望到近感，再落到友人，景色与交情相互成全。"
+}

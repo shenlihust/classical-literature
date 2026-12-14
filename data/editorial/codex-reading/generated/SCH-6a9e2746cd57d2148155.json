@@ -1,0 +1,52 @@
+{
+  "work_id": "SCH-6a9e2746cd57d2148155",
+  "version_id": "SCH-6a9e2746cd57d2148155:v1",
+  "title": "舟夜书所见",
+  "canonical_body_sha256": "6fb5a7deaef45b3130ed24d9f24f62d55675995f16adeddd46d8bf78fc0e59ff",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "ce1e48f59dd09753b578b3da59d146f9a2a8d7d21abf805425a1a2091f24633e",
+    "generated_at": "2026-10-25T08:46:16.469368+00:00",
+    "raw_result_sha256": "2abfa269603670db7eda30f8f860da1801679a35db49394caaa9ab972887cfbd",
+    "batch_run": "batch-00008-ce1e48f59dd0-i0llkbhb",
+    "original_sources": [
+      {
+        "title": "舟夜书所见·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "没有月光的黑夜里，看见一盏渔灯，那孤零零的一点光，像一只萤火虫。",
+    "轻微的风吹起层层波浪，灯光映在起伏的水面上，散成了满河闪烁的星星。"
+  ],
+  "annotations": [
+    {
+      "term": "月黑",
+      "content": "没有月光，夜色昏暗。"
+    },
+    {
+      "term": "渔灯",
+      "content": "渔船上的灯火。"
+    },
+    {
+      "term": "孤光",
+      "content": "孤单的一点灯光。"
+    },
+    {
+      "term": "簇",
+      "content": "聚起、拥起，此处指风吹动水面形成波浪。"
+    }
+  ],
+  "background": "题目表明这是一首夜间舟中记所见的短诗。作品从暗夜里的一盏渔灯写到风起后的水面光影，观察范围集中，变化细微。正文没有交代行舟的地点和缘由，具体写作年月也无法由所给材料确定。",
+  "appreciation": "前两句先用“月黑”压暗背景，再突出“孤光”，把远处渔灯比作一点萤火，写出光的微小和夜的寂静。后两句以“微微风”作为变化的契机：水波起伏，原本完整的灯影被分散，化作“满河星”。“一点”与“满河”前后呼应，画面由静转动、由单一转为繁密。诗人不直说惊喜，而把发现光影变化的兴味融入景物本身。"
+}

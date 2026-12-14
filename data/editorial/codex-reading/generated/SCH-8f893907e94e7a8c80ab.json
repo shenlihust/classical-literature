@@ -1,0 +1,58 @@
+{
+  "work_id": "SCH-8f893907e94e7a8c80ab",
+  "version_id": "SCH-8f893907e94e7a8c80ab:v1",
+  "title": "游山西村",
+  "canonical_body_sha256": "c46e08e90a7e983da664d21f2465a8930cbc6e22e75858b93a21fb2e67861df0",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "e38e1c681832d006cf123cba9d8f41de6c3465c91a6c6463443cfde0a437614a",
+    "generated_at": "2026-10-25T08:54:23.859619+00:00",
+    "raw_result_sha256": "cd016980fcee4d9a3bc0b36673af7bdf554b804412d4c27f69972592610b8c37",
+    "batch_run": "batch-00012-e38e1c681832-v3csg2cl",
+    "original_sources": [
+      {
+        "title": "游山西村·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "不要笑农家腊月酿的酒浑浊，丰收之年留客吃饭，鸡肉猪肉准备得很充足。",
+    "山峦重重，水道曲折，正怀疑前面已经没有路了，忽然柳色浓绿、花光明艳，又出现一个村庄。",
+    "春社的日子近了，人们跟随着吹箫打鼓的队伍往来，衣帽朴素，古老淳厚的风俗仍然保存着。",
+    "从今以后，若能容我趁闲乘着月色来游，我就会拄着手杖，随时在夜里敲响你家的门。"
+  ],
+  "annotations": [
+    {
+      "term": "腊酒",
+      "content": "腊月酿制的酒。"
+    },
+    {
+      "term": "足鸡豚",
+      "content": "备有充足的鸡肉和猪肉，写农家待客丰厚。"
+    },
+    {
+      "term": "山重水复",
+      "content": "山峦重叠，水道回环曲折。"
+    },
+    {
+      "term": "春社",
+      "content": "春季祭祀土地神、祈求丰收的节日。"
+    },
+    {
+      "term": "无时",
+      "content": "没有固定时候，随时。"
+    }
+  ],
+  "background": "这首七言律诗写游访山村的见闻：农家留客、山水行路、春社风俗，以及乘月再访的愿望。题中的“游”贯穿全篇，展现村居生活的热情与淳朴。正文未说明此次出游的具体年月及相关经历，不另作补定。",
+  "appreciation": "首联从“莫笑”说起，以酒虽浑而鸡豚充足写出农家的诚意。颔联把行路时“疑无路”的迟疑，突然转为“又一村”的惊喜，景物随着脚步展开，也形成情绪的明暗转折。颈联加入箫鼓声与简朴衣冠，使村庄从山水景象变为有风俗、有生活的人间。末联由眼前游赏转向日后夜访，“无时夜叩门”显示宾主间的亲近，留恋之情因此落实在一个随意而温暖的动作上。"
+}

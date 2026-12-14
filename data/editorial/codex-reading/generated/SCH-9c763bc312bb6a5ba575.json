@@ -1,0 +1,62 @@
+{
+  "work_id": "SCH-9c763bc312bb6a5ba575",
+  "version_id": "SCH-9c763bc312bb6a5ba575:v1",
+  "title": "题破山寺后禅院",
+  "canonical_body_sha256": "3c8ce64a0809a91922b1c547b8dc8aa781a7ef50ec1e0d0006002971026c8005",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "930a0cc671cd3006bc9cb2ab805c096018bc84d6976d04a5928f28b14d846a81",
+    "generated_at": "2026-10-25T08:55:04.011488+00:00",
+    "raw_result_sha256": "2ad5dc3114826c17a6977740cdf1f7db359ab172527c9ec3f830dc6eceb2dd1d",
+    "batch_run": "batch-00014-930a0cc671cd-g0two0_6",
+    "original_sources": [
+      {
+        "title": "题破山寺后禅院·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "清晨走进古老的寺院，初升的太阳照着高高的树林。",
+    "弯曲的小路通向幽静深处，僧人的禅房掩映在茂密的花木中。",
+    "山中的光色使鸟儿自在欢悦，清潭中的倒影使人的杂念消散，心境澄空。",
+    "各种声响在这里都沉寂下来，只留下寺院钟磬的声音。"
+  ],
+  "annotations": [
+    {
+      "term": "初日",
+      "content": "刚刚升起的太阳。"
+    },
+    {
+      "term": "禅房",
+      "content": "僧人修行、居住的房舍。"
+    },
+    {
+      "term": "悦鸟性",
+      "content": "使鸟儿的性情欢悦，写鸟在山光中自在活动。"
+    },
+    {
+      "term": "空人心",
+      "content": "使人的心境空明，俗念消散。"
+    },
+    {
+      "term": "万籁",
+      "content": "自然界和周围环境中的各种声音。"
+    },
+    {
+      "term": "钟磬",
+      "content": "寺院中敲击发声的钟和磬，用于佛事等活动。"
+    }
+  ],
+  "background": "这首五言律诗以清晨游览破山寺后禅院为题，沿入寺、寻径、观潭的路线描写幽静环境，并写景物对心境的影响。它属于游寺题咏，正文足以说明游赏情境，但不能确定具体作年及此次游览的外在缘由。",
+  "appreciation": "诗的视线由古寺高林进入曲径禅房，空间逐步收拢，幽深感随行走而加深。“初日”与“花木”使寺院清静却不枯寂，仍有明亮的生命气息。第三联从景物转向感受：“悦”写鸟的自在，“空”写人的澄明，山光潭影成为心境变化的契机。结尾说“万籁”俱寂，却又留下钟磬，并非机械地写绝对无声；悠远的钟磬反而衬出周遭宁静，使外在寺境与内在清净相互呼应。"
+}

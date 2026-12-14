@@ -1,0 +1,70 @@
+{
+  "work_id": "REF-060d4e5dac454c5b65e0",
+  "version_id": "REF-060d4e5dac454c5b65e0:v1",
+  "title": "雨夜",
+  "canonical_body_sha256": "27df871f0a3a26cf80f06c0a434c63fe5922310e4436a5cd732c7c479ab62a42",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "261a2dfcea3d78338cd842412a7cbe2a5029b2c75177590dfe0eb72c35cd33d0",
+    "generated_at": "2026-10-25T09:24:43.470960+00:00",
+    "raw_result_sha256": "c9e41c6356f9836c28faeb676bb00be9c8e88cb46171eb0c425b0718bf1b9376",
+    "batch_run": "batch-00036-261a2dfcea3d-dtjvat68",
+    "original_sources": [
+      {
+        "title": "雨夜·原文底本",
+        "url": "https://haitang.app/works/524993",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "年岁将尽，简陋的茅屋勉强容得下自己；牙齿松动将要脱落，头发也将掉得光秃。",
+    "我的心神遨游在万里之外的关塞山河，身体却躺在一扇窗前的风雨声中。",
+    "无法请来医生，只能忍受病痛；书还能够读，便足以使我忘记贫穷。",
+    "深夜在蟋蟀声中醒来，不时看见灯芯结出的灯花落下，化作零碎的红色火星。"
+  ],
+  "annotations": [
+    {
+      "term": "岁晚",
+      "content": "一年将尽之时，也与全诗衰老处境相呼应。"
+    },
+    {
+      "term": "茆茨",
+      "content": "茅草屋，指简陋的居所。"
+    },
+    {
+      "term": "劣自容",
+      "content": "勉强能够容身。"
+    },
+    {
+      "term": "童",
+      "content": "光秃，指头发脱落。"
+    },
+    {
+      "term": "关河",
+      "content": "关塞与河山，这里指心中牵念的远方国土。"
+    },
+    {
+      "term": "睡觉",
+      "content": "睡醒；“觉”在这里是醒来的意思。"
+    },
+    {
+      "term": "蛩",
+      "content": "蟋蟀。"
+    },
+    {
+      "term": "灯花",
+      "content": "灯芯燃烧后结成的花状焦炭，落下时带有红色火光。"
+    }
+  ],
+  "background": "这首诗写岁晚雨夜的卧病生活，茅屋、衰齿、病痛和读书构成眼前处境，万里关河则显示心念所向。作品将身体困顿与精神活动并写。正文未交代具体居处、病情与写作年份，不宜据题目补入某次生平事件。",
+  "appreciation": "首联从茅屋和齿发写出贫困衰老，笔触切近身体。颔联以“心游”对“身卧”、“万里”对“一窗”，将精神的辽阔与现实的逼仄并置，关河之念因而格外有力。颈联由不能招医转到尚能读书，呈现困境中的自我支撑。结尾不再直说胸怀，而以蛩声和碎红灯花收束，细小声色衬出长夜的清寂，也让前面的壮怀沉入孤独的现实。"
+}

@@ -1,0 +1,62 @@
+{
+  "work_id": "SCH-f4aea30a87bfb66db4d9",
+  "version_id": "SCH-f4aea30a87bfb66db4d9:v1",
+  "title": "长沙过贾谊宅",
+  "canonical_body_sha256": "60034910c19f256ec81f51554597999be312f1e1a852ab5eefc502312b5952be",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "4b39dd93dce38686307d37cf962391530d34c71d7ad210717880f7b77baa3525",
+    "generated_at": "2026-10-25T09:14:14.485501+00:00",
+    "raw_result_sha256": "3d4222d179dc06184f7e7f6a6a9c7506ff741ddde36ac27fc5ec4e87163f8226",
+    "batch_run": "batch-00029-4b39dd93dce3-926p2ejz",
+    "original_sources": [
+      {
+        "title": "长沙过贾谊宅·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "贾谊被贬为官，在这里停留了三年，千古以来，只留下这位客居楚地之人的悲哀。",
+    "故人早已离去，我独自在秋草间寻访；夕阳西斜，只见冷落的树林空自伫立。",
+    "汉文帝虽被称为有道明君，给予你的恩遇尚且这样薄；湘水本来无情，又怎会知道你凭吊屈原的心意？",
+    "在这寂静的江山、草木凋落的地方，我怜惜你：究竟为了什么，竟被放逐到这样遥远的天涯？"
+  ],
+  "annotations": [
+    {
+      "term": "谪宦",
+      "content": "被贬到外地任官。"
+    },
+    {
+      "term": "栖迟",
+      "content": "停留、淹留，带有失意寄居的意味。"
+    },
+    {
+      "term": "楚客",
+      "content": "客居楚地的人，这里指贾谊。"
+    },
+    {
+      "term": "汉文",
+      "content": "汉文帝；诗中借其素有贤明之称，突出贾谊所受恩遇之薄。"
+    },
+    {
+      "term": "吊",
+      "content": "凭吊，指贾谊借湘水追悼屈原。"
+    },
+    {
+      "term": "摇落",
+      "content": "草木凋零，点明萧瑟秋景。"
+    }
+  ],
+  "background": "本诗以经过长沙贾谊旧宅为题，属于访古怀人的五言之外的七言律诗。正文将秋日寻访所见与贾谊贬谪、凭吊屈原的往事交织，着重感慨贤者失遇。具体寻访年月及作者此行的仕途处境，不能仅凭所给材料落实。",
+  "appreciation": "开篇将“三年”的短暂贬居与“万古”的长久悲意相接，奠定怀才失遇的感伤。“秋草独寻”“寒林空见”把寻访写成无人回应的相遇，独、空二字强化了古宅的寂寥。颈联由景入论，连有道的汉文帝尚且恩薄，更显贤者处境可悲；无情湘水又使凭吊成为不能获得答复的诉说。尾联回到摇落江山，以“何事到天涯”追问不公，怜古之情也因此具有切身的悲凉。"
+}

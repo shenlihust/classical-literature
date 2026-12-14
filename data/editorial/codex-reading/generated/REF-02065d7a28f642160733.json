@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-02065d7a28f642160733",
+  "version_id": "REF-02065d7a28f642160733:v1",
+  "title": "虞美人·秋夕信步",
+  "canonical_body_sha256": "412f40beee3342e5017edb6fa1cae1c5333ad2994a9f8e90ec3a2a2d97bcef2b",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "b38015d01a3db7bf3a870dca114104b1449378bf06235fe51851fc5994562e94",
+    "generated_at": "2026-10-25T09:21:17.813362+00:00",
+    "raw_result_sha256": "14b8f3b226fb4ca394ae9721645b90459de5113fd8045f8da432a5f9993d58c0",
+    "batch_run": "batch-00033-b38015d01a3d-p0cbqzk7",
+    "original_sources": [
+      {
+        "title": "虞美人·秋夕信步·原文底本",
+        "url": "https://haitang.app/works/11970",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "满地仿佛都是忧愁的痕迹，却没有人理解；露水打湿了青竹，竹影也显得湿冷。在空寂的台阶上站了一会儿，更觉荒凉。只有旧时的月色依然照着这片如潇湘一般的竹林。",
+    "看似薄情，反倒是被多情拖累；百转柔肠，寸寸碎裂。对着墙壁看那红色信笺，上面的字迹已经模糊，又想起从前两人同在灯下，我呵气暖手为你写信的情景。"
+  ],
+  "annotations": [
+    {
+      "term": "省",
+      "content": "理解，知晓，读作xǐng。"
+    },
+    {
+      "term": "琅玕",
+      "content": "原指美玉，这里借指青竹。"
+    },
+    {
+      "term": "潇湘",
+      "content": "湘江一带，常与竹、泪和离愁相联系；这里给眼前竹林染上凄清意味。"
+    },
+    {
+      "term": "红笺",
+      "content": "红色的信纸。"
+    },
+    {
+      "term": "呵手",
+      "content": "向手上呵气取暖。"
+    }
+  ],
+  "background": "这首词围绕秋夜信步所见展开，由露湿竹影、闲阶月色转入对旧日灯下书信的回忆。它属于借景抒情的怀人词，所怀对象及具体写作时间、地点，凭题目和正文不能确定。",
+  "appreciation": "上片把愁绪投射到地面与竹影，“无人省”先点出无人理解的孤独，“小立”又将这种孤独落实为静止的身影。“还剩”二字使月色成为旧日情事唯一的见证。下片以“薄情”与“多情”的矛盾写内心纠结，再由模糊红笺引出清晰往事。结尾不直说悲伤，只呈现“呵手为伊书”的细微动作，以昔日的温暖反衬眼前的湿冷荒凉。"
+}

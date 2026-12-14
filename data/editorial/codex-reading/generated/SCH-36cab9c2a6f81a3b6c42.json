@@ -1,0 +1,66 @@
+{
+  "work_id": "SCH-36cab9c2a6f81a3b6c42",
+  "version_id": "SCH-36cab9c2a6f81a3b6c42:v1",
+  "title": "赠从弟",
+  "canonical_body_sha256": "fad892f8036f3b1dc8818bcc49388765978405a58fdc44c5fd53e1cf706b654b",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "46e28a357fe0c091bb9db3adce8c94ecf7fbb65529d49816ccf330a341be68c8",
+    "generated_at": "2026-10-25T08:38:02.984912+00:00",
+    "raw_result_sha256": "2db43ff149b8fbc1b6b5ef7e744f14143c4e763479305dd7b36bc6fc44b3aaf3",
+    "batch_run": "batch-00001-46e28a357fe0-5hrwvc6n",
+    "original_sources": [
+      {
+        "title": "赠从弟·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "山上的松树高高挺立，山谷里的风瑟瑟作响。",
+    "风声是多么猛烈，松枝又是多么刚劲！",
+    "冰霜正严酷凄寒，松树却整年都保持挺拔端正。",
+    "难道它没有遭受严寒吗？只是松柏本来就有耐寒不屈的天性。"
+  ],
+  "annotations": [
+    {
+      "term": "亭亭",
+      "content": "高高挺立的样子。"
+    },
+    {
+      "term": "瑟瑟",
+      "content": "风吹动时发出的声音。"
+    },
+    {
+      "term": "一何",
+      "content": "多么，表示强烈感叹。"
+    },
+    {
+      "term": "惨凄",
+      "content": "严酷凄寒。"
+    },
+    {
+      "term": "罹",
+      "content": "遭受。"
+    },
+    {
+      "term": "凝寒",
+      "content": "严寒。"
+    },
+    {
+      "term": "本性",
+      "content": "固有的性情，这里指松柏坚贞耐寒的特性。"
+    }
+  ],
+  "background": "题目表明这是一首赠给同族弟辈的诗。正文没有直接叙写双方交往，而选择山松经受风霜的景象寄寓劝勉，以五言诗的形式表达对坚贞品格的推重。受赠者的具体姓名、处境以及写作时间，所给材料均未说明。",
+  "appreciation": "诗以山松与谷风对举开篇，高处的挺立和谷中的风声很快构成力量的对抗。两个“一何”加强语气，风越猛烈，越能显出松枝之“劲”。随后由风转到冰霜，把一时的考验扩展为“终岁”的坚守。结尾先设问再作答，承认松柏也受严寒侵袭，却以“本性”解释其不改端正。赠弟之意因此寄托在物象中：可贵的是承受困厄而守住自身，并非未曾遭遇困厄。"
+}

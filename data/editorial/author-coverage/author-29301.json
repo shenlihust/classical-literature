@@ -1,0 +1,24 @@
+{
+  "author": "祝穆",
+  "id": "29301",
+  "url": "https://haitang.app/authors/29301",
+  "complete_page": true,
+  "reference_count": 1,
+  "reference_works": [
+    {
+      "title": "铁杵磨针",
+      "author": "祝穆",
+      "body": "磨针溪，在象耳山下。世传李太白读书山中，未成，弃去。过是溪，逢老媪方磨铁杵。问之，曰：“欲作针。”太白感其意，还卒业。",
+      "url": "https://haitang.app/works/635789",
+      "author_page": "https://haitang.app/authors/29301?page=1"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://haitang.app/authors/29301?page=1",
+      "page": 1,
+      "declared_total": 1,
+      "html_sha256": "ae55a1685c9a27fa35d2d46d9c0e30c56b7275207a37cf2ee23a1fe0d2637a6b"
+    }
+  ]
+}

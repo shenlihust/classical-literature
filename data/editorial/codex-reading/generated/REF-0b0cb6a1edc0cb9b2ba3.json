@@ -1,0 +1,59 @@
+{
+  "work_id": "REF-0b0cb6a1edc0cb9b2ba3",
+  "version_id": "REF-0b0cb6a1edc0cb9b2ba3:v1",
+  "title": "人间词话· 第三十则",
+  "canonical_body_sha256": "c1761aee09f9dd5148826d92402aecac35edf58d17b635c5061e72999411ee6b",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "e358cb9c92b43170f604036d5c7e2939752ed6799f5ba9be3442fed7e16c2778",
+    "generated_at": "2026-10-25T09:34:27.017921+00:00",
+    "raw_result_sha256": "dd0cdd91f1439d2fea6c475ef62ce869ee031cef63efa3bc81c76ac43bbe3b85",
+    "batch_run": "batch-00042-e358cb9c92b4-ojs1bic6",
+    "original_sources": [
+      {
+        "title": "人间词话· 第三十则·原文底本",
+        "url": "https://haitang.app/works/636624",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "“风雨交加，天色昏暗得像黑夜，鸡却不停地啼叫”；“山势高峻，遮住了太阳，山下幽暗，多有雨水。冰粒和雪花纷纷扬扬，无边无际，浓云弥漫，仿佛一直连到屋宇”；“一棵棵树都染上秋色，一座座山都只见夕阳余晖”；“怎能忍受独居旅馆、闭门面对春寒，杜鹃啼声中，斜阳又渐渐沉暮”。这些诗句呈现的整体气氛和景象，都有相似之处。"
+  ],
+  "annotations": [
+    {
+      "term": "如晦",
+      "content": "如同黑夜般昏暗。"
+    },
+    {
+      "term": "霰雪",
+      "content": "冰粒与雪花。霰是降落的小冰粒。"
+    },
+    {
+      "term": "承宇",
+      "content": "接连、逼近屋宇，写云层低垂弥漫。"
+    },
+    {
+      "term": "可堪",
+      "content": "怎能忍受，表示难以承受。"
+    },
+    {
+      "term": "孤馆",
+      "content": "孤寂的旅馆，兼含旅居者独处的感受。"
+    },
+    {
+      "term": "气象",
+      "content": "作品中景物、声色与情绪共同构成的整体境界和气氛。"
+    }
+  ],
+  "background": "这是《人间词话》中的一则简短诗词评论。王国维并举四组古代诗句，以一句“气象皆相似”作出判断，讨论不同文本所形成的共同审美感受。所给文字未进一步说明比较标准，也未交代本则撰写的具体时间与情境。",
+  "appreciation": "本则以引文排列代替铺陈论证，让读者在阅读中感受其共同气象。风雨如夜、山下幽晦、秋山落照、孤馆春寒，季节与场景各异，却都使明亮受到遮蔽，令空间染上沉郁之色。鸡鸣与杜鹃又把声音嵌入昏暗景物，形成有声而更显寂寥的效果。“树树”“山山”铺开远景，“孤馆”则收进个人处境。末句将这些差异归于整体感受，体现了跨越字面题材来比较诗境的批评方式。"
+}

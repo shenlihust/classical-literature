@@ -1,0 +1,69 @@
+{
+  "work_id": "REF-1c4d126cd4ceaa467dfb",
+  "version_id": "REF-1c4d126cd4ceaa467dfb:v1",
+  "title": "苏小小墓",
+  "canonical_body_sha256": "7d41abec9c63d814bc688eda6329011e109093f04a443fc0dae1f0f34435ae17",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "b1378b0edfb6345a5542651c10b0c94da35ce0e41f936aea6764fe259043acca",
+    "generated_at": "2026-10-25T09:51:20.326380+00:00",
+    "raw_result_sha256": "3650f4b7e50e25fea4d99bd96fbd404c26803390fbac2b8c02208e0faefcb9fb",
+    "batch_run": "batch-00057-b1378b0edfb6-fci8gwjn",
+    "original_sources": [
+      {
+        "title": "苏小小墓·原文底本",
+        "url": "https://haitang.app/works/11437",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "幽幽兰花上凝着露珠，仿佛含泪哭泣的眼睛。",
+    "没有什么可以编结成同心的信物，烟霭中的花朵也无法剪下来相赠。",
+    "青草像柔软的坐褥，松树像张开的车盖。",
+    "清风做她的衣裳，流水的声音做她佩玉的鸣响。",
+    "乘着油壁车，到了傍晚，她仍在等待意中人。",
+    "阴冷的翠色烛火，徒然闪耀着光彩。",
+    "西陵之下，风吹着雨，凄凄洒落。"
+  ],
+  "annotations": [
+    {
+      "term": "结同心",
+      "content": "编结象征同心相爱的结饰，借指缔结爱情。"
+    },
+    {
+      "term": "烟花",
+      "content": "烟霭笼罩中的花朵，写其迷蒙而难以把握。"
+    },
+    {
+      "term": "茵",
+      "content": "铺垫用的褥子或垫子。"
+    },
+    {
+      "term": "盖",
+      "content": "车上的伞形顶盖。"
+    },
+    {
+      "term": "油壁车",
+      "content": "车壁涂油彩的车，诗中作为女子出行的车驾。"
+    },
+    {
+      "term": "翠烛",
+      "content": "翠绿色的烛光，结合墓地场景，可理解为如烛的幽冷磷火。"
+    },
+    {
+      "term": "劳",
+      "content": "徒然，白白地。"
+    }
+  ],
+  "background": "诗题指向苏小小墓，正文却不铺叙人物生平，而以兰露、草松、风水和车烛，想象墓中女子的身影与等待。全篇以短句构成幽冥场景，带有哀悼与爱情追怀的意味。所给材料不足以确定写作时间，也不能据诗中想象补成具体生平故事。",
+  "appreciation": "开头把兰露比作“啼眼”，先使墓边景物染上人的悲情。“无物”“不堪”接连否定，写出爱情信物无从结成的空缺。随后“草如茵，松如盖”以及“风为裳，水为佩”，以自然物拼合女子的居处、衣饰与声息，既似有人，又始终不见实体。“夕相待”把这些静景聚向等待的动作，而“劳光彩”又点明等待徒然。结尾只留西陵风雨，人物隐去，未能实现的相逢便化成无边凄冷。"
+}

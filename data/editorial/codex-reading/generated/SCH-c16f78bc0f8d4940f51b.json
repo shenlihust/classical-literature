@@ -1,0 +1,66 @@
+{
+  "work_id": "SCH-c16f78bc0f8d4940f51b",
+  "version_id": "SCH-c16f78bc0f8d4940f51b:v1",
+  "title": "守株待兔",
+  "canonical_body_sha256": "cd1bd056473123cc92e012a99a17cf2dc12bd9950151bc864d327b3043ace31f",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "6eb7be3ea2bd7cd07a71bcdbc8db42c20e95e16e9ce075b2dd8e0350f81a6cc5",
+    "generated_at": "2026-10-25T09:05:08.907959+00:00",
+    "raw_result_sha256": "b2ddfd9eace0433761888fe077ec0290a600eca4ef8cd17649983ea4399a306f",
+    "batch_run": "batch-00022-6eb7be3ea2bd-h3cdxfwo",
+    "original_sources": [
+      {
+        "title": "守株待兔·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "宋国有一个种田的人。",
+    "田里有一个树桩，一只兔子奔跑时撞在树桩上，折断脖子死了。",
+    "于是，他放下自己的农具，守在树桩旁，希望再得到一只这样的兔子。",
+    "兔子再也没有得到，他自己却被宋国人当作笑话。"
+  ],
+  "annotations": [
+    {
+      "term": "株",
+      "content": "露在地面上的树桩。"
+    },
+    {
+      "term": "走",
+      "content": "奔跑。"
+    },
+    {
+      "term": "因",
+      "content": "于是，就在这件事发生之后。"
+    },
+    {
+      "term": "释",
+      "content": "放下。"
+    },
+    {
+      "term": "耒",
+      "content": "古代翻土农具的木柄，这里代指耕作的农具。"
+    },
+    {
+      "term": "冀",
+      "content": "希望，盼望。"
+    },
+    {
+      "term": "身为宋国笑",
+      "content": "自己被宋国人嘲笑。“为”表示被动，“宋国”代指宋国的人。"
+    }
+  ],
+  "background": "这是一则借农夫得兔又失兔的故事说明道理的寓言，叙事简短，因果清楚。正文以宋国田间生活为场景，重点写农夫怎样从偶然获利转为放弃耕作、专事等待。所给材料未含原篇的完整论说语境，不能仅据节文确定具体写作时间与现实针对对象。",
+  "appreciation": "故事把转折压缩在一个“因”字上：兔子撞桩是偶然事件，农夫却据此改变了谋生方式。“释其耒”与“守株”前后相接，具体写出他放弃主动劳动、转而等待侥幸的行为。结尾“兔不可复得”回应他的愿望，“身为宋国笑”则进一步揭出这种做法的荒唐。全文不直接长篇说理，而让希望与结果形成落差，使读者看出把一次偶然当成可重复规律的错误，也提醒人不能脱离实际而拘守旧经验。"
+}

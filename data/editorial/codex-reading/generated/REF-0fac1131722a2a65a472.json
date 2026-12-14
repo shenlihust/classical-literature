@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-0fac1131722a2a65a472",
+  "version_id": "REF-0fac1131722a2a65a472:v1",
+  "title": "西江月·中秋和子由",
+  "canonical_body_sha256": "40ee7ec3060902c59a522f704852c617a029377631030f11d3250af4d20616d5",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "a058c9965a4351cf05642ed96f9c186ea4eb86f769d2be710bb5f53b2a2321f9",
+    "generated_at": "2026-10-25T09:37:12.663834+00:00",
+    "raw_result_sha256": "f836af849d95a995012c2d426f16e87eca4fea63f9250b85a72d5343ed8d0e9a",
+    "batch_run": "batch-00046-a058c9965a43-jkd0jpj1",
+    "original_sources": [
+      {
+        "title": "西江月·中秋和子由·原文底本",
+        "url": "https://haitang.app/works/11248",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "世上的事情仿佛一场大梦，人生又能经历几次秋日的清凉？夜里风吹树叶，声响已经传到廊间；再看看自己的眉头和鬓边，那里也留下了忧愁与衰老的痕迹。",
+    "酒虽便宜，却常为来客太少而发愁；月亮明亮，却又多被云遮挡。这个中秋，有谁能和我共同沐浴这孤清的月光？我端着酒杯，满怀凄凉地向北眺望。"
+  ],
+  "annotations": [
+    {
+      "term": "几度",
+      "content": "几回、几次，以问语感叹人生短促。"
+    },
+    {
+      "term": "风叶",
+      "content": "被风吹动的树叶。"
+    },
+    {
+      "term": "看取",
+      "content": "看看、留意看。"
+    },
+    {
+      "term": "孤光",
+      "content": "孤清的月光，也映照独自赏月者的孤独。"
+    },
+    {
+      "term": "把盏",
+      "content": "端起酒杯。"
+    }
+  ],
+  "background": "这是一首题为中秋与子由唱和的词，围绕秋夜风叶、饮酒望月展开。子由是苏轼之弟苏辙的字。正文把年华流逝之感与亲人相隔之思交织起来，末句北望承接题中的唱和对象。所给材料不足以确定具体作年、作地。",
+  "appreciation": "起笔把世事比作大梦，随即用“几度秋凉”把广泛的人生感慨收束到眼前时节。“风叶”先以声音报秋，“眉头鬓上”再将秋意转化为身体与心境的变化。下片“客少”与“云妨”并列，饮酒和赏月都不能尽兴，孤独由此加深。结尾不直接铺陈思念，而以“把盏”“北望”两个动作承载情绪，使中秋团圆的期待与独处的现实形成深长回响。"
+}

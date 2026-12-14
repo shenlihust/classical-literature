@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-0afd4475513555ccaedb",
+  "version_id": "REF-0afd4475513555ccaedb:v1",
+  "title": "南歌子·再用前韵",
+  "canonical_body_sha256": "068f83ae7be6720f3ed54f67e54a4f082f890c33af827e028e06ff9ce62ddd24",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "e358cb9c92b43170f604036d5c7e2939752ed6799f5ba9be3442fed7e16c2778",
+    "generated_at": "2026-10-25T09:34:27.017541+00:00",
+    "raw_result_sha256": "36cdcc4f9defe4dd9f85dfea8846494c58b1ca7db293561df8d00e3091f08c4e",
+    "batch_run": "batch-00042-e358cb9c92b4-ojs1bic6",
+    "original_sources": [
+      {
+        "title": "南歌子·再用前韵·原文底本",
+        "url": "https://haitang.app/works/634672",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "中秋渐渐过去了，两鬓稀疏，已经斑白。我寄身在这世上，不过像一粒尘沙。且笑看潮水来了又去，就这样度过一生。",
+    "方士追寻通往海上三座仙山的道路，渔人则以一叶小舟为家。早知道自身与世道彼此都不相合，倒不如陪伴那骑鲸的仙客，写出雄奇夸放的辞章。"
+  ],
+  "annotations": [
+    {
+      "term": "苒苒",
+      "content": "时光渐渐流逝的样子。"
+    },
+    {
+      "term": "两鬓华",
+      "content": "两鬓头发斑白。华，花白。"
+    },
+    {
+      "term": "了生涯",
+      "content": "度过、了结这一生的生活。"
+    },
+    {
+      "term": "三山",
+      "content": "传说中的海上仙山蓬莱、方丈、瀛洲。"
+    },
+    {
+      "term": "聱牙",
+      "content": "本指文辞拗口，此处借指自身与世道龃龉，难以相合。"
+    },
+    {
+      "term": "骑鲸公子",
+      "content": "骑鲸遨游的仙人式人物，也使人联想到李白那样豪放超逸的诗人。"
+    }
+  ],
+  "background": "题中“再用前韵”表明此词沿用此前词作的韵脚，但所给材料未附前作，不能据此还原唱和经过。正文从中秋已过、两鬓斑白写起，以潮汐、仙山、渔舟和骑鲸意象思考身世，呈现感叹年华与追求超脱交织的抒情场景。",
+  "appreciation": "“苒苒”写时光缓逝，“萧萧”写鬓发疏白，开篇把节序与衰老并置。“一尘沙”将个人缩小到天地之间，“笑看潮来潮去”则尝试以观潮者的距离安顿自己。下片并列方士求仙与渔人舟居，展开离开尘俗的想象；“身世两聱牙”又点破这种超脱背后的现实不合。结尾转向骑鲸与雄夸之赋，以诗性的豪迈回应困顿，情绪由低回走向飞扬，却仍保留身世之感。"
+}

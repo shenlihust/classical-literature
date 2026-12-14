@@ -1,0 +1,56 @@
+{
+  "work_id": "SCH-4940aaff76cc2934a47d",
+  "version_id": "SCH-4940aaff76cc2934a47d:v1",
+  "title": "书湖阴先生壁·其一",
+  "canonical_body_sha256": "16507c0f0ea9baff9329d3a1ab895bd0780efc59a918d5305abcbf620b4e2c93",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "b34452bc7723bfeb504d0246b42128d5d0202718921b4f59e6442a36c4476e8e",
+    "generated_at": "2026-10-25T08:37:37.886405+00:00",
+    "raw_result_sha256": "baa865b1a7091f86e8015ec52fefff43f57000c0513e0de7fec030f445a979c9",
+    "batch_run": "batch-00004-b34452bc7723-i43u3x1r",
+    "original_sources": [
+      {
+        "title": "书湖阴先生壁·其一·原文底本",
+        "url": "https://raw.githubusercontent.com/aopao/chinese-gushiwen/c2345d0abf2404b8b3601e4afc2e8fd12f90d6c8/guwen/guwen0-1000.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "茅屋檐下经常打扫，洁净得没有青苔；花草树木分畦排列，都是主人亲手栽种的。",
+    "一条溪水像护卫一样，环绕着碧绿的田地；两座山仿佛推开门，把青翠的山色送到屋前。"
+  ],
+  "annotations": [
+    {
+      "term": "长扫",
+      "content": "经常打扫。“长”有常常之意。"
+    },
+    {
+      "term": "成畦",
+      "content": "分成整齐的种植区块。"
+    },
+    {
+      "term": "手自栽",
+      "content": "自己亲手栽种。"
+    },
+    {
+      "term": "将绿绕",
+      "content": "环绕着绿色的田地。“将”在这里有带着、把之意。"
+    },
+    {
+      "term": "排闼",
+      "content": "推开门；闼指门，此处把山写成主动登门的来客。"
+    }
+  ],
+  "background": "王安石这首诗题在湖阴先生居所的墙壁上，以七言绝句描写庭院及周围山水。正文先呈现主人勤于洒扫、亲自栽植的生活，再写门前水田和青山。诗中可见作者对居处环境与主人情趣的欣赏，具体题写时间及交往经过未作交代。",
+  "appreciation": "前两句从近处落笔，“净无苔”写居所的整洁，“手自栽”点出花木中凝聚的劳动与用心，主人虽未正面出现，性情已可感知。后两句把视野推向屋外，以“一水”对“两山”，构成整饬而鲜活的画面。“护田”赋予溪水守护的情意，“排闼”使青山像热心来客，主动送来青色。全诗由人工经营的庭院写到自然相亲的山水，赞美之情融在景物的动作中。"
+}

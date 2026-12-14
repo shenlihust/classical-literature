@@ -1,0 +1,57 @@
+{
+  "work_id": "SCH-803198338b1252e953a7",
+  "version_id": "SCH-803198338b1252e953a7:v1",
+  "title": "读书须有志有识有恒",
+  "canonical_body_sha256": "931db46095e7a51c23cb33cd4dd8031ac2d9d38d23d2f6d61a7db998fe0a1df1",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "bf37062e191084073b03cd64064ecb2eb8c18aab1cbaf92e52dc4b454915d778",
+    "generated_at": "2026-10-25T08:50:35.119333+00:00",
+    "raw_result_sha256": "3b7d754c35ee0f8a4bf2e0ce7044d47117053f9f6db85bc505b8321ebebcf107",
+    "batch_run": "batch-00011-bf37062e1910-whyd9y4i",
+    "original_sources": [
+      {
+        "title": "读书须有志有识有恒·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "读书人求学，第一要有志向，第二要有见识，第三要有恒心。",
+    "有志向，就绝不会甘心落在下等；有见识，就知道学问没有穷尽，不敢因为获得一点心得便自我满足。像河伯直到看见大海才认识到自己的局限，像井里的青蛙只从井口看天，都是缺少见识的表现；有恒心，就绝没有办不成的事。",
+    "这三个方面，缺少任何一个都不行。"
+  ],
+  "annotations": [
+    {
+      "term": "士人",
+      "content": "读书求学的人。"
+    },
+    {
+      "term": "下流",
+      "content": "下等、落后的地位，这里指学业和品行上甘居人后。"
+    },
+    {
+      "term": "一得",
+      "content": "一点收获或心得。"
+    },
+    {
+      "term": "河伯之观海",
+      "content": "河神看见大海才知道自身渺小的故事，用来说明见闻有限容易导致自满。"
+    },
+    {
+      "term": "恒",
+      "content": "持久坚持、不轻易中断的毅力。"
+    }
+  ],
+  "background": "本文是一段讨论读书方法与修养的说理文字，以志向、见识、恒心为求学的三个条件，并借河伯、井蛙的故事说明眼界的重要。所给材料未交代写作时间、具体对象及原文出处，宜结合这段文字本身理解其劝学用意。",
+  "appreciation": "文章先用“第一”“第二”“第三”清楚列出读书的三个条件，再以三个“有……则……”逐一解释，最后用“缺一不可”收束，结构紧密。论述“有识”时篇幅最长，以“学问无尽”纠正“一得自足”，又借河伯、井蛙使抽象道理变得可感。两个“断”字语气坚决，突出志向与恒心的力量。全文将不甘落后、保持谦逊和长期坚持连接起来，形成完整的求学要求。"
+}

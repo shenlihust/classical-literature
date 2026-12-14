@@ -1,0 +1,65 @@
+{
+  "work_id": "SCH-260a2f11b81c1adc14a8",
+  "version_id": "SCH-260a2f11b81c1adc14a8:v1",
+  "title": "野望",
+  "canonical_body_sha256": "7d1687a6cb4ad6c10946204ead9fb91a2d3cb3a6ebf3dea815698f12889477c8",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "285c780dc524dfd6b2243389714d87e8c4d502615cc988d16ba06258b3691cba",
+    "generated_at": "2026-10-25T08:33:18.144365+00:00",
+    "raw_result_sha256": "d19172f9ac6615ba186a0aa41d95253ac95af403ed614aa28d3165698f607de0",
+    "original_sources": [
+      {
+        "title": "野望·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "傍晚时分，我在东边的高地上远望，来回徘徊，不知道自己可以依归何处。",
+    "一棵棵树都染上了秋天的颜色，一座座山只笼罩着落日的余光。",
+    "牧人赶着小牛回来，猎人骑着马，带着捕获的鸟兽归去。",
+    "彼此望望，却没有一个相识的人，我放声长歌，怀念起古时采薇隐居的人。"
+  ],
+  "annotations": [
+    {
+      "term": "东皋",
+      "content": "东边的水旁高地，这里是诗人眺望的地方。"
+    },
+    {
+      "term": "薄暮",
+      "content": "傍晚，天色将暗的时候。"
+    },
+    {
+      "term": "徙倚",
+      "content": "徘徊，来回走动。"
+    },
+    {
+      "term": "落晖",
+      "content": "夕阳的余光。"
+    },
+    {
+      "term": "犊",
+      "content": "小牛。"
+    },
+    {
+      "term": "禽",
+      "content": "捕获的鸟兽。"
+    },
+    {
+      "term": "采薇",
+      "content": "采食野菜，借指伯夷、叔齐隐居守志的故事。"
+    }
+  ],
+  "background": "这首五言律诗以秋日晚望为线索，写乡野树木、山色和牧猎归来的景象。作者把自身的徘徊无依放入日暮人归的场景，并以怀想采薇者结束，显出寻求精神归宿的心情。仅凭所给材料，不能确定具体作年与写作地点。",
+  "appreciation": "首联先写“望”，随即提出“欲何依”，使后面的景物都带上寻找归宿的意味。“树树”“山山”展开整片秋野，落晖使画面安静而略显萧瑟。牧人、猎马相继归来，动作鲜活，也反衬诗人的徘徊：旁人各有归处，自己却“无相识”。结尾的长歌并未消解孤独，而是把目光转向古代采薇者，由眼前的人际疏离推进到对隐居守志的向往。"
+}

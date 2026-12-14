@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-10e19f38c53a4a12a3ab",
+  "version_id": "REF-10e19f38c53a4a12a3ab:v1",
+  "title": "踏莎行",
+  "canonical_body_sha256": "f554f91ee951bf109708ead446e38b3ef1ee5f13aa0883304506e232586bb9a0",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "2313359f18ee99e1ce5a3d9120ca5daa6da555854d85cdf27fc0d34dc75a6da3",
+    "generated_at": "2026-10-25T09:41:10.295348+00:00",
+    "raw_result_sha256": "d7b55a57c9ace2b0de1fe59fd3e09598ab812485bd7b0f3142d93ac93013b05c",
+    "batch_run": "batch-00047-2313359f18ee-de8vbbqb",
+    "original_sources": [
+      {
+        "title": "踏莎行·原文底本",
+        "url": "https://haitang.app/works/610424",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "云母装饰的屏风低低立着，挂着流苏的床帐小巧。矮床上盖着薄被，秋夜将尽，天快亮了。天气刚有凉意，还没有寒冷，清晨听见窗外鸟儿啼叫。",
+    "榴花已经困倦凋残，蕙草却添了芳香。美好的相会应当趁着容颜还年轻。不要说多病是因为太多情，我这一生甘愿在深情中慢慢老去。"
+  ],
+  "annotations": [
+    {
+      "term": "云母屏",
+      "content": "以云母装饰的屏风。云母薄片有光泽，可作屏风饰料。"
+    },
+    {
+      "term": "流苏",
+      "content": "用丝线等制成的下垂穗状饰物，这里装饰床帐。"
+    },
+    {
+      "term": "平明",
+      "content": "天刚亮的时候。"
+    },
+    {
+      "term": "困𣨼",
+      "content": "这里形容榴花衰残、失去精神的样子。"
+    },
+    {
+      "term": "佳期",
+      "content": "与所爱之人相会的美好时刻。"
+    },
+    {
+      "term": "朱颜",
+      "content": "红润的容颜，指青春年华。"
+    }
+  ],
+  "background": "《踏莎行》是词牌名。本篇由秋日将晓时的卧房写起，屏风、床帐、薄被与窗外鸟声共同构成私密而清寂的场景，随后转入对青春、相会与终身情意的表白。所给材料不能确定具体写作时间，也无法落实词中抒情者及所思对象的身份。",
+  "appreciation": "上片用“屏低”“帐小”“矮床薄被”收拢空间，人的身影虽未明写，醒时的感受已经十分细密。“乍凉”“未寒”把秋意落在微妙的温度变化上，鸟声又点明长夜将尽。下片由榴花衰残、蕙草添香引出年华流转，“佳期须及朱颜好”流露珍惜青春的急切。结尾从“莫言”的辩白推进到“甘向”的自许，使清冷晓景最终归于坚定而略带伤感的深情。"
+}

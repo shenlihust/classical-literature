@@ -1,0 +1,58 @@
+{
+  "work_id": "SCH-e99492032b2be1d170ef",
+  "version_id": "SCH-e99492032b2be1d170ef:v1",
+  "title": "沙丘城下寄杜甫",
+  "canonical_body_sha256": "82234854890232a929e68b0a9753ffafedbb63b85f2810d6767fc65afff12fa9",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "3994682937ca084350e9b13e8155716a9cdd268512fced619f564a7b4b96cd49",
+    "generated_at": "2026-10-25T09:12:14.587497+00:00",
+    "raw_result_sha256": "490156bab0c8ef59842c9bf1b85c35460dea13a7dc1e84dae5816a4853058b60",
+    "batch_run": "batch-00028-3994682937ca-veyg0xyz",
+    "original_sources": [
+      {
+        "title": "沙丘城下寄杜甫·原文底本",
+        "url": "https://haitang.app/works/88224",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "我来到这里究竟为了什么呢？只是闲居在沙丘城中。",
+    "城边长着古树，从早到晚接连传来秋风吹动树木的声音。",
+    "鲁地的酒不能使我沉醉，齐地的歌也只是徒然牵动我的情思。",
+    "我对你的思念像汶水一样浩荡，愿随流水寄给向南远行的你。"
+  ],
+  "annotations": [
+    {
+      "term": "高卧",
+      "content": "闲居，安卧，此处带有无所事事的意味。"
+    },
+    {
+      "term": "日夕",
+      "content": "从白天到傍晚，形容秋声不断。"
+    },
+    {
+      "term": "秋声",
+      "content": "秋风吹过树木等发出的声音。"
+    },
+    {
+      "term": "空复情",
+      "content": "徒然触动情思，不能排解心中的怀念。"
+    },
+    {
+      "term": "南征",
+      "content": "向南远行，“征”指行旅。"
+    }
+  ],
+  "background": "这是一首寄赠杜甫的怀人诗。题目和正文显示，抒情者闲居沙丘城，听古树秋声，饮酒听歌仍不能排遣思念，遂借汶水寄情于南行友人。材料能够说明寄诗对象和诗中场景，但不能确定具体作年及分别的详细经过。",
+  "appreciation": "首句“竟何事”带着自问，使“高卧”显出闲居无聊的底色。古树与连绵秋声将这种心绪移到城外景物之中，时间也因“日夕”而显得漫长。随后酒不能醉、歌徒增情，两种排遣方式都失效，思友之意随之逼近。直到结尾才直说“思君”，并以浩荡汶水承载无形的思念。情绪由停滞的闲居转向流动的寄托，收束开阔而深长。"
+}

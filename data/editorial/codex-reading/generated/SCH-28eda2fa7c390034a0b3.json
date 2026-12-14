@@ -1,0 +1,69 @@
+{
+  "work_id": "SCH-28eda2fa7c390034a0b3",
+  "version_id": "SCH-28eda2fa7c390034a0b3:v1",
+  "title": "蜀相",
+  "canonical_body_sha256": "6acc01de674e559fcdfbe1e3949b498493103b3f552b729724a73b8dbf7f2348",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "285c780dc524dfd6b2243389714d87e8c4d502615cc988d16ba06258b3691cba",
+    "generated_at": "2026-10-25T08:33:18.145298+00:00",
+    "raw_result_sha256": "d273c8fbc12858fed290fff66cdd63097a4bb96728e6f3c0b849429207622eaa",
+    "original_sources": [
+      {
+        "title": "蜀相·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems_highschool.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "到哪里去寻找诸葛丞相的祠堂呢？就在锦官城外，那柏树茂密成林的地方。",
+    "碧绿的草映着台阶，独自呈现春天的颜色；黄鹂隔着树叶鸣叫，空有一副悦耳的歌喉。",
+    "刘备多次屈尊前往拜访，商议谋取天下的大计；诸葛亮辅佐两代君主，开创基业、扶危济困，尽显老臣忠心。",
+    "出师的事业还没有成功，他就先去世了，长久以来使有志的英雄为之泪湿衣襟。"
+  ],
+  "annotations": [
+    {
+      "term": "丞相",
+      "content": "这里指蜀汉丞相诸葛亮。"
+    },
+    {
+      "term": "锦官城",
+      "content": "成都的别称。"
+    },
+    {
+      "term": "森森",
+      "content": "树木繁密高耸的样子。"
+    },
+    {
+      "term": "自",
+      "content": "独自、兀自，写春草虽美，却无人共享往日人事。"
+    },
+    {
+      "term": "频烦",
+      "content": "多次，指刘备三顾诸葛亮。"
+    },
+    {
+      "term": "两朝",
+      "content": "这里指刘备、刘禅两代君主。"
+    },
+    {
+      "term": "开济",
+      "content": "开创事业，扶助危局。"
+    },
+    {
+      "term": "捷",
+      "content": "取得胜利、成功。"
+    }
+  ],
+  "background": "这首七言律诗以寻访诸葛亮祠堂为起点，由祠中春景转入对其功业和忠心的追怀。正文涉及三顾、辅佐两朝和出师未成而身亡等事迹。具体写作年月及诗人当时的个人经历，不能单凭所给题目与正文确定。",
+  "appreciation": "首联一问一答，“寻”字显出主动追慕，“柏森森”又赋予祠堂肃穆气氛。颔联虽写碧草与黄鹂，却用“自”“空”使春色和好音蒙上寂寥，景物的生机反而引出人物不再的感伤。颈联以“三顾”“两朝”压缩诸葛亮一生的重要关节，将谋略与忠诚并举。尾联从功业转向未竟之憾，“长使”把当下凭吊延伸到后世，让个人哀思成为历代有志者的共鸣。"
+}

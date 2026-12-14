@@ -1,0 +1,71 @@
+{
+  "work_id": "SCH-7fb138165144c1de81fd",
+  "version_id": "SCH-7fb138165144c1de81fd:v1",
+  "title": "浪淘沙令·帘外雨潺潺",
+  "canonical_body_sha256": "50d99413e9ca7714dfab40bea43e55a24c0c0fb055c821173222beb3e12514e9",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "2dc3e66ef16e844cc19aa808224080f79158012bd063559f0868e7633268cb7c",
+    "generated_at": "2026-10-25T08:48:25.665819+00:00",
+    "raw_result_sha256": "39351a2de4227d2852826b8769c8c5230878ed833b62d1f526a1839f03516516",
+    "batch_run": "batch-00010-2dc3e66ef16e-k8_hrviv",
+    "original_sources": [
+      {
+        "title": "浪淘沙令·帘外雨潺潺·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "帘外雨声连绵，春天的气息已经衰残。",
+    "薄软的丝绸被子抵挡不住五更时分的寒冷。",
+    "梦里忘记自己是寄身异地的羁客，只顾享受片刻欢愉。",
+    "独自一人时，还是不要倚栏远望吧；那无边的故国江山，离别时容易，再想见到却很难。",
+    "水流逝去，花朵飘落，春天就这样走了；今昔的境遇，仿佛天上人间，相隔那么遥远。"
+  ],
+  "annotations": [
+    {
+      "term": "潺潺",
+      "content": "这里形容连续不断的雨声。"
+    },
+    {
+      "term": "阑珊",
+      "content": "衰减、将尽，指春意渐渐消退。"
+    },
+    {
+      "term": "罗衾",
+      "content": "丝罗制成的被子。"
+    },
+    {
+      "term": "五更",
+      "content": "一夜分为五更，五更是接近天明的时段。"
+    },
+    {
+      "term": "客",
+      "content": "寄身异地之人，这里包含身不由己、难归故土的意味。"
+    },
+    {
+      "term": "一晌",
+      "content": "片刻，一段短暂的时间。"
+    },
+    {
+      "term": "凭栏",
+      "content": "倚靠栏杆眺望。"
+    },
+    {
+      "term": "天上人间",
+      "content": "以两个悬隔的世界比喻今昔境遇的巨大差别，也写故国难以重返。"
+    }
+  ],
+  "background": "这首《浪淘沙令》以暮春雨夜、梦醒受寒和倚栏思归为线索，表现李煜寄身异地时对往日生活与故国江山的怀念。词中“身是客”“见时难”显出处境的拘束。所给材料未标明具体写作年月及地点，不宜补定某次事件为直接起因。",
+  "appreciation": "开篇雨声先入耳，“春意阑珊”随之把季节推向衰残；“五更寒”又从环境进入身体，写出梦醒后的清冷。“梦里不知”暂时打开往日欢愉，却被“一晌”限定为短促片刻，梦与现实的落差由此加深。下片“莫凭栏”是因思念太切而自劝，“无限江山”越辽阔，“见时难”越沉重。结尾流水、落花与春去合写不可挽回的流逝，再以“天上人间”收束，将身世隔绝之感推至极处。"
+}

@@ -1,0 +1,64 @@
+{
+  "work_id": "REF-2348188365b61fd79137",
+  "version_id": "REF-2348188365b61fd79137:v1",
+  "title": "望江南·江南蝶",
+  "canonical_body_sha256": "f7bd1ec3f078e533838307bd1e26f44305fe4b09d2ff8d4c89c6bfd088c8e4c3",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "b9075b12bfdef4dbaf958c8eeb704da6dccb3a6ce5206bac5026efc3653ea047",
+    "generated_at": "2026-10-25T10:01:04.646994+00:00",
+    "raw_result_sha256": "4430f573e57c270e7ae85631766deb938a4aa010f08c7cc57a9c53b44345fed2",
+    "batch_run": "batch-00064-b9075b12bfde-qvdldzj4",
+    "original_sources": [
+      {
+        "title": "望江南·江南蝶·原文底本",
+        "url": "https://haitang.app/works/610258",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "江南的蝴蝶，在斜阳里一双双飞舞。身上像何郎一样，仿佛全都敷了白粉；心思像韩寿一样，喜爱暗暗偷取芳香。上天赋予它们的，就是这般轻盈而放纵的性情。",
+    "细雨过后，薄薄的蝶翅润泽柔美，映着迷蒙的光色。刚刚陪着游蜂来到小院，又跟随飞絮越过东墙，总是为花忙个不停。"
+  ],
+  "annotations": [
+    {
+      "term": "何郎",
+      "content": "何晏，以容貌白皙著称，此处用来比喻蝴蝶带粉的身体。"
+    },
+    {
+      "term": "傅粉",
+      "content": "敷粉、搽粉。“傅”是涂抹。"
+    },
+    {
+      "term": "韩寿",
+      "content": "古代人物，相关故事中有女子赠香之事，词中借来拟写蝴蝶逐香。"
+    },
+    {
+      "term": "轻狂",
+      "content": "轻盈活泼而任性放纵，含有亲昵调侃意味。"
+    },
+    {
+      "term": "腻",
+      "content": "细润柔美，形容雨后蝶翅的质感。"
+    },
+    {
+      "term": "烟光",
+      "content": "如烟雾般朦胧的光色。"
+    },
+    {
+      "term": "长是",
+      "content": "总是，常常。"
+    }
+  ],
+  "background": "这首咏蝶词以江南春日为场景，写斜阳、微雨中的双蝶活动。作者借何郎傅粉、韩寿偷香的典故，把蝴蝶写成爱美逐香的多情形象。词中小院、东墙只构成活动空间，不能据此确定具体居处、作年或人物关系。",
+  "appreciation": "开头“斜日一双双”先呈现成双飞舞的画面，随后以何郎写外貌、韩寿写心性，把蝶的粉翅与逐花习性转成富于人情的姿态。“天赋与轻狂”像一句含笑评语，定下调侃而喜爱的语调。下片“微雨后”改变光线和质感，“薄翅腻烟光”显出细润之美；“才伴”“又随”连续推进动作，写它们来去无定。结句“为花忙”点明全篇动力，也让轻巧物态带上多情意味。"
+}

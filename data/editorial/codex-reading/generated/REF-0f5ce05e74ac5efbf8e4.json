@@ -1,0 +1,62 @@
+{
+  "work_id": "REF-0f5ce05e74ac5efbf8e4",
+  "version_id": "REF-0f5ce05e74ac5efbf8e4:v1",
+  "title": "苦热",
+  "canonical_body_sha256": "9510175a4943b5dcc8ff1388971a3be26f00df3187ee1e03961b0576594285ec",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "58abf98b81a1578f1666853e9568ecad5f6bff7d7db10ba44de36767f10b4cb1",
+    "generated_at": "2026-10-25T09:37:00.424815+00:00",
+    "raw_result_sha256": "15b2f621111c52c62ce3d5cbc44b348531943b39ab257e29085fee682a375501",
+    "batch_run": "batch-00045-58abf98b81a1-5vgdshdc",
+    "original_sources": [
+      {
+        "title": "苦热·原文底本",
+        "url": "https://haitang.app/works/11579",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "重重屋瓦像鱼鳞排列，仿佛一条条火龙；太阳的车驾好像停住不动，身上的汗珠不断融流。",
+    "没有办法生出羽翼，飞到尘埃之外；坐着只觉得自己正在锅甑里面被蒸煮。",
+    "石涧中的寒泉只能在梦里想见，盛冰的壶与团扇也几乎都不起作用。",
+    "到了傍晚，暑热残存的威力仍然可怕；洗完澡出来，斜阳把整个郊野照得通红。"
+  ],
+  "annotations": [
+    {
+      "term": "鳞鳞",
+      "content": "像鱼鳞一样层层排列，形容屋瓦密集。"
+    },
+    {
+      "term": "日车",
+      "content": "神话中载着太阳运行的车，这里指太阳。"
+    },
+    {
+      "term": "羽翮",
+      "content": "羽毛和翅膀，这里指凭翼飞离。"
+    },
+    {
+      "term": "釜甑",
+      "content": "煮食的锅和蒸食的甑，借喻酷热如蒸煮的处境。"
+    },
+    {
+      "term": "冰壶",
+      "content": "盛冰消暑的壶。"
+    },
+    {
+      "term": "余威",
+      "content": "白日暑热到傍晚仍未消退的威力。"
+    }
+  ],
+  "background": "这首七言律诗围绕“苦热”写感受，从日间屋瓦灼热写到傍晚斜阳，穿插想飞离尘埃、梦见寒泉等念头。所写重点是酷暑中的身体经验与求凉不得的无奈。具体作年、作地及是否涉及某次旱情，正文均未交代，不能自行补入。",
+  "appreciation": "诗以“万瓦鳞鳞若火龙”把静止的屋顶写成灼人的庞然之物，“日车不动”又传出酷暑中时间难熬的感觉。中间两联不断设想脱身之法：生翼高飞做不到，石涧寒泉只在梦中，眼前冰壶团扇也近乎失效。“釜甑”把人体困在蒸炊之中，使热不只是天气描写，而成为压迫性的触觉。末联本应出现晚凉，却仍说“余威”可畏；浴后所见遍野斜红，将视觉重新染热，全诗遂在无处避暑的体验中收紧。"
+}

@@ -1,0 +1,63 @@
+{
+  "work_id": "SCH-104111b5e1f65a5c4864",
+  "version_id": "SCH-104111b5e1f65a5c4864:v1",
+  "title": "清平调（其二）",
+  "canonical_body_sha256": "c05b06c569ce9cab6d08c42842191f4d54afb0dffbc849df0205c0d8761fea3c",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "3eed71c12a30af2cbe943676efde09d885006665f1aa69991c492e052dd40d96",
+    "generated_at": "2026-10-25T08:16:34.570719+00:00",
+    "raw_result_sha256": "d5a8eda817b84e0f1129c973fa17e27a0274a6faa8e6cc206caef1c56969e591",
+    "original_sources": [
+      {
+        "title": "清平调（其二）·原文底本",
+        "url": "https://haitang.app/works/10693",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "她仿佛一枝鲜红娇艳的花，露珠凝聚着芳香；巫山神女云雨相会的故事，也只能让人徒然思慕断肠。",
+    "试问汉宫之中，谁能与她相像？可爱的赵飞燕，也还要倚仗一番新妆。"
+  ],
+  "annotations": [
+    {
+      "term": "红艳",
+      "content": "鲜红娇艳的花朵，这里借花形容美人的容貌。"
+    },
+    {
+      "term": "云雨巫山",
+      "content": "用巫山神女与楚王相会的传说，借神女之美映衬眼前人物。"
+    },
+    {
+      "term": "枉",
+      "content": "徒然、白白地。"
+    },
+    {
+      "term": "借问",
+      "content": "试问，用于引出下文的比较。"
+    },
+    {
+      "term": "可怜",
+      "content": "可爱、令人怜爱。"
+    },
+    {
+      "term": "飞燕",
+      "content": "赵飞燕，汉代以美貌著称的宫廷女子。"
+    },
+    {
+      "term": "倚",
+      "content": "依靠、凭借，这里说凭借新妆增添姿色。"
+    }
+  ],
+  "background": "《清平调（其二）》以七言绝句的形式咏叹宫廷美人，借带露红花、巫山神女与汉宫飞燕层层映衬。题目中的“调”带有歌辞性质。所给正文没有直接写明被赞美者姓名，也未交代作年和具体宴赏场景，背景说明应以文本可见的宫廷颂美语境为限。",
+  "appreciation": "首句不直接描摹面容，而以“一枝红艳”写鲜妍，以“露凝香”兼写润泽与芳香，让视觉与嗅觉相通。第二句引入巫山神女，却用“枉断肠”把传说中的美推到遥远处，反衬眼前人的可亲可赏。后两句再转入汉宫，以问句设起比较，末句让飞燕也须“倚新妆”。全诗从花到神女，再到历史美人，借连续映衬完成赞美，语气轻巧而意味浓丽。"
+}

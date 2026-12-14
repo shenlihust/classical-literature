@@ -1,0 +1,62 @@
+{
+  "work_id": "SCH-db239958d4107de60050",
+  "version_id": "SCH-db239958d4107de60050:v1",
+  "title": "上李邕",
+  "canonical_body_sha256": "ecd05ad3e4ab110cccf44944cbb33fa8b7bb4a369b7f81bab798b6bfa87e4b41",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "cc8245230530e09b81f54efa58f164f556b518ecd93b59872ed8ef23fa8ea0eb",
+    "generated_at": "2026-10-25T09:10:04.588359+00:00",
+    "raw_result_sha256": "97be1d15a1f569ccb13e902e0de07bbfe9087aa15f2b0808db8157884bfd1e59",
+    "batch_run": "batch-00026-cc8245230530-lnm0fwel",
+    "original_sources": [
+      {
+        "title": "上李邕·原文底本",
+        "url": "https://haitang.app/works/11390",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "大鹏有一天乘着大风飞起，沿着旋风直上九万里高空。",
+    "即使风停之后降落下来，它仍能掀动苍茫大海的海水。",
+    "世人见我常有不同流俗的言行，听到我的豪言壮语，都报以冷笑。",
+    "孔子尚且知道年轻后辈值得敬畏，大丈夫不可轻视年轻人。"
+  ],
+  "annotations": [
+    {
+      "term": "扶摇",
+      "content": "自下而上盘旋的暴风。"
+    },
+    {
+      "term": "假令",
+      "content": "假使，即使。"
+    },
+    {
+      "term": "簸却",
+      "content": "掀动、激荡。"
+    },
+    {
+      "term": "沧溟",
+      "content": "苍茫的大海。"
+    },
+    {
+      "term": "殊调",
+      "content": "不同于世俗的格调、言行。"
+    },
+    {
+      "term": "宣父",
+      "content": "对孔子的尊称。"
+    }
+  ],
+  "background": "题目中的“上”表示向李邕呈献诗作。诗中以大鹏自比，面对世人对豪言的冷笑，主张不可轻视年轻后辈，具有鲜明的自我申说意味。所给材料不足以确定呈诗时间、地点，以及作者与李邕交往的具体经过。",
+  "appreciation": "诗的前半以大鹏起势，“直上九万里”把志向写得高远，“风歇”后的掀海之力又说明才能并不完全依赖外在机遇。后半由寓象转为直言，揭出世人冷笑与自我抱负之间的冲突。末句借孔子敬畏后生的态度，向轻视年轻者提出劝诫。结构由自比到自辩，再到正面申说，语言昂扬，既有受到误解的激愤，也有不肯自轻的自信。"
+}

@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-11a3ddbff3fe5d115b03",
+  "version_id": "REF-11a3ddbff3fe5d115b03:v1",
+  "title": "梦泽",
+  "canonical_body_sha256": "e1f9bb00beb9619eb0822584b537f526c183b4ec32c026872f1e8dc639bb2f74",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "2313359f18ee99e1ce5a3d9120ca5daa6da555854d85cdf27fc0d34dc75a6da3",
+    "generated_at": "2026-10-25T09:41:10.298134+00:00",
+    "raw_result_sha256": "eab92d7600524b2985af7733da3dc8b85439451d3ad9556ba35e242578243419",
+    "batch_run": "batch-00047-2313359f18ee-de8vbbqb",
+    "original_sources": [
+      {
+        "title": "梦泽·原文底本",
+        "url": "https://haitang.app/works/87204",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "云梦泽上，凄厉的风吹动白茅；楚王使满城娇美的女子都断送了性命。",
+    "不知道她们纤瘦以后究竟能跳多少舞、唱多少歌，却为了细腰，白白削减了宫中供给的饭食。"
+  ],
+  "annotations": [
+    {
+      "term": "梦泽",
+      "content": "云梦泽，古代楚地的大泽，这里作为追怀楚事的背景。"
+    },
+    {
+      "term": "悲风",
+      "content": "带有凄厉、悲凉意味的风。"
+    },
+    {
+      "term": "满城娇",
+      "content": "满城美貌女子，诗中以夸张笔法写受楚王好尚之害的众多女子。"
+    },
+    {
+      "term": "宫厨",
+      "content": "宫中的厨房，这里借指宫廷供应的膳食。"
+    },
+    {
+      "term": "细腰",
+      "content": "纤细的腰身，这里关联楚王喜爱细腰而导致女子节食的故事。"
+    }
+  ],
+  "background": "这首诗借楚王好细腰的旧事展开讽刺。题目“梦泽”与白茅悲风构成楚地历史的想象空间，诗中重点在统治者的审美偏好如何伤害宫中女子。所给材料不能确定诗人是否亲临当地，也不足以落实具体作年或某一现实讽刺对象。",
+  "appreciation": "首句不直接议论，以“悲风”吹动“白茅”呈现荒寒之境，使历史悲剧先有可感的气氛。“葬尽”骤然加重语势，将君王一己好尚与众多女子的死亡连在一起。后两句转作冷峭的追问：“歌舞能多少”从实际功用上拆穿细腰之求，末句“虚减”则指出节食既徒劳又残酷。全诗由泽畔荒景进入宫中旧事，再以反问揭出荒谬，短短四句兼具悼惜与讽刺，感情沉痛而用语克制。"
+}

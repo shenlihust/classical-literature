@@ -1,0 +1,24 @@
+{
+  "author": "林升",
+  "id": "10239",
+  "url": "https://haitang.app/authors/10239",
+  "complete_page": true,
+  "reference_count": 1,
+  "reference_works": [
+    {
+      "title": "题临安邸",
+      "author": "林升",
+      "body": "山外青山楼外楼，西湖歌舞几时休？\n暖风熏得游人醉，直把杭州作汴州。",
+      "url": "https://haitang.app/works/11034",
+      "author_page": "https://haitang.app/authors/10239?page=1"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://haitang.app/authors/10239?page=1",
+      "page": 1,
+      "declared_total": 1,
+      "html_sha256": "968d2554753967fd3f9be0861de70ccd76b63b21279f29008ec7a0ce30d7689c"
+    }
+  ]
+}

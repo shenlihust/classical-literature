@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-15606e897c277ccc2232",
+  "version_id": "REF-15606e897c277ccc2232:v1",
+  "title": "一丛花",
+  "canonical_body_sha256": "3e928021ff9d2addb8a261da7fc3c82d933e0bee4c554aaa4e2cf178700e48c3",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "e92490ec6ddb1f20c27d38e1c52373323484aa7ab26ed94e879a00dcce47b2ef",
+    "generated_at": "2026-10-25T09:42:19.615402+00:00",
+    "raw_result_sha256": "26eaf344923a26dc04fd06253b1dcc3107aede08c468e43209d8e5524152c585",
+    "batch_run": "batch-00050-e92490ec6ddb-5d5e0amy",
+    "original_sources": [
+      {
+        "title": "一丛花·原文底本",
+        "url": "https://haitang.app/works/504866",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "往年今日的夜里，我见到师师，她的双颊被酒意染得红润。疏帘半卷，微弱的灯光之外，露气渐浓，烟雾在清凉的微风里袅袅浮动。她随意抛下簪子，任发髻散乱，依偎着我不肯起身，拭着眼泪唱起新词。",
+    "那相聚的佳期，谁料竟长久错过，不能如愿。愁绪暗暗像丝线一般缠绕。我想她应当在曼妙的舞蹈、清亮的歌声结束之后，又对着秋色叹息。只有当年照着画楼的明月，如今还照着分处两地、彼此相思的我们。"
+  ],
+  "annotations": [
+    {
+      "term": "年时",
+      "content": "往年，从前。"
+    },
+    {
+      "term": "师师",
+      "content": "词中所怀女子的称呼，仅据正文不能进一步确定其身份。"
+    },
+    {
+      "term": "凉飔",
+      "content": "清凉的微风。"
+    },
+    {
+      "term": "参差",
+      "content": "错失、不能相合，这里指相会之期长久未能实现。"
+    },
+    {
+      "term": "嗟咨",
+      "content": "叹息，感叹。"
+    },
+    {
+      "term": "画楼",
+      "content": "装饰华美的楼阁，这里承载着往日相会的记忆。"
+    }
+  ],
+  "background": "这首《一丛花》以往年同一夜的相会为追忆中心，上片描写师师饮酒、依偎与含泪唱词，下片转写如今久别与两地相思。正文有亲密而伤感的歌舞场景，但不能据女子称呼推定其确切身份，也无法确定具体作年、地点。",
+  "appreciation": "上片用酒红双颊、半卷疏帘和微灯凉风，构成亲近而略带寒意的夜景。人物由“偎人不起”写到“弹泪唱新词”，欢乐之中已经透出难舍。下片以短促的“佳期”顿住，随即转入“久参差”，把往日一夜的细密回忆推向漫长别离。词人再设想对方歌舞后的叹息，使思念越过自身。末尾明月连接“当时”与“两处”，以同一月色写出时间未改而人已分离的惆怅。"
+}

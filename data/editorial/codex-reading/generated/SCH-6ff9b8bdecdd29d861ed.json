@@ -1,0 +1,63 @@
+{
+  "work_id": "SCH-6ff9b8bdecdd29d861ed",
+  "version_id": "SCH-6ff9b8bdecdd29d861ed:v1",
+  "title": "卜算子·送鲍浩然之浙东",
+  "canonical_body_sha256": "98713a245e674acecc352973f73ed621aa58f5f8afdbf99b4cb3d4858fdadf40",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "7961b007ce938f6ca0e45f317d80241873c5cfedc516d859a62a9fbdde9fdc62",
+    "generated_at": "2026-10-25T08:47:14.700759+00:00",
+    "raw_result_sha256": "34e60151a8573bc3cf433471becb6cc25af55e07a23f4887bc5333a4337012cd",
+    "batch_run": "batch-00009-7961b007ce93-_49mx_ns",
+    "original_sources": [
+      {
+        "title": "卜算子·送鲍浩然之浙东·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "江水像美人横流的眼波，山峦像美人聚拢的眉峰。",
+    "要问远行的人将到哪里去？",
+    "到那山如秀眉、水如明眸，满含秀美情意的地方。",
+    "刚刚送走了春天，又要送你归去了。",
+    "你若到了江南，还能赶上尚未离去的春天，千万要同春天一起住下来。"
+  ],
+  "annotations": [
+    {
+      "term": "眼波",
+      "content": "流动的目光，这里用来比喻水流。"
+    },
+    {
+      "term": "眉峰",
+      "content": "眉毛隆起如峰的部位，这里用来比喻山峦。"
+    },
+    {
+      "term": "行人",
+      "content": "即将远行的人，指所送的友人。"
+    },
+    {
+      "term": "盈盈",
+      "content": "形容姿态美好、情意充盈，这里写山水的秀美。"
+    },
+    {
+      "term": "才始",
+      "content": "才刚刚。"
+    },
+    {
+      "term": "和春住",
+      "content": "与春天一同留下，把春天人格化，表达对友人旅途与归居的祝愿。"
+    }
+  ],
+  "background": "这首词以送鲍浩然前往浙东为题，正文写送春之后又送友人归去的情境。王观把目的地的山水描画成眉眼，又设想友人在江南追上春天，使送别与惜春交织。具体送别时间、地点及双方交游细节，材料未予说明。",
+  "appreciation": "上片将通常用来描写人的“眼波”“眉峰”移写山水，使友人将去之地带有亲切柔美的神情。接着自问自答，以“眉眼盈盈处”把山水与情意合在一起。下片“才始”“又”连续落笔，写送春、送人的双重怅惘，却没有停留在伤别。“千万和春住”把留不住春天的遗憾化为赠给友人的祝福，语气殷切而想象轻盈，使全词在惜别中保有明朗的情致。"
+}

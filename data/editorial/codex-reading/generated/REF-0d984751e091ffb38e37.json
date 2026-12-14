@@ -1,0 +1,59 @@
+{
+  "work_id": "REF-0d984751e091ffb38e37",
+  "version_id": "REF-0d984751e091ffb38e37:v1",
+  "title": "道德经（第十七章）",
+  "canonical_body_sha256": "9998afe5f0cc957d69aad6bb78f4508bae643a899dc5fd7c870358f847dd4059",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "6d003161dcfc3d6b243d8c1fee632a939b31f485784d3f0af0ddfecde5060f77",
+    "generated_at": "2026-10-25T09:34:47.916714+00:00",
+    "raw_result_sha256": "12f9207abb0e1ab0f75f10e29a2ceab1384730d62248690a3f58228f492fadd8",
+    "batch_run": "batch-00044-6d003161dcfc-1xelar69",
+    "original_sources": [
+      {
+        "title": "道德经（第十七章）·原文底本",
+        "url": "https://haitang.app/works/633668",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "最好的统治者，百姓几乎觉察不到他的存在；次一等的，百姓亲近他、赞美他；再次一等的，百姓害怕他；更下一等的，百姓轻侮他。统治者的诚信不足，就会招来百姓的不信任。最好的统治者从容自持，慎重而少发号令。等到功业完成、事情办成，百姓都说：“我们本来就是自然而然做到的。”"
+  ],
+  "annotations": [
+    {
+      "term": "太上",
+      "content": "最高的一等，这里指最理想的统治者或治理境界。"
+    },
+    {
+      "term": "亲誉之",
+      "content": "亲近他并赞美他。"
+    },
+    {
+      "term": "信不足",
+      "content": "统治者缺少足以取信于民的诚信。"
+    },
+    {
+      "term": "悠兮",
+      "content": "形容从容、安静而不急于干预的状态。"
+    },
+    {
+      "term": "贵言",
+      "content": "珍惜言语，指慎重发言、少下政令。"
+    },
+    {
+      "term": "我自然",
+      "content": "我们自己本来如此，强调百姓觉得事情出于自身，而非外力强制。"
+    }
+  ],
+  "background": "本章围绕统治者与百姓的关系展开，依次列出不觉其存在、亲近赞美、畏惧和轻侮几种治理效果，再以诚信、慎言与功成后的民众感受说明理想政治。它属于《道德经》以简短论断表达治道的篇章，材料没有交代具体写作情境。",
+  "appreciation": "篇首先用四个等级形成递降次序，衡量治理的尺度不是统治者声势大小，而是百姓如何感受他的存在。“亲誉”尚居其次，显示作者把不强加干预置于个人威望之上。中间“信不足”从结果转入原因，“贵言”则落实到施政态度。结尾不再由论者评判，而让百姓说“我自然”，以一句朴素自述呈现功业完成后的状态：事情已经办成，民众仍保有自己行动、自己成就的感受。"
+}

@@ -1,0 +1,3263 @@
+{
+  "id": "W16",
+  "title": "醉翁亭记",
+  "author_ids": [
+    "P09"
+  ],
+  "kind": "prose",
+  "form": "记",
+  "tune": null,
+  "status": "draft",
+  "revision": 2,
+  "script": "Hans",
+  "composition_date": null,
+  "version": {
+    "id": "W16-v1",
+    "primary_source_id": "SW16",
+    "supporting_source_ids": [],
+    "display_text": "环滁皆山也。其西南诸峰，林壑尤美。望之蔚然而深秀者，琅琊也。山行六七里，渐闻水声潺潺，而泻出于两峰之间者，酿泉也。峰回路转，有亭翼然临于泉上者，醉翁亭也。作亭者谁？山之僧曰智仙也。名之者谁？太守自谓也。太守与客来饮于此，饮少辄醉，而年又最高，故自号曰醉翁也。醉翁之意不在酒，在乎山水之间也。山水之乐，得之心而寓之酒也。\n若夫日出而林霏开，云归而岩穴暝，晦明变化者，山间之朝暮也。野芳发而幽香，佳木秀而繁阴，风霜高洁，水落而石出者，山间之四时也。朝而往，暮而归，四时之景不同，而乐亦无穷也。\n至于负者歌于途，行者休于树，前者呼，后者应，伛偻提携，往来而不绝者，滁人游也。临溪而渔，溪深而鱼肥；酿泉为酒，泉香而酒洌；山肴野蔌，杂然而前陈者，太守宴也。宴酣之乐，非丝非竹，射者中，弈者胜，觥筹交错，起坐而喧哗者，众宾欢也；苍颜白发，颓然乎其间者，太守醉也。\n已而夕阳在山，人影散乱，太守归而宾客从也。树林阴翳，鸣声上下，游人去而禽鸟乐也。然而禽鸟知山林之乐，而不知人之乐；人知从太守游而乐，而不知太守之乐其乐也。醉能同其乐，醒能述以文者，太守也。太守谓谁？庐陵欧阳修也。",
+    "transform_note": "简体转写，标点和段落按阅读结构整理。采用主底本已列异文酿泉，保留山僧曰智仙的曰；谿、懽、諠譁、脩规范为溪、欢、喧哗、修；按四段组织。让泉/酿泉是版本差异，不把网页编者评论直接当定论。智僊规范为智仙。",
+    "review_status": "needs_editor_review"
+  },
+  "segments": [
+    {
+      "id": "W16-v1-title",
+      "version_id": "W16-v1",
+      "parent_id": null,
+      "kind": "title",
+      "ordinal": 0,
+      "text": "醉翁亭记"
+    },
+    {
+      "id": "W16-v1-p1",
+      "version_id": "W16-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 1,
+      "text": "环滁皆山也。其西南诸峰，林壑尤美。望之蔚然而深秀者，琅琊也。山行六七里，渐闻水声潺潺，而泻出于两峰之间者，酿泉也。峰回路转，有亭翼然临于泉上者，醉翁亭也。作亭者谁？山之僧曰智仙也。名之者谁？太守自谓也。太守与客来饮于此，饮少辄醉，而年又最高，故自号曰醉翁也。醉翁之意不在酒，在乎山水之间也。山水之乐，得之心而寓之酒也。"
+    },
+    {
+      "id": "W16-v1-p1-s1",
+      "version_id": "W16-v1",
+      "parent_id": "W16-v1-p1",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "环滁皆山也。"
+    },
+    {
+      "id": "W16-v1-p1-s2",
+      "version_id": "W16-v1",
+      "parent_id": "W16-v1-p1",
+      "kind": "sentence",
+      "ordinal": 2,
+      "text": "其西南诸峰，林壑尤美。"
+    },
+    {
+      "id": "W16-v1-p1-s3",
+      "version_id": "W16-v1",
+      "parent_id": "W16-v1-p1",
+      "kind": "sentence",
+      "ordinal": 3,
+      "text": "望之蔚然而深秀者，琅琊也。"
+    },
+    {
+      "id": "W16-v1-p1-s4",
+      "version_id": "W16-v1",
+      "parent_id": "W16-v1-p1",
+      "kind": "sentence",
+      "ordinal": 4,
+      "text": "山行六七里，渐闻水声潺潺，而泻出于两峰之间者，酿泉也。"
+    },
+    {
+      "id": "W16-v1-p1-s5",
+      "version_id": "W16-v1",
+      "parent_id": "W16-v1-p1",
+      "kind": "sentence",
+      "ordinal": 5,
+      "text": "峰回路转，有亭翼然临于泉上者，醉翁亭也。"
+    },
+    {
+      "id": "W16-v1-p1-s6",
+      "version_id": "W16-v1",
+      "parent_id": "W16-v1-p1",
+      "kind": "sentence",
+      "ordinal": 6,
+      "text": "作亭者谁？"
+    },
+    {
+      "id": "W16-v1-p1-s7",
+      "version_id": "W16-v1",
+      "parent_id": "W16-v1-p1",
+      "kind": "sentence",
+      "ordinal": 7,
+      "text": "山之僧曰智仙也。"
+    },
+    {
+      "id": "W16-v1-p1-s8",
+      "version_id": "W16-v1",
+      "parent_id": "W16-v1-p1",
+      "kind": "sentence",
+      "ordinal": 8,
+      "text": "名之者谁？"
+    },
+    {
+      "id": "W16-v1-p1-s9",
+      "version_id": "W16-v1",
+      "parent_id": "W16-v1-p1",
+      "kind": "sentence",
+      "ordinal": 9,
+      "text": "太守自谓也。"
+    },
+    {
+      "id": "W16-v1-p1-s10",
+      "version_id": "W16-v1",
+      "parent_id": "W16-v1-p1",
+      "kind": "sentence",
+      "ordinal": 10,
+      "text": "太守与客来饮于此，饮少辄醉，而年又最高，故自号曰醉翁也。"
+    },
+    {
+      "id": "W16-v1-p1-s11",
+      "version_id": "W16-v1",
+      "parent_id": "W16-v1-p1",
+      "kind": "sentence",
+      "ordinal": 11,
+      "text": "醉翁之意不在酒，在乎山水之间也。"
+    },
+    {
+      "id": "W16-v1-p1-s12",
+      "version_id": "W16-v1",
+      "parent_id": "W16-v1-p1",
+      "kind": "sentence",
+      "ordinal": 12,
+      "text": "山水之乐，得之心而寓之酒也。"
+    },
+    {
+      "id": "W16-v1-p2",
+      "version_id": "W16-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 2,
+      "text": "若夫日出而林霏开，云归而岩穴暝，晦明变化者，山间之朝暮也。野芳发而幽香，佳木秀而繁阴，风霜高洁，水落而石出者，山间之四时也。朝而往，暮而归，四时之景不同，而乐亦无穷也。"
+    },
+    {
+      "id": "W16-v1-p2-s1",
+      "version_id": "W16-v1",
+      "parent_id": "W16-v1-p2",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "若夫日出而林霏开，云归而岩穴暝，晦明变化者，山间之朝暮也。"
+    },
+    {
+      "id": "W16-v1-p2-s2",
+      "version_id": "W16-v1",
+      "parent_id": "W16-v1-p2",
+      "kind": "sentence",
+      "ordinal": 2,
+      "text": "野芳发而幽香，佳木秀而繁阴，风霜高洁，水落而石出者，山间之四时也。"
+    },
+    {
+      "id": "W16-v1-p2-s3",
+      "version_id": "W16-v1",
+      "parent_id": "W16-v1-p2",
+      "kind": "sentence",
+      "ordinal": 3,
+      "text": "朝而往，暮而归，四时之景不同，而乐亦无穷也。"
+    },
+    {
+      "id": "W16-v1-p3",
+      "version_id": "W16-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 3,
+      "text": "至于负者歌于途，行者休于树，前者呼，后者应，伛偻提携，往来而不绝者，滁人游也。临溪而渔，溪深而鱼肥；酿泉为酒，泉香而酒洌；山肴野蔌，杂然而前陈者，太守宴也。宴酣之乐，非丝非竹，射者中，弈者胜，觥筹交错，起坐而喧哗者，众宾欢也；苍颜白发，颓然乎其间者，太守醉也。"
+    },
+    {
+      "id": "W16-v1-p3-s1",
+      "version_id": "W16-v1",
+      "parent_id": "W16-v1-p3",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "至于负者歌于途，行者休于树，前者呼，后者应，伛偻提携，往来而不绝者，滁人游也。"
+    },
+    {
+      "id": "W16-v1-p3-s2",
+      "version_id": "W16-v1",
+      "parent_id": "W16-v1-p3",
+      "kind": "sentence",
+      "ordinal": 2,
+      "text": "临溪而渔，溪深而鱼肥；酿泉为酒，泉香而酒洌；山肴野蔌，杂然而前陈者，太守宴也。"
+    },
+    {
+      "id": "W16-v1-p3-s3",
+      "version_id": "W16-v1",
+      "parent_id": "W16-v1-p3",
+      "kind": "sentence",
+      "ordinal": 3,
+      "text": "宴酣之乐，非丝非竹，射者中，弈者胜，觥筹交错，起坐而喧哗者，众宾欢也；苍颜白发，颓然乎其间者，太守醉也。"
+    },
+    {
+      "id": "W16-v1-p4",
+      "version_id": "W16-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 4,
+      "text": "已而夕阳在山，人影散乱，太守归而宾客从也。树林阴翳，鸣声上下，游人去而禽鸟乐也。然而禽鸟知山林之乐，而不知人之乐；人知从太守游而乐，而不知太守之乐其乐也。醉能同其乐，醒能述以文者，太守也。太守谓谁？庐陵欧阳修也。"
+    },
+    {
+      "id": "W16-v1-p4-s1",
+      "version_id": "W16-v1",
+      "parent_id": "W16-v1-p4",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "已而夕阳在山，人影散乱，太守归而宾客从也。"
+    },
+    {
+      "id": "W16-v1-p4-s2",
+      "version_id": "W16-v1",
+      "parent_id": "W16-v1-p4",
+      "kind": "sentence",
+      "ordinal": 2,
+      "text": "树林阴翳，鸣声上下，游人去而禽鸟乐也。"
+    },
+    {
+      "id": "W16-v1-p4-s3",
+      "version_id": "W16-v1",
+      "parent_id": "W16-v1-p4",
+      "kind": "sentence",
+      "ordinal": 3,
+      "text": "然而禽鸟知山林之乐，而不知人之乐；人知从太守游而乐，而不知太守之乐其乐也。"
+    },
+    {
+      "id": "W16-v1-p4-s4",
+      "version_id": "W16-v1",
+      "parent_id": "W16-v1-p4",
+      "kind": "sentence",
+      "ordinal": 4,
+      "text": "醉能同其乐，醒能述以文者，太守也。"
+    },
+    {
+      "id": "W16-v1-p4-s5",
+      "version_id": "W16-v1",
+      "parent_id": "W16-v1-p4",
+      "kind": "sentence",
+      "ordinal": 5,
+      "text": "太守谓谁？"
+    },
+    {
+      "id": "W16-v1-p4-s6",
+      "version_id": "W16-v1",
+      "parent_id": "W16-v1-p4",
+      "kind": "sentence",
+      "ordinal": 6,
+      "text": "庐陵欧阳修也。"
+    }
+  ],
+  "pronunciations": [
+    {
+      "segment_id": "W16-v1-title",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "ai_authored",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "醉",
+          "reading": "zuì"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "翁",
+          "reading": "wēng"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "亭",
+          "reading": "tíng"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "记",
+          "reading": "jì"
+        }
+      ]
+    },
+    {
+      "segment_id": "W16-v1-p1-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "环",
+          "reading": "huán"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "滁",
+          "reading": "chú"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "皆",
+          "reading": "jiē"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "山",
+          "reading": "shān"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "也",
+          "reading": "yě"
+        }
+      ]
+    },
+    {
+      "segment_id": "W16-v1-p1-s2",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "其",
+          "reading": "qí"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "西",
+          "reading": "xī"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "南",
+          "reading": "nán"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "诸",
+          "reading": "zhū"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "峰",
+          "reading": "fēng"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "林",
+          "reading": "lín"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "壑",
+          "reading": "hè"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "尤",
+          "reading": "yóu"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "美",
+          "reading": "měi"
+        }
+      ]
+    },
+    {
+      "segment_id": "W16-v1-p1-s3",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "望",
+          "reading": "wàng"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "蔚",
+          "reading": "wèi"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "然",
+          "reading": "rán"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "深",
+          "reading": "shēn"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "秀",
+          "reading": "xiù"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "者",
+          "reading": "zhě"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "琅",
+          "reading": "láng"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "琊",
+          "reading": "yá"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "也",
+          "reading": "yě"
+        }
+      ]
+    },
+    {
+      "segment_id": "W16-v1-p1-s4",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "山",
+          "reading": "shān"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "行",
+          "reading": "xíng"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "六",
+          "reading": "liù"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "七",
+          "reading": "qī"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "里",
+          "reading": "lǐ"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "渐",
+          "reading": "jiàn"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "闻",
+          "reading": "wén"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "水",
+          "reading": "shuǐ"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "声",
+          "reading": "shēng"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "潺",
+          "reading": "chán"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "潺",
+          "reading": "chán"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "泻",
+          "reading": "xiè"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "char": "出",
+          "reading": "chū"
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "char": "于",
+          "reading": "yú"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "char": "两",
+          "reading": "liǎng"
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "char": "峰",
+          "reading": "fēng"
+        },
+        {
+          "start": 19,
+          "end": 20,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 20,
+          "end": 21,
+          "char": "间",
+          "reading": "jiān"
+        },
+        {
+          "start": 21,
+          "end": 22,
+          "char": "者",
+          "reading": "zhě"
+        },
+        {
+          "start": 23,
+          "end": 24,
+          "char": "酿",
+          "reading": "niàng"
+        },
+        {
+          "start": 24,
+          "end": 25,
+          "char": "泉",
+          "reading": "quán"
+        },
+        {
+          "start": 25,
+          "end": 26,
+          "char": "也",
+          "reading": "yě"
+        }
+      ]
+    },
+    {
+      "segment_id": "W16-v1-p1-s5",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "峰",
+          "reading": "fēng"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "回",
+          "reading": "huí"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "路",
+          "reading": "lù"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "转",
+          "reading": "zhuǎn"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "有",
+          "reading": "yǒu"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "亭",
+          "reading": "tíng"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "翼",
+          "reading": "yì"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "然",
+          "reading": "rán"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "临",
+          "reading": "lín"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "于",
+          "reading": "yú"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "泉",
+          "reading": "quán"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "上",
+          "reading": "shàng"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "者",
+          "reading": "zhě"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "char": "醉",
+          "reading": "zuì"
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "char": "翁",
+          "reading": "wēng"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "char": "亭",
+          "reading": "tíng"
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "char": "也",
+          "reading": "yě"
+        }
+      ]
+    },
+    {
+      "segment_id": "W16-v1-p1-s6",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "作",
+          "reading": "zuò"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "亭",
+          "reading": "tíng"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "者",
+          "reading": "zhě"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "谁",
+          "reading": "shuí"
+        }
+      ]
+    },
+    {
+      "segment_id": "W16-v1-p1-s7",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "山",
+          "reading": "shān"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "僧",
+          "reading": "sēng"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "曰",
+          "reading": "yuē"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "智",
+          "reading": "zhì"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "仙",
+          "reading": "xiān"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "也",
+          "reading": "yě"
+        }
+      ]
+    },
+    {
+      "segment_id": "W16-v1-p1-s8",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "名",
+          "reading": "míng"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "者",
+          "reading": "zhě"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "谁",
+          "reading": "shuí"
+        }
+      ]
+    },
+    {
+      "segment_id": "W16-v1-p1-s9",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "太",
+          "reading": "tài"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "守",
+          "reading": "shǒu"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "自",
+          "reading": "zì"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "谓",
+          "reading": "wèi"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "也",
+          "reading": "yě"
+        }
+      ]
+    },
+    {
+      "segment_id": "W16-v1-p1-s10",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "太",
+          "reading": "tài"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "守",
+          "reading": "shǒu"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "与",
+          "reading": "yǔ"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "客",
+          "reading": "kè"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "来",
+          "reading": "lái"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "饮",
+          "reading": "yǐn"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "于",
+          "reading": "yú"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "此",
+          "reading": "cǐ"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "饮",
+          "reading": "yǐn"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "少",
+          "reading": "shǎo"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "辄",
+          "reading": "zhé"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "醉",
+          "reading": "zuì"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "char": "年",
+          "reading": "nián"
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "char": "又",
+          "reading": "yòu"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "char": "最",
+          "reading": "zuì"
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "char": "高",
+          "reading": "gāo"
+        },
+        {
+          "start": 20,
+          "end": 21,
+          "char": "故",
+          "reading": "gù"
+        },
+        {
+          "start": 21,
+          "end": 22,
+          "char": "自",
+          "reading": "zì"
+        },
+        {
+          "start": 22,
+          "end": 23,
+          "char": "号",
+          "reading": "hào"
+        },
+        {
+          "start": 23,
+          "end": 24,
+          "char": "曰",
+          "reading": "yuē"
+        },
+        {
+          "start": 24,
+          "end": 25,
+          "char": "醉",
+          "reading": "zuì"
+        },
+        {
+          "start": 25,
+          "end": 26,
+          "char": "翁",
+          "reading": "wēng"
+        },
+        {
+          "start": 26,
+          "end": 27,
+          "char": "也",
+          "reading": "yě"
+        }
+      ]
+    },
+    {
+      "segment_id": "W16-v1-p1-s11",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "醉",
+          "reading": "zuì"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "翁",
+          "reading": "wēng"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "意",
+          "reading": "yì"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "不",
+          "reading": "bù"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "在",
+          "reading": "zài"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "酒",
+          "reading": "jiǔ"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "在",
+          "reading": "zài"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "乎",
+          "reading": "hū"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "山",
+          "reading": "shān"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "水",
+          "reading": "shuǐ"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "间",
+          "reading": "jiān"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "也",
+          "reading": "yě"
+        }
+      ]
+    },
+    {
+      "segment_id": "W16-v1-p1-s12",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "山",
+          "reading": "shān"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "水",
+          "reading": "shuǐ"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "乐",
+          "reading": "lè"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "得",
+          "reading": "dé"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "心",
+          "reading": "xīn"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "寓",
+          "reading": "yù"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "酒",
+          "reading": "jiǔ"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "也",
+          "reading": "yě"
+        }
+      ]
+    },
+    {
+      "segment_id": "W16-v1-p2-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "若",
+          "reading": "ruò"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "夫",
+          "reading": "fú"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "日",
+          "reading": "rì"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "出",
+          "reading": "chū"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "林",
+          "reading": "lín"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "霏",
+          "reading": "fēi"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "开",
+          "reading": "kāi"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "云",
+          "reading": "yún"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "归",
+          "reading": "guī"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "岩",
+          "reading": "yán"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "穴",
+          "reading": "xué"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "暝",
+          "reading": "míng"
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "char": "晦",
+          "reading": "huì"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "char": "明",
+          "reading": "míng"
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "char": "变",
+          "reading": "biàn"
+        },
+        {
+          "start": 19,
+          "end": 20,
+          "char": "化",
+          "reading": "huà"
+        },
+        {
+          "start": 20,
+          "end": 21,
+          "char": "者",
+          "reading": "zhě"
+        },
+        {
+          "start": 22,
+          "end": 23,
+          "char": "山",
+          "reading": "shān"
+        },
+        {
+          "start": 23,
+          "end": 24,
+          "char": "间",
+          "reading": "jiān"
+        },
+        {
+          "start": 24,
+          "end": 25,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 25,
+          "end": 26,
+          "char": "朝",
+          "reading": "zhāo"
+        },
+        {
+          "start": 26,
+          "end": 27,
+          "char": "暮",
+          "reading": "mù"
+        },
+        {
+          "start": 27,
+          "end": 28,
+          "char": "也",
+          "reading": "yě"
+        }
+      ]
+    },
+    {
+      "segment_id": "W16-v1-p2-s2",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "野",
+          "reading": "yě"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "芳",
+          "reading": "fāng"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "发",
+          "reading": "fā"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "幽",
+          "reading": "yōu"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "香",
+          "reading": "xiāng"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "佳",
+          "reading": "jiā"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "木",
+          "reading": "mù"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "秀",
+          "reading": "xiù"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "繁",
+          "reading": "fán"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "阴",
+          "reading": "yīn"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "风",
+          "reading": "fēng"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "char": "霜",
+          "reading": "shuāng"
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "char": "高",
+          "reading": "gāo"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "char": "洁",
+          "reading": "jié"
+        },
+        {
+          "start": 19,
+          "end": 20,
+          "char": "水",
+          "reading": "shuǐ"
+        },
+        {
+          "start": 20,
+          "end": 21,
+          "char": "落",
+          "reading": "luò"
+        },
+        {
+          "start": 21,
+          "end": 22,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 22,
+          "end": 23,
+          "char": "石",
+          "reading": "shí"
+        },
+        {
+          "start": 23,
+          "end": 24,
+          "char": "出",
+          "reading": "chū"
+        },
+        {
+          "start": 24,
+          "end": 25,
+          "char": "者",
+          "reading": "zhě"
+        },
+        {
+          "start": 26,
+          "end": 27,
+          "char": "山",
+          "reading": "shān"
+        },
+        {
+          "start": 27,
+          "end": 28,
+          "char": "间",
+          "reading": "jiān"
+        },
+        {
+          "start": 28,
+          "end": 29,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 29,
+          "end": 30,
+          "char": "四",
+          "reading": "sì"
+        },
+        {
+          "start": 30,
+          "end": 31,
+          "char": "时",
+          "reading": "shí"
+        },
+        {
+          "start": 31,
+          "end": 32,
+          "char": "也",
+          "reading": "yě"
+        }
+      ]
+    },
+    {
+      "segment_id": "W16-v1-p2-s3",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "朝",
+          "reading": "zhāo"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "往",
+          "reading": "wǎng"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "暮",
+          "reading": "mù"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "归",
+          "reading": "guī"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "四",
+          "reading": "sì"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "时",
+          "reading": "shí"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "景",
+          "reading": "jǐng"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "不",
+          "reading": "bù"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "同",
+          "reading": "tóng"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "char": "乐",
+          "reading": "lè"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "char": "亦",
+          "reading": "yì"
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "char": "无",
+          "reading": "wú"
+        },
+        {
+          "start": 19,
+          "end": 20,
+          "char": "穷",
+          "reading": "qióng"
+        },
+        {
+          "start": 20,
+          "end": 21,
+          "char": "也",
+          "reading": "yě"
+        }
+      ]
+    },
+    {
+      "segment_id": "W16-v1-p3-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "至",
+          "reading": "zhì"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "于",
+          "reading": "yú"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "负",
+          "reading": "fù"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "者",
+          "reading": "zhě"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "歌",
+          "reading": "gē"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "于",
+          "reading": "yú"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "途",
+          "reading": "tú"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "行",
+          "reading": "xíng"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "者",
+          "reading": "zhě"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "休",
+          "reading": "xiū"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "于",
+          "reading": "yú"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "树",
+          "reading": "shù"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "前",
+          "reading": "qián"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "char": "者",
+          "reading": "zhě"
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "char": "呼",
+          "reading": "hū"
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "char": "后",
+          "reading": "hòu"
+        },
+        {
+          "start": 19,
+          "end": 20,
+          "char": "者",
+          "reading": "zhě"
+        },
+        {
+          "start": 20,
+          "end": 21,
+          "char": "应",
+          "reading": "yìng"
+        },
+        {
+          "start": 22,
+          "end": 23,
+          "char": "伛",
+          "reading": "yǔ"
+        },
+        {
+          "start": 23,
+          "end": 24,
+          "char": "偻",
+          "reading": "lǚ"
+        },
+        {
+          "start": 24,
+          "end": 25,
+          "char": "提",
+          "reading": "tí"
+        },
+        {
+          "start": 25,
+          "end": 26,
+          "char": "携",
+          "reading": "xié"
+        },
+        {
+          "start": 27,
+          "end": 28,
+          "char": "往",
+          "reading": "wǎng"
+        },
+        {
+          "start": 28,
+          "end": 29,
+          "char": "来",
+          "reading": "lái"
+        },
+        {
+          "start": 29,
+          "end": 30,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 30,
+          "end": 31,
+          "char": "不",
+          "reading": "bù"
+        },
+        {
+          "start": 31,
+          "end": 32,
+          "char": "绝",
+          "reading": "jué"
+        },
+        {
+          "start": 32,
+          "end": 33,
+          "char": "者",
+          "reading": "zhě"
+        },
+        {
+          "start": 34,
+          "end": 35,
+          "char": "滁",
+          "reading": "chú"
+        },
+        {
+          "start": 35,
+          "end": 36,
+          "char": "人",
+          "reading": "rén"
+        },
+        {
+          "start": 36,
+          "end": 37,
+          "char": "游",
+          "reading": "yóu"
+        },
+        {
+          "start": 37,
+          "end": 38,
+          "char": "也",
+          "reading": "yě"
+        }
+      ]
+    },
+    {
+      "segment_id": "W16-v1-p3-s2",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "临",
+          "reading": "lín"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "溪",
+          "reading": "xī"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "渔",
+          "reading": "yú"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "溪",
+          "reading": "xī"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "深",
+          "reading": "shēn"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "鱼",
+          "reading": "yú"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "肥",
+          "reading": "féi"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "酿",
+          "reading": "niàng"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "泉",
+          "reading": "quán"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "为",
+          "reading": "wéi"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "酒",
+          "reading": "jiǔ"
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "char": "泉",
+          "reading": "quán"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "char": "香",
+          "reading": "xiāng"
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 19,
+          "end": 20,
+          "char": "酒",
+          "reading": "jiǔ"
+        },
+        {
+          "start": 20,
+          "end": 21,
+          "char": "洌",
+          "reading": "liè"
+        },
+        {
+          "start": 22,
+          "end": 23,
+          "char": "山",
+          "reading": "shān"
+        },
+        {
+          "start": 23,
+          "end": 24,
+          "char": "肴",
+          "reading": "yáo"
+        },
+        {
+          "start": 24,
+          "end": 25,
+          "char": "野",
+          "reading": "yě"
+        },
+        {
+          "start": 25,
+          "end": 26,
+          "char": "蔌",
+          "reading": "sù"
+        },
+        {
+          "start": 27,
+          "end": 28,
+          "char": "杂",
+          "reading": "zá"
+        },
+        {
+          "start": 28,
+          "end": 29,
+          "char": "然",
+          "reading": "rán"
+        },
+        {
+          "start": 29,
+          "end": 30,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 30,
+          "end": 31,
+          "char": "前",
+          "reading": "qián"
+        },
+        {
+          "start": 31,
+          "end": 32,
+          "char": "陈",
+          "reading": "chén"
+        },
+        {
+          "start": 32,
+          "end": 33,
+          "char": "者",
+          "reading": "zhě"
+        },
+        {
+          "start": 34,
+          "end": 35,
+          "char": "太",
+          "reading": "tài"
+        },
+        {
+          "start": 35,
+          "end": 36,
+          "char": "守",
+          "reading": "shǒu"
+        },
+        {
+          "start": 36,
+          "end": 37,
+          "char": "宴",
+          "reading": "yàn"
+        },
+        {
+          "start": 37,
+          "end": 38,
+          "char": "也",
+          "reading": "yě"
+        }
+      ]
+    },
+    {
+      "segment_id": "W16-v1-p3-s3",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "宴",
+          "reading": "yàn"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "酣",
+          "reading": "hān"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "乐",
+          "reading": "lè"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "非",
+          "reading": "fēi"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "丝",
+          "reading": "sī"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "非",
+          "reading": "fēi"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "竹",
+          "reading": "zhú"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "射",
+          "reading": "shè"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "者",
+          "reading": "zhě"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "中",
+          "reading": "zhòng"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "弈",
+          "reading": "yì"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "char": "者",
+          "reading": "zhě"
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "char": "胜",
+          "reading": "shèng"
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "char": "觥",
+          "reading": "gōng"
+        },
+        {
+          "start": 19,
+          "end": 20,
+          "char": "筹",
+          "reading": "chóu"
+        },
+        {
+          "start": 20,
+          "end": 21,
+          "char": "交",
+          "reading": "jiāo"
+        },
+        {
+          "start": 21,
+          "end": 22,
+          "char": "错",
+          "reading": "cuò"
+        },
+        {
+          "start": 23,
+          "end": 24,
+          "char": "起",
+          "reading": "qǐ"
+        },
+        {
+          "start": 24,
+          "end": 25,
+          "char": "坐",
+          "reading": "zuò"
+        },
+        {
+          "start": 25,
+          "end": 26,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 26,
+          "end": 27,
+          "char": "喧",
+          "reading": "xuān"
+        },
+        {
+          "start": 27,
+          "end": 28,
+          "char": "哗",
+          "reading": "huá"
+        },
+        {
+          "start": 28,
+          "end": 29,
+          "char": "者",
+          "reading": "zhě"
+        },
+        {
+          "start": 30,
+          "end": 31,
+          "char": "众",
+          "reading": "zhòng"
+        },
+        {
+          "start": 31,
+          "end": 32,
+          "char": "宾",
+          "reading": "bīn"
+        },
+        {
+          "start": 32,
+          "end": 33,
+          "char": "欢",
+          "reading": "huān"
+        },
+        {
+          "start": 33,
+          "end": 34,
+          "char": "也",
+          "reading": "yě"
+        },
+        {
+          "start": 35,
+          "end": 36,
+          "char": "苍",
+          "reading": "cāng"
+        },
+        {
+          "start": 36,
+          "end": 37,
+          "char": "颜",
+          "reading": "yán"
+        },
+        {
+          "start": 37,
+          "end": 38,
+          "char": "白",
+          "reading": "bái"
+        },
+        {
+          "start": 38,
+          "end": 39,
+          "char": "发",
+          "reading": "fà"
+        },
+        {
+          "start": 40,
+          "end": 41,
+          "char": "颓",
+          "reading": "tuí"
+        },
+        {
+          "start": 41,
+          "end": 42,
+          "char": "然",
+          "reading": "rán"
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "char": "乎",
+          "reading": "hū"
+        },
+        {
+          "start": 43,
+          "end": 44,
+          "char": "其",
+          "reading": "qí"
+        },
+        {
+          "start": 44,
+          "end": 45,
+          "char": "间",
+          "reading": "jiān"
+        },
+        {
+          "start": 45,
+          "end": 46,
+          "char": "者",
+          "reading": "zhě"
+        },
+        {
+          "start": 47,
+          "end": 48,
+          "char": "太",
+          "reading": "tài"
+        },
+        {
+          "start": 48,
+          "end": 49,
+          "char": "守",
+          "reading": "shǒu"
+        },
+        {
+          "start": 49,
+          "end": 50,
+          "char": "醉",
+          "reading": "zuì"
+        },
+        {
+          "start": 50,
+          "end": 51,
+          "char": "也",
+          "reading": "yě"
+        }
+      ]
+    },
+    {
+      "segment_id": "W16-v1-p4-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "已",
+          "reading": "yǐ"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "夕",
+          "reading": "xī"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "阳",
+          "reading": "yáng"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "在",
+          "reading": "zài"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "山",
+          "reading": "shān"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "人",
+          "reading": "rén"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "影",
+          "reading": "yǐng"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "散",
+          "reading": "sǎn"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "乱",
+          "reading": "luàn"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "太",
+          "reading": "tài"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "守",
+          "reading": "shǒu"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "归",
+          "reading": "guī"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "char": "宾",
+          "reading": "bīn"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "char": "客",
+          "reading": "kè"
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "char": "从",
+          "reading": "cóng"
+        },
+        {
+          "start": 19,
+          "end": 20,
+          "char": "也",
+          "reading": "yě"
+        }
+      ]
+    },
+    {
+      "segment_id": "W16-v1-p4-s2",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "树",
+          "reading": "shù"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "林",
+          "reading": "lín"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "阴",
+          "reading": "yīn"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "翳",
+          "reading": "yì"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "鸣",
+          "reading": "míng"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "声",
+          "reading": "shēng"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "上",
+          "reading": "shàng"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "下",
+          "reading": "xià"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "游",
+          "reading": "yóu"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "人",
+          "reading": "rén"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "去",
+          "reading": "qù"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "禽",
+          "reading": "qín"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "char": "鸟",
+          "reading": "niǎo"
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "char": "乐",
+          "reading": "lè"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "char": "也",
+          "reading": "yě"
+        }
+      ]
+    },
+    {
+      "segment_id": "W16-v1-p4-s3",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "然",
+          "reading": "rán"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "禽",
+          "reading": "qín"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "鸟",
+          "reading": "niǎo"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "知",
+          "reading": "zhī"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "山",
+          "reading": "shān"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "林",
+          "reading": "lín"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "乐",
+          "reading": "lè"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "不",
+          "reading": "bù"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "知",
+          "reading": "zhī"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "人",
+          "reading": "rén"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "char": "乐",
+          "reading": "lè"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "char": "人",
+          "reading": "rén"
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "char": "知",
+          "reading": "zhī"
+        },
+        {
+          "start": 19,
+          "end": 20,
+          "char": "从",
+          "reading": "cóng"
+        },
+        {
+          "start": 20,
+          "end": 21,
+          "char": "太",
+          "reading": "tài"
+        },
+        {
+          "start": 21,
+          "end": 22,
+          "char": "守",
+          "reading": "shǒu"
+        },
+        {
+          "start": 22,
+          "end": 23,
+          "char": "游",
+          "reading": "yóu"
+        },
+        {
+          "start": 23,
+          "end": 24,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 24,
+          "end": 25,
+          "char": "乐",
+          "reading": "lè"
+        },
+        {
+          "start": 26,
+          "end": 27,
+          "char": "而",
+          "reading": "ér"
+        },
+        {
+          "start": 27,
+          "end": 28,
+          "char": "不",
+          "reading": "bù"
+        },
+        {
+          "start": 28,
+          "end": 29,
+          "char": "知",
+          "reading": "zhī"
+        },
+        {
+          "start": 29,
+          "end": 30,
+          "char": "太",
+          "reading": "tài"
+        },
+        {
+          "start": 30,
+          "end": 31,
+          "char": "守",
+          "reading": "shǒu"
+        },
+        {
+          "start": 31,
+          "end": 32,
+          "char": "之",
+          "reading": "zhī"
+        },
+        {
+          "start": 32,
+          "end": 33,
+          "char": "乐",
+          "reading": "lè"
+        },
+        {
+          "start": 33,
+          "end": 34,
+          "char": "其",
+          "reading": "qí"
+        },
+        {
+          "start": 34,
+          "end": 35,
+          "char": "乐",
+          "reading": "lè"
+        },
+        {
+          "start": 35,
+          "end": 36,
+          "char": "也",
+          "reading": "yě"
+        }
+      ]
+    },
+    {
+      "segment_id": "W16-v1-p4-s4",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "醉",
+          "reading": "zuì"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "能",
+          "reading": "néng"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "同",
+          "reading": "tóng"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "其",
+          "reading": "qí"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "乐",
+          "reading": "lè"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "醒",
+          "reading": "xǐng"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "能",
+          "reading": "néng"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "述",
+          "reading": "shù"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "以",
+          "reading": "yǐ"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "文",
+          "reading": "wén"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "者",
+          "reading": "zhě"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "太",
+          "reading": "tài"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "守",
+          "reading": "shǒu"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "char": "也",
+          "reading": "yě"
+        }
+      ]
+    },
+    {
+      "segment_id": "W16-v1-p4-s5",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "太",
+          "reading": "tài"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "守",
+          "reading": "shǒu"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "谓",
+          "reading": "wèi"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "谁",
+          "reading": "shuí"
+        }
+      ]
+    },
+    {
+      "segment_id": "W16-v1-p4-s6",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "庐",
+          "reading": "lú"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "陵",
+          "reading": "líng"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "欧",
+          "reading": "ōu"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "阳",
+          "reading": "yáng"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "修",
+          "reading": "xiū"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "也",
+          "reading": "yě"
+        }
+      ]
+    }
+  ],
+  "teaching": [
+    {
+      "id": "W16-v1-tr1",
+      "kind": "translation",
+      "content": "滁州四周都是山，西南面的山峰，树林山谷尤其优美。远望树木繁茂、幽深秀丽的，是琅琊山。沿山路走六七里，渐渐听到潺潺水声，从两峰间倾泻而下的，是酿泉。山势回环，路也跟着转弯，有座亭子像鸟张开翅膀一样高踞泉上，就是醉翁亭。建亭的是谁？是山中的僧人智仙。为亭子取名的是谁？是太守用自己的别号命名。太守和客人来这里喝酒，喝得少就醉，年纪又最大，所以自称醉翁。醉翁的心意不在酒上，而在山水之间；欣赏山水的乐趣，领会在心里，又寄托在饮酒上。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W16-v1-p1-s1",
+          "start": 0,
+          "end": 6
+        },
+        {
+          "segment_id": "W16-v1-p1-s2",
+          "start": 0,
+          "end": 11
+        },
+        {
+          "segment_id": "W16-v1-p1-s3",
+          "start": 0,
+          "end": 13
+        },
+        {
+          "segment_id": "W16-v1-p1-s4",
+          "start": 0,
+          "end": 27
+        },
+        {
+          "segment_id": "W16-v1-p1-s5",
+          "start": 0,
+          "end": 20
+        },
+        {
+          "segment_id": "W16-v1-p1-s6",
+          "start": 0,
+          "end": 5
+        },
+        {
+          "segment_id": "W16-v1-p1-s7",
+          "start": 0,
+          "end": 8
+        },
+        {
+          "segment_id": "W16-v1-p1-s8",
+          "start": 0,
+          "end": 5
+        },
+        {
+          "segment_id": "W16-v1-p1-s9",
+          "start": 0,
+          "end": 6
+        },
+        {
+          "segment_id": "W16-v1-p1-s10",
+          "start": 0,
+          "end": 28
+        },
+        {
+          "segment_id": "W16-v1-p1-s11",
+          "start": 0,
+          "end": 16
+        },
+        {
+          "segment_id": "W16-v1-p1-s12",
+          "start": 0,
+          "end": 14
+        }
+      ]
+    },
+    {
+      "id": "W16-v1-tr2",
+      "kind": "translation",
+      "content": "太阳出来，林间雾气散去；云气聚拢，山谷岩洞便昏暗了。这明暗的变化，就是山间的早晚。野花开放，散着幽香；好树繁茂，形成浓荫；秋天高爽，霜色洁白；冬天水位降低，石头显露。这就是山中的四季。早晨前往，傍晚归来，四季景物不同，游赏的快乐也没有穷尽。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W16-v1-p2-s1",
+          "start": 0,
+          "end": 29
+        },
+        {
+          "segment_id": "W16-v1-p2-s2",
+          "start": 0,
+          "end": 33
+        },
+        {
+          "segment_id": "W16-v1-p2-s3",
+          "start": 0,
+          "end": 22
+        }
+      ]
+    },
+    {
+      "id": "W16-v1-tr3",
+      "kind": "translation",
+      "content": "背东西的人在路上唱歌，行路的人在树下休息，前面的人呼喊，后面的人应答，老人弯着腰，孩子由人牵着，来来往往不断，这是滁州百姓在游玩。到溪边捕鱼，溪深鱼肥；用酿泉酿酒，泉水清香，酒味清冽；山间野味与蔬菜杂陈面前，这是太守设宴。宴饮尽兴的快乐不靠管弦音乐：投壶的人投中，下棋的人取胜，酒杯酒筹交错，人们时起时坐，欢声不断，这是宾客在欢乐。面容苍老、头发花白，醉倒在众人中间的，是太守。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W16-v1-p3-s1",
+          "start": 0,
+          "end": 39
+        },
+        {
+          "segment_id": "W16-v1-p3-s2",
+          "start": 0,
+          "end": 39
+        },
+        {
+          "segment_id": "W16-v1-p3-s3",
+          "start": 0,
+          "end": 52
+        }
+      ]
+    },
+    {
+      "id": "W16-v1-tr4",
+      "kind": "translation",
+      "content": "不久夕阳落到山边，人影散乱，太守回去，宾客跟随。树林浓荫遮蔽，鸟鸣上下相应，游人离开后，禽鸟欢快起来。可是禽鸟懂得山林之乐，却不懂人的快乐；人们知道跟随太守游玩的乐趣，却不知道太守以众人的快乐为快乐。醉时能与大家同乐，醒来又能写文章记述的人，就是太守。太守是谁？是庐陵欧阳修。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W16-v1-p4-s1",
+          "start": 0,
+          "end": 21
+        },
+        {
+          "segment_id": "W16-v1-p4-s2",
+          "start": 0,
+          "end": 19
+        },
+        {
+          "segment_id": "W16-v1-p4-s3",
+          "start": 0,
+          "end": 37
+        },
+        {
+          "segment_id": "W16-v1-p4-s4",
+          "start": 0,
+          "end": 17
+        },
+        {
+          "segment_id": "W16-v1-p4-s5",
+          "start": 0,
+          "end": 5
+        },
+        {
+          "segment_id": "W16-v1-p4-s6",
+          "start": 0,
+          "end": 7
+        }
+      ]
+    },
+    {
+      "id": "W16-v1-note1",
+      "kind": "annotation",
+      "term": "环滁",
+      "content": "环绕滁州。滁读chú。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W16-v1-p1-s1",
+          "start": 0,
+          "end": 2
+        }
+      ]
+    },
+    {
+      "id": "W16-v1-note2",
+      "kind": "annotation",
+      "term": "蔚然",
+      "content": "草木繁盛的样子，蔚读wèi。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W16-v1-p1-s3",
+          "start": 2,
+          "end": 4
+        }
+      ]
+    },
+    {
+      "id": "W16-v1-note3",
+      "kind": "annotation",
+      "term": "翼然",
+      "content": "像鸟张开翅膀一样。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W16-v1-p1-s5",
+          "start": 7,
+          "end": 9
+        }
+      ]
+    },
+    {
+      "id": "W16-v1-note4",
+      "kind": "annotation",
+      "term": "意",
+      "content": "心意、意趣。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W16-v1-p1-s11",
+          "start": 3,
+          "end": 4
+        }
+      ]
+    },
+    {
+      "id": "W16-v1-note5",
+      "kind": "annotation",
+      "term": "伛偻",
+      "content": "弯腰曲背，这里指老人，读yǔ lǚ。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W16-v1-p3-s1",
+          "start": 22,
+          "end": 24
+        }
+      ]
+    },
+    {
+      "id": "W16-v1-note6",
+      "kind": "annotation",
+      "term": "野蔌",
+      "content": "野菜，蔌读sù。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W16-v1-p3-s2",
+          "start": 24,
+          "end": 26
+        }
+      ]
+    },
+    {
+      "id": "W16-v1-note7",
+      "kind": "annotation",
+      "term": "觥筹",
+      "content": "酒杯与酒筹，觥读gōng。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W16-v1-p3-s3",
+          "start": 18,
+          "end": 20
+        }
+      ]
+    },
+    {
+      "id": "W16-v1-note8",
+      "kind": "annotation",
+      "term": "乐其乐",
+      "content": "以他们的快乐为快乐，两个乐都读lè。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W16-v1-p4-s3",
+          "start": 32,
+          "end": 35
+        }
+      ]
+    },
+    {
+      "id": "W16-v1-guide",
+      "kind": "guide",
+      "content": "全文由山水写到宴游，再写到太守与民同乐。反复出现的“也”字让叙述从容回环；最后才揭示太守姓名，使叙述者与文章中的醉翁合为一人。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W16-v1-p1",
+          "start": 0,
+          "end": 159
+        },
+        {
+          "segment_id": "W16-v1-p2",
+          "start": 0,
+          "end": 84
+        },
+        {
+          "segment_id": "W16-v1-p3",
+          "start": 0,
+          "end": 130
+        },
+        {
+          "segment_id": "W16-v1-p4",
+          "start": 0,
+          "end": 106
+        }
+      ]
+    },
+    {
+      "id": "W16-v1-background",
+      "kind": "background",
+      "content": "《醉翁亭记》产生于欧阳修贬任滁州期间，通常系于1046年；部分网页将1045年到任与成文时间混写，本项目采用常见系年并保留资料差异。庆历政治风波使他离开朝廷，地方山水与百姓生活则成为重新安顿身心的重要部分。\n\n醉翁亭位于滁州琅琊山一带。文中的太守就是欧阳修，他既是游赏者，也是地方官。了解这重身份，才能明白文章为什么从山水和饮酒，逐步转向百姓、宾客及与民同乐。",
+      "method": "ai_synthesized_from_chinese_references",
+      "status": "draft",
+      "source_ids": [
+        "EW16",
+        "EW16B",
+        "EP09B"
+      ],
+      "anchors": [
+        {
+          "segment_id": "W16-v1-title",
+          "start": 0,
+          "end": 4
+        }
+      ]
+    },
+    {
+      "id": "W16-v1-appreciation",
+      "kind": "appreciation",
+      "content": "开篇像引导读者沿路进入山中：由环滁的群山到琅琊，再到泉水和亭子，范围逐步缩小。亭的位置并非孤立介绍，而在行进中显现。醉翁之意不在酒随即点题，告诉读者饮酒只是表层动作，真正需要追踪的是乐从何来。\n\n第二层把时间展开为朝暮与四季，山水之乐因此不是一次偶然的好天气，而是可以反复经历的生活。随后写滁人游、太守宴、众宾欢、太守醉，人物逐渐增多；百姓负者歌、行者休的场面，使山水空间成为共同生活的空间。\n\n文章末尾区分禽鸟之乐、游人之乐与太守之乐。太守并不只是比别人多知道一点，而在享受中看见他人的快乐，并能把这种经验写成文章。醉能同其乐、醒能述以文，将参与者与叙述者的身份连接起来，最后才揭出姓名，结构由景到人完成回收。\n\n反复出现的也字使语气舒缓回旋，如同边走边说；这种轻松并不取消贬谪背景，而表现作者怎样在失意中仍寻找可实践的价值。与民同乐应从具体人群和活动中读出，不必提前贴成口号，也不宜把全篇的快乐都解释为掩饰悲伤。",
+      "method": "ai_synthesized_from_chinese_references",
+      "status": "draft",
+      "source_ids": [
+        "EW16",
+        "EW16B",
+        "EP09B"
+      ],
+      "anchors": [
+        {
+          "segment_id": "W16-v1-title",
+          "start": 0,
+          "end": 4
+        }
+      ]
+    }
+  ],
+  "proofreading": {
+    "status": "completed",
+    "reviewer_kind": "ai",
+    "reviewed_on": "2026-10-24",
+    "scope": [
+      "固定版本古代原文对照",
+      "全篇逐字拼音语境校读",
+      "逐段译文、注释和导读复核"
+    ],
+    "source_ids": [
+      "SW16"
+    ],
+    "notes": [
+      "采用主底本已列异文酿泉，保留山僧曰智仙的曰；谿、懽、諠譁、脩规范为溪、欢、喧哗、修；按四段组织。让泉/酿泉是版本差异，不把网页编者评论直接当定论。智僊规范为智仙。",
+      "注音初稿来自pypinyin 0.55.0，语境覆盖见editorial/pinyin-context-overrides.json；未经过人工终审。"
+    ],
+    "publication_status": "unpublished"
+  }
+}

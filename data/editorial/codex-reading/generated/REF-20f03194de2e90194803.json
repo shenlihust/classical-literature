@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-20f03194de2e90194803",
+  "version_id": "REF-20f03194de2e90194803:v1",
+  "title": "南歌子",
+  "canonical_body_sha256": "5d4079e2d42a0e74dc27e1348225b452e20ce23a8fb06efbe1a0d06c5b22fd23",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "7bdb111a2103f0b71be87264c55f22c9ea2afeffe2c592bff98d9335539d09dc",
+    "generated_at": "2026-10-25T09:57:39.854667+00:00",
+    "raw_result_sha256": "469ac1a4f21459f2ce0edcc48c9f75b463c763db9a3d3e7f96e7e5722086ff28",
+    "batch_run": "batch-00062-7bdb111a2103-lb9z1jzl",
+    "original_sources": [
+      {
+        "title": "南歌子·原文底本",
+        "url": "https://haitang.app/works/10752",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "她梳着凤形发髻，系着饰有金色花纹的发带，插着龙纹玉梳。她走到窗下，笑着依扶在心上人身旁，总爱问：我画的眉毛浓淡合不合时样？",
+    "她拿着笔，久久偎依在心上人身边，刚开始试着动手描画花样。不知不觉耽搁了刺绣的工夫，她又笑着问：“鸳鸯”这两个字，到底该怎样写呀？"
+  ],
+  "annotations": [
+    {
+      "term": "凤髻",
+      "content": "盘结成凤形的女子发髻。"
+    },
+    {
+      "term": "金泥带",
+      "content": "饰有金色纹样的发带。"
+    },
+    {
+      "term": "玉掌梳",
+      "content": "玉制的梳子，掌字形容其大小或形状。"
+    },
+    {
+      "term": "入时",
+      "content": "合乎当时流行的妆饰样式。"
+    },
+    {
+      "term": "等闲",
+      "content": "随意间、不知不觉地。"
+    },
+    {
+      "term": "怎生",
+      "content": "怎样、如何。"
+    }
+  ],
+  "background": "《南歌子》是词牌名。本篇以女子梳妆、依偎、学写描画等日常动作，描摹亲密伴侣间的生活情趣，带有鲜明的口语和人物对话。词中并未交代人物姓名、确切关系及写作缘起，应按文学场景理解，不据此认定为作者某段生活实录。",
+  "appreciation": "上片先以凤髻、金带、玉梳细写妆饰，再用“走来”“笑相扶”让人物从静态装束中活跃起来。问眉色深浅，既表现爱美，也显出渴望心上人回应的亲昵。下片延续“偎人”的姿态，以弄笔、描花写她有意无意的流连。“妨了绣工夫”点出时间消磨，却没有责备意味。结尾问“鸳鸯”如何写，字义又暗合成双相伴的愿望，使天真的口吻含着温柔心意。"
+}

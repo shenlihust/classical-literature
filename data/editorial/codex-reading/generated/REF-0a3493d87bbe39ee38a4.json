@@ -1,0 +1,52 @@
+{
+  "work_id": "REF-0a3493d87bbe39ee38a4",
+  "version_id": "REF-0a3493d87bbe39ee38a4:v1",
+  "title": "酬和元九东川路诗十二首·其十一·望驿台（三月三十日）",
+  "canonical_body_sha256": "a5f63a8caa62ad2403f5a5b96bb3c5b029b98bb3b4e701120e0df6b058439652",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "6437f3aba50f3d8b72715cf8773e8b4484ffb2f37aa26d5d921188298df665b0",
+    "generated_at": "2026-10-25T09:30:13.451935+00:00",
+    "raw_result_sha256": "cec608c0ef6c561fd8e0d1f342ccd1774989d84598e711b9e3913454dafeb0b2",
+    "batch_run": "batch-00040-6437f3aba50f-g678i0ua",
+    "original_sources": [
+      {
+        "title": "酬和元九东川路诗十二首·其十一·望驿台（三月三十日）·原文底本",
+        "url": "https://haitang.app/works/79180",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "靖安宅院里，柳树正对着窗户；望驿台前，落花铺满了地面。",
+    "两地的春光在同一天走到尽头，住在家中的人思念远行的人，远行的人也思念家乡。"
+  ],
+  "annotations": [
+    {
+      "term": "靖安宅",
+      "content": "靖安坊中的住宅，是诗中与旅途相对的家居场景。"
+    },
+    {
+      "term": "扑地",
+      "content": "铺满地面，形容落花繁多。"
+    },
+    {
+      "term": "居人",
+      "content": "留居家中的人。"
+    },
+    {
+      "term": "客",
+      "content": "离家在外的旅人。"
+    }
+  ],
+  "background": "题目表明这是一首酬和元九东川路诗的作品，并注明三月三十日。正文把靖安宅院与望驿台并置，以春光将尽连接家中人与行旅者的相思。材料未说明居人的具体身份，也不能据此补出写作地点与详细经过。",
+  "appreciation": "首联不先说相思，而将“当窗柳”与“扑地花”分别安置在宅院和驿台。一个临窗，一个在途，空间虽远，暮春景物却彼此呼应。“同日尽”把两处春光合在一个时间节点上，既照应题中的三月三十日，也加深惜春意味。末句“居人思客客思家”回环相承，“客”字居中承接两端，使牵挂成为双向流动，简短语句中容纳了彼此遥念的深情。"
+}

@@ -1,0 +1,60 @@
+{
+  "work_id": "SCH-9147c09f72a03ecf0383",
+  "version_id": "SCH-9147c09f72a03ecf0383:v1",
+  "title": "四时田园杂兴·其三十一",
+  "canonical_body_sha256": "bec980bed206cf07f44cc6815c3ffe2a1294d722eba00a8f4b67b9c2e69b57e1",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "e38e1c681832d006cf123cba9d8f41de6c3465c91a6c6463443cfde0a437614a",
+    "generated_at": "2026-10-25T08:54:23.861547+00:00",
+    "raw_result_sha256": "f0fba0de410cc05da43dad09108b2296867f242ae8b2dda511dc9704f0c52e83",
+    "batch_run": "batch-00012-e38e1c681832-v3csg2cl",
+    "original_sources": [
+      {
+        "title": "四时田园杂兴·其三十一·原文底本",
+        "url": "https://lywgyxx.szftedu.cn/xkjc/yw/202209/U020220910607776914733.pdf",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "白天到田里除草，夜晚回来搓麻线，村里的男女各自担负起家中的劳作。",
+    "小孩子还不懂得怎样从事耕田织布，也靠着桑树的荫凉，学起种瓜来。"
+  ],
+  "annotations": [
+    {
+      "term": "耘田",
+      "content": "给田里的作物除草。"
+    },
+    {
+      "term": "绩麻",
+      "content": "把麻纤维接续、搓成线，为织布做准备。"
+    },
+    {
+      "term": "各当家",
+      "content": "各自承担家庭生产劳动中的责任。"
+    },
+    {
+      "term": "童孙",
+      "content": "小孩子。"
+    },
+    {
+      "term": "供耕织",
+      "content": "从事耕田、织布等劳动。"
+    },
+    {
+      "term": "傍",
+      "content": "靠近、依着。"
+    }
+  ],
+  "background": "这首田园诗写村庄日常劳作，前两句呈现成年人从白天到夜晚的忙碌，后两句转写儿童模仿种瓜。题目表明它属于《四时田园杂兴》组诗中的一篇，正文以桑阴和田间劳作为场景，未交代具体写作年月及村庄位置。",
+  "appreciation": "“昼出”与“夜绩”连接起一整天的劳作，“各当家”则把田园生活写成人人分担责任的家庭生产。后两句忽然将视线移向儿童，“未解”与“也……学”相接，既点明孩子尚无劳动能力，又写出他们模仿大人的认真劲儿。“桑阴”提供了一处清凉、具体的活动空间，让忙碌画面中生出童趣。全诗从成人实作转向儿童学作，以细小动作表现劳动生活对下一代的自然影响。"
+}

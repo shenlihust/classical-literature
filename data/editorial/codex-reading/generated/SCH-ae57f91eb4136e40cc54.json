@@ -1,0 +1,67 @@
+{
+  "work_id": "SCH-ae57f91eb4136e40cc54",
+  "version_id": "SCH-ae57f91eb4136e40cc54:v1",
+  "title": "过零丁洋",
+  "canonical_body_sha256": "8ccae55efb078da6079e53a94d91027f6753fa3e2707ae08074b2233df8fca18",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "93ce12b691b9f1ccd187e7b4c1278c53f51fd065350ac74f87b93e651f437c20",
+    "generated_at": "2026-10-25T09:00:47.718946+00:00",
+    "raw_result_sha256": "88f79e9330ad577040cf51a7c188f3c1b7d0d2af1c9ad01bdae27618858d6b24",
+    "batch_run": "batch-00018-93ce12b691b9-1lqsij_e",
+    "original_sources": [
+      {
+        "title": "过零丁洋·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "回想自己历尽辛苦，凭研习儒家经典、通过科举而步入仕途；投身战事以来，抗敌力量日渐零落，已经度过了四个年头。",
+    "破碎的国土像狂风中飘散的柳絮，我坎坷浮沉的身世像急雨中遭打击的浮萍。",
+    "在惶恐滩头，曾诉说内心的惶恐；如今身处零丁洋，只能感叹自己的孤苦无依。",
+    "自古以来，人活在世上，谁能够免于一死？",
+    "只愿留下这颗赤诚的心，让它在史册中长久放出光明。"
+  ],
+  "annotations": [
+    {
+      "term": "起一经",
+      "content": "凭借研习儒家经典、通过科举而进入仕途。"
+    },
+    {
+      "term": "干戈寥落",
+      "content": "抗敌战事艰难，兵力与同道日益零落。“干戈”借指战争。"
+    },
+    {
+      "term": "四周星",
+      "content": "四个年头。“周星”指岁月运行一周，用来计年。"
+    },
+    {
+      "term": "惶恐",
+      "content": "既是“惶恐滩”地名的一部分，也表达忧惧不安的心情。"
+    },
+    {
+      "term": "零丁",
+      "content": "既是“零丁洋”地名的一部分，也有孤独困苦之意。"
+    },
+    {
+      "term": "丹心",
+      "content": "赤诚的心，此处指对国家坚贞不改的忠心。"
+    },
+    {
+      "term": "汗青",
+      "content": "史册。古人书写竹简前烘去水分，后以“汗青”代称历史记录。"
+    }
+  ],
+  "background": "此诗以经过零丁洋为题，回顾由读书入仕到投身战事的经历，把国土破碎与个人困厄交织起来，最终表明以死守志的选择。诗中可见抗争受挫、身处危难的处境，但具体作年及行程细节，不能仅凭所给文字完整确定。",
+  "appreciation": "首联以“一经”与“干戈”连接读书入仕和艰难抗敌，将个人道路压缩为两条线索。颔联用“风飘絮”“雨打萍”分别比喻山河与身世，国难和个人命运在飘摇意象中重叠。颈联让“惶恐”“零丁”同时承担地名与心情，悲痛进一步贴近自身。末尾先以“谁无死”正视生命限度，再以“留取丹心”作出选择，语势由低回转为坚定，使全诗的苦难叙述获得精神上的归宿。"
+}

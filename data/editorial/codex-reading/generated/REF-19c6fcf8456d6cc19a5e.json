@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-19c6fcf8456d6cc19a5e",
+  "version_id": "REF-19c6fcf8456d6cc19a5e:v1",
+  "title": "少年游",
+  "canonical_body_sha256": "7ccb12940e2abdec361503089699fd25ea1143b6848ac0cacdd29a60d57da8f7",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "c0f83b1898bdef06e31927a5ccbed66b0c7065898a29053cd91d521774da0b57",
+    "generated_at": "2026-10-25T09:46:37.287082+00:00",
+    "raw_result_sha256": "f9866b10bc9fdead6d7cbe3b120d1c8fc44e6e809ebf296c93c097399561858c",
+    "batch_run": "batch-00054-c0f83b1898bd-aa2qlfga",
+    "original_sources": [
+      {
+        "title": "少年游·原文底本",
+        "url": "https://haitang.app/works/486696",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "这一生到头来得到的只有凄凉。追想从前的事情，独自在心里悲伤。那些美好的天气、温柔的夜晚，深深屏风里的相聚、带着香气的被褥，怎么忍心就这样忘掉彼此？",
+    "那位出门在外的公子，动不动就是一整年不回来；我这样贪恋痴迷，又能有什么好处？千般万般地想，把他的情意反反复复猜了个遍。"
+  ],
+  "annotations": [
+    {
+      "term": "赢得",
+      "content": "落得，最终得到；这里带有付出深情却只落得凄凉的意味。"
+    },
+    {
+      "term": "争忍",
+      "content": "怎忍，怎么忍心。"
+    },
+    {
+      "term": "王孙",
+      "content": "原指贵族子弟，词中用来称呼远行的情人。"
+    },
+    {
+      "term": "经年",
+      "content": "经过整年，形容离去时间很长。"
+    },
+    {
+      "term": "有何长",
+      "content": "有什么益处，有什么好结果。"
+    },
+    {
+      "term": "颠倒",
+      "content": "反复地、翻来覆去地，形容思绪纷乱。"
+    }
+  ],
+  "background": "这首《少年游》写久别者追忆旧欢、猜测情人心意的苦闷。正文以亲密生活的回忆与“经年去”的现实相对照，带有鲜明的口语倾诉色彩。词中抒情者的性别、人物关系的具体经历以及写作时间，均不能仅凭所给材料确定。",
+  "appreciation": "开头“一生”与“凄凉”把失落说到极处，随后“追前事”才打开伤心的缘由。“好天良夜”由外部时光写到“深屏香被”的私密空间，使往日亲近具体可感，也让“相忘”显得难以承受。下片以“经年去”交代等待的漫长，“有何长”又流露自我劝解。然而结尾仍陷入“万种千般”的猜量：理智虽已发问，感情却无法抽身，词意由追忆转向无休止的疑虑。"
+}

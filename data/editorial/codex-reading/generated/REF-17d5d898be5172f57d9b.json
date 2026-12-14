@@ -1,0 +1,66 @@
+{
+  "work_id": "REF-17d5d898be5172f57d9b",
+  "version_id": "REF-17d5d898be5172f57d9b:v1",
+  "title": "奉和中书舍人贾至早朝大明宫",
+  "canonical_body_sha256": "2506afa9cd724e4c2dd77c406b86a52737cd7ba1328227e93e6eb00b1c9f4d0f",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "4f860c6909faa1a3244584a8ee5c4be8ed8d48f7b58670957121b2914ef9bf97",
+    "generated_at": "2026-10-25T09:46:05.011075+00:00",
+    "raw_result_sha256": "a63df26c08a706c1798ddb37eb24fc3d82d644d4b924752c2d33e50925fc5336",
+    "batch_run": "batch-00052-4f860c6909fa-udh39jwa",
+    "original_sources": [
+      {
+        "title": "奉和中书舍人贾至早朝大明宫·原文底本",
+        "url": "https://haitang.app/works/10595",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "鸡鸣时分，京城道路上曙光微露，仍带寒意；黄莺在皇城鸣啭，春色已深。",
+    "宫阙间清晨的钟声响起，重重宫门打开；玉石台阶前，天子的仪仗簇拥着众多朝官。",
+    "星辰刚刚隐没，花枝迎着佩剑与玉佩在身的朝臣；露水还没有干，柳条轻拂着仪仗的旌旗。",
+    "唯有你这位供职中书省的才士，写出一首如《阳春》般高雅的诗，使大家都难以唱和。"
+  ],
+  "annotations": [
+    {
+      "term": "紫陌",
+      "content": "京城的道路。"
+    },
+    {
+      "term": "阑",
+      "content": "将尽，指春意已深、接近暮春。"
+    },
+    {
+      "term": "金阙",
+      "content": "华美庄严的宫阙。"
+    },
+    {
+      "term": "仙仗",
+      "content": "天子的仪仗。"
+    },
+    {
+      "term": "剑佩",
+      "content": "朝臣所佩的剑和玉佩，这里借指入朝官员。"
+    },
+    {
+      "term": "凤凰池",
+      "content": "中书省的美称，这里借指贾至任职之处。"
+    },
+    {
+      "term": "阳春",
+      "content": "本为高雅乐曲名，这里比喻贾至格调高雅的诗篇。"
+    }
+  ],
+  "background": "题目说明此诗是对中书舍人贾至早朝大明宫之作的奉和。正文描绘京城春晓、宫门开启和百官入朝的场面，结尾转为赞美原唱诗人的才华，体现朝廷唱和诗的礼仪与交往性质。具体写作年月及此次早朝的政事内容，材料没有提供。",
+  "appreciation": "诗以鸡鸣、莺啭和晓钟组织清晨的声响，又以曙光寒、星初落、露未干标明早朝时刻，时间感细密。“开万户”“拥千官”把宫廷空间写得宏阔庄严。颈联则让花迎剑佩、柳拂旌旗，柔美春景与整肃仪仗相互映衬，庄重中带有生意。末联由宫廷实景转向酬唱对象，以“凤凰池”照应贾至官职，以“阳春”赞其诗格，使写景与奉和题意自然收拢。"
+}

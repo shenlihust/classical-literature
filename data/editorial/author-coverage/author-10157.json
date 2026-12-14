@@ -1,0 +1,52 @@
+{
+  "author": "贺知章",
+  "id": "10157",
+  "url": "https://haitang.app/authors/10157",
+  "complete_page": true,
+  "reference_count": 5,
+  "reference_works": [
+    {
+      "title": "回乡偶书二首 · 其一",
+      "author": "贺知章",
+      "body": "少小离家老大回，乡音无改鬓毛衰。\n儿童相见不相识，笑问客从何处来。",
+      "url": "https://haitang.app/works/10654",
+      "author_page": "https://haitang.app/authors/10157?page=1"
+    },
+    {
+      "title": "咏柳",
+      "author": "贺知章",
+      "body": "碧玉妆成一树高，万条垂下绿丝绦。\n不知细叶谁裁出，二月春风似剪刀。",
+      "url": "https://haitang.app/works/11173",
+      "author_page": "https://haitang.app/authors/10157?page=1"
+    },
+    {
+      "title": "送人之军",
+      "author": "贺知章",
+      "body": "常经绝脉塞，复见断肠流。\n送子成今别，令人起昔愁。\n陇云晴半雨，边草夏先秋。\n万里长城寄，无贻汉国忧。",
+      "url": "https://haitang.app/works/106490",
+      "author_page": "https://haitang.app/authors/10157?page=1"
+    },
+    {
+      "title": "题袁氏别业",
+      "author": "贺知章",
+      "body": "主人不相识，偶坐为林泉。\n莫谩愁沽酒，囊中自有钱。",
+      "url": "https://haitang.app/works/106491",
+      "author_page": "https://haitang.app/authors/10157?page=1"
+    },
+    {
+      "title": "回乡偶书二首 · 其二",
+      "author": "贺知章",
+      "body": "离别家乡岁月多，近来人事半消磨。\n惟有门前镜湖水，春风不改旧时波。",
+      "url": "https://haitang.app/works/106494",
+      "author_page": "https://haitang.app/authors/10157?page=1"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://haitang.app/authors/10157?page=1",
+      "page": 1,
+      "declared_total": 5,
+      "html_sha256": "1d52ddd972807148ed3099def238146cc86b71d752b4978d88edd1f9ca0d5bf7"
+    }
+  ]
+}

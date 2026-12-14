@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-187253c608226416f2b3",
+  "version_id": "REF-187253c608226416f2b3:v1",
+  "title": "舟过安仁",
+  "canonical_body_sha256": "e2a3e7590f5b2ceac3880b48c43873c12f9d426463bace04f17949af725e6c01",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "b49844e3a5eb25b1be5bb94eac4c92fc1e8f3f780a2b9ac5f5c54d1af86a89c0",
+    "generated_at": "2026-10-25T09:47:17.949068+00:00",
+    "raw_result_sha256": "0433eb943cc406f682e9f7dc5b5bcfb770d68d5332005a53619e4e3b11b56da0",
+    "batch_run": "batch-00053-b49844e3a5eb-5rcmc6_e",
+    "original_sources": [
+      {
+        "title": "舟过安仁·原文底本",
+        "url": "https://haitang.app/works/11049",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "一叶小渔船上有两个孩子，他们收起竹篙，停下船桨，坐在船中。",
+    "怪不得没有下雨，他们也撑开了伞：原来不是为了遮住头顶，而是要借伞兜住风，让船前行。"
+  ],
+  "annotations": [
+    {
+      "term": "一叶",
+      "content": "形容船小，像一片叶子浮在水上。"
+    },
+    {
+      "term": "篙",
+      "content": "撑船用的长竹竿或木竿。"
+    },
+    {
+      "term": "棹",
+      "content": "划船用的桨。"
+    },
+    {
+      "term": "怪生",
+      "content": "怪不得，表示看明白缘由后的领悟。"
+    },
+    {
+      "term": "使风",
+      "content": "利用风力，这里指撑伞兜风来推动小船。"
+    }
+  ],
+  "background": "题目表明这是一首乘舟经过安仁时所见的纪事小诗。诗人把目光投向另一条渔船上的两个孩子，记录他们借伞使风的举动。作品围绕一个日常细节展开，题文并未提供更具体的行程、作年或两个孩子的身份。",
+  "appreciation": "前两句先交代小船与孩子，再写“收篙停棹”，留下船如何继续前行的疑问。后两句把视线集中到无雨张伞的反常举动，以“不是遮头是使风”揭出答案，前面的停桨也随之得到解释。诗中的趣味来自观察与领悟的先后：读者先看到现象，再理解孩子的巧思。“一叶”写船小，“两小童”写人小，小小场景却显出活泼的智慧，也传达出诗人欣赏童趣的轻快心情。"
+}

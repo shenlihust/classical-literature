@@ -1,0 +1,52 @@
+{
+  "work_id": "SCH-d89092fa251748e97be6",
+  "version_id": "SCH-d89092fa251748e97be6:v1",
+  "title": "己亥杂诗·其五",
+  "canonical_body_sha256": "55b3bc5a0a256245da90f879379f04d7962aa3d84fa4e7f66e556544737a8403",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "cc8245230530e09b81f54efa58f164f556b518ecd93b59872ed8ef23fa8ea0eb",
+    "generated_at": "2026-10-25T09:10:04.587168+00:00",
+    "raw_result_sha256": "6a0fe691c52f42d8492598b94ad1c8b51b350c1787cecf8a641d6b8b05a6ef6d",
+    "batch_run": "batch-00026-cc8245230530-lnm0fwel",
+    "original_sources": [
+      {
+        "title": "己亥杂诗·其五·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "无边的离愁随着西斜的太阳铺展开来，吟诗时将马鞭向东一指，便是远赴天涯的行程。",
+    "飘落的花并不是没有情意的东西，它化成春天的泥土，还要继续滋养、护育花朵。"
+  ],
+  "annotations": [
+    {
+      "term": "浩荡",
+      "content": "广大无边，这里形容离愁深广。"
+    },
+    {
+      "term": "吟鞭",
+      "content": "吟诗者手中的马鞭，点出骑马离去的情景。"
+    },
+    {
+      "term": "落红",
+      "content": "落花。"
+    },
+    {
+      "term": "更护花",
+      "content": "还要继续滋养、保护花朵。"
+    }
+  ],
+  "background": "这首诗属于题为“己亥杂诗”的组诗，正文呈现日斜时策马东行的离别情境，并借落花化泥寄托心意。材料能够说明诗人正在离去，却不足以确定具体行程、作地及离别对象；“护花”的含义应结合全诗作为自我寄托来理解。",
+  "appreciation": "前两句以“浩荡”写离愁之广，以“白日斜”添入暮色，再用马鞭东指的动作使离别成为正在展开的行程。后两句忽转落花，却延续了离去的主题：花虽离枝，仍能化泥护花。“不是”先否定无情，“更”再推进到持续奉献，把伤别之情转化为有所担当的意愿。全诗由远行的苍茫转向落花的深情，结尾因此有了坚实的力量。"
+}

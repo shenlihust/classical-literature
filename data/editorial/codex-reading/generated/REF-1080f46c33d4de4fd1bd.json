@@ -1,0 +1,72 @@
+{
+  "work_id": "REF-1080f46c33d4de4fd1bd",
+  "version_id": "REF-1080f46c33d4de4fd1bd:v1",
+  "title": "青溪",
+  "canonical_body_sha256": "1e0bf470cd22d8e6f682eeda659ba09e9a6706e7a56efc43a4e654654558e653",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "a058c9965a4351cf05642ed96f9c186ea4eb86f769d2be710bb5f53b2a2321f9",
+    "generated_at": "2026-10-25T09:37:12.667762+00:00",
+    "raw_result_sha256": "f1d49271950bbd1901164f850e9fb1f3f9107f9efcbe39afe178de8f178253b8",
+    "batch_run": "batch-00046-a058c9965a43-jkd0jpj1",
+    "original_sources": [
+      {
+        "title": "青溪·原文底本",
+        "url": "https://haitang.app/works/10468",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "进入黄花川时，我总是沿着青溪的流水前行。",
+    "溪水随着山势仿佛转过了千回万折，实际行经的路程却还不到一百里。",
+    "流水穿过乱石，发出喧响；流入深密的松林，水色又显得格外幽静。",
+    "水波轻轻荡漾，菱和荇浮在水面；溪水清澈明净，映出芦苇的身影。",
+    "我的心向来已经闲静，清清的溪水也像这样恬淡安宁。",
+    "就让我留在这大石头上，垂钓着度过余生吧。"
+  ],
+  "annotations": [
+    {
+      "term": "言",
+      "content": "句首助词，无实在意义。"
+    },
+    {
+      "term": "逐",
+      "content": "沿着、跟随着。"
+    },
+    {
+      "term": "趣途",
+      "content": "行经的路程；趣有趋行之意。"
+    },
+    {
+      "term": "菱荇",
+      "content": "菱与荇，都是水生植物。"
+    },
+    {
+      "term": "葭苇",
+      "content": "芦苇一类的水边植物。"
+    },
+    {
+      "term": "澹",
+      "content": "恬静、安宁。"
+    },
+    {
+      "term": "磐石",
+      "content": "厚大而稳固的石头。"
+    },
+    {
+      "term": "已矣",
+      "content": "到此终了，此处指以垂钓生活终老。"
+    }
+  ],
+  "background": "这首山水诗以沿青溪进入黄花川的行程为线索，记录溪流随山转折、穿石入松以及水草倒影等景象，最后引出留居垂钓的愿望。诗中地名构成游览路线，但所给材料不足以确定具体作年及其与作者某段生活经历的对应关系。",
+  "appreciation": "前两联先写行路：溪流蜿蜒与路程不远并置，显出山中路径的曲折趣味。中间两联分别以声音、颜色和水面形态刻画青溪，“声喧”与“色静”让同一溪流呈现不同面貌，“漾漾”“澄澄”又把景象放缓。到“我心素已闲”，写景自然转为心境的自述，溪水的澹泊成为内心的映照。最后停在磐石垂钓的设想上，使游赏进一步发展为安顿生命的愿望。"
+}

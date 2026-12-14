@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-1e111d142e6a44527ca4",
+  "version_id": "REF-1e111d142e6a44527ca4:v1",
+  "title": "端居",
+  "canonical_body_sha256": "6f4a0a124999e258273fc368e6d142cbe9bce6c683d90d1f8150591ff2aaa3fd",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "8d1c05375baf249d0b6338b1c55de71e8d952bd017844c07d9b80226efbbbbab",
+    "generated_at": "2026-10-25T09:58:29.197319+00:00",
+    "raw_result_sha256": "8f27c446be5155cde180ec1a6527395727c5707eb41906f5549392850e32c726",
+    "batch_run": "batch-00059-8d1c05375baf-cfuybada",
+    "original_sources": [
+      {
+        "title": "端居·原文底本",
+        "url": "https://haitang.app/works/11793",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "远方的书信迟迟不来，归乡的梦也悠悠难成，只有我独守空床，面对这清冷的秋天。",
+    "台阶下的青苔和红叶树，在雨中显得冷清寂寥，在月光下更惹人忧愁。"
+  ],
+  "annotations": [
+    {
+      "term": "远书",
+      "content": "远方寄来的书信。"
+    },
+    {
+      "term": "归梦",
+      "content": "返回家乡、与亲人团聚的梦。"
+    },
+    {
+      "term": "悠悠",
+      "content": "遥远渺茫、久无着落的样子。"
+    },
+    {
+      "term": "敌",
+      "content": "抵当、承受，突出独自面对秋意的感受。"
+    },
+    {
+      "term": "素秋",
+      "content": "秋天，带有清肃寒凉的意味。"
+    },
+    {
+      "term": "红树",
+      "content": "叶子变红的树，点明秋日景象。"
+    }
+  ],
+  "background": "《端居》写独处时的秋日愁怀。正文从远信与归梦落空写起，以空床表现孤单，再转向阶下青苔、红叶以及雨月中的景色。“端居”切合静处独居的情境。具体写作时间、地点以及远方所思之人的身份，所给材料不足以确定。",
+  "appreciation": "首句把“远书”与“归梦”并列：现实中的消息和梦里的归途同样渺茫，两重落空压出次句的“只有”。“空床”把辽远的牵挂收束到眼前的孤身处境，“敌”字使无形秋意仿佛成了必须承受的力量。后两句不再直说思念，而将目光投向青苔与红树；颜色虽有对照，却没有消减寂寥。“雨中”“月中”并写，使阴雨与清夜都带上愁意，静景因此呈现持续不散的孤独。"
+}

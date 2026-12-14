@@ -1,0 +1,52 @@
+{
+  "work_id": "SCH-dd43ad6cdabf84ef1db8",
+  "version_id": "SCH-dd43ad6cdabf84ef1db8:v1",
+  "title": "夜上受降城闻笛",
+  "canonical_body_sha256": "1751fae443c3b249f702365463f46595746b4d38a38788d2c24d0a927094806c",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "cc8245230530e09b81f54efa58f164f556b518ecd93b59872ed8ef23fa8ea0eb",
+    "generated_at": "2026-10-25T09:10:04.588778+00:00",
+    "raw_result_sha256": "db3eabce7019d6f74a194cc76f771859f1b6071d16046784cb6bd4bd28dbb4ec",
+    "batch_run": "batch-00026-cc8245230530-lnm0fwel",
+    "original_sources": [
+      {
+        "title": "夜上受降城闻笛·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "回乐峰前的沙地白得像雪，受降城外的月光清冷得像霜。",
+    "不知哪里有人吹起芦笛，整整一夜，戍边的将士都在遥望故乡。"
+  ],
+  "annotations": [
+    {
+      "term": "沙似雪",
+      "content": "沙地在月光下显得洁白如雪，并非实写降雪。"
+    },
+    {
+      "term": "月如霜",
+      "content": "月光如霜一般清白寒冷。"
+    },
+    {
+      "term": "芦管",
+      "content": "用芦苇制成的管乐器，此处指笛管。"
+    },
+    {
+      "term": "征人",
+      "content": "出征或戍守边地的将士。"
+    }
+  ],
+  "background": "题目交代夜登受降城、听到笛声的情境，正文把边城月夜与将士思乡联系起来。回乐峰、受降城构成诗中的边地空间，但所给材料不足以确定其具体地理对应及作诗年月；作品重心在共同的戍边乡愁。",
+  "appreciation": "前两句以“雪”“霜”两个比喻统一边城夜色，沙地与月光都显得苍白清寒，为思乡情绪铺垫环境。第三句让笛声进入画面，“不知何处”使声音仿佛弥漫四周，无法确指来源。末句从听觉转到遥望，把一人的闻笛扩展为征人的共同感受。“一夜”写持续之久，“尽”写感染之广，诗中没有直接诉苦，乡愁却深深浸入整座边城。"
+}

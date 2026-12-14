@@ -1,0 +1,505 @@
+{
+  "author": "李商隐",
+  "id": "10009",
+  "url": "https://haitang.app/authors/10009",
+  "complete_page": true,
+  "reference_count": 68,
+  "reference_works": [
+    {
+      "title": "夜雨寄北",
+      "author": "李商隐",
+      "body": "君问归期未有期，巴山夜雨涨秋池。\n何当共剪西窗烛，却话巴山夜雨时。",
+      "url": "https://haitang.app/works/10024",
+      "author_page": "https://haitang.app/authors/10009?page=1"
+    },
+    {
+      "title": "登乐游原",
+      "author": "李商隐",
+      "body": "向晚意不适，驱车登古原。\n夕阳无限好，只是近黄昏。",
+      "url": "https://haitang.app/works/10025",
+      "author_page": "https://haitang.app/authors/10009?page=1"
+    },
+    {
+      "title": "锦瑟",
+      "author": "李商隐",
+      "body": "锦瑟无端五十弦，一弦一柱思华年。\n庄生晓梦迷蝴蝶，望帝春心托杜鹃。\n沧海月明珠有泪，蓝田日暖玉生烟。\n此情可待成追忆？只是当时已惘然。",
+      "url": "https://haitang.app/works/10027",
+      "author_page": "https://haitang.app/authors/10009?page=1"
+    },
+    {
+      "title": "贾生",
+      "author": "李商隐",
+      "body": "宣室求贤访逐臣，贾生才调更无伦。\n可怜夜半虚前席，不问苍生问鬼神。",
+      "url": "https://haitang.app/works/10049",
+      "author_page": "https://haitang.app/authors/10009?page=1"
+    },
+    {
+      "title": "宿骆氏亭寄怀崔雍崔衮",
+      "author": "李商隐",
+      "body": "竹坞无尘水槛清，相思迢递隔重城。\n秋阴不散霜飞晚，留得枯荷听雨声。",
+      "url": "https://haitang.app/works/10051",
+      "author_page": "https://haitang.app/authors/10009?page=1"
+    },
+    {
+      "title": "嫦娥",
+      "author": "李商隐",
+      "body": "云母屏风烛影深，长河渐落晓星沉。\n嫦娥应悔偷灵药，碧海青天夜夜心。",
+      "url": "https://haitang.app/works/10077",
+      "author_page": "https://haitang.app/authors/10009?page=1"
+    },
+    {
+      "title": "无题",
+      "author": "李商隐",
+      "body": "相见时难别亦难，东风无力百花残。\n春蚕到死丝方尽，蜡炬成灰泪始干。\n晓镜但愁云鬓改，夜吟应觉月光寒。\n蓬山此去无多路，青鸟殷勤为探看。",
+      "url": "https://haitang.app/works/10327",
+      "author_page": "https://haitang.app/authors/10009?page=1"
+    },
+    {
+      "title": "无题",
+      "author": "李商隐",
+      "body": "昨夜星辰昨夜风，画楼西畔桂堂东。\n身无彩凤双飞翼，心有灵犀一点通。\n隔座送钩春酒暖，分曹射覆蜡灯红。\n嗟余听鼓应官去，走马兰台类转蓬。",
+      "url": "https://haitang.app/works/10328",
+      "author_page": "https://haitang.app/authors/10009?page=1"
+    },
+    {
+      "title": "无题",
+      "author": "李商隐",
+      "body": "来是空言去绝踪，月斜楼上五更钟。\n梦为远别啼难唤，书被催成墨未浓。\n蜡照半笼金翡翠，麝熏微度绣芙蓉。\n刘郎已恨蓬山远，更隔蓬山一万重。",
+      "url": "https://haitang.app/works/10329",
+      "author_page": "https://haitang.app/authors/10009?page=1"
+    },
+    {
+      "title": "晚晴",
+      "author": "李商隐",
+      "body": "深居俯夹城，春去夏犹清。\n天意怜幽草，人间重晚晴。\n并添高阁迥，微注小窗明。\n越鸟巢干后，归飞体更轻。",
+      "url": "https://haitang.app/works/10330",
+      "author_page": "https://haitang.app/authors/10009?page=1"
+    },
+    {
+      "title": "春雨",
+      "author": "李商隐",
+      "body": "怅卧新春白袷衣，白门寥落意多违。\n红楼隔雨相望冷，珠箔飘灯独自归。\n远路应悲春晼晚，残宵犹得梦依稀。\n玉珰缄札何由达，万里云罗一雁飞。",
+      "url": "https://haitang.app/works/10446",
+      "author_page": "https://haitang.app/authors/10009?page=1"
+    },
+    {
+      "title": "无题",
+      "author": "李商隐",
+      "body": "飒飒东风细雨来，芙蓉塘外有轻雷。\n金蟾啮锁烧香入，玉虎牵丝汲井回。\n贾氏窥帘韩掾少，宓妃留枕魏王才。\n春心莫共花争发，一寸相思一寸灰。",
+      "url": "https://haitang.app/works/10449",
+      "author_page": "https://haitang.app/authors/10009?page=1"
+    },
+    {
+      "title": "滞雨",
+      "author": "李商隐",
+      "body": "滞雨长安夜，残灯独客愁。\n故乡云水地，归梦不宜秋。",
+      "url": "https://haitang.app/works/10452",
+      "author_page": "https://haitang.app/authors/10009?page=1"
+    },
+    {
+      "title": "韩碑",
+      "author": "李商隐",
+      "body": "元和天子神武姿，彼何人哉轩与羲。\n誓将上雪列圣耻，坐法宫中朝四夷。\n淮西有贼五十载，封狼生貙貙生罴。\n不据山河据平地，长戈利矛日可麾。\n帝得圣相相曰度，贼斫不死神扶持。\n腰悬相印作都统，阴风惨澹天王旗。\n愬武古通作牙爪，仪曹外郎载笔随。\n行军司马智且勇，十四万众犹虎貔。\n入蔡缚贼献太庙，功无与让恩不訾。\n帝曰汝度功第一，汝从事愈宜为辞。\n愈拜稽首蹈且舞：金石刻画臣能为。\n古者世称大手笔，此事不系于职司。\n当仁自古有不让，言讫屡颔天子颐。\n公退斋戒坐小阁，濡染大笔何淋漓。\n点窜尧典舜典字，涂改清庙生民诗。\n文成破体书在纸，清晨再拜铺丹墀。\n表曰臣愈昧死上，咏神圣功书之碑。\n碑高三丈字如斗，负以灵鳌蟠以螭。\n句奇语重喻者少，谗之天子言其私。\n长绳百尺拽碑倒，粗砂大石相磨治。\n公子斯文若元气，先时已入人肝脾。\n汤盘孔鼎有述作，今无其器存其辞。\n呜呼圣王及圣相，相与烜赫流淳熙。\n公之斯文不示后，曷与三五相攀追。\n愿书万本颂万过，口角流沫右手胝。\n传之七十有二代，以为封禅玉检明堂基。",
+      "url": "https://haitang.app/works/10514",
+      "author_page": "https://haitang.app/authors/10009?page=1"
+    },
+    {
+      "title": "蝉",
+      "author": "李商隐",
+      "body": "本以高难饱，徒劳恨费声。\n五更疏欲断，一树碧无情。\n薄宦梗犹泛，故园芜已平。\n烦君最相警，我亦举家清。",
+      "url": "https://haitang.app/works/10575",
+      "author_page": "https://haitang.app/authors/10009?page=1"
+    },
+    {
+      "title": "风雨",
+      "author": "李商隐",
+      "body": "凄凉宝剑篇，羁泊欲穷年。\n黄叶仍风雨，青楼自管弦。\n新知遭薄俗，旧好隔良缘。\n心断新丰酒，销愁斗几千。",
+      "url": "https://haitang.app/works/10576",
+      "author_page": "https://haitang.app/authors/10009?page=1"
+    },
+    {
+      "title": "落花",
+      "author": "李商隐",
+      "body": "高阁客竟去，小园花乱飞。\n参差连曲陌，迢递送斜晖。\n肠断未忍扫，眼穿仍欲归。\n芳心向春尽，所得是沾衣。",
+      "url": "https://haitang.app/works/10577",
+      "author_page": "https://haitang.app/authors/10009?page=1"
+    },
+    {
+      "title": "凉思",
+      "author": "李商隐",
+      "body": "客去波平槛，蝉休露满枝。\n永怀当此节，倚立自移时。\n北斗兼春远，南陵寓使迟。\n天涯占梦数，疑误有新知。",
+      "url": "https://haitang.app/works/10578",
+      "author_page": "https://haitang.app/authors/10009?page=1"
+    },
+    {
+      "title": "北青萝",
+      "author": "李商隐",
+      "body": "残阳西入崦，茅屋访孤僧。\n落叶人何在，寒云路几层。\n独敲初夜磬，闲倚一枝藤。\n世界微尘里，吾宁爱与憎。",
+      "url": "https://haitang.app/works/10579",
+      "author_page": "https://haitang.app/authors/10009?page=1"
+    },
+    {
+      "title": "隋宫",
+      "author": "李商隐",
+      "body": "紫泉宫殿锁烟霞，欲取芜城作帝家。\n玉玺不缘归日角，锦帆应是到天涯。\n于今腐草无萤火，终古垂杨有暮鸦。\n地下若逢陈后主，岂宜重问后庭花。",
+      "url": "https://haitang.app/works/10622",
+      "author_page": "https://haitang.app/authors/10009?page=1"
+    },
+    {
+      "title": "筹笔驿",
+      "author": "李商隐",
+      "body": "猿鸟犹疑畏简书，风云常为护储胥。\n徒令上将挥神笔，终见降王走传车。\n管乐有才原不忝，关张无命欲何如。\n他年锦里经祠庙，梁父吟成恨有余。",
+      "url": "https://haitang.app/works/10623",
+      "author_page": "https://haitang.app/authors/10009?page=1"
+    },
+    {
+      "title": "无题",
+      "author": "李商隐",
+      "body": "凤尾香罗薄几重，碧文圆顶夜深缝。\n扇裁月魄羞难掩，车走雷声语未通。\n曾是寂寥金烬暗，断无消息石榴红。\n斑骓只系垂杨岸，何处西南任好风。",
+      "url": "https://haitang.app/works/10624",
+      "author_page": "https://haitang.app/authors/10009?page=1"
+    },
+    {
+      "title": "无题",
+      "author": "李商隐",
+      "body": "重帷深下莫愁堂，卧后清宵细细长。\n神女生涯原是梦，小姑居处本无郎。\n风波不信菱枝弱，月露谁教桂叶香。\n直道相思了无益，未妨惆怅是清狂。",
+      "url": "https://haitang.app/works/10625",
+      "author_page": "https://haitang.app/authors/10009?page=1"
+    },
+    {
+      "title": "寄令狐郎中",
+      "author": "李商隐",
+      "body": "嵩云秦树久离居，双鲤迢迢一纸书。\n休问梁园旧宾客，茂陵秋雨病相如。",
+      "url": "https://haitang.app/works/10680",
+      "author_page": "https://haitang.app/authors/10009?page=1"
+    },
+    {
+      "title": "为有",
+      "author": "李商隐",
+      "body": "为有云屏无限娇，凤城寒尽怕春宵。\n无端嫁得金龟婿，辜负香衾事早朝。",
+      "url": "https://haitang.app/works/10681",
+      "author_page": "https://haitang.app/authors/10009?page=2"
+    },
+    {
+      "title": "隋宫",
+      "author": "李商隐",
+      "body": "乘兴南游不戒严，九重谁省谏书函。\n春风举国裁宫锦，半作障泥半作帆。",
+      "url": "https://haitang.app/works/10682",
+      "author_page": "https://haitang.app/authors/10009?page=2"
+    },
+    {
+      "title": "瑶池",
+      "author": "李商隐",
+      "body": "瑶池阿母绮窗开，黄竹歌声动地哀。\n八骏日行三万里，穆王何事不重来。",
+      "url": "https://haitang.app/works/10683",
+      "author_page": "https://haitang.app/authors/10009?page=2"
+    },
+    {
+      "title": "微雨",
+      "author": "李商隐",
+      "body": "初随林霭动，稍共夜凉分。\n窗迥侵灯冷，庭虚近水闻。",
+      "url": "https://haitang.app/works/10959",
+      "author_page": "https://haitang.app/authors/10009?page=2"
+    },
+    {
+      "title": "花下醉",
+      "author": "李商隐",
+      "body": "寻芳不觉醉流霞，倚树沉眠日已斜。\n客散酒醒深夜后，更持红烛赏残花。",
+      "url": "https://haitang.app/works/10960",
+      "author_page": "https://haitang.app/authors/10009?page=2"
+    },
+    {
+      "title": "王十二兄与畏之员外相访见招小饮，时予以悼亡日近不去，因寄",
+      "author": "李商隐",
+      "body": "谢傅门庭旧末行，今朝歌管属檀郎。\n更无人处帘垂地，欲拂尘时簟竟床。\n嵇氏幼男犹可悯，左家娇女岂能忘？\n秋霖腹疾俱难遣，万里西风夜正长。",
+      "url": "https://haitang.app/works/10961",
+      "author_page": "https://haitang.app/authors/10009?page=2"
+    },
+    {
+      "title": "霜月",
+      "author": "李商隐",
+      "body": "初闻征雁已无蝉，百尺楼高水接天。\n青女素娥俱耐冷，月中霜里斗婵娟。",
+      "url": "https://haitang.app/works/11011",
+      "author_page": "https://haitang.app/authors/10009?page=2"
+    },
+    {
+      "title": "马嵬（其二）",
+      "author": "李商隐",
+      "body": "海外徒闻更九州，他生未卜此生休。\n空闻虎旅传宵柝，无复鸡人报晓筹。\n此日六军同驻马，当时七夕笑牵牛。\n如何四纪为天子，不及卢家有莫愁。",
+      "url": "https://haitang.app/works/11107",
+      "author_page": "https://haitang.app/authors/10009?page=2"
+    },
+    {
+      "title": "忆梅",
+      "author": "李商隐",
+      "body": "定定住天涯，依依向物华。\n寒梅最堪恨，长作去年花。",
+      "url": "https://haitang.app/works/11203",
+      "author_page": "https://haitang.app/authors/10009?page=2"
+    },
+    {
+      "title": "暮秋独游曲江",
+      "author": "李商隐",
+      "body": "荷叶生时春恨生，荷叶枯时秋恨成。\n深知身在情长在，怅望江头江水声。",
+      "url": "https://haitang.app/works/11206",
+      "author_page": "https://haitang.app/authors/10009?page=2"
+    },
+    {
+      "title": "菊花",
+      "author": "李商隐",
+      "body": "暗暗淡淡紫，融融冶冶黄。\n陶令篱边色，罗含宅里香。\n几时禁重露，实是怯残阳。\n愿泛金鹦鹉，升君白玉堂。",
+      "url": "https://haitang.app/works/11212",
+      "author_page": "https://haitang.app/authors/10009?page=2"
+    },
+    {
+      "title": "赠荷花",
+      "author": "李商隐",
+      "body": "世间花叶不相伦，花入金盆叶作尘。\n惟有绿荷红菡萏，卷舒开合任天真。\n此花此叶常相映，翠减红衰愁杀人！",
+      "url": "https://haitang.app/works/11380",
+      "author_page": "https://haitang.app/authors/10009?page=2"
+    },
+    {
+      "title": "重过圣女祠",
+      "author": "李商隐",
+      "body": "白石岩扉碧藓滋，上清沦谪得归迟。\n一春梦雨常飘瓦，尽日灵风不满旗。\n萼绿华来无定所，杜兰香去未移时。\n玉郎会此通仙籍，忆向天阶问紫芝。",
+      "url": "https://haitang.app/works/11438",
+      "author_page": "https://haitang.app/authors/10009?page=2"
+    },
+    {
+      "title": "出关宿盘豆馆对丛芦有感",
+      "author": "李商隐",
+      "body": "芦叶梢梢夏景深，邮亭暂欲洒尘襟。\n昔年曾是江南客，此日初为关外心。\n思子台边风自急，玉娘湖上月应沉。\n清声不远行人去，一世荒城伴夜砧。",
+      "url": "https://haitang.app/works/11521",
+      "author_page": "https://haitang.app/authors/10009?page=2"
+    },
+    {
+      "title": "利州江潭作",
+      "author": "李商隐",
+      "body": "神剑飞来不易销，碧潭珍重驻兰桡。\n自携明月移灯疾，欲就行云散锦遥。\n河伯轩窗通贝阙，水宫帷箔卷冰绡。\n他时燕脯无人寄，雨满空城蕙叶凋。",
+      "url": "https://haitang.app/works/11654",
+      "author_page": "https://haitang.app/authors/10009?page=2"
+    },
+    {
+      "title": "安定城楼",
+      "author": "李商隐",
+      "body": "迢遰高城百尺楼，绿杨枝外尽汀洲。\n贾生年少虚垂涕，王粲春来更远游。\n永忆江湖归白发，欲回天地入扁舟。\n不知腐鼠成滋味，猜意鹓雏竟未休。",
+      "url": "https://haitang.app/works/11655",
+      "author_page": "https://haitang.app/authors/10009?page=2"
+    },
+    {
+      "title": "夜饮",
+      "author": "李商隐",
+      "body": "卜夜容衰鬓，开筵属异方。\n烛分歌扇泪，雨送酒船香。\n江海三年客，乾坤百战场。\n谁能辞酩酊，淹卧剧清漳。",
+      "url": "https://haitang.app/works/11656",
+      "author_page": "https://haitang.app/authors/10009?page=2"
+    },
+    {
+      "title": "代赠二首 · 其一",
+      "author": "李商隐",
+      "body": "楼上黄昏欲望休，玉梯横绝月如钩。\n芭蕉不展丁香结，同向春风各自愁。",
+      "url": "https://haitang.app/works/11668",
+      "author_page": "https://haitang.app/authors/10009?page=2"
+    },
+    {
+      "title": "端居",
+      "author": "李商隐",
+      "body": "远书归梦两悠悠，只有空床敌素秋。\n阶下青苔与红树，雨中寥落月中愁。",
+      "url": "https://haitang.app/works/11793",
+      "author_page": "https://haitang.app/authors/10009?page=2"
+    },
+    {
+      "title": "天涯",
+      "author": "李商隐",
+      "body": "春日在天涯，天涯日又斜。\n莺啼如有泪，为湿最高花。",
+      "url": "https://haitang.app/works/11847",
+      "author_page": "https://haitang.app/authors/10009?page=2"
+    },
+    {
+      "title": "十一月中旬至扶风界见梅花",
+      "author": "李商隐",
+      "body": "匝路亭亭艳，非时裛裛香。\n素娥惟与月，青女不饶霜。\n赠远虚盈手，伤离适断肠。\n为谁成早秀，不待作年芳。",
+      "url": "https://haitang.app/works/86980",
+      "author_page": "https://haitang.app/authors/10009?page=2"
+    },
+    {
+      "title": "荆门西下",
+      "author": "李商隐",
+      "body": "一夕南风一叶危，荆云回望夏云时。\n人生岂得轻离别，天意何曾忌崄巇。\n骨肉书题安绝徼，蕙兰蹊径失佳期。\n洞庭湖阔蛟龙恶，却羡杨朱泣路岐。",
+      "url": "https://haitang.app/works/87073",
+      "author_page": "https://haitang.app/authors/10009?page=2"
+    },
+    {
+      "title": "杜工部蜀中离席",
+      "author": "李商隐",
+      "body": "人生何处不离群，世路干戈惜暂分。\n雪岭未归天外使，松州犹驻殿前军。\n座中醉客延醒客，江上晴云杂雨云。\n美酒成都堪送老，当垆仍是卓文君。",
+      "url": "https://haitang.app/works/87076",
+      "author_page": "https://haitang.app/authors/10009?page=2"
+    },
+    {
+      "title": "二月二日",
+      "author": "李商隐",
+      "body": "二月二日江上行，东风日暖闻吹笙。\n花须柳眼各无赖，紫蝶黄蜂俱有情。\n万里忆归元亮井，三年从事亚夫营。\n新滩莫悟游人意，更作风檐夜雨声。",
+      "url": "https://haitang.app/works/87077",
+      "author_page": "https://haitang.app/authors/10009?page=2"
+    },
+    {
+      "title": "咏史二首·其二",
+      "author": "李商隐",
+      "body": "历览前贤国与家，成由勤俭破由奢。\n何须琥珀方为枕，岂得真珠始是车。\n远去不逢青海马，力穷难拔蜀山蛇。\n几人曾预南薰曲，终古苍梧哭翠华。",
+      "url": "https://haitang.app/works/87080",
+      "author_page": "https://haitang.app/authors/10009?page=3"
+    },
+    {
+      "title": "碧城三首 · 其一",
+      "author": "李商隐",
+      "body": "碧城十二曲阑干，犀辟尘埃玉辟寒。\n阆苑有书多附鹤，女床无树不栖鸾。\n星沉海底当窗见，雨过河源隔座看。\n若是晓珠明又定，一生长对水晶盘。",
+      "url": "https://haitang.app/works/87085",
+      "author_page": "https://haitang.app/authors/10009?page=3"
+    },
+    {
+      "title": "对雪二首",
+      "author": "李商隐",
+      "body": "【其一】\n寒气先侵玉女扉，清光旋透省郎闱。\n梅花大庾岭头发，柳絮章台街里飞。\n欲舞定随曹植马，有情应湿谢庄衣。\n龙山万里无多远，留待行人二月归。\n【其二】\n旋扑珠帘过粉墙，轻于柳絮重于霜。\n已随江令夸琼树，又入卢家妒玉堂。\n侵夜可能争桂魄，忍寒应欲试梅妆。\n关河冻合东西路，肠断斑骓送陆郎。",
+      "url": "https://haitang.app/works/87088",
+      "author_page": "https://haitang.app/authors/10009?page=3"
+    },
+    {
+      "title": "七月二十九日崇让宅讌作",
+      "author": "李商隐",
+      "body": "露如微霰下前池，月过回塘万竹悲。\n浮世本来多聚散，红蕖何事亦离披。\n悠扬归梦惟灯见，濩落生涯独酒知。\n岂到白头长只尔，嵩阳松雪有心期。",
+      "url": "https://haitang.app/works/87123",
+      "author_page": "https://haitang.app/authors/10009?page=3"
+    },
+    {
+      "title": "正月崇让宅",
+      "author": "李商隐",
+      "body": "密锁重关掩绿苔，廊深阁迥此徘徊。\n先知风起月含晕，尚自露寒花未开。\n蝙拂帘旌终展转，鼠翻窗网小惊猜。\n背灯独共馀香语，不觉犹歌起夜来。",
+      "url": "https://haitang.app/works/87143",
+      "author_page": "https://haitang.app/authors/10009?page=3"
+    },
+    {
+      "title": "梦泽",
+      "author": "李商隐",
+      "body": "梦泽悲风动白茅，楚王葬尽满城娇。\n未知歌舞能多少，虚减宫厨为细腰。",
+      "url": "https://haitang.app/works/87204",
+      "author_page": "https://haitang.app/authors/10009?page=3"
+    },
+    {
+      "title": "岳阳楼",
+      "author": "李商隐",
+      "body": "欲为平生一散愁，洞庭湖上岳阳楼。\n可怜万里堪乘兴，枉是蛟龙解覆舟。",
+      "url": "https://haitang.app/works/87210",
+      "author_page": "https://haitang.app/authors/10009?page=3"
+    },
+    {
+      "title": "咏史二首·其一",
+      "author": "李商隐",
+      "body": "北湖南埭水漫漫，一片降旗百尺竿。\n三百年间同晓梦，钟山何处有龙盘。",
+      "url": "https://haitang.app/works/87238",
+      "author_page": "https://haitang.app/authors/10009?page=3"
+    },
+    {
+      "title": "齐宫词",
+      "author": "李商隐",
+      "body": "永寿兵来夜不扃，金莲无复印中庭。\n梁台歌管三更罢，犹自风摇九子铃。",
+      "url": "https://haitang.app/works/87242",
+      "author_page": "https://haitang.app/authors/10009?page=3"
+    },
+    {
+      "title": "七夕",
+      "author": "李商隐",
+      "body": "鸾扇斜分凤幄开，星桥横过鹊飞回。\n争将世上无期别，换得年年一度来。",
+      "url": "https://haitang.app/works/87251",
+      "author_page": "https://haitang.app/authors/10009?page=3"
+    },
+    {
+      "title": "题汉祖庙",
+      "author": "李商隐",
+      "body": "乘运应须宅八荒，男儿安在恋池隍。\n君王自起新丰后，项羽何曾在故乡。",
+      "url": "https://haitang.app/works/87275",
+      "author_page": "https://haitang.app/authors/10009?page=3"
+    },
+    {
+      "title": "韩冬郎即席为诗相送，一座尽惊。他日余方追吟「连宵侍坐裴回久」 之句，有老成之风，因成二绝寄酬，兼呈畏",
+      "author": "李商隐",
+      "body": "【其一】\n十岁裁诗走马成，冷灰残烛动离情。\n桐花万里丹山路，雏凤清于老凤声。\n【其二】\n剑栈风樯各苦辛，别时冰雪到时春。\n为凭何逊休联句，瘦尽东阳姓沈人。",
+      "url": "https://haitang.app/works/87276",
+      "author_page": "https://haitang.app/authors/10009?page=3"
+    },
+    {
+      "title": "板桥晓别",
+      "author": "李商隐",
+      "body": "回望高城落晓河，长亭窗户压微波。\n水仙欲上鲤鱼去，一夜芙蓉红泪多。",
+      "url": "https://haitang.app/works/87281",
+      "author_page": "https://haitang.app/authors/10009?page=3"
+    },
+    {
+      "title": "骊山有感",
+      "author": "李商隐",
+      "body": "骊岫飞泉泛暖香，九龙呵护玉莲房。\n平明每幸长生殿，不从金舆惟寿王。",
+      "url": "https://haitang.app/works/87297",
+      "author_page": "https://haitang.app/authors/10009?page=3"
+    },
+    {
+      "title": "春光",
+      "author": "李商隐",
+      "body": "日日春光斗日光，山城斜路杏花香。\n几时心绪浑无事，得及游丝百尺长。",
+      "url": "https://haitang.app/works/87302",
+      "author_page": "https://haitang.app/authors/10009?page=3"
+    },
+    {
+      "title": "忆住一师",
+      "author": "李商隐",
+      "body": "无事经年别远公，帝城钟晓忆西峰。\n炉烟消尽寒灯晦，童子开门雪满松。",
+      "url": "https://haitang.app/works/87310",
+      "author_page": "https://haitang.app/authors/10009?page=3"
+    },
+    {
+      "title": "谒山",
+      "author": "李商隐",
+      "body": "从来系日乏长绳，水去云回恨不胜。\n欲就麻姑买沧海，一杯春露冷如冰。",
+      "url": "https://haitang.app/works/87337",
+      "author_page": "https://haitang.app/authors/10009?page=3"
+    },
+    {
+      "title": "即目",
+      "author": "李商隐",
+      "body": "地宽楼已迥，人更迥于楼。\n细意经春物，伤酲属暮愁。\n望赊殊易断，恨久欲难收。\n大势真无利，多情岂自由。\n空园兼树废，败港拥花流。\n书去青枫驿，鸿归杜若洲。\n单栖应分定，辞疾索谁忧。\n更替林鸦恨，惊频去不休。",
+      "url": "https://haitang.app/works/87388",
+      "author_page": "https://haitang.app/authors/10009?page=3"
+    },
+    {
+      "title": "祭小侄女寄寄文",
+      "author": "李商隐",
+      "body": "正月二十五日，伯伯以果子弄物，招送寄寄体魂，归大茔之旁。\n哀哉！尔生四年，方复本族。既复数月，奄然归无。于鞠育而未深，结悲伤而何极！来也何故，去也何缘？念当稚戏之辰，孰测死生之位？\n时吾赴调京下，移家关中。事故纷纶，光阴迁贸。寄瘗尔骨，五年于兹。白草枯荄，荒涂古陌。朝饥谁饱，夜渴谁怜？尔之栖栖，吾有罪矣。\n今吾仲姊，返葬有期。遂迁尔灵，来复先域。平原卜穴，刊石书铭。明知过礼之文，何忍深情所属！自尔没后，侄辈数人。竹马玉环，绣襜文褓。堂前阶下，日里风中，弄药争花，纷吾左右。独尔精诚，不知何之。况吾别娶已来，嗣绪未立。犹子之谊，倍切他人。念往抚存，五情空热。呜呼！荥水之上，檀山之侧。汝乃曾乃祖，松槚森行。伯姑仲姑，冢坟相接。汝来往于此，勿怖勿惊。华彩衣裳，甘香饮食。汝来受此，无少无多。\n汝伯祭汝，汝父哭汝，哀哀寄寄，汝知之耶！",
+      "url": "https://haitang.app/works/634257",
+      "author_page": "https://haitang.app/authors/10009?page=3"
+    },
+    {
+      "title": "北齐二首",
+      "author": "李商隐",
+      "body": "【其一】\n一笑相倾国便亡，何劳荆棘始堪伤。\n小怜玉体横陈夜，已报周师入晋阳。\n【其二】\n巧笑知堪敌万几，倾城最在著戎衣。\n晋阳已陷休回顾，更请君王猎一围。",
+      "url": "https://haitang.app/works/635336",
+      "author_page": "https://haitang.app/authors/10009?page=3"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://haitang.app/authors/10009?page=1",
+      "page": 1,
+      "declared_total": 68,
+      "html_sha256": "b42cb3caed6d1a8b482335ea041b314e5047af34a6b5292cc52642c5d8d965b8"
+    },
+    {
+      "url": "https://haitang.app/authors/10009?page=2",
+      "page": 2,
+      "declared_total": 68,
+      "html_sha256": "8ac37ff28d25a3200e26ee4c49343c1ad78d72be9ca019745d197d444ca5b85e"
+    },
+    {
+      "url": "https://haitang.app/authors/10009?page=3",
+      "page": 3,
+      "declared_total": 68,
+      "html_sha256": "70af4f10a1d616b70c0473696209a81d70519e27f24d93ecc2bfae754a5493b1"
+    }
+  ]
+}

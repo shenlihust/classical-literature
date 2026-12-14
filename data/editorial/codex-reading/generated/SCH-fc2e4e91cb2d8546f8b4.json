@@ -1,0 +1,62 @@
+{
+  "work_id": "SCH-fc2e4e91cb2d8546f8b4",
+  "version_id": "SCH-fc2e4e91cb2d8546f8b4:v1",
+  "title": "八月十五日夜湓亭望月",
+  "canonical_body_sha256": "d3db9978709693ab052222b017c5740378271c8f8e2a4f13f4688353df79b9af",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "5f9875da8e2ef9ed62e06e6e5dd85d9645ebb930d3353e94abe16884f5467b5d",
+    "generated_at": "2026-10-25T09:17:30.460026+00:00",
+    "raw_result_sha256": "645a8681264727ed0609fc0f206a3aaa052b2b9dca1a1e532d1031c6499fad45",
+    "batch_run": "batch-00030-5f9875da8e2e-5a01ahla",
+    "original_sources": [
+      {
+        "title": "八月十五日夜湓亭望月·原文底本",
+        "url": "https://haitang.app/works/11749",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "往年八月十五的夜晚，我在曲江池畔、杏园旁边赏月。",
+    "今年八月十五的夜晚，我却在湓浦的沙岸上、水边的馆舍前望月。",
+    "向西北遥望，故乡究竟在哪里？身处东南，已经看见月亮圆过多少回了。",
+    "昨夜秋风吹起，竟没有人理解我的心情；今夜清澈的月光，依旧和往年一样。"
+  ],
+  "annotations": [
+    {
+      "term": "曲江池",
+      "content": "长安的游赏胜地，诗中是往年中秋赏月之处。"
+    },
+    {
+      "term": "杏园",
+      "content": "长安园林，诗中与曲江池并举，构成往昔生活的空间背景。"
+    },
+    {
+      "term": "湓浦",
+      "content": "湓水入江一带的水滨，是诗中今年望月的地方。"
+    },
+    {
+      "term": "水馆",
+      "content": "水边的馆舍。"
+    },
+    {
+      "term": "会",
+      "content": "理解、领会，这里指理解诗人的内心感受。"
+    },
+    {
+      "term": "清光",
+      "content": "清澈明亮的月光。"
+    }
+  ],
+  "background": "诗题点明中秋夜在湓亭望月，正文以往年曲江池畔与今年湓浦沙头相对照，呈现生活地点改变后触发的怀乡与感旧之情。诗中可以确认诗人身在东南、遥望西北，却未交代迁居的具体缘由和作年，背景说明应以这种今昔异地的处境为限。",
+  "appreciation": "前两联几乎重复“八月十五夜”，使节令的相同格外醒目，再用曲江、杏园与湓浦、沙头的地名变化突出身世之感。第三联从回忆转向遥望，“何处是”写乡关难辨，“几回圆”把空间阻隔延伸为时间流逝。末联以无人领会的秋风和依旧如昔的月光相接，景物看似不改，人的心境却已不同。全诗不直陈遭际，而让同一轮明月照见今昔落差，情感因克制而显得深长。"
+}

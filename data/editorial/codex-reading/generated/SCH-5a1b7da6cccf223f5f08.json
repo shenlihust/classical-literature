@@ -1,0 +1,72 @@
+{
+  "work_id": "SCH-5a1b7da6cccf223f5f08",
+  "version_id": "SCH-5a1b7da6cccf223f5f08:v1",
+  "title": "破阵子·为陈同甫赋壮词以寄之",
+  "canonical_body_sha256": "916209072c77668930e9d8105de0eb31843174daa324b79fa21c4fa2ae08dc2c",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "cdd566e1e2b1add76eb01bc5257ac2c6831afb89e42412872aacbbee406e3622",
+    "generated_at": "2026-10-25T08:43:51.980362+00:00",
+    "raw_result_sha256": "7812f14e008e0ea54e22d0aa717ac01387ffbc3ce6dfb065018ca5290992fcab",
+    "batch_run": "batch-00006-cdd566e1e2b1-3cl0lzbn",
+    "original_sources": [
+      {
+        "title": "破阵子·为陈同甫赋壮词以寄之·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "醉意中拨亮灯火，凝视宝剑；梦里又回到号角声响遍一座座军营的地方。",
+    "把烤好的牛肉分给部下，军中乐器奏起雄壮的边塞曲调。",
+    "秋日的战场上，正在检阅、部署军队。",
+    "战马像的卢一样飞奔，弓弦震响，如雷霆般惊心。",
+    "要完成君王统一天下的大业，赢得活着时和死去后的功名。",
+    "可叹白发已经生出来了！"
+  ],
+  "annotations": [
+    {
+      "term": "挑灯",
+      "content": "拨动灯芯，使灯火明亮。"
+    },
+    {
+      "term": "梦回",
+      "content": "这里指梦中重新回到军营生活。"
+    },
+    {
+      "term": "八百里",
+      "content": "用名牛的典故指牛，句中指分给将士的牛肉。"
+    },
+    {
+      "term": "麾下",
+      "content": "将帅旗帜之下，这里指部下将士。"
+    },
+    {
+      "term": "五十弦",
+      "content": "本指瑟，这里借指军中奏乐的各种乐器。"
+    },
+    {
+      "term": "的卢",
+      "content": "古代名马，词中借以形容战马奔跑迅疾。"
+    },
+    {
+      "term": "了却",
+      "content": "完成、办成。"
+    },
+    {
+      "term": "可怜",
+      "content": "这里指可叹，含有深切的悲慨。"
+    }
+  ],
+  "background": "这是一首写给陈同甫的寄赠词，题目自称“壮词”。正文从醉中看剑进入军营与战场的想象，表达建功立业、完成国家大事的愿望，末句又回到白发生出的现实。所给材料未交代具体写作时间、地点及此次寄词的直接缘由。",
+  "appreciation": "“挑灯看剑”以一个凝神的动作写出难以放下的志愿，“梦回”随即把空间推向连营。分炙、奏乐、点兵依次展开，气氛由整肃走向昂扬；“飞快”与“霹雳”又把战斗速度和声势推到高处。“了却”“赢得”写出理想中的圆满结局，最后却突然落下“可怜白发生”。此前越雄壮，这一收束便越沉痛：整片军旅图景都被现实中的衰老反照，壮志与迟暮之间的落差成为全词的力量。"
+}

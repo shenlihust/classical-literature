@@ -1,0 +1,52 @@
+{
+  "work_id": "SCH-3dd1194086b73e76b3c6",
+  "version_id": "SCH-3dd1194086b73e76b3c6:v1",
+  "title": "悯农·其一",
+  "canonical_body_sha256": "d7ac96668c2fa68eda1b42d64e1c20981189ece4271166e5b58bd50773df0d64",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "9f27e7c2a0c634c2727328a04e96297ac7fd96b6445bfd60063d49b599660a9c",
+    "generated_at": "2026-10-25T08:41:37.442874+00:00",
+    "raw_result_sha256": "6bf38946ef4050d96798484d674a610334f4ed5bcd3cb7ba319d5e8db4f62547",
+    "batch_run": "batch-00002-9f27e7c2a0c6-8s9j52t4",
+    "original_sources": [
+      {
+        "title": "悯农·其一·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "春天播下一粒谷种，秋天便收获成千上万颗粮食。",
+    "天下没有一块闲置不种的田地，农民却仍然会饿死。"
+  ],
+  "annotations": [
+    {
+      "term": "粟",
+      "content": "谷子，这里泛指粮食作物的种子。"
+    },
+    {
+      "term": "万颗子",
+      "content": "极言收获的粮食很多，并非精确计数。"
+    },
+    {
+      "term": "四海",
+      "content": "天下，全国各地。"
+    },
+    {
+      "term": "犹",
+      "content": "仍然，突出丰收与农民挨饿之间的矛盾。"
+    }
+  ],
+  "background": "这首诗以农作物从春播到秋收的过程开篇，继而将土地充分耕种与农民仍然饿死并置，集中表现对农民处境的同情。它采用五言短诗形式，不叙个人故事。具体作年、地点以及对应的某次灾荒，所给材料均不足以确定。",
+  "appreciation": "前两句由“一粒”到“万颗”，以数量悬殊写出土地的生产能力，也让读者先看到丰收的希望。第三句“四海无闲田”把视野推向天下，说明耕作已遍布各地。末句突然以“犹饿死”翻转前文：粮食如此丰足，生产粮食的人却不能活命。诗不直接解释造成矛盾的制度原因，而让两种事实相撞，迫使读者追问劳动成果的去向。语言平直，结构却有强烈的揭示力量。"
+}

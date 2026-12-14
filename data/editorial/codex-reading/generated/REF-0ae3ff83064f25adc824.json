@@ -1,0 +1,64 @@
+{
+  "work_id": "REF-0ae3ff83064f25adc824",
+  "version_id": "REF-0ae3ff83064f25adc824:v1",
+  "title": "双调·寿阳曲（二首）",
+  "canonical_body_sha256": "fee5c61ba0b77a03e86ce14c5dc733c03eb7505f622bee81494b895791de2edf",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "a9c0ff319091d0a859a5b496cfdec9e6dfee7fa5cf83b1beb47fe8b22665fabf",
+    "generated_at": "2026-10-25T09:30:49.714144+00:00",
+    "raw_result_sha256": "6623b6bd737c24d3ba4d25b292297753ec2d3f975b43405e1acb2d8489d7ba75",
+    "batch_run": "batch-00041-a9c0ff319091-6poxq2mb",
+    "original_sources": [
+      {
+        "title": "双调·寿阳曲（二首）·原文底本",
+        "url": "https://haitang.app/works/636204",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "云遮住月亮，风拨动檐下的铁马，这两样都使人更加凄凉。我挑亮银灯，想把心事写下来，却长长叹了一口气，一下把灯吹灭了。",
+    "一阵风吹过，一阵雨落下，满城都是飘落的花瓣和飞舞的柳絮。忽然听见纱窗外杜鹃啼叫，一声接着一声，仿佛呼唤春天归去。"
+  ],
+  "annotations": [
+    {
+      "term": "云笼月",
+      "content": "云层笼罩月亮，使月色昏暗。"
+    },
+    {
+      "term": "风弄铁",
+      "content": "风吹动檐下悬挂的铁片或铁马，发出声响。"
+    },
+    {
+      "term": "剔银灯",
+      "content": "挑起灯芯，使灯光明亮，以便写字。"
+    },
+    {
+      "term": "长吁气",
+      "content": "长长地叹气，表现心中愁闷难解。"
+    },
+    {
+      "term": "飞絮",
+      "content": "随风飘舞的柳絮，是暮春常见的景象。"
+    },
+    {
+      "term": "蓦然",
+      "content": "忽然、出乎意料地。"
+    },
+    {
+      "term": "杜宇",
+      "content": "杜鹃鸟，其啼声常在诗曲中引起伤春、思归之情。"
+    }
+  ],
+  "background": "题中“双调”是宫调名，“寿阳曲”是曲牌名，所给两段各为一首小令。第一首写夜间欲诉心事而灯灭，第二首写风雨落花中听见杜鹃，分别表现幽愁与惜春。材料没有交代抒情人物身份、具体写作时间和地点。",
+  "appreciation": "第一首以云遮月、风动铁马交织视觉与听觉，“两般儿”点明外景如何助长凄情。随后“剔银灯”本要把心事写出，却被一声长叹吹灭，抽象愁绪化成突然而具体的动作，收尾含蓄又别致。第二首以“一阵风，一阵雨”推动落花飞絮，春光在满城飘散；再由眼前景象转入窗外啼声，“一声声”把惜春之意延长。两首都以外界声息牵动内心，并在结尾留下无可挽回的失落。"
+}

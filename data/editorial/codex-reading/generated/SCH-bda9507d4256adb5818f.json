@@ -1,0 +1,68 @@
+{
+  "work_id": "SCH-bda9507d4256adb5818f",
+  "version_id": "SCH-bda9507d4256adb5818f:v1",
+  "title": "饮酒·其五",
+  "canonical_body_sha256": "93ff620fe4f92933dae15c6a2731559fd016539b9bc6191183a50f3f274c5f40",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "d04d5e51ef8a5e0fd6ee3cf3e30c2a3ddc3faf498f1806a835fc6a55ffa9215c",
+    "generated_at": "2026-10-25T09:02:20.453679+00:00",
+    "raw_result_sha256": "7fed9cd306492151a1cc5592c66ee8210ed1d959f8131bef2860ed3a173a1c2d",
+    "batch_run": "batch-00020-d04d5e51ef8a-ispfumko",
+    "original_sources": [
+      {
+        "title": "饮酒·其五·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "把屋舍建在人们聚居的地方，却听不到车马往来的喧闹。",
+    "问你为什么能够这样？",
+    "心灵远离尘俗的牵扰，住处自然就显得幽静偏僻。",
+    "在东边篱笆下采摘菊花，悠闲自得间看见了南山。",
+    "傍晚山间的气象格外美好，飞鸟结伴归巢。",
+    "这里面蕴含着人生的真实意味，想要辨明说出，却已经忘了该怎样用语言表达。"
+  ],
+  "annotations": [
+    {
+      "term": "结庐",
+      "content": "建造屋舍，这里指安家居住。"
+    },
+    {
+      "term": "人境",
+      "content": "人们聚居生活的地方。"
+    },
+    {
+      "term": "心远",
+      "content": "内心远离世俗名利的牵扰。"
+    },
+    {
+      "term": "悠然",
+      "content": "闲适自得、不受拘束的样子。"
+    },
+    {
+      "term": "日夕",
+      "content": "傍晚。"
+    },
+    {
+      "term": "相与",
+      "content": "一起，结伴。"
+    },
+    {
+      "term": "辨",
+      "content": "辨明、说清。"
+    }
+  ],
+  "background": "这首诗题为“饮酒·其五”，正文围绕居处、采菊与暮山展开，表现身在人间而心境自适的生活体验。诗中没有具体饮酒过程，而以日常景物呈现精神上的安宁。材料不足以确定具体写作时间与南山的确切所指。",
+  "appreciation": "开头“在人境”与“无车马喧”形成疑问，自问自答后以“心远”点出安静的根源。中间不继续抽象议论，而让采菊的动作自然引出南山；“悠然见”写出景物无意间进入视野的亲切。暮色中的山气与结伴归鸟，又把人的闲适融入自然节律。末尾“欲辨已忘言”并非取消思考，而是写感受充盈、语言难尽，使全诗由生活情景推进到对人生真意的体悟。"
+}

@@ -1,0 +1,58 @@
+{
+  "work_id": "SCH-0da5c9f27d959cbf4785",
+  "version_id": "SCH-0da5c9f27d959cbf4785:v1",
+  "title": "南安军",
+  "canonical_body_sha256": "a592af3f267a908e3d58174e29a2878abea36c2cb56cf6b31333a9ac51ae3899",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "d2090ac3eabe0fd37feb9f4af9a54e382da7919ed46e229233d1bbe298b486de",
+    "generated_at": "2026-10-25T08:11:28.080859+00:00",
+    "raw_result_sha256": "5dae153e56984f75acb18755ee80e08b9de52eb77de85962d899d33641bb27fd",
+    "original_sources": [
+      {
+        "title": "南安军·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "行走在梅岭南北的道路上，风雨打湿了远行的衣衫。",
+    "走出梅岭，我能与谁一同走出呢？",
+    "回到故乡，却如同没有回去一样！",
+    "山河将长久存在，眼前城郭却一时变了面貌，已非旧日所有。",
+    "宁可饿死，才是我真正的心志；即使在梦中，我也要去采薇，坚守自己的节操。"
+  ],
+  "annotations": [
+    {
+      "term": "梅花南北路",
+      "content": "梅岭南北的道路，梅花点出岭路的景物特征。"
+    },
+    {
+      "term": "征衣",
+      "content": "远行时所穿的衣服。"
+    },
+    {
+      "term": "出岭",
+      "content": "走出梅岭。"
+    },
+    {
+      "term": "城郭",
+      "content": "城池，诗中还寄寓政权归属的变化。"
+    },
+    {
+      "term": "采薇",
+      "content": "借伯夷、叔齐采薇而食的典故，表达宁受饥饿也不改节的意志。"
+    }
+  ],
+  "background": "题目《南安军》以地名标示行旅背景，正文写岭路风雨、归乡失落和城郭变迁，最后以采薇典故表明守节之志。结合文天祥署名，可读出鲜明的家国忧愤；但所给材料没有交代具体行程、同行者及作年，不宜补出这些细节。",
+  "appreciation": "首联以岭路、风雨和湿衣呈现行旅的艰难，情感从身体所受的侵袭展开。“出岭同谁出”以问句写孤独，“归乡如不归”再把期待团聚的方向翻转为深重失落。随后“山河”与“城郭”、“千古”与“一时”两两对照，将个人悲感提升为家国之痛。末句的采薇之梦回应“饿死真吾志”，使诗从感伤转入坚定抉择；现实虽失去自主，内心仍守住不可更改的立场。"
+}

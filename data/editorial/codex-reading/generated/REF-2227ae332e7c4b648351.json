@@ -1,0 +1,58 @@
+{
+  "work_id": "REF-2227ae332e7c4b648351",
+  "version_id": "REF-2227ae332e7c4b648351:v1",
+  "title": "金乡送韦八之西京",
+  "canonical_body_sha256": "833d5a33f884cddcae2ec41ac57d8280b9b040e68c7adb11e3cd4493c093976f",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "3ed1951892dbbefe5d9068bdb86cdd95a6fd4f59d682d1bfb90788c4dc2c7d4d",
+    "generated_at": "2026-10-25T10:03:36.621456+00:00",
+    "raw_result_sha256": "e0f8a85fb219ecc38388987e85f05952ffb920cf2843dbd653fcfabe780492d9",
+    "batch_run": "batch-00063-3ed1951892db-8iui8_1w",
+    "original_sources": [
+      {
+        "title": "金乡送韦八之西京·原文底本",
+        "url": "https://haitang.app/works/88834",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "你这位客人从长安来到这里，如今又要返回长安。",
+    "狂风吹起我的心，把它向西吹去，挂在咸阳的树上。",
+    "这番情意难以说尽，这次分别以后，不知何时才能重逢。",
+    "我一再向远处眺望，已经看不见你，只见连绵的山间升起烟雾。"
+  ],
+  "annotations": [
+    {
+      "term": "客",
+      "content": "指即将返回长安的韦八。"
+    },
+    {
+      "term": "咸阳",
+      "content": "地名，位于长安附近，诗中借指友人西归所向的京城一带。"
+    },
+    {
+      "term": "不可道",
+      "content": "难以用言语充分表达。"
+    },
+    {
+      "term": "望望",
+      "content": "一再眺望，写送行者久久目送。"
+    },
+    {
+      "term": "连山",
+      "content": "相连不断的群山。"
+    }
+  ],
+  "background": "这首诗写在金乡送别韦八前往西京，题中的西京即长安。正文从友人来去写起，继而以心随风向西的想象表达牵挂，末尾落到目送不见的山间烟雾。所给材料未交代作年、金乡具体行止及韦八的身份。",
+  "appreciation": "开头两句反复出现“长安”，把友人的来处与归处连在一起，也让送行者的心从眼前转向西方。“狂风吹我心”把无形的思念写成可以被吹起、挂上树梢的实物，想象突兀而真切，既牵挂友人，也流露对远方的眷念。接着“不可道”与“何时遇”由奇想转成直白的追问。结尾不再说情，只写反复眺望、群山起雾，以视线受阻落实分别，使难言的情绪留在空濛景色中。"
+}

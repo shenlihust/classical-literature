@@ -1,0 +1,58 @@
+{
+  "work_id": "SCH-77ea0038bbe43583c6b1",
+  "version_id": "SCH-77ea0038bbe43583c6b1:v1",
+  "title": "秋登宣城谢脁北楼",
+  "canonical_body_sha256": "80f03325bf1197ed96edb88edc9c54ee87180103aa7ba4e8a5fce5d868a4a29a",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "2dc3e66ef16e844cc19aa808224080f79158012bd063559f0868e7633268cb7c",
+    "generated_at": "2026-10-25T08:48:25.662528+00:00",
+    "raw_result_sha256": "8957192b64e0bc9eb442763b6d00ec701cc02b64febf0a017f3893223b246909",
+    "batch_run": "batch-00010-2dc3e66ef16e-k8_hrviv",
+    "original_sources": [
+      {
+        "title": "秋登宣城谢脁北楼·原文底本",
+        "url": "https://haitang.app/works/11118",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "江边的宣城仿佛坐落在画中；傍晚登楼，眺望山色与晴朗的天空。",
+    "两条河流之间，水面明亮得如同镜子；两座桥横跨水上，仿佛落下的彩虹。",
+    "人家的炊烟升起，橘柚林透着寒意；秋色渐深，梧桐也显得衰老。",
+    "谁能体会我站在北楼上，迎着秋风怀念谢公的心情呢？"
+  ],
+  "annotations": [
+    {
+      "term": "江城",
+      "content": "指江水环绕的宣城。"
+    },
+    {
+      "term": "明镜",
+      "content": "比喻清澈明亮的水面。"
+    },
+    {
+      "term": "人烟",
+      "content": "人家升起的炊烟，也使景物带上人居气息。"
+    },
+    {
+      "term": "老",
+      "content": "使衰老，写梧桐在秋色中渐趋凋零。"
+    },
+    {
+      "term": "谢公",
+      "content": "指谢脁，诗人登临其旧日相关的楼台而寄托怀念。"
+    }
+  ],
+  "background": "这首五言律诗写李白秋日登临宣城谢脁北楼的所见所感。正文从江城、河流与桥梁写到炊烟和秋树，最后点明怀念谢脁。题目提供了季节与登临对象，但仅凭所给材料，不能确定具体作年及此次登楼的行程背景。",
+  "appreciation": "首联以“如画”总摄登楼所见，把江城置于开阔晴空之下。颔联用“明镜”“彩虹”写水与桥，清光和彩色相映，景象明丽而有层次。颈联转向人家与树木，“寒”“老”使秋意由可见的色彩深入身体感受。末联从眼前景物收束到怀人，“谁念”又将独自登临的寂寞带出。美景并未消解孤独，反而成为诗人与前代诗人遥相理解的凭借。"
+}

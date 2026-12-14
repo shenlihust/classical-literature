@@ -1,0 +1,66 @@
+{
+  "work_id": "SCH-bacc55e135557e3da74b",
+  "version_id": "SCH-bacc55e135557e3da74b:v1",
+  "title": "望洞庭湖赠张丞相",
+  "canonical_body_sha256": "edac2ec957b2c21b38b2c0ea147766b1f02daf0afca7454c32336c76a78a4e51",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "d04d5e51ef8a5e0fd6ee3cf3e30c2a3ddc3faf498f1806a835fc6a55ffa9215c",
+    "generated_at": "2026-10-25T09:02:20.449161+00:00",
+    "raw_result_sha256": "c52d9605e73868b0ad5994293655b0bc3eae5b7be3bb3b54b01fb741bcba5570",
+    "batch_run": "batch-00020-d04d5e51ef8a-ispfumko",
+    "original_sources": [
+      {
+        "title": "望洞庭湖赠张丞相·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "八月洞庭湖水上涨，几乎与岸齐平；湖水包容天空的倒影，与高空浑然连成一片。",
+    "水气蒸腾，笼罩云梦大泽；汹涌的波浪，仿佛撼动了岳阳城。",
+    "想要渡过湖水，却没有船只和船桨；在政治清明的时代闲居无为，实在令人惭愧。",
+    "坐着观看那些垂钓的人，我只能空有羡慕他们得鱼的心情。"
+  ],
+  "annotations": [
+    {
+      "term": "涵虚",
+      "content": "湖水包容天空，指天空映入湖中。"
+    },
+    {
+      "term": "太清",
+      "content": "天空。"
+    },
+    {
+      "term": "云梦泽",
+      "content": "古代大泽之名，这里借以表现洞庭一带水域的广阔。"
+    },
+    {
+      "term": "济",
+      "content": "渡水，诗中也寄寓进入仕途、施展抱负的愿望。"
+    },
+    {
+      "term": "端居",
+      "content": "闲居，没有出仕。"
+    },
+    {
+      "term": "圣明",
+      "content": "指政治清明的时代。"
+    },
+    {
+      "term": "徒",
+      "content": "只是，空自。"
+    }
+  ],
+  "background": "题目表明这是一首望洞庭湖并赠给张丞相的诗。前半描绘八月湖水浩荡的景象，后半借渡水、垂钓表达希望获得引荐、参与政事的心愿。仅凭题目与正文，不能确证张丞相的具体身份及作诗年月。",
+  "appreciation": "首联用“平”“混”铺开水天相接的广阔视野，颔联再以“蒸”“撼”写湖水的气势，景物由静阔转为雄浑。后半承接湖景，以“无舟楫”暗示缺少进身机会，使求荐之意自然生发。“耻圣明”说明闲居中的自我要求，“羡鱼情”则把期待托付于含蓄的比喻。全诗由壮景转入身世，既显出希望有所作为的抱负，也保持了赠诗的委婉分寸。"
+}

@@ -1,0 +1,52 @@
+{
+  "work_id": "SCH-9b5d78044f1215919e38",
+  "version_id": "SCH-9b5d78044f1215919e38:v1",
+  "title": "清平调（其三）",
+  "canonical_body_sha256": "0e3900611a4a4698d97f27fb381253ceaec71e1bc25fd363d336ecaa6edb1740",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "930a0cc671cd3006bc9cb2ab805c096018bc84d6976d04a5928f28b14d846a81",
+    "generated_at": "2026-10-25T08:55:04.010580+00:00",
+    "raw_result_sha256": "8b895bdc4f07ba85b5f09ef45dd1b6e13271a0208845aba78ecebf02feefb052",
+    "batch_run": "batch-00014-930a0cc671cd-g0two0_6",
+    "original_sources": [
+      {
+        "title": "清平调（其三）·原文底本",
+        "url": "https://haitang.app/works/10694",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "名贵的花与倾国的美人相互映衬，使人欢悦，长久赢得君王含笑观赏。",
+    "君王在沉香亭北倚着栏杆，名花与美人消解了春风中无尽的愁怨。"
+  ],
+  "annotations": [
+    {
+      "term": "名花",
+      "content": "名贵的花，诗中与美人并写，通常理解为牡丹。"
+    },
+    {
+      "term": "倾国",
+      "content": "形容容貌绝美，这里代指美人。"
+    },
+    {
+      "term": "解释",
+      "content": "消除、排解，这里指消解愁怨。"
+    },
+    {
+      "term": "阑干",
+      "content": "栏杆。"
+    }
+  ],
+  "background": "这首七言绝句属于《清平调》组诗，描写君王在沉香亭北赏花观美人的宫廷场景。正文将名花、美人和君王的欢悦联结起来，带有应景歌咏的特点。仅据所给诗句，不能确定具体写作时间及现场经过。",
+  "appreciation": "首句把“名花”与“倾国”并列，让花的芳艳与人的美貌互相增色。“两相欢”随即引出君王的笑意，画面的中心从花与人移向观赏者。“长得”把这一瞬间的欢悦写得绵延不尽。第三句以“解释”说明赏心悦目带来的情绪舒展，“春风”又把宫廷欢情融入季节气息。直到末句才点出沉香亭北的具体位置，以“倚阑干”的闲适姿态收住全诗，使前面的赞美最终落在一幅可见的游赏图景中。"
+}

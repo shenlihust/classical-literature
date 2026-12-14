@@ -1,0 +1,72 @@
+{
+  "work_id": "SCH-738b4fee916f66287283",
+  "version_id": "SCH-738b4fee916f66287283:v1",
+  "title": "龟虽寿",
+  "canonical_body_sha256": "05d937db288689de18ea981a7b555653c3a0a6b5b9e19c2556951a102464b0d2",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "7961b007ce938f6ca0e45f317d80241873c5cfedc516d859a62a9fbdde9fdc62",
+    "generated_at": "2026-10-25T08:47:14.702160+00:00",
+    "raw_result_sha256": "54d26e8b3cf1738b23698fc69239a0c0dd156fdef2a71c1c1f3a1a5d66081db0",
+    "batch_run": "batch-00009-7961b007ce93-_49mx_ns",
+    "original_sources": [
+      {
+        "title": "龟虽寿·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "神龟虽然长寿，也仍有生命终结的时候。",
+    "腾蛇即使能乘着云雾飞行，最终也会化作泥土和灰尘。",
+    "年老的骏马虽然伏在马槽旁，心里仍怀着驰骋千里的志向。",
+    "有远大志向的人到了晚年，奋发进取的雄心也不会停止。",
+    "人的寿命长短，并非全由上天决定；调养身心所带来的益处，可以使人延长寿命。",
+    "真是幸运极了啊，就用歌唱来抒发自己的志向。"
+  ],
+  "annotations": [
+    {
+      "term": "竟时",
+      "content": "终结的时候，指生命的尽头。"
+    },
+    {
+      "term": "腾蛇",
+      "content": "传说中能够乘雾飞行的神蛇。"
+    },
+    {
+      "term": "老骥",
+      "content": "年老的骏马，用来比喻虽老而有壮志的人。"
+    },
+    {
+      "term": "枥",
+      "content": "马槽。"
+    },
+    {
+      "term": "烈士",
+      "content": "有志向、有抱负的人。"
+    },
+    {
+      "term": "盈缩",
+      "content": "长短，这里指寿命的长短。"
+    },
+    {
+      "term": "养怡",
+      "content": "调养身心，使精神安适。"
+    },
+    {
+      "term": "永年",
+      "content": "延长寿命，长寿。"
+    }
+  ],
+  "background": "《龟虽寿》是曹操借乐府形式抒写生命感悟与个人志向的诗篇。正文先谈寿命终有尽头，再写暮年壮心，最后讨论调养身心的作用，呈现对衰老与进取关系的思考。所给材料不足以确定具体作年及对应的生平事件。",
+  "appreciation": "诗先以神龟、腾蛇为例，即使神异长寿，也难逃生命终结，由此确立面对死亡的清醒态度。随后“老骥伏枥”把形体衰老与心志远大并置，“烈士暮年”再将比喻落实到人，形成全篇最有力量的转折。“盈缩之期”承认寿命有其限度，又以“不但在天”肯定人的主动作为。诗意由知命推进到励志，再归于养身，刚健之中保持着理性的分寸。"
+}

@@ -1,0 +1,61 @@
+{
+  "work_id": "SCH-0bb860fe02ecbdd27c2d",
+  "version_id": "SCH-0bb860fe02ecbdd27c2d:v1",
+  "title": "秋雨夜眠",
+  "canonical_body_sha256": "affa63d6de944a187d947dc33553783d8fac537c2239613bdbadc57541d519f7",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "d2090ac3eabe0fd37feb9f4af9a54e382da7919ed46e229233d1bbe298b486de",
+    "generated_at": "2026-10-25T08:11:28.077428+00:00",
+    "raw_result_sha256": "b59c1e37f68d14195bdd6d2e74735a8c520761387e300a338040af11d5392291",
+    "original_sources": [
+      {
+        "title": "秋雨夜眠·原文底本",
+        "url": "https://haitang.app/works/11651",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "深秋的夜晚清凉寒冷，一位老翁却安适闲静。",
+    "灯熄灭后，他才迟迟躺下，在雨声中睡得香甜。",
+    "温瓶里的火盖着灰，留到夜深仍有余温；烘暖被子的熏笼里又添了香料。",
+    "清晨天已放晴，天气寒冷，老人还没有起床，阶前落满了经霜的红叶。"
+  ],
+  "annotations": [
+    {
+      "term": "三秋",
+      "content": "这里指深秋。"
+    },
+    {
+      "term": "睡美",
+      "content": "睡得安稳香甜。"
+    },
+    {
+      "term": "灰宿",
+      "content": "以灰覆盖炭火，使火种留存过夜。"
+    },
+    {
+      "term": "温瓶",
+      "content": "供取暖用的器具。"
+    },
+    {
+      "term": "暖被笼",
+      "content": "用来熏烘被褥、使其温暖的笼状器具。"
+    },
+    {
+      "term": "霜叶",
+      "content": "经霜变红的树叶。"
+    }
+  ],
+  "background": "这首诗围绕一位老翁在秋雨夜中的睡眠展开，从夜寒、熄灯写到取暖用具，再写翌晨放晴后的阶前红叶。题目和正文共同构成一段完整的夜眠生活，突出晚年安闲的感受。材料没有交代具体作年、居处，不能进一步确指。",
+  "appreciation": "首联把“凉冷”与“安闲”并置，说明外界寒意并未扰乱老翁的从容。颔联以灯灭标记就寝，以雨声伴随熟睡，秋雨由常见的愁绪背景变成安眠的陪衬。颈联细写灰中留火、笼内添香，让温暖落实在日常器物上，也衬出屋外的冷。末联视线移到晴晓与红叶，老人仍未起身，诗境却从室内扩展到庭院，安适之中又保留了鲜明的深秋气息。"
+}

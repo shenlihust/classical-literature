@@ -1,0 +1,57 @@
+{
+  "target": {
+    "database": "classical_literature",
+    "schema": "public",
+    "server_host": "192.168.148.2/32",
+    "server_port": 5432,
+    "client_endpoint": "127.0.0.1:5433"
+  },
+  "source_id": "curated:leyi-attribution:2026-10-28",
+  "curated_sha256": "54e86008659d9ad96d38c32c30dc986f2c4306e462a31b9af0aaed146bc65145",
+  "before": {
+    "person": 284,
+    "author_profile": 282,
+    "work": 3658,
+    "work_version": 3658
+  },
+  "after": {
+    "person": 285,
+    "author_profile": 283,
+    "work": 3658,
+    "work_version": 3658
+  },
+  "result": {
+    "status": "applied",
+    "person_id": "priority-person:495ff7dd2f878a589c16f911",
+    "work_id": "REF-b767af23b3651ec47da8",
+    "author_relation": "traditional_author",
+    "compiler_relation": "collection_editor",
+    "relationship_status": "draft",
+    "old_author_role_corrected": "compiler",
+    "existing_text_preserved": true
+  },
+  "old_role_before": {
+    "work_id": "REF-b767af23b3651ec47da8",
+    "person_id": "school-author:44c0fd6bda3a6745690d00b6",
+    "role": "author",
+    "certainty": "supported",
+    "citation_id": "citation:aa460697585ee4bf63afd8d0",
+    "display_order": 0
+  },
+  "existing_text_sha256": "7422b7150cfc227c7ece117aba19e088992c0ba322e5fef04a9ff1ff8d78ad31",
+  "other_existing_rows_preserved": true,
+  "old_package_fingerprints_preserved": true,
+  "draft_visibility_checked": true,
+  "idempotence": {
+    "status": "reused",
+    "canonical_rows_changed": 0
+  },
+  "verification": {
+    "backend_full": "82 passed; one existing Starlette/httpx deprecation warning",
+    "focused_regression": "7 passed",
+    "ruff": "passed",
+    "frontend": "typecheck, lint and build passed",
+    "browser": "desktop and mobile preview checked",
+    "existing_server": "3210 was not restarted and predates the final author-filter isolation fix"
+  }
+}

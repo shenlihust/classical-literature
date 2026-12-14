@@ -1,0 +1,62 @@
+{
+  "work_id": "REF-09b5de54965238bbd86c",
+  "version_id": "REF-09b5de54965238bbd86c:v1",
+  "title": "咏雪诗",
+  "canonical_body_sha256": "2f96fabe322962246ec1097d38d8ac27432662607e7d56450502d268464a5088",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "5890b318a006251af2818273173f952fcdcc357333244beaae70ec120037697c",
+    "generated_at": "2026-10-25T09:26:39.083777+00:00",
+    "raw_result_sha256": "84546a4c9afb2266f715c1706bc698765cd3e57af11c2c66023582f0fae6c460",
+    "batch_run": "batch-00039-5890b318a006-6h0uzwz7",
+    "original_sources": [
+      {
+        "title": "咏雪诗·原文底本",
+        "url": "https://haitang.app/works/637328",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "微风摇动庭院里的树木，细细的雪花从帘子的缝隙间飘落。",
+    "雪花在空中回旋，像雾气流转；凝聚在台阶上，又像花朵堆积。",
+    "看不见杨柳青翠的春景，只能看着桂树枝头落满白雪。",
+    "泪水落下，却无人可以倾诉；这样徒然地相思，又有什么用呢？"
+  ],
+  "annotations": [
+    {
+      "term": "帘隙",
+      "content": "帘子之间或边缘的缝隙。"
+    },
+    {
+      "term": "萦空",
+      "content": "在空中盘旋回绕。"
+    },
+    {
+      "term": "凝阶",
+      "content": "雪花凝聚、积落在台阶上。"
+    },
+    {
+      "term": "徒看",
+      "content": "只能看着，含有无可奈何之意。"
+    },
+    {
+      "term": "桂枝白",
+      "content": "桂树枝条因积雪而显得洁白。"
+    },
+    {
+      "term": "零泪",
+      "content": "落泪。"
+    }
+  ],
+  "background": "这首咏雪诗从庭树、帘隙等近处景物起笔，观察细雪飘转与积聚的形态，继而由不见春柳转入相思落泪。作品兼有咏物和抒情性质。正文没有交代相思对象、居处与写作缘由，不能据此编定具体人物关系或创作时间。",
+  "appreciation": "前四句按观看过程展开：先写风摇庭树、细雪飘入，再写雪在空中的回旋与阶上的堆积。“如雾”表现轻细流动，“似花”表现洁白聚合，两个比喻分别捕捉雪的动态与静态。第五句忽然提出“不见杨柳春”，使对雪的观察带上盼春未至的失落；“徒看”又将无奈引向末联。“零泪无人道”点明孤独，而“空何益”以自问收尾。景物由清美转为冷寂，相思因此从雪景内部逐渐显露。"
+}

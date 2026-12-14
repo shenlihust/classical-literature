@@ -1,0 +1,54 @@
+{
+  "work_id": "REF-18427b99fcf134389479",
+  "version_id": "REF-18427b99fcf134389479:v1",
+  "title": "大堤曲",
+  "canonical_body_sha256": "68217204777ad683451d6e2ea2222524e97ae4b7f4cefb76e0a08ac4de27f4cc",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "b49844e3a5eb25b1be5bb94eac4c92fc1e8f3f780a2b9ac5f5c54d1af86a89c0",
+    "generated_at": "2026-10-25T09:47:17.948391+00:00",
+    "raw_result_sha256": "78d9c81bb4ef585dfc2f843c384ea63d65a6d90ecfeb396fb92cb00a1e361125",
+    "batch_run": "batch-00053-b49844e3a5eb-5rcmc6_e",
+    "original_sources": [
+      {
+        "title": "大堤曲·原文底本",
+        "url": "https://haitang.app/works/89218",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "汉水流经襄阳城边，大堤上百花开放，春意温暖。",
+    "原约在大堤下与你相会，如今望着南方的云，我满眼都是泪水。",
+    "春风又这样无情，把我梦中相会的魂灵也吹散了。",
+    "见不到心里珍爱的人，天远路长，连音信也断绝了。"
+  ],
+  "annotations": [
+    {
+      "term": "佳期",
+      "content": "与所爱之人相会的约期。"
+    },
+    {
+      "term": "南云",
+      "content": "南方的云，寄托着对远方所爱之人的思念。"
+    },
+    {
+      "term": "梦魂",
+      "content": "梦中仿佛离开自身、前往与人相会的魂灵。"
+    },
+    {
+      "term": "眼中人",
+      "content": "心目中珍爱、时时想见的人。"
+    }
+  ],
+  "background": "《大堤曲》借乐府曲题写相思。诗中以汉水、襄阳和大堤构成相会与怀人的空间，在花开春暖的景物中安排一位等待者的独白。正文没有交代所思之人的身份，也不足以确定具体写作时间与缘由。",
+  "appreciation": "开篇“花开大堤暖”写春日的明丽温柔，为相会铺下充满期待的背景，第二联却立即转入流泪，暖景与悲情相互映衬。“南云”把目光引向远处，“梦魂”又把相会的希望移入梦境；但春风竟连梦也吹散，失落因此加深。末联由“不见”落到“音信断”，现实相聚与远方消息都无可依凭。全诗沿着春景、等待、梦散、信断推进，以简洁的独白写出思念无着的苦楚。"
+}

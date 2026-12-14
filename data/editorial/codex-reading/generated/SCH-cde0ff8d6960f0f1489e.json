@@ -1,0 +1,62 @@
+{
+  "work_id": "SCH-cde0ff8d6960f0f1489e",
+  "version_id": "SCH-cde0ff8d6960f0f1489e:v1",
+  "title": "山坡羊·骊山怀古",
+  "canonical_body_sha256": "f703eabeeb4a503370ebf64078a5505319195a575728b6f3e0fce6ab744de1d9",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "f17893b7edaa0f04527ab66f079c344f8e2604a9020d518446f1f96c6e500c03",
+    "generated_at": "2026-10-25T09:08:15.828249+00:00",
+    "raw_result_sha256": "f5055a438ed9db27887c911a6008e0cdcc358c10812503e6ec507286c5d46b75",
+    "batch_run": "batch-00025-f17893b7edaa-xv_yeo_8",
+    "original_sources": [
+      {
+        "title": "山坡羊·骊山怀古·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "在骊山举目四望，想到阿房宫曾被一把火焚毁，当年的奢华如今到哪里去了？",
+    "眼前只见草木稀疏，流水曲折回环。",
+    "直到今天，历史留下的憾恨仿佛还弥漫在烟霭笼罩的树林之间。",
+    "那些列国以及周、齐、秦、汉、楚，争天下赢了的，都化成了泥土；输了的，也都化成了泥土。"
+  ],
+  "annotations": [
+    {
+      "term": "骊山",
+      "content": "山名，在今陕西西安临潼一带，这里是登临怀古的立足点。"
+    },
+    {
+      "term": "阿房",
+      "content": "阿房宫，秦代营建的宫殿；曲中借其被焚的历史叙述感叹奢华消亡。"
+    },
+    {
+      "term": "一炬",
+      "content": "一把火，指宫殿遭到焚毁。"
+    },
+    {
+      "term": "萧疏",
+      "content": "稀疏、冷落。"
+    },
+    {
+      "term": "萦纡",
+      "content": "回旋曲折。"
+    },
+    {
+      "term": "烟树",
+      "content": "烟霭笼罩中的树木。"
+    }
+  ],
+  "background": "这篇作品采用“山坡羊”曲牌，是以骊山为登临视点的怀古散曲。正文由阿房宫的奢华与焚毁，推及历代政权的兴亡，借眼前荒草流水思考历史结局。材料没有交代具体写作时间及行程，不能据题目补定某次出游。",
+  "appreciation": "开头“骊山四顾”展开视野，“阿房一炬”随即把昔日繁华压缩成毁灭的一瞬。“今何处”的追问之后，只用“草萧疏，水萦纡”作答，以冷落而持续存在的自然景物衬托人间奢华的短暂。“遗恨”又使烟树带上历史情绪。结尾从一宫一地推向列国兴亡，“赢”“输”两端并举，而结局同为泥土；重复的句式打破胜败的表面差别，形成沉重的警醒。"
+}

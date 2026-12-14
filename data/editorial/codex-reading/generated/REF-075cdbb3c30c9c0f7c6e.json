@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-075cdbb3c30c9c0f7c6e",
+  "version_id": "REF-075cdbb3c30c9c0f7c6e:v1",
+  "title": "临江仙·堪笑一场颠倒梦",
+  "canonical_body_sha256": "cd956333359a5839cfc80a0615d0fbfaf46679963f48f0687c3d8a8f4049a81f",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "a7692e8690d9d6a0ed1a8225a83924c643d37b7b8d7ed0b47c745eb99411ed3e",
+    "generated_at": "2026-10-25T09:27:01.042619+00:00",
+    "raw_result_sha256": "a8a6a624a0cb6e8dd2609c1bb938e133cdebba185b7e15fba999872f4e937fa7",
+    "batch_run": "batch-00037-a7692e8690d9-t14e86e0",
+    "original_sources": [
+      {
+        "title": "临江仙·堪笑一场颠倒梦·原文底本",
+        "url": "https://haitang.app/works/633636",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "可笑人生如同一场迷乱颠倒的梦，原来恰像飘浮的云一样虚幻不定。尘世的劳碌为什么偏偏总与人如此亲近？今天从早忙到夜，过了腊月，又迎来新春。",
+    "流水滔滔，没有停住的时候；飞逝的日光匆匆向西沉落。世间有谁真能活满一百年？对于这里面的道理，必须用心看清，认明自己的生命与本来面目。"
+  ],
+  "annotations": [
+    {
+      "term": "颠倒梦",
+      "content": "迷乱而不觉醒的梦，比喻人在世俗追逐中失去清醒认识。"
+    },
+    {
+      "term": "元来",
+      "content": "原来。"
+    },
+    {
+      "term": "尘劳",
+      "content": "世俗生活中的奔忙、烦扰与劳苦。"
+    },
+    {
+      "term": "飞光",
+      "content": "飞逝的日光，兼指迅速流逝的时光。"
+    },
+    {
+      "term": "个中",
+      "content": "这其中，指前面所说人生短暂、时光不停的道理。"
+    },
+    {
+      "term": "认取",
+      "content": "认清，辨明。"
+    }
+  ],
+  "background": "这首《临江仙》以梦、浮云、流水与日光谈人生，内容偏于自省与劝醒。上片写日复一日、岁复一岁的尘世奔忙，下片转向时间与生命的关系。材料未提供具体写作年月或现实触发事件，不能将其确定为某段生平遭遇的直接记录。",
+  "appreciation": "开篇“堪笑”带着回望后的醒悟，把尘世执著比作“颠倒梦”，又以浮云点出其飘忽。“最相亲”原是亲近之语，用来形容尘劳，却显出人被劳碌缠住的无奈。“今朝忙到夜，过腊又逢春”从一天推到一年，日常语言中藏着时间消耗的压力。下片以流水与西沉日光把抽象感慨化为连续景象，再用“谁是百年人”逼近生命有限这一问题。末句不再停于叹息，而要求把目光转回自身，完成由迷梦到自省的推进。"
+}

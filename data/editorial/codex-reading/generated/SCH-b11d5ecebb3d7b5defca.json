@@ -1,0 +1,73 @@
+{
+  "work_id": "SCH-b11d5ecebb3d7b5defca",
+  "version_id": "SCH-b11d5ecebb3d7b5defca:v1",
+  "title": "苏幕遮·燎沉香",
+  "canonical_body_sha256": "287d8f0692c19ef939c7dd5d21f2d94e9297d30893a10deed2a1428ba1ac6a78",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "7a18f27b2ea271ded50a4b37ba9249a8d2b3441a10eb5b2d5f92e9c8ed48c2b0",
+    "generated_at": "2026-10-25T08:59:51.082863+00:00",
+    "raw_result_sha256": "0178fb2269d0813f1a1108317609b267ca6e663384bbfb38e092ef17f97d2ffb",
+    "batch_run": "batch-00019-7a18f27b2ea2-1w2n5gt7",
+    "original_sources": [
+      {
+        "title": "苏幕遮·燎沉香·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "点燃沉香，驱散潮湿闷热的暑气。",
+    "鸟雀鸣叫着，像在呼唤晴天；天刚亮，它们便探望着屋檐，啁啾交谈。",
+    "初升的太阳晒干了荷叶上昨夜留下的雨水；水面上的荷叶清润圆整，一片片在风中挺举起来。",
+    "故乡那么遥远，哪一天才能回去呢？",
+    "我的家在吴地，却长久地客居京城。",
+    "五月时节，故乡的打鱼伙伴是否也在想念我呢？",
+    "梦中，我划着小桨，驾着轻舟，驶入了长满荷花的水湾。"
+  ],
+  "annotations": [
+    {
+      "term": "燎",
+      "content": "焚烧、点燃。"
+    },
+    {
+      "term": "溽暑",
+      "content": "潮湿闷热的暑气。"
+    },
+    {
+      "term": "侵晓",
+      "content": "天将亮、刚破晓的时候。"
+    },
+    {
+      "term": "宿雨",
+      "content": "前一夜留下的雨水。"
+    },
+    {
+      "term": "清圆",
+      "content": "清润而圆整，写水面荷叶的形态。"
+    },
+    {
+      "term": "吴门",
+      "content": "吴地，此处指词人的江南故乡。"
+    },
+    {
+      "term": "长安",
+      "content": "借指词人客居的京城。"
+    },
+    {
+      "term": "芙蓉浦",
+      "content": "长着荷花的水湾。“芙蓉”在这里指荷花。"
+    }
+  ],
+  "background": "这首词以夏日焚香消暑、雨后观荷为起点，写客居京城者的思乡之情。上片集中描绘清晨景物，下片由眼前荷叶联想到故乡水乡和渔人，最终进入梦境。正文可以确认客居与乡思的关系，具体作年和居处则无法据此确定。",
+  "appreciation": "上片从沉香的气息写起，接以鸟雀的鸣声，再推向阳光照耀下的荷叶，感官层层展开。“干”字写出宿雨消退的过程，“一一风荷举”则把风中荷叶挺起的姿态写得清新有力。下片忽以“故乡遥”转折，眼前荷景成为思乡的触媒。“相忆否”不直说自己思念渔郎，而设想对方是否念我，使怀念更深。结尾“小楫轻舟”把现实中的久客与梦里的归去相接，水乡形象清晰，归乡愿望却仍悬在梦中。"
+}

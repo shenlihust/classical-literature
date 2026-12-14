@@ -1,0 +1,58 @@
+{
+  "work_id": "REF-0709dc2f8ac9d457369a",
+  "version_id": "REF-0709dc2f8ac9d457369a:v1",
+  "title": "忆江上吴处士",
+  "canonical_body_sha256": "1f0524044d3917d24c66f217036a624b8c405d869d03633f3a69717e8184d22f",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "a7692e8690d9d6a0ed1a8225a83924c643d37b7b8d7ed0b47c745eb99411ed3e",
+    "generated_at": "2026-10-25T09:27:01.041762+00:00",
+    "raw_result_sha256": "0d981c8f3f47b7a4a6d55c9d0dd76ef6d223057b150bb3f42ff652d0090e8732",
+    "batch_run": "batch-00037-a7692e8690d9-t14e86e0",
+    "original_sources": [
+      {
+        "title": "忆江上吴处士·原文底本",
+        "url": "https://haitang.app/works/107843",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "你扬起船帆，往闽地去了；从分别以来，月亮缺了又圆。",
+    "秋风从渭水一带吹起，落叶铺满了长安。",
+    "想起我们在这里相聚的那个夜晚，当时雷雨交作，寒意袭人。",
+    "你的船仍然没有回来，消息也远隔在海上云天的尽头。"
+  ],
+  "annotations": [
+    {
+      "term": "闽国",
+      "content": "闽地，指今福建一带，并非在此特指某个同时存在的政权。"
+    },
+    {
+      "term": "蟾蜍",
+      "content": "传说月中有蟾蜍，诗中借指月亮。"
+    },
+    {
+      "term": "亏复团",
+      "content": "月亮缺了又圆，表示分别后时日推移。"
+    },
+    {
+      "term": "兰桡",
+      "content": "本指木兰制的船桨，诗中用作船的美称。"
+    },
+    {
+      "term": "殊未返",
+      "content": "仍然没有回来，含有久候而未归的意味。"
+    }
+  ],
+  "background": "题目表明诗人怀念江上的吴处士。正文写友人乘舟赴闽，自己面对长安秋景，回忆雷雨之夜的聚会，并盼望友人归来。吴处士的详细身份、离别缘由及诗的具体写作年月均未由所给材料说明。",
+  "appreciation": "开篇以扬帆远去交代空间阻隔，再用月亮“亏复团”写等待的延长。颔联把时间感化成可见可感的秋景：“生”字写风势初起，“满”字写落叶遍地，长安的萧瑟承接着怀人的冷落。颈联忽然回到旧日雷雨之夕，现实的独处与往日的相聚交错，使记忆更显亲切。末联重新回到眼前，船未返，消息又在“海云端”，以辽远而模糊的景象收住全诗，让盼归之情悬而未解。"
+}

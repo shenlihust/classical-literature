@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-0e912af1b2a976e8454f",
+  "version_id": "REF-0e912af1b2a976e8454f:v1",
+  "title": "卜算子·秋色到空闺",
+  "canonical_body_sha256": "9d885f05afd7b6d063ab56e05348a1f91474e3df3360a7143d385c5b89bef4aa",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "58abf98b81a1578f1666853e9568ecad5f6bff7d7db10ba44de36767f10b4cb1",
+    "generated_at": "2026-10-25T09:37:00.422275+00:00",
+    "raw_result_sha256": "6ec59278cdec078bb25f394881aa2daddc87fdeff7fd3e9ae647cb4efca25e32",
+    "batch_run": "batch-00045-58abf98b81a1-5vgdshdc",
+    "original_sources": [
+      {
+        "title": "卜算子·秋色到空闺·原文底本",
+        "url": "https://haitang.app/works/200444",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "秋意来到空寂的闺房，夜风扫动梧桐落叶。谁料象征两心相合的结没有结成，反倒结成了难解的相思。",
+    "重重精美的栏杆旁，风吹得灯光忽明忽暗。我站过了整个黄昏，流下几行眼泪，只见一片月光，传来乌鸦的啼声。"
+  ],
+  "annotations": [
+    {
+      "term": "空闺",
+      "content": "空寂的内室，突出独处者的孤单。"
+    },
+    {
+      "term": "同心结",
+      "content": "象征男女同心相爱的结饰，这里也指两情结合的愿望。"
+    },
+    {
+      "term": "翻就",
+      "content": "反而成了，表示结果与愿望相反。"
+    },
+    {
+      "term": "十二玉阑干",
+      "content": "形容栏杆精美而重叠曲折；十二不必实指确数。"
+    },
+    {
+      "term": "立尽",
+      "content": "一直站到某段时间完全过去。"
+    }
+  ],
+  "background": "这首《卜算子》以秋夜空闺为场景，写两情未能结合后的相思。梧桐、灯影、栏杆与月下鸦声共同构成孤独的环境，词中说话者借闺怨口吻抒情。具体写作时间、所怀对象，以及是否另有寄托，仅据题目和正文不能确定。",
+  "appreciation": "上片从“秋色到空闺”落笔，秋意仿佛主动侵入居所，“夜扫梧桐叶”又把寂寞化为可听的声响。两个“结”字构成情感转折：原本盼望同心相合，结果却是相思缠绕，愿望与现实在同一物象中交锋。下片由室内推至栏边，“灯明灭”使视觉也变得不安。“立尽黄昏”写等待之久，“泪几行”写悲意难收，最后不再直陈心事，只留下鸦声与月色，让人的孤独消融在清冷的夜景中。"
+}

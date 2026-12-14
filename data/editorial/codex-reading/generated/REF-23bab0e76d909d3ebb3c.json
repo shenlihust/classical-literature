@@ -1,0 +1,58 @@
+{
+  "work_id": "REF-23bab0e76d909d3ebb3c",
+  "version_id": "REF-23bab0e76d909d3ebb3c:v1",
+  "title": "示长安君",
+  "canonical_body_sha256": "7e8f48b92e6b7eb29d0246ec2e31950d97b50ac2f169a0fd6bd9f77cfa103da6",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "27aa35a348993ff9c966a9cd2c08cd9a2971a8f71572ea1fc5ace9bc2d15b456",
+    "generated_at": "2026-10-25T10:02:23.924405+00:00",
+    "raw_result_sha256": "74905dbe1c79620001d5a75ca3d2461d910e669e9db8a4daa7182ebe1754733b",
+    "batch_run": "batch-00065-27aa35a34899-4oc0f8fm",
+    "original_sources": [
+      {
+        "title": "示长安君·原文底本",
+        "url": "https://haitang.app/works/322612",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "年轻时离别，心中的情意就已经十分沉重；年岁渐长后重新相逢，也依然令人悲伤感慨。",
+    "匆匆备下些酒菜，伴着彼此的说笑；在昏暗的灯火下，谈起各自这些年来的生活。",
+    "可叹我们漂泊各地，已经分隔三年，如今我又要踏上尘沙漫漫的万里行程。",
+    "想问下一次相会会是哪一天，却难以确定；等我寄来书信时，你大概会看见大雁正在向南飞去。"
+  ],
+  "annotations": [
+    {
+      "term": "怆情",
+      "content": "使人悲伤感慨的情怀。"
+    },
+    {
+      "term": "草草",
+      "content": "匆促而简单，形容备办酒菜。"
+    },
+    {
+      "term": "湖海",
+      "content": "泛指各地，写彼此漂泊分离。"
+    },
+    {
+      "term": "后期",
+      "content": "下一次相会的日期。"
+    },
+    {
+      "term": "雁南征",
+      "content": "大雁向南飞，既提示寄信时节，又含鸿雁传书的联想。"
+    }
+  ],
+  "background": "这首七言律诗写给题中所称的长安君，正文呈现久别相逢、灯下叙谈而又将远行的场景。三年离隔与万里行程相接，使重聚带着新的离愁。所给材料未说明长安君的具体身份，也不能据此确定远行的目的和确切年月。",
+  "appreciation": "首联把“少年离别”与“老去相逢”并置，点明岁月并未减轻离情。颔联的杯盘、笑语与昏灯很平常，却使重聚的亲密可感；笑语之下，仍有“话平生”的沉重。颈联以“三年”对“万里”，将过去的隔绝和将来的跋涉叠加起来。末联不直接回答重逢之期，而写南飞大雁与将来的书信，让难定的约期化作遥远的秋景，余情含蓄。"
+}

@@ -1,0 +1,56 @@
+{
+  "work_id": "SCH-33f0ee5013f52a10bdbd",
+  "version_id": "SCH-33f0ee5013f52a10bdbd:v1",
+  "title": "过松源晨炊漆公店",
+  "canonical_body_sha256": "e729f5491e99dc84649e085084fa54779b9d7c0e43ee3def288223905e077ea9",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "46e28a357fe0c091bb9db3adce8c94ecf7fbb65529d49816ccf330a341be68c8",
+    "generated_at": "2026-10-25T08:38:02.984465+00:00",
+    "raw_result_sha256": "583183adb813c5195d365cfc7ee0b4db14b4c45cdc832cd7f196b56349e614de",
+    "batch_run": "batch-00001-46e28a357fe0-5hrwvc6n",
+    "original_sources": [
+      {
+        "title": "过松源晨炊漆公店·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "不要说下了山岭就再没有难处，这话会骗得赶路的人白白高兴一场。",
+    "其实正走进重重群山的包围之中，刚过了一座山，另一座山又挡在面前。"
+  ],
+  "annotations": [
+    {
+      "term": "莫言",
+      "content": "不要说。"
+    },
+    {
+      "term": "赚得",
+      "content": "骗得，使人产生错误的期待。"
+    },
+    {
+      "term": "错喜欢",
+      "content": "空欢喜，因误判路况而高兴。"
+    },
+    {
+      "term": "圈子",
+      "content": "包围的范围，这里指重重群山形成的围绕。"
+    },
+    {
+      "term": "放过",
+      "content": "让人通过，用拟人手法写走过一座山。"
+    }
+  ],
+  "background": "题目交代经过松源、在漆公店准备早饭的旅途情境，正文则集中写下岭后仍被群山阻挡的行路体验。这首七言绝句从实际山路引出对困难的认识，并未具体叙述店中生活。行程缘由、作年与地点的进一步对应，材料不足以确定。",
+  "appreciation": "开篇“莫言”像当面提醒，随即用“错喜欢”点明行人把下岭误认作脱离险阻的心理。后两句才揭示原因：下了一岭，仍在“万山圈子”之中。末句把山写成会“放过”、会“拦”人的对手，以重复的“一山”表现阻碍接连不断，也带出幽默口吻。全诗先纠正判断，再展现路况，让道理由脚下的真实经验生长出来，提醒人面对进程中的新困难，不能因一时顺利便过早乐观。"
+}

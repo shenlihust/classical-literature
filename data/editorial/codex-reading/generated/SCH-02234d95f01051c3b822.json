@@ -1,0 +1,57 @@
+{
+  "work_id": "SCH-02234d95f01051c3b822",
+  "version_id": "SCH-02234d95f01051c3b822:v1",
+  "title": "读书有三到",
+  "canonical_body_sha256": "f0d4e11666e1b655bc9d95483a96bdbf0f770e9e252d3037690d543708b82361",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "25b8e503e70e4c0bd66ab3bbd74978320cbde9f5c86bc7fc1d36518735a098ad",
+    "generated_at": "2026-10-25T08:05:15.254583+00:00",
+    "raw_result_sha256": "62a1875efb5a3ea9f30a8d0ba8d81556d8e4ab6fd3b714a03de5be527e2e29f3",
+    "original_sources": [
+      {
+        "title": "读书有三到·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "我曾经说过，读书要做到三个“到”，就是心到、眼到、口到。",
+    "心思不在读书上，眼睛就不会看得仔细；心思和目光既然都不专注，却只是随随便便地诵读，就一定记不住，即使记住了也不能保持长久。",
+    "这三个“到”之中，心到最为要紧。",
+    "心思既然已经专注了，眼睛和嘴巴难道还会不到位吗？"
+  ],
+  "annotations": [
+    {
+      "term": "余",
+      "content": "我，作者自称。"
+    },
+    {
+      "term": "尝",
+      "content": "曾经。"
+    },
+    {
+      "term": "漫浪",
+      "content": "随意散漫，不认真。"
+    },
+    {
+      "term": "急",
+      "content": "要紧，重要。"
+    },
+    {
+      "term": "岂",
+      "content": "难道，表示反问。"
+    }
+  ],
+  "background": "这段文字是朱熹论述读书方法的说理短文，围绕注意力、观察和诵读之间的关系提出“三到”。它关注读书时的实际状态及记忆效果，适于作为学习方法的训诫。所给题目与正文不足以确定其具体写作时间、场合及原书篇章。",
+  "appreciation": "文章先用“心到、眼到、口到”提出清楚易记的纲领，继而从反面说明心不专注会怎样影响眼看、口读与记忆。“决不能记，记亦不能久”把后果分为记不住和记不牢两层，论述切合学习经验。随后“心到最急”进一步辨明三者的主次，避免将三到机械并列。结尾以反问强调专心的统领作用，篇幅虽短，却完成了提出方法、解释原因、突出重点的推进。"
+}

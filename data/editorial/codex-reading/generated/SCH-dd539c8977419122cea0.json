@@ -1,0 +1,70 @@
+{
+  "work_id": "SCH-dd539c8977419122cea0",
+  "version_id": "SCH-dd539c8977419122cea0:v1",
+  "title": "宿府",
+  "canonical_body_sha256": "9318caf9429760129609f06915d335f4b1755a7c64289851969f0018ab15816f",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "cc8245230530e09b81f54efa58f164f556b518ecd93b59872ed8ef23fa8ea0eb",
+    "generated_at": "2026-10-25T09:10:04.589149+00:00",
+    "raw_result_sha256": "efa9e7524628909dc0dff57ff32c516a3a80b62de217bb00d637106d5d21aaa5",
+    "batch_run": "batch-00026-cc8245230530-lnm0fwel",
+    "original_sources": [
+      {
+        "title": "宿府·原文底本",
+        "url": "https://haitang.app/works/10602",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "清冷的秋天，幕府井边的梧桐透着寒意；我独自夜宿江城，蜡烛已经快要燃尽。",
+    "漫长的夜里，号角声悲凉，仿佛在独自诉说；庭院中的月色这样美好，又有谁来共赏呢？",
+    "战乱岁月辗转流逝，亲友的书信已经断绝；关隘边塞一片萧条，往来的道路艰难难行。",
+    "十年来孤苦漂泊的遭遇，我已经忍受过来；如今勉强移居此处，求得像鸟儿栖上一根树枝那样的暂时安身。"
+  ],
+  "annotations": [
+    {
+      "term": "幕府",
+      "content": "将帅处理军政事务的府署。"
+    },
+    {
+      "term": "井梧",
+      "content": "井边的梧桐树。"
+    },
+    {
+      "term": "永夜",
+      "content": "漫长的夜晚。"
+    },
+    {
+      "term": "角声",
+      "content": "军中号角的声音。"
+    },
+    {
+      "term": "风尘",
+      "content": "这里指战乱及其造成的动荡。"
+    },
+    {
+      "term": "荏苒",
+      "content": "时间逐渐流逝。"
+    },
+    {
+      "term": "伶俜",
+      "content": "孤独无依的样子。"
+    },
+    {
+      "term": "一枝安",
+      "content": "如鸟栖一枝般获得安身之处，形容所求不过暂时容身。"
+    }
+  ],
+  "background": "这首诗写杜甫夜宿幕府时的所见所感：秋寒、残烛、角声与庭月交织，继而引出音书断绝和多年漂泊的感慨。题目及正文可以确认暂居府署的情境，但未明示府主、具体城市与写作年月，不据外部生平补定。",
+  "appreciation": "首联以井梧之寒和蜡炬将残写深秋独宿，时间与处境同时落定。颔联让角声仿佛自语，又问月色有谁共赏，声与光都反衬无人相伴的孤独。颈联由一夜扩大到战乱岁月，说明孤寂背后还有书信隔绝、道路阻塞的现实。尾联回顾十年，以“一枝”缩小安身愿望，“强”字尤其沉重：眼前虽有栖处，内心仍难真正安定。"
+}

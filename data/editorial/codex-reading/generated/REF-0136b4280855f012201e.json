@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-0136b4280855f012201e",
+  "version_id": "REF-0136b4280855f012201e:v1",
+  "title": "夏昼偶作",
+  "canonical_body_sha256": "97de967b9fa2409e715d04020f6a7218d95d8e9d25b5ed7388046ca1c764ba5a",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "ced71f5c72b31eae5a7631d183a092c32e6d1d723bb0997f63e41bf29e14cc36",
+    "generated_at": "2026-10-25T09:17:50.188151+00:00",
+    "raw_result_sha256": "6c03abcd4a3cf99f643316fb255a076a8f51a520f5c3ae44cc6299b5959f82b8",
+    "batch_run": "batch-00032-ced71f5c72b3-r6sspf6f",
+    "original_sources": [
+      {
+        "title": "夏昼偶作·原文底本",
+        "url": "https://haitang.app/works/641626",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "南方湿热的暑气使人昏沉，仿佛喝醉了酒；我打开朝北的窗户，靠着几案沉沉睡去。",
+    "正午时我独自醒来，四周没有别的声音，只听见山中童仆隔着竹林敲击制茶的臼。"
+  ],
+  "annotations": [
+    {
+      "term": "溽暑",
+      "content": "潮湿闷热的暑气。"
+    },
+    {
+      "term": "隐几",
+      "content": "倚靠几案。"
+    },
+    {
+      "term": "北牖",
+      "content": "朝北的窗户。"
+    },
+    {
+      "term": "山童",
+      "content": "山居生活中的童仆。"
+    },
+    {
+      "term": "茶臼",
+      "content": "捣制茶叶所用的臼。"
+    }
+  ],
+  "background": "诗题“夏昼偶作”表明这是夏日白昼随感而写的小诗。正文以南方湿热天气、开窗午睡和醒后闻声组成山居生活片段。材料未直接标明具体地点及作年，因此只能据诗中情景说明其生活环境。",
+  "appreciation": "首句把“溽暑”比作酒，写出湿热使人昏沉的身体感受，随后“隐几”“熟眠”顺势展开，动作简省而自然。后两句从沉睡转入醒觉，时间落在“日午”，人的知觉也由暑热转向声音。“无馀声”先铺开寂静，再以隔竹传来的敲臼声作结。声音有距离，人物不露面，竹林后的日常劳作因此更显清晰；全诗用一声轻响撑起幽静空间，含蓄呈现独处的闲寂。"
+}

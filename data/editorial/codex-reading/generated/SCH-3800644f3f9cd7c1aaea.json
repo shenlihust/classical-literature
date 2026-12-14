@@ -1,0 +1,58 @@
+{
+  "work_id": "SCH-3800644f3f9cd7c1aaea",
+  "version_id": "SCH-3800644f3f9cd7c1aaea:v1",
+  "title": "访戴天山道士不遇",
+  "canonical_body_sha256": "a4e285cef3acbf6ffca012141666e804e58cef6ba74c5117b09a4ad6ea9b4216",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "9f27e7c2a0c634c2727328a04e96297ac7fd96b6445bfd60063d49b599660a9c",
+    "generated_at": "2026-10-25T08:41:37.438230+00:00",
+    "raw_result_sha256": "6d9ca41c14b5e89cacff19f3862f9f74fbb5dced387993aa320e0db0aaffff7a",
+    "batch_run": "batch-00002-9f27e7c2a0c6-8s9j52t4",
+    "original_sources": [
+      {
+        "title": "访戴天山道士不遇·原文底本",
+        "url": "https://haitang.app/works/88282",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "溪水声中夹着犬吠，带着露珠的桃花开得浓艳。",
+    "树林深处不时能看见鹿，沿溪行到中午，也听不到钟声。",
+    "野竹仿佛分开青色的山间雾气，飞泻的泉水像挂在碧绿的山峰上。",
+    "没有人知道道士去了哪里，我惆怅地倚着几株松树。"
+  ],
+  "annotations": [
+    {
+      "term": "带露",
+      "content": "花上含着露珠。"
+    },
+    {
+      "term": "溪午",
+      "content": "行在溪边，时间已到中午。"
+    },
+    {
+      "term": "青霭",
+      "content": "山林间青蒙蒙的雾气。"
+    },
+    {
+      "term": "飞泉",
+      "content": "从高处飞流而下的泉水。"
+    },
+    {
+      "term": "愁倚",
+      "content": "怀着惆怅倚靠。"
+    }
+  ],
+  "background": "题目交代李白前往戴天山访寻道士而未能相见。诗中依次出现溪流、桃花、深树、野竹与飞泉，构成入山访友的行程，末尾才明确写出不遇。具体作年及这位道士的姓名、经历，所给材料不足以确定。",
+  "appreciation": "诗从“犬吠水声中”写起，将近处的生命声息融入山水；带露桃花又添明丽色彩。深树中见鹿、正午不闻钟，让山林逐渐显得幽深，也暗示人的缺席。“分”“挂”使竹林、雾气与飞泉各具姿态，访友未果之前，山景已充分展开。末联才以“无人知所去”点明不遇，“愁倚两三松”把行走转为停留，收住全篇，也使清幽景色染上淡淡怅惘。"
+}

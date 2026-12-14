@@ -1,0 +1,63 @@
+{
+  "work_id": "REF-0a60af982ae1eae48812",
+  "version_id": "REF-0a60af982ae1eae48812:v1",
+  "title": "杂曲歌辞·荆州乐",
+  "canonical_body_sha256": "6a8e4544b33ecce2f6983c59109f124d9701245cdbf878394c76a6a7f233cc0a",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "6437f3aba50f3d8b72715cf8773e8b4484ffb2f37aa26d5d921188298df665b0",
+    "generated_at": "2026-10-25T09:30:13.452478+00:00",
+    "raw_result_sha256": "3f5a101c98249f9d9940743c375357e9faf884229a710e617a9753360884fc17",
+    "batch_run": "batch-00040-6437f3aba50f-g678i0ua",
+    "original_sources": [
+      {
+        "title": "杂曲歌辞·荆州乐·原文底本",
+        "url": "https://haitang.app/works/89251",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "白帝城旁的江上风浪很多，",
+    "五月里的瞿塘峡，有谁敢冒险经过？",
+    "荆州的麦子熟了，蚕茧里的蛹也将化成蛾，",
+    "我一边缫丝一边想你，纷乱的思绪像丝头一样多，",
+    "布谷鸟还飞来飞去地鸣叫，这叫我如何是好！"
+  ],
+  "annotations": [
+    {
+      "term": "足",
+      "content": "多，充满。"
+    },
+    {
+      "term": "瞿塘",
+      "content": "瞿塘峡，诗中指水路险急之处。"
+    },
+    {
+      "term": "缫丝",
+      "content": "将蚕茧煮过后抽出蚕丝。"
+    },
+    {
+      "term": "头绪",
+      "content": "本指丝的头端，这里兼指纷乱繁多的心绪。"
+    },
+    {
+      "term": "拨谷",
+      "content": "布谷鸟。"
+    },
+    {
+      "term": "妾",
+      "content": "女子的自称，标明诗中的抒情声音。"
+    }
+  ],
+  "background": "题目标为杂曲歌辞，正文以女子口吻写荆州麦熟、缫丝时的怀人之情。白帝城与瞿塘的风浪构成对远行水路的担忧，家中劳动和鸟鸣则点明季节。材料没有说明所思之人的身份与行程，不能补定具体生活事件。",
+  "appreciation": "开头两句先写远方险境，以“谁敢过”的反问传出担忧；随后转回荆州，麦熟与茧成蛾把抽象等待落到季节变化上。“缫丝忆君头绪多”紧扣劳动动作，让丝绪与心绪交织，既具体又含蓄。结句布谷飞鸣，本是乡间常景，却在思妇耳中成为难以承受的催促。“奈妾何”不作排解，反把相思推向无可奈何，形成从忧路到忆人、再到触景增愁的推进。"
+}

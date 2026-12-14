@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-052f4b22a36a2f190b36",
+  "version_id": "REF-052f4b22a36a2f190b36:v1",
+  "title": "柳梢青·三山归途代白鸥见嘲",
+  "canonical_body_sha256": "554cf0c885a99bdda6d0e408a163d895184cf798562c38f74628f9ab0dbfb534",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "cb4d2423fe323146936a7998050a6f0fecce4507365f97634215c7fd8851759a",
+    "generated_at": "2026-10-25T09:22:39.006591+00:00",
+    "raw_result_sha256": "724c35eadfbcd471499d03d91aae10ad6f6a4578bccbec1bffed09c510a4d5a7",
+    "batch_run": "batch-00035-cb4d2423fe32-a44stg5m",
+    "original_sources": [
+      {
+        "title": "柳梢青·三山归途代白鸥见嘲·原文底本",
+        "url": "https://haitang.app/works/468608",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "白鸥迎着我飞来，既怜惜我，又笑话我满面风尘。它说：“你已经头发花白、面容苍老；当初离去时，我就劝过你，应该早些回来。”",
+    "“如今归来，难道真是出于超然的胸怀，是为了远行千里回来吃莼菜羹吗？你最好把《北山移文》拿来，从今以后每天读上千遍，好好警醒自己。”"
+  ],
+  "annotations": [
+    {
+      "term": "华发",
+      "content": "花白的头发。"
+    },
+    {
+      "term": "闻早",
+      "content": "趁早、及早。"
+    },
+    {
+      "term": "高怀",
+      "content": "高洁超脱的胸怀，这里由白鸥以反问口气提出。"
+    },
+    {
+      "term": "莼羹",
+      "content": "莼菜羹，借古人因思念家乡风味而辞官归里的故事，指称归隐的理由。"
+    },
+    {
+      "term": "移文",
+      "content": "指《北山移文》，该文以山灵口吻讥讽假隐士热衷仕进；词中借来作自我嘲警。"
+    }
+  ],
+  "background": "题目说明词人从三山归来，借白鸥口吻嘲笑自己。白鸥与风尘中的归人相对，构成仕途奔走和退居自然之间的张力。词又借莼羹及《北山移文》审视归来的动机；具体行程缘由和写作年月，材料不足以确定。",
+  "appreciation": "全词让白鸥说话，以“相怜相笑”定下亲近而尖锐的语气。“满面尘埃”与“华发苍颜”相接，写出奔走后的疲惫；“去时曾劝”又让今日归来成为迟到的回应。下片连用反问，拆解“高怀”和思莼归隐这些体面的解释，使自嘲深入到内心动机。结尾夸张地要求日日千读《移文》，既有诙谐口吻，也含严厉自省，呈现出进退之间难以轻易化解的矛盾。"
+}

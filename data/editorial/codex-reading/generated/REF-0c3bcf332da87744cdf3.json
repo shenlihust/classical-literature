@@ -1,0 +1,68 @@
+{
+  "work_id": "REF-0c3bcf332da87744cdf3",
+  "version_id": "REF-0c3bcf332da87744cdf3:v1",
+  "title": "南歌子·钱塘端午",
+  "canonical_body_sha256": "a2d657e94dafabf98487596a8d58de95f6cc909fe3c31091c7a3a0966eb6ad90",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "1bcad901f3ed64cb5266b49b0ebb3fa8f3e042c8a6306aa76c53b05b216d7711",
+    "generated_at": "2026-10-25T09:32:35.427002+00:00",
+    "raw_result_sha256": "564c473a651045752598e08c70ceab23627ad8b5adcff886e4431307d78e9880",
+    "batch_run": "batch-00043-1bcad901f3ed-y1mbp2db",
+    "original_sources": [
+      {
+        "title": "南歌子·钱塘端午·原文底本",
+        "url": "https://haitang.app/works/10462",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "远山仿佛同歌女的眉峰一起微微收拢，水波仿佛同醉人的眼光一起流动。游人都登上十三楼，这里的欢乐，使人不再羡慕古老扬州竹西一带的歌声乐声。",
+    "席上摆着菰叶包的粽子和菖蒲佐食，从精美的酒器里把酒斟进玉制的小杯。是谁家唱起了《水调》的开头一段？歌声绕着青山飞去，连傍晚的云彩也仿佛为它停留。"
+  ],
+  "annotations": [
+    {
+      "term": "歌眉",
+      "content": "歌女的眉毛。"
+    },
+    {
+      "term": "十三楼",
+      "content": "钱塘的一处楼阁名，词中是游人登临宴赏的场所。"
+    },
+    {
+      "term": "竹西",
+      "content": "扬州的著名游赏之地，这里借指扬州歌舞繁华的景象。"
+    },
+    {
+      "term": "菰黍",
+      "content": "以菰叶包裹黍米制成的粽子。"
+    },
+    {
+      "term": "昌歜",
+      "content": "菖蒲制成的佐食。"
+    },
+    {
+      "term": "琼彝",
+      "content": "精美的盛酒器。"
+    },
+    {
+      "term": "玉舟",
+      "content": "形似小舟的精美酒杯。"
+    },
+    {
+      "term": "歌头",
+      "content": "曲子的开头部分。"
+    }
+  ],
+  "background": "这首词围绕题目所示的钱塘端午展开，写登楼游赏、节日饮食与席间歌唱。菰黍、昌歜具有鲜明的节俗意味，山水和晚云则构成宴游背景。正文表现当地节日生活的热闹与风雅，未提供足以确定具体写作年份的信息。",
+  "appreciation": "开头把山与眉、波与眼两两映照，使自然风景和席间人物融为一体。“不羡”扬州，写出对钱塘眼前风物的欣赏，也扩展了登楼宴游的气象。下片从菰黍、昌歜的具体节物，推进到酒器与歌声，感官层次逐渐丰富。末句让歌声绕山而去，又使晚云为之停留，以流动之声牵住静止之景，留下清亮悠远的余韵。"
+}

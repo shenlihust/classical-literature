@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-169521852be30e6aeeea",
+  "version_id": "REF-169521852be30e6aeeea:v1",
+  "title": "虞美人",
+  "canonical_body_sha256": "c7d6b68d94e913a98b94078bd9b13b2458267d77b68b3036955a62f9518ce446",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "f3c7caa0f779ec055ee9743cb9512de55f5ae67cb619ee5dd5b0afdffa1d826b",
+    "generated_at": "2026-10-25T09:43:43.047789+00:00",
+    "raw_result_sha256": "e8cf6563610339f5b6fa4c620befccc0e4badd1d1d3b21079d1bceae703cafb3",
+    "batch_run": "batch-00051-f3c7caa0f779-kf4g_tfm",
+    "original_sources": [
+      {
+        "title": "虞美人·原文底本",
+        "url": "https://haitang.app/works/11925",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "浓密的青苔封住了通往长门宫的道路。我落到这样的境地，全因美貌招来了祸患。自古众口不断诋毁，连骨头都能销毁，更何况我臂上那一点鲜红娇艳、表明贞洁的守宫砂呢。",
+    "只要我的清白确实还在，我怎肯为自己的美貌而悔恨？从今以后，再也不梦想得到君王的恩宠，姑且自己簪上鲜花，坐着欣赏镜中的容颜。"
+  ],
+  "annotations": [
+    {
+      "term": "长门",
+      "content": "汉代宫名，在诗词中常用来指失宠女子幽居之处。"
+    },
+    {
+      "term": "蛾眉",
+      "content": "女子美丽的眉毛，这里借指美貌。"
+    },
+    {
+      "term": "积毁骨能销",
+      "content": "说诋毁不断累积，足以造成极严重的伤害，化用众口毁人的说法。"
+    },
+    {
+      "term": "臂砂",
+      "content": "守宫砂，古代传说中点在女子手臂上、用以检验贞洁的红色标记。"
+    },
+    {
+      "term": "分明",
+      "content": "清楚无疑，这里指自身清白未受玷污。"
+    },
+    {
+      "term": "承恩",
+      "content": "受到君王的恩宠。"
+    }
+  ],
+  "background": "这首词借失宠宫人的口吻，写美貌招忌、遭受诋毁之后的自我坚持。长门、蛾眉、臂砂构成宫怨的传统语境，下片则从期待恩宠转向簪花自赏。作品可以从中读出自守之意，但是否具体寄寓作者某段遭际，所给材料不能确定。",
+  "appreciation": "“碧苔深锁”把幽居之久与门庭冷落合写出来，“总为蛾眉误”随即揭出美貌反成祸因的怨意。“骨能销”写流言之酷，“一点臂砂”则以微小鲜明的形象承受巨大压力。下片语气由受伤转为坚决：“但使”确立清白的底线，“肯把”反问显出不肯自弃。结尾不再求“承恩”，而以簪花照镜保全自我欣赏的权利。姿态虽显从容，仍有孤独中的自持。"
+}

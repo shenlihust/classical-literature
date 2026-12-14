@@ -1,0 +1,65 @@
+{
+  "work_id": "SCH-0db64f7368aa8fb3dfcc",
+  "version_id": "SCH-0db64f7368aa8fb3dfcc:v1",
+  "title": "卜算子·咏梅",
+  "canonical_body_sha256": "5589d104d170a25756cd748b17bfdc18053d2dee984d7ea7c11e62552e5a4374",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "d2090ac3eabe0fd37feb9f4af9a54e382da7919ed46e229233d1bbe298b486de",
+    "generated_at": "2026-10-25T08:11:28.081167+00:00",
+    "raw_result_sha256": "94892e80b0d74d9cfaf91a63bef94bce83c1cf924d797905457bacac5da9ad5c",
+    "original_sources": [
+      {
+        "title": "卜算子·咏梅·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "驿站外的断桥旁，梅花寂寞地开放，无人照管欣赏。",
+    "已经到了黄昏，它独自承受愁苦，又遭到风雨的侵袭。",
+    "它没有心思费力争夺春光，任凭百花嫉妒。",
+    "即使凋落成泥，又被碾压为尘土，只有那芬芳仍和从前一样。"
+  ],
+  "annotations": [
+    {
+      "term": "驿",
+      "content": "古代传递公文、供往来人员歇宿换马的驿站。"
+    },
+    {
+      "term": "无主",
+      "content": "无人照管、赏识。"
+    },
+    {
+      "term": "著",
+      "content": "加上，遭受。"
+    },
+    {
+      "term": "苦争春",
+      "content": "费力争夺春光，含有争艳求宠的意味。"
+    },
+    {
+      "term": "一任",
+      "content": "完全听凭。"
+    },
+    {
+      "term": "零落",
+      "content": "花朵凋谢飘落。"
+    },
+    {
+      "term": "如故",
+      "content": "和原来一样。"
+    }
+  ],
+  "background": "这首咏梅词以驿外断桥为环境，将梅花写成独自承受黄昏风雨、又遭群芳嫉妒的形象。作品借花的处境与品格寄托人的精神选择，属于托物言志之作。正文未标明具体创作年月，也不足以把风雨、群芳一一落实为某次事件或某些人物。",
+  "appreciation": "上片逐层加深梅花的困境：驿外断桥写位置偏僻，“寂寞”“无主”写缺少理解，黄昏之后又加风雨，外部侵袭不断累积。下片转入梅花的自我选择，“无意”与“一任”显出不争、不屈的从容。末句先以“成泥”“作尘”把形体的毁坏推到极处，再用“只有香如故”留下无法被摧毁的芬芳。全词由孤苦境遇推进到人格坚守，愁绪因而获得坚韧的力量。"
+}

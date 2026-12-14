@@ -1,0 +1,52 @@
+{
+  "work_id": "REF-20746954d8f560b34a5d",
+  "version_id": "REF-20746954d8f560b34a5d:v1",
+  "title": "东栏梨花",
+  "canonical_body_sha256": "ea0aa7b3fbc8c8948353eb5f71ed12383be45fb2c02c79adcb72ee1db7ff4a3f",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "7bdb111a2103f0b71be87264c55f22c9ea2afeffe2c592bff98d9335539d09dc",
+    "generated_at": "2026-10-25T09:57:39.851384+00:00",
+    "raw_result_sha256": "4d6c96cfd54607f648a00a38de8b3def3e1d8d9adc18c88bdef73e0509d30d93",
+    "batch_run": "batch-00062-7bdb111a2103-lb9z1jzl",
+    "original_sources": [
+      {
+        "title": "东栏梨花·原文底本",
+        "url": "https://haitang.app/works/11696",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "梨花淡淡洁白，柳叶浓浓青绿；柳絮飘飞的时候，满城也正开遍鲜花。",
+    "望着东边栏杆旁那一树如雪的梨花，我不禁惆怅：人的一生，能够看见几回这样的清明春景呢？"
+  ],
+  "annotations": [
+    {
+      "term": "东栏",
+      "content": "东边的栏杆，点明所观梨树的位置。"
+    },
+    {
+      "term": "一株雪",
+      "content": "以整株白雪比喻满树盛开的洁白梨花。"
+    },
+    {
+      "term": "惆怅",
+      "content": "因春光易逝、人生有限而产生的怅惘。"
+    },
+    {
+      "term": "清明",
+      "content": "清明时节，这里兼指这一时节的春日景物。"
+    }
+  ],
+  "background": "本篇是一首咏花七绝，题目把观赏对象限定为东栏旁的梨花。正文呈现梨花盛开、柳色转深、柳絮飞扬的暮春景象，并由看花生出对人生时日的感慨。材料未提供这株梨树所在的具体地点，也不能据正文确定写作年月。",
+  "appreciation": "首句以“淡白”对“深青”，色彩有浓淡之别，却共同构成清润春景。次句由一花一柳推展到“花满城”，让繁盛春意充满视野。第三句又收回东栏的一株梨树，“雪”的比喻突出其洁白，也让赏花的凝视带上惆怅。结句不直接叹花将谢，而问人生还能看几回清明，把一年春光的短暂推向生命的有限；情绪因而含蓄，却有悠长余味。"
+}

@@ -1,0 +1,657 @@
+{
+  "checked_on": "2026-10-28",
+  "target": {
+    "database": "classical_literature",
+    "schema": "public",
+    "server_host": "192.168.148.2/32",
+    "server_port": 5432,
+    "client_endpoint": "127.0.0.1:5433"
+  },
+  "source_id": "curated:guwen-priority-two:2026-10-28",
+  "curated_sha256": "29a55d6ae8953ce7b172312148965c759509193915cebbfd143ee6c82afd5e82",
+  "before": {
+    "person": 259,
+    "author_profile": 257,
+    "work": 3630,
+    "work_version": 3630
+  },
+  "after": {
+    "person": 284,
+    "author_profile": 282,
+    "work": 3658,
+    "work_version": 3658
+  },
+  "result": {
+    "status": "applied",
+    "added_works": 28,
+    "added_authors": 25,
+    "reused_works": 0,
+    "decisions": [
+      {
+        "title": "对楚王问",
+        "state": "selected",
+        "work_id": "G2-a332808568df002f4c0b"
+      },
+      {
+        "title": "高帝求贤诏",
+        "state": "selected",
+        "work_id": "G2-04a1256c2dee823bf3bb"
+      },
+      {
+        "title": "文帝议佐百姓诏",
+        "state": "selected",
+        "work_id": "G2-18b0da37e50111166731"
+      },
+      {
+        "title": "景帝令二千石修职诏",
+        "state": "selected",
+        "work_id": "G2-64082b4315cd9ea58feb"
+      },
+      {
+        "title": "武帝求茂材异等诏",
+        "state": "selected",
+        "work_id": "G2-09631f4df724abc7d950"
+      },
+      {
+        "title": "论贵粟疏",
+        "state": "selected",
+        "work_id": "G2-b3aa2119c351c9cf8e07"
+      },
+      {
+        "title": "狱中上梁王书",
+        "state": "selected",
+        "work_id": "G2-ba8ce28b86d1c1b4412d"
+      },
+      {
+        "title": "谏猎书",
+        "state": "selected",
+        "work_id": "G2-9aa86fd43a24cd935b7c"
+      },
+      {
+        "title": "答苏武书",
+        "state": "selected",
+        "work_id": "G2-cb50a2e10181eb68f349"
+      },
+      {
+        "title": "尚德缓刑书",
+        "state": "selected",
+        "work_id": "G2-811f09771c13578d0b99"
+      },
+      {
+        "title": "报孙会宗书",
+        "state": "selected",
+        "work_id": "G2-f84a7253ee565fee6a87"
+      },
+      {
+        "title": "光武帝临淄劳耿弇",
+        "state": "selected",
+        "work_id": "G2-d54af269ad6ccef66731"
+      },
+      {
+        "title": "诫兄子严敦书",
+        "state": "selected",
+        "work_id": "G2-9a88c032168867869987"
+      },
+      {
+        "title": "北山移文",
+        "state": "selected",
+        "work_id": "G2-48e2995ec179717455b7"
+      },
+      {
+        "title": "吊古战场文",
+        "state": "selected",
+        "work_id": "G2-969ebd9f21e95b626689"
+      },
+      {
+        "title": "书洛阳名园记后",
+        "state": "selected",
+        "work_id": "G2-9f55a9da023db8dd3078"
+      },
+      {
+        "title": "义田记",
+        "state": "selected",
+        "work_id": "G2-5d34ed73d53f63b1b102"
+      },
+      {
+        "title": "袁州州学记",
+        "state": "selected",
+        "work_id": "G2-e25511bb72e5c1e196b1"
+      },
+      {
+        "title": "深虑论",
+        "state": "selected",
+        "work_id": "G2-37f33f00c301630c332b"
+      },
+      {
+        "title": "豫让论",
+        "state": "selected",
+        "work_id": "G2-9965f5740b380db1dd5b"
+      },
+      {
+        "title": "亲政篇",
+        "state": "selected",
+        "work_id": "G2-2beffbd4265916e7892d"
+      },
+      {
+        "title": "尊经阁记",
+        "state": "selected",
+        "work_id": "G2-f7cc79117539afdf5172"
+      },
+      {
+        "title": "象祠记",
+        "state": "selected",
+        "work_id": "G2-9493ed152e9f486e7dc8"
+      },
+      {
+        "title": "瘗旅文",
+        "state": "selected",
+        "work_id": "G2-cb2f639e0b118bd65d72"
+      },
+      {
+        "title": "信陵君救赵论",
+        "state": "selected",
+        "work_id": "G2-6124904f166ebb30c873"
+      },
+      {
+        "title": "报刘一丈书",
+        "state": "selected",
+        "work_id": "G2-a56c329b31542b063ead"
+      },
+      {
+        "title": "青霞先生文集序",
+        "state": "selected",
+        "work_id": "G2-b85109294e1b8300838b"
+      },
+      {
+        "title": "蔺相如完璧归赵论",
+        "state": "selected",
+        "work_id": "G2-2dfe594d8e7a2bfacb9e"
+      }
+    ],
+    "existing_rows_preserved": true
+  },
+  "per_author": [
+    {
+      "author": "宋玉",
+      "person_id": "priority-person:aa92fe689184fbd344b178f2",
+      "new_works": 1
+    },
+    {
+      "author": "刘邦",
+      "person_id": "priority-person:565ad5566c1c447284de21a6",
+      "new_works": 1
+    },
+    {
+      "author": "刘恒",
+      "person_id": "priority-person:8f51ec63a81b2b0f3ae53c0b",
+      "new_works": 1
+    },
+    {
+      "author": "刘启",
+      "person_id": "priority-person:b6b09f089e2491a13e7c0e6d",
+      "new_works": 1
+    },
+    {
+      "author": "刘彻",
+      "person_id": "priority-person:21e84eed70ad2ccda91a406b",
+      "new_works": 1
+    },
+    {
+      "author": "晁错",
+      "person_id": "priority-person:b6acc4a3b56f85ed97e4e484",
+      "new_works": 1
+    },
+    {
+      "author": "邹阳",
+      "person_id": "priority-person:1ea77fe451fe74cc9fa5b15f",
+      "new_works": 1
+    },
+    {
+      "author": "司马相如",
+      "person_id": "priority-person:3ef3a12a406e21503f2d2c42",
+      "new_works": 1
+    },
+    {
+      "author": "李陵",
+      "person_id": "priority-person:71e7b28bf9b8c785086088bc",
+      "new_works": 1
+    },
+    {
+      "author": "路温舒",
+      "person_id": "priority-person:8168e0efcb6f717e1247cd2e",
+      "new_works": 1
+    },
+    {
+      "author": "杨恽",
+      "person_id": "priority-person:95085ef39e756d30b3e8f514",
+      "new_works": 1
+    },
+    {
+      "author": "范晔",
+      "person_id": "priority-person:37e47696136cf8da2634a71f",
+      "new_works": 1
+    },
+    {
+      "author": "马援",
+      "person_id": "priority-person:68ca49f011cb24e465f27f03",
+      "new_works": 1
+    },
+    {
+      "author": "孔稚珪",
+      "person_id": "priority-person:009b6ddfac695f79ff58cf41",
+      "new_works": 1
+    },
+    {
+      "author": "李华",
+      "person_id": "priority-person:9a4b48e8483c8b379c021257",
+      "new_works": 1
+    },
+    {
+      "author": "李格非",
+      "person_id": "priority-person:f10d82e5138299b87b4a58d7",
+      "new_works": 1
+    },
+    {
+      "author": "钱公辅",
+      "person_id": "priority-person:c117d47ca31e60dc8098c07b",
+      "new_works": 1
+    },
+    {
+      "author": "李觏",
+      "person_id": "priority-person:d0516994abd555c7b954e426",
+      "new_works": 1
+    },
+    {
+      "author": "方孝孺",
+      "person_id": "priority-person:6427576f24e1f29a5aaa1bae",
+      "new_works": 2
+    },
+    {
+      "author": "王鏊",
+      "person_id": "priority-person:8c11a3790a64e3c381a99242",
+      "new_works": 1
+    },
+    {
+      "author": "王守仁",
+      "person_id": "priority-person:55a631e4087df2471507c945",
+      "new_works": 3
+    },
+    {
+      "author": "唐顺之",
+      "person_id": "priority-person:b7d696542d79a8a16fb577a6",
+      "new_works": 1
+    },
+    {
+      "author": "宗臣",
+      "person_id": "priority-person:04cf1a0fa5db7158752eb0ae",
+      "new_works": 1
+    },
+    {
+      "author": "茅坤",
+      "person_id": "priority-person:ab66484e72d94f238367ca1c",
+      "new_works": 1
+    },
+    {
+      "author": "王世贞",
+      "person_id": "priority-person:10df0288dfe496363af8887f",
+      "new_works": 1
+    }
+  ],
+  "readback": [
+    {
+      "work_id": "G2-a332808568df002f4c0b",
+      "title": "对楚王问",
+      "author": "宋玉",
+      "body_sha256": "b6fdce5c35fb1f1bda514473f9d7178e94bd51a110bb36be083707aa9743a265",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "G2-04a1256c2dee823bf3bb",
+      "title": "高帝求贤诏",
+      "author": "刘邦",
+      "body_sha256": "2787847c81ec302d12d1e50dc31572f1e341a4824d93a350ecf576d41640f252",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "G2-18b0da37e50111166731",
+      "title": "文帝议佐百姓诏",
+      "author": "刘恒",
+      "body_sha256": "935499fa4046be747ddec2dea44dd937a42587e4e290ead6b850681c5a75a446",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "G2-64082b4315cd9ea58feb",
+      "title": "景帝令二千石修职诏",
+      "author": "刘启",
+      "body_sha256": "43c13df107f2a779e36c151ffa1565966296b758c6eb796278e090f97f443776",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "G2-09631f4df724abc7d950",
+      "title": "武帝求茂材异等诏",
+      "author": "刘彻",
+      "body_sha256": "9a6bb6fb52619b6dc009c81ac6cbecc5a20004489b7c0c43654395c257818e80",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "G2-b3aa2119c351c9cf8e07",
+      "title": "论贵粟疏",
+      "author": "晁错",
+      "body_sha256": "f48a428b449cc79c57b9abeefbeef7f23a117e73fa8fba51bc080f160680ed2e",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "G2-ba8ce28b86d1c1b4412d",
+      "title": "狱中上梁王书",
+      "author": "邹阳",
+      "body_sha256": "f67a1d60219cfdf4cd27658e6ce60df58914bd24e4e4edd2f1d90df8ec11d3bc",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "G2-9aa86fd43a24cd935b7c",
+      "title": "谏猎书",
+      "author": "司马相如",
+      "body_sha256": "a6613ec26edaabfa5b8cb6c94c0a37217d812bf3d0f814dab6dcbfdd49fea452",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "G2-cb50a2e10181eb68f349",
+      "title": "答苏武书",
+      "author": "李陵",
+      "body_sha256": "8f276e309d3e3bbf8d650d3b445ba03d15bfae56b36db2c58da46dbaacd2a079",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "G2-811f09771c13578d0b99",
+      "title": "尚德缓刑书",
+      "author": "路温舒",
+      "body_sha256": "3d6598562084e6b8f7b82323a324cc67164f8d561b11aebe160e16f39753096e",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "G2-f84a7253ee565fee6a87",
+      "title": "报孙会宗书",
+      "author": "杨恽",
+      "body_sha256": "9d9ed9c18ae5c4b28686f9231a7264d3911ab7f8abc306d77d3aa25c480436a2",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "G2-d54af269ad6ccef66731",
+      "title": "光武帝临淄劳耿弇",
+      "author": "范晔",
+      "body_sha256": "dea2f104dd42318ed5ebb548394309abbad6bcbb64e9095f9391ecbf3260e9fe",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "G2-9a88c032168867869987",
+      "title": "诫兄子严敦书",
+      "author": "马援",
+      "body_sha256": "eda19395e51e18ace233dacfe2e08622ea6d63682ff6771f75007e579848fefc",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "G2-48e2995ec179717455b7",
+      "title": "北山移文",
+      "author": "孔稚珪",
+      "body_sha256": "7f6c91d8fe6c30f6ce9e834306c1a33bfc82eb57da6176dc907de040569e9525",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "G2-969ebd9f21e95b626689",
+      "title": "吊古战场文",
+      "author": "李华",
+      "body_sha256": "1f3022e94b24f06bfec35056cfedd20f3a638e8ff6efc03b8d39d23e21fff60e",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "G2-9f55a9da023db8dd3078",
+      "title": "书洛阳名园记后",
+      "author": "李格非",
+      "body_sha256": "35a23e324fc90186786dc540d13a2f5a2eb77bbb1ef918d60fd49b73b65d5fce",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "G2-5d34ed73d53f63b1b102",
+      "title": "义田记",
+      "author": "钱公辅",
+      "body_sha256": "29a659026408b8d78c2bb9e26cb23c4161e7a06aabe449b26ff6dc277dc93634",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "G2-e25511bb72e5c1e196b1",
+      "title": "袁州州学记",
+      "author": "李觏",
+      "body_sha256": "368f18093192f98e199b00df94123d25d1a9d1e82356fc53bbcbb532e1298066",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "G2-37f33f00c301630c332b",
+      "title": "深虑论",
+      "author": "方孝孺",
+      "body_sha256": "620cf5634c5d427a6958fc8d6f288b6c49254c4bc28606c6702d61117786e695",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "G2-9965f5740b380db1dd5b",
+      "title": "豫让论",
+      "author": "方孝孺",
+      "body_sha256": "4a843fa946351c450831d61392c3e0c50294153689569881be2ea4f74a4a0299",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "G2-2beffbd4265916e7892d",
+      "title": "亲政篇",
+      "author": "王鏊",
+      "body_sha256": "7bb857aff153d82b4428c76d4bc80c08c840e9e1473d3ec03566b39ecab586d4",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "G2-f7cc79117539afdf5172",
+      "title": "尊经阁记",
+      "author": "王守仁",
+      "body_sha256": "8c9fd6df0c664ab84212e90cbe4059c013372a2f1e4ab5cc330ec2a8b54179c2",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "G2-9493ed152e9f486e7dc8",
+      "title": "象祠记",
+      "author": "王守仁",
+      "body_sha256": "5a656ee7b2c912870ab0e28dd3a2a161cd9a3fe47001a3b7332f137e27478930",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "G2-cb2f639e0b118bd65d72",
+      "title": "瘗旅文",
+      "author": "王守仁",
+      "body_sha256": "3a0220214af76fc4aed69e015411d51bb6af2e8173cb0cbe10dbd23fe7db139f",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "G2-6124904f166ebb30c873",
+      "title": "信陵君救赵论",
+      "author": "唐顺之",
+      "body_sha256": "f41ce780cd522852db1d9a53199b5e77694e548e38dec39b4e16e04c7e60f33d",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "G2-a56c329b31542b063ead",
+      "title": "报刘一丈书",
+      "author": "宗臣",
+      "body_sha256": "07191497a61b6458ed059eed2fb890014c4e932d39220cfe3f189123945581d8",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "G2-b85109294e1b8300838b",
+      "title": "青霞先生文集序",
+      "author": "茅坤",
+      "body_sha256": "e0af7e7c91fcc1df574fa6711280aa47fae0d32eb9d9d76bac48f5e325ba2fd6",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    },
+    {
+      "work_id": "G2-2dfe594d8e7a2bfacb9e",
+      "title": "蔺相如完璧归赵论",
+      "author": "王世贞",
+      "body_sha256": "c435c4b972422633d62f62e79b1baba7608ed4bc080bad9b9a10f23b0ca2c24b",
+      "status": "draft",
+      "version_status": "draft",
+      "author_status": "draft"
+    }
+  ],
+  "deferred": [
+    {
+      "entry_no": 70,
+      "title": "乐毅报燕王书",
+      "candidate_author": "乐毅",
+      "state": "deferred_existing_work_attribution_conflict",
+      "existing_work_id": "REF-b767af23b3651ec47da8",
+      "existing_attribution": "刘向",
+      "reason": "已有同篇书信正文；选本另含史传引言及用字差异。保留旧编纂者关联，不重复导入、不改署名；乐毅作者资料与代表作关联待专门核订。",
+      "candidate_source": {
+        "page": "古文观止/卷4",
+        "revision": 2376552,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2376552#樂毅報燕王書",
+        "locator": "古文观止/卷4·乐毅报燕王书",
+        "html_sha256": "83dc50f11eb07c0098aa2f981b64797433cfe29f013135d6707e0d02346b19ae",
+        "body_sha256": "fa40209a8ce15b8ba50e3b5c451521191ec294f0eb7fa7a69e4475f50ecccbf0",
+        "source_header": "乐毅报燕王书〔目录署：战国策〕",
+        "variants": [
+          "〈国策〉",
+          "〈赵、楚、韩、魏、燕。〉",
+          "〈三城、聊、莒、即墨。唯莒、即墨未下。云三城者、盖因燕将守聊城不下之事而误。〉",
+          "〈赵封毅以观津、号望诸君。〉",
+          "〈一段、叙事简括。〉",
+          "〈补写燕王心事一笔。〉",
+          "〈让、责也。〉",
+          "〈仆、〉",
+          "〈善语周旋、巧于文饰。 ○以上是谢之之词。〉",
+          "〈以上是让之之词。 ○先谢后让、重称先王、欲以感动乐毅。词令委折有致。〉",
+          "〈质、斩人椹也。〉",
+          "〈无罪而杀毅、非义也。〉",
+          "〈先叙不归燕而降赵之故。 ○前书有先王左右寡人、故应还先王左右足下。〉",
+          "〈上声、〉",
+          "〈不敢斥言惠王、故称侍御。畜、养也。幸、亲爱之。 ○应遇将军之意。〉",
+          "〈应自为计。〉",
+          "〈一起、已括尽一篇大旨。〉",
+          "〈功名二字、一篇柱。〉",
+          "〈自见本领。〉",
+          "〈时诸侯不通、出关则以节传之。毅为魏昭王使燕、遂为臣。察、至也。 ○事先王之心。〉",
+          "〈正对左右句。〉",
+          "〈畜幸臣之理。〉",
+          "〈事先王之心。〉",
+          "〈畜幸臣之理。〉",
+          "〈骤、数也。齐尝霸天下、而数胜于他国、其馀教遗事犹存。〉",
+          "〈楚欲得淮北、魏欲得宋、时皆属齐。〉",
+          "〈魏欲得宋而尽力。〉",
+          "〈并燕为四国。〉",
+          "〈事先王之心。〉",
+          "〈回顾而反、言其速也。〉",
+          "〈毅令赵、楚、韩、魏、燕之兵伐齐。 ○畜幸臣之理。〉",
+          "〈济上、济水之西、齐界也。〉",
+          "〈攻入临淄。〉",
+          "〈闵王。〉",
+          "〈事先王之心。〉",
+          "〈大吕、齐钟名。故鼎、齐所得燕鼎。元英、历室、燕二宫名。宁台、燕台也。〉",
+          "〈蓟邱、燕都。植、旗帜之属。汶、水名。竹田曰篁。言蓟邱之所植、植于齐汶上之竹田。 ○上三句、自齐入燕。蓟邱句、自燕及齐。〉",
+          "〈一顿、赞先王、正自赞也。〉",
+          "〈惬于心。〉",
+          "〈顿、犹坠也。〉",
+          "〈封毅为昌国君。 ○畜幸臣之理。〉",
+          "〈事先王之心。 ○遥应前文、笔情婉宕。〉",
+          "〈蚤知、先见也。〉",
+          "〈应前功名二字。文从不废不毁四字、生出后半篇。〉",
+          "〈通太公数之。〉",
+          "〈新立之君、皆患庶孽之乱、昭王能预顺之。〉",
+          "〈同氓。〉",
+          "〈叙完先王事、下始入议论。〉",
+          "〈虚冒二句。〉",
+          "〈吴王、名阖闾。〉",
+          "〈郢、楚都。吴破楚、长驱至郢。 ○善作善始。〉",
+          "〈阖闾子。〉",
+          "〈不然子胥之说。〉",
+          "〈鸱夷、革囊也。夫差杀子胥、盛以鸱夷革、投之江。 ○不必善成善终。〉",
+          "〈燕王有之也。〉",
+          "〈蚤见、应上蚤知。不改、言子胥投江而神不化、犹为波涛之神。 ○自言几不免也。〉",
+          "〈免身于罪、而全取齐之功、以明昭王之旧烈、是臣之本意。〉",
+          "〈同罹、〉",
+          "〈离、遭也。遭诽谤而被诛、则坏先王知人之名、故恐惧而奔赵。〉",
+          "〈被不可测之重罪以去燕、又幸赵伐燕以为利、揆之于义、宁敢出此。 ○剖明心事、激扬磊落、长歌可以当泣。〉",
+          "〈毁其君而自洁。 ○复转二语、结出通书之意、以应起。〉",
+          "〈朔、〉",
+          "〈应以臣所学句。〉",
+          "〈应前侍御不察二句。〉"
+        ],
+        "anthology_revision": 2620091,
+        "anthology_entry_no": 70,
+        "anthology_author": "战国策",
+        "anthology_title": "乐毅报燕王书"
+      },
+      "candidate_body_sha256": "fa40209a8ce15b8ba50e3b5c451521191ec294f0eb7fa7a69e4475f50ecccbf0"
+    }
+  ],
+  "existing_rows_preserved": true,
+  "old_package_fingerprints_preserved": true,
+  "published_works": 0,
+  "idempotence": {
+    "status": "reused",
+    "canonical_rows_changed": 0
+  },
+  "verification": {
+    "focused_tests": "3 passed",
+    "full_tests": "80 passed",
+    "ruff": "All checks passed"
+  }
+}

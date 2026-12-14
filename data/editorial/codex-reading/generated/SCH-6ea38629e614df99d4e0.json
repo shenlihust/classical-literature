@@ -1,0 +1,62 @@
+{
+  "work_id": "SCH-6ea38629e614df99d4e0",
+  "version_id": "SCH-6ea38629e614df99d4e0:v1",
+  "title": "别董大二首",
+  "canonical_body_sha256": "8586241d65f771f249bf0c605555d68441d66da5ce830c45b14936ba027d33d1",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "ce1e48f59dd09753b578b3da59d146f9a2a8d7d21abf805425a1a2091f24633e",
+    "generated_at": "2026-10-25T08:46:16.473221+00:00",
+    "raw_result_sha256": "adb1c934e70f8bc447716241cdaf1f5c0134e660b04ec44f875ff4bd6cb4b345",
+    "batch_run": "batch-00008-ce1e48f59dd0-i0llkbhb",
+    "original_sources": [
+      {
+        "title": "别董大二首·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "黄云铺满千里天空，太阳也昏暗无光；北风吹着远飞的大雁，大雪纷纷飘落。",
+    "不要担心前面的路上没有知心朋友，天下有谁不知道你的名声呢？",
+    "像鸟儿扇着翅膀四处飘荡，我私下里怜惜自己的遭遇；离开京城洛阳一带，已经十多年了。",
+    "大丈夫身处贫贱，想来不该就此安于现状；可是今天与你相逢，我竟连买酒的钱也没有。"
+  ],
+  "annotations": [
+    {
+      "term": "曛",
+      "content": "昏暗，此处写云雪遮蔽下的日光。"
+    },
+    {
+      "term": "知己",
+      "content": "理解、赏识自己的人。"
+    },
+    {
+      "term": "六翮",
+      "content": "鸟翼中的主要羽毛，此处借指飞鸟，以飞鸟飘荡比喻人的漂泊。"
+    },
+    {
+      "term": "飘飖",
+      "content": "飘荡不定，此处形容四处流离。"
+    },
+    {
+      "term": "京洛",
+      "content": "京城、洛阳一带，诗中指往日离开的都邑。"
+    },
+    {
+      "term": "未足",
+      "content": "不应以此为满足、就此止步，此处含有贫贱中仍当自勉之意。"
+    }
+  ],
+  "background": "这组诗以送别董大为共同题旨。第一首写风雪中对友人的宽慰，第二首转写长期漂泊和相逢无酒钱的窘况。两首都表现困顿中的交情与自勉。所给材料没有提供董大的具体身份，也不能确定此次相逢送别的时间和地点。",
+  "appreciation": "第一首用“千里黄云”、北风、飞雁和纷雪展开苍茫背景，随后“莫愁”陡然振起，以“天下谁人不识君”的反问把寒冷送别变成有力的鼓励。第二首收回到个人境遇，“六翮飘飖”写漂泊，“十余年”写其漫长；末句“无酒钱”更让贫困落到相逢时的具体尴尬。两首一扬一抑，豪迈劝慰与辛酸自叙相互补充，使朋友间的理解更见分量。"
+}

@@ -1,0 +1,56 @@
+{
+  "work_id": "SCH-6555213b83499e6c2f2a",
+  "version_id": "SCH-6555213b83499e6c2f2a:v1",
+  "title": "江南春",
+  "canonical_body_sha256": "b5c725d07460c07bd69d515f40a518d1832ff23ce2c55fb1faca138d7a3fe077",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "aa8983cc41a66e8bab390e3b5239c707f357aac95a9ec493a5b855425bd4b503",
+    "generated_at": "2026-10-25T08:45:20.183741+00:00",
+    "raw_result_sha256": "79ffa4f319a2119644964df6abc97c62e9ad84447724d13a72dbb93576d9b599",
+    "batch_run": "batch-00007-aa8983cc41a6-j7llc_ay",
+    "original_sources": [
+      {
+        "title": "江南春·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "广阔的江南，到处莺声啼啭，绿叶映着红花；水边的村庄、山旁的城郭之间，酒旗迎风飘动。",
+    "南朝留下那么多佛寺，不知有多少楼台，正笼罩在迷蒙的烟雨之中。"
+  ],
+  "annotations": [
+    {
+      "term": "千里",
+      "content": "形容江南地域广阔，并非说诗人一眼看尽千里。"
+    },
+    {
+      "term": "山郭",
+      "content": "山边的城郭。"
+    },
+    {
+      "term": "酒旗",
+      "content": "酒店悬挂在外、用来招徕客人的旗帜。"
+    },
+    {
+      "term": "南朝",
+      "content": "历史上先后以建康为都的宋、齐、梁、陈四朝。"
+    },
+    {
+      "term": "四百八十寺",
+      "content": "以较大的数目写南朝佛寺众多，不必理解为逐一清点的实数。"
+    }
+  ],
+  "background": "这首七言绝句以江南春景为题，把莺啼、红绿草木、水村、山郭、酒旗与佛寺楼台纳入同一幅画面。后两句由眼前景物带出南朝遗存，使春景兼含历史意味。材料未说明具体作年或游览地点，也不足以断定单一的讽谏意图。",
+  "appreciation": "首句把莺啼的声音与绿红相映的颜色并写，形成明快的春日印象；次句加入水村、山郭和迎风酒旗，使自然风光中有了人间生活。“千里”扩大画面的范围，后两句又以“南朝”拉长时间。佛寺楼台隐入烟雨，笔调由鲜明转为朦胧，也让繁盛的春景生出历史纵深。“多少”含有遥想与感慨，却没有把意味说尽，留下观景与怀古相互渗透的余地。"
+}

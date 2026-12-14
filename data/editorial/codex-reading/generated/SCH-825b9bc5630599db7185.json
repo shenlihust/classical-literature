@@ -1,0 +1,72 @@
+{
+  "work_id": "SCH-825b9bc5630599db7185",
+  "version_id": "SCH-825b9bc5630599db7185:v1",
+  "title": "静女",
+  "canonical_body_sha256": "fe0a3250d41ba2d1aee440a6e2b2ea60ddea74c63f77e51760b8ad0aa131e087",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "bf37062e191084073b03cd64064ecb2eb8c18aab1cbaf92e52dc4b454915d778",
+    "generated_at": "2026-10-25T08:50:35.121307+00:00",
+    "raw_result_sha256": "14156f1a40f859b9f6b0589b0eeef21fd1b128789b66a444a85e16c7996b3dfe",
+    "batch_run": "batch-00011-bf37062e1910-whyd9y4i",
+    "original_sources": [
+      {
+        "title": "静女·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems_highschool.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "那位娴静的姑娘真美丽，在城墙角落等着我。",
+    "她却躲起来不让我看见，急得我抓着头，在原地徘徊。",
+    "那位娴静的姑娘真可爱，送给我一支红色的管状物。",
+    "红管色泽明亮，我喜欢你这美丽的模样。",
+    "她又从郊野采来嫩茅草送给我，真是美好又特别。",
+    "并不是你这茅草本身有多美，而是因为你是美人赠送的。"
+  ],
+  "annotations": [
+    {
+      "term": "姝",
+      "content": "美好、美丽。"
+    },
+    {
+      "term": "俟",
+      "content": "等待。"
+    },
+    {
+      "term": "爱而不见",
+      "content": "躲藏起来不露面。“爱”通“薆”，隐藏；“见”通“现”。"
+    },
+    {
+      "term": "彤管",
+      "content": "红色的管状赠物，具体形制仅凭本文不能确定。"
+    },
+    {
+      "term": "说怿",
+      "content": "喜爱、欣悦。“说”通“悦”。"
+    },
+    {
+      "term": "归荑",
+      "content": "赠送初生的茅草。“归”通“馈”，赠送；“荑”指嫩茅草。"
+    },
+    {
+      "term": "洵",
+      "content": "确实、实在。"
+    },
+    {
+      "term": "匪",
+      "content": "同“非”，不是。"
+    }
+  ],
+  "background": "《静女》是《诗经》中的爱情诗，以男子的口吻叙写相约、等待和接受赠物的情景。城隅、彤管与郊野茅草构成朴素的交往场景，表现恋人间的亲昵与珍重。具体作者、人物身份及约会地点，所给材料均不能确定。",
+  "appreciation": "诗歌从“俟我于城隅”写起，随即以姑娘藏身不现的举动制造波折。“搔首踟蹰”抓住男子焦急的动作，让约会的情趣活现在眼前。后两层转写赠物，先赞彤管“有炜”，再说嫩茅“美且异”，赞美逐步加深。末句却点明，美感来自“美人之贻”，由物转向人，揭开前文反复称美的原因。全诗不直接铺陈誓言，而以等待、动作和小小赠物表现情意。"
+}

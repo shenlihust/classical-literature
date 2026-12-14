@@ -1,0 +1,66 @@
+{
+  "work_id": "SCH-48d646108af0796f44f4",
+  "version_id": "SCH-48d646108af0796f44f4:v1",
+  "title": "涉江采芙蓉",
+  "canonical_body_sha256": "e996500e7fb3a4ef470411ad3a55679a4aca5f1598c98a20af99e0f3ce56cccb",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "b34452bc7723bfeb504d0246b42128d5d0202718921b4f59e6442a36c4476e8e",
+    "generated_at": "2026-10-25T08:37:37.885294+00:00",
+    "raw_result_sha256": "5d79ea75517e602ac6bae583c83eac1d815ab1dee1b8c0c1f8656578e2ab1b0c",
+    "batch_run": "batch-00004-b34452bc7723-i43u3x1r",
+    "original_sources": [
+      {
+        "title": "涉江采芙蓉·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems_highschool.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "渡过江水去采荷花，长着兰草的水泽里还有许多芳香的草。",
+    "采下这些花草，想要送给谁呢？我思念的人在遥远的路途那一头。",
+    "回过头去遥望故乡，道路绵长，辽远得没有尽头。",
+    "彼此心意相通，却分居两地，只能带着忧伤一直到老。"
+  ],
+  "annotations": [
+    {
+      "term": "涉江",
+      "content": "渡过江水。"
+    },
+    {
+      "term": "芙蓉",
+      "content": "荷花。"
+    },
+    {
+      "term": "兰泽",
+      "content": "生长着兰草的水泽。"
+    },
+    {
+      "term": "遗",
+      "content": "读wèi，赠送。"
+    },
+    {
+      "term": "还顾",
+      "content": "回头看。"
+    },
+    {
+      "term": "漫浩浩",
+      "content": "形容道路辽远绵长，无边无际。"
+    },
+    {
+      "term": "同心",
+      "content": "心意相合，彼此深切相爱。"
+    }
+  ],
+  "background": "本篇以采花赠人为起点，写相爱者因远隔而无法相聚的忧伤，具有五言抒情诗的特点。正文没有交代人物姓名、性别及离别缘由，采花与望乡之间也留有视角转换的空间。理解时宜着眼于花草寄情和道路阻隔，不必强定人物身份。",
+  "appreciation": "首联用“芙蓉”“兰泽”“芳草”营造清美芬芳的环境，采撷动作也含着亲近与期待。第二联忽然自问“欲遗谁”，美好的花草因此变成无法送达的心意，“远道”使情绪由欣悦转为怅惘。接着“还顾”将目光引向故乡，路途的“漫浩浩”把空间阻隔拉长。结尾以“同心”与“离居”的矛盾收束，又以“终老”推及一生，使眼前一次采花的失落深化为长久的忧伤。"
+}

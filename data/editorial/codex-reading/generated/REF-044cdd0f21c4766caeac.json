@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-044cdd0f21c4766caeac",
+  "version_id": "REF-044cdd0f21c4766caeac:v1",
+  "title": "北陂杏花",
+  "canonical_body_sha256": "67a582f3b92fe809de7905fdc65e17c8b4f1672da2cebc2623eba4a76a0d3e4c",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "e8964264fdf635e13f789b87f19f9ea28311c03a6a5efd15bcfb6399c70db45e",
+    "generated_at": "2026-10-25T09:21:58.528468+00:00",
+    "raw_result_sha256": "8774295037e1faba9c771be8f9b3a6d3e92b4a64f3c6bb7156a7c24e9e64b4f9",
+    "batch_run": "batch-00034-e8964264fdf6-rcrr80wa",
+    "original_sources": [
+      {
+        "title": "北陂杏花·原文底本",
+        "url": "https://haitang.app/works/11132",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "满池春水环绕着杏树，枝头的花与水中的倒影各展妍美，共同占有这明媚春光。",
+    "即使被春风吹落，像雪片一样飘散，也远远胜过落在南边道路上，被车轮碾成尘土。"
+  ],
+  "annotations": [
+    {
+      "term": "陂",
+      "content": "池塘。"
+    },
+    {
+      "term": "花身",
+      "content": "开着杏花的树身。"
+    },
+    {
+      "term": "妖娆",
+      "content": "娇美妍丽。"
+    },
+    {
+      "term": "作雪",
+      "content": "成为雪片般的落花，形容杏花飘落。"
+    },
+    {
+      "term": "绝胜",
+      "content": "远远胜过。"
+    },
+    {
+      "term": "南陌",
+      "content": "南边的道路，诗中与池边清幽环境相对。"
+    }
+  ],
+  "background": "这首咏物诗以北陂水边的杏花为对象，先写花树与倒影的春日风姿，再设想落花的不同归宿。正文由赏花转向价值判断，带有借物寄意的意味。所给材料不足以确定具体作年和北陂所在，也不宜将诗意直接落实为某次政治事件。",
+  "appreciation": "前两句以“一陂春水”围合杏花，花与倒影“各占春”，既写出水面清明，也使杏花的美呈现双重姿态。后两句由眼前盛放转入对凋落的设想，“纵被”先作让步，“绝胜”随即作出坚定选择。“雪”与“尘”不仅色泽、形态有别，也分别关联清洁与污损的处境。诗的重心因此从惜花推进到守持自身价值：花可以零落，其归宿仍有值得坚持的分别。"
+}

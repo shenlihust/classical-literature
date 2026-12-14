@@ -1,0 +1,66 @@
+{
+  "work_id": "SCH-8248f078023d0b248656",
+  "version_id": "SCH-8248f078023d0b248656:v1",
+  "title": "精卫填海",
+  "canonical_body_sha256": "f5dbfbd7ae5c2c1f40821ddc4be63edb4edd02ba811e248a8b39395071f60881",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "bf37062e191084073b03cd64064ecb2eb8c18aab1cbaf92e52dc4b454915d778",
+    "generated_at": "2026-10-25T08:50:35.120922+00:00",
+    "raw_result_sha256": "6fdc7c613efc6102a598fa67a8963feee703e24f3f879124787dc24209e604dd",
+    "batch_run": "batch-00011-bf37062e1910-whyd9y4i",
+    "original_sources": [
+      {
+        "title": "精卫填海·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "再向北走二百里，有座山叫发鸠山，山上长着很多柘树。山中有一种鸟，外形像乌鸦，头上有花纹，嘴是白色的，脚是红色的，名字叫“精卫”，它的叫声像是在呼唤自己的名字。",
+    "这只鸟原是炎帝的小女儿，名叫女娃。",
+    "女娃到东海游玩，淹死了，没有回来，因此化作精卫，常常衔来西山的树枝和石块，用来填塞东海。",
+    "漳水从这座山发源，向东流入黄河。"
+  ],
+  "annotations": [
+    {
+      "term": "柘木",
+      "content": "柘树，一种落叶树，其叶可以饲蚕。"
+    },
+    {
+      "term": "文首",
+      "content": "头上有花纹。“文”指纹理、花纹。"
+    },
+    {
+      "term": "喙",
+      "content": "鸟嘴。"
+    },
+    {
+      "term": "自詨",
+      "content": "自己呼叫自己的名字，指鸟鸣声与“精卫”的名字相近。"
+    },
+    {
+      "term": "少女",
+      "content": "最小的女儿。"
+    },
+    {
+      "term": "堙",
+      "content": "填塞。"
+    },
+    {
+      "term": "河",
+      "content": "这里专指黄河。"
+    }
+  ],
+  "background": "本文是《山海经》中以山川记述包容神话的文字。它先记发鸠山的方位、树木和异鸟，再叙女娃溺海化鸟、衔木石填海的来历，最后回到水流记载。材料呈现的是古代神话想象，不能将其中人物变化当作可考的历史事件。",
+  "appreciation": "文章将神异故事嵌入简洁的地理记录中。“如乌”“文首，白喙，赤足”先用可辨认的形貌勾勒精卫，使它具有鲜明轮廓；“自詨”又让鸣声与名字相连。随后由鸟追溯到女娃，溺海的悲剧与填海的行动形成因果。“常衔”二字突出行动的持续，而小鸟所衔木石与广阔东海悬殊，赋予故事不屈抗争的力量。末尾平静记述漳水，保留了山川志的叙述框架。"
+}

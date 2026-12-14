@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-0e339432a6180d6cf35f",
+  "version_id": "REF-0e339432a6180d6cf35f:v1",
+  "title": "菩萨蛮·回文夏闺怨",
+  "canonical_body_sha256": "2465e957e2a11568c5b3bd8b2b3de29759bedb2e79c7d49bd945028b0b68c5cb",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "6d003161dcfc3d6b243d8c1fee632a939b31f485784d3f0af0ddfecde5060f77",
+    "generated_at": "2026-10-25T09:34:47.918282+00:00",
+    "raw_result_sha256": "45df30c6283f6d766b8a3d3f2bab5e19f49166c64cd114e7fb4a366b872db915",
+    "batch_run": "batch-00044-6d003161dcfc-1xelar69",
+    "original_sources": [
+      {
+        "title": "菩萨蛮·回文夏闺怨·原文底本",
+        "url": "https://haitang.app/works/11471",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "柳树环绕的庭院里，风停了，人正在白昼安睡；白昼安睡的人很安静，庭中的柳树也在静风中。微微带香的汗浸着薄衫，透出凉意；清凉的薄衫上，少许汗水散发着香气。",
+    "红润的手端着盛有冰凉藕片的碗；盛藕的冰凉碗又使那双红润的手感到清凉。郎君笑说藕丝真长；女子也借着藕中长长的丝，笑着打趣郎君情思绵长。"
+  ],
+  "annotations": [
+    {
+      "term": "柳庭",
+      "content": "种有柳树的庭院。"
+    },
+    {
+      "term": "眠昼",
+      "content": "白天睡觉，即午睡。"
+    },
+    {
+      "term": "香汗",
+      "content": "带有香气的汗，词中是对女子微汗的柔美描写。"
+    },
+    {
+      "term": "冰碗",
+      "content": "盛着冰凉食物的碗，点明消夏情境。"
+    },
+    {
+      "term": "藕丝",
+      "content": "莲藕折断时牵连的细丝；“丝”与“思”谐音，兼有关情思的意味。"
+    },
+    {
+      "term": "郎",
+      "content": "女子对所爱男子的称呼。"
+    }
+  ],
+  "background": "这是一首回文词，各组相邻词句互为倒读，借严格的文字形式写夏日庭院中的午睡与男女笑语。标题称“夏闺怨”，正文却多呈现清凉、亲昵的生活片段，情意主要藏在藕丝的双关中。材料未交代人物身份与写作年月，不宜据此补写具体恋爱经历。",
+  "appreciation": "上片从柳庭静风写到昼眠，再由外部环境转向薄衫微汗，画面越来越近，夏日的闷热与衣衫的凉意相互映照。下片加入红手、冰碗和白藕，使色泽与触感都变得鲜明，随后用“郎笑”带出人物互动。回文要求本可能使语意生硬，这里却借倒读形成反复端详的效果：人和庭柳、手和冰碗彼此照应。结尾“藕丝”谐“情思”，将消夏小事化成含蓄调笑，使题中的幽情藏于轻快表面。"
+}

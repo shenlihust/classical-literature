@@ -1,0 +1,64 @@
+{
+  "work_id": "REF-114b9ecf539b934028d1",
+  "version_id": "REF-114b9ecf539b934028d1:v1",
+  "title": "朝中措·先生筇杖是生涯",
+  "canonical_body_sha256": "2281c96aa57429f5a30dc00c4f25ade3f48317efa7c4befcc8a5f5062dcce42b",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "2313359f18ee99e1ce5a3d9120ca5daa6da555854d85cdf27fc0d34dc75a6da3",
+    "generated_at": "2026-10-25T09:41:10.297337+00:00",
+    "raw_result_sha256": "9978bcc1b71f48333655580bd867797affc8ffc188337c5afeebd953c859c3b8",
+    "batch_run": "batch-00047-2313359f18ee-de8vbbqb",
+    "original_sources": [
+      {
+        "title": "朝中措·先生筇杖是生涯·原文底本",
+        "url": "https://haitang.app/works/638090",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "这位先生拄着竹杖，便这样度过人生，仿佛用竹杖挑着月色，又担着鲜花。收摄心念时，全没有憎恨与偏爱；放开心怀时，眼前尽是云烟霞光。",
+    "他轻快自在地携杖而去，到酒楼寻酒，到寺院求茶。恰像一只黄鹂，没有固定的去处，也不知会飞到谁家。"
+  ],
+  "annotations": [
+    {
+      "term": "筇杖",
+      "content": "用筇竹制成的手杖，也泛指竹杖。"
+    },
+    {
+      "term": "生涯",
+      "content": "这里指日常生活及度日的方式。"
+    },
+    {
+      "term": "把住",
+      "content": "收住、把定，这里指收摄心念。"
+    },
+    {
+      "term": "放行",
+      "content": "放开、任其自由，这里指舒放心怀。"
+    },
+    {
+      "term": "旗亭",
+      "content": "悬挂酒旗的楼亭，指酒楼。"
+    },
+    {
+      "term": "萧寺",
+      "content": "佛寺的别称。"
+    },
+    {
+      "term": "无定",
+      "content": "没有固定的行止或去处。"
+    }
+  ],
+  "background": "这首《朝中措》以“先生”的竹杖生活为中心，描绘赏月看花、访酒寻茶的自由行踪。词中兼有山林逸兴和收放心念的意味，人物可以理解为词人寄托理想的形象，但不能据此确定为某位具体受赠者。所给材料未说明作年、作地。",
+  "appreciation": "“筇杖是生涯”用一件随身小物概括人物生活，随后“挑月更担花”把月色与鲜花化作杖上所负之物，轻巧地写出与自然相亲的兴味。“把住”“放行”一收一放，既写心境，也为下片的自在出游铺垫。酒楼与寺院并列，饮酒、喝茶都随兴而为，不受固定路径拘束。末尾以黄鹂作比，把人的行踪转换成鸟的飞翔，问句不求回答，恰将无所系缚的神态留在词外。"
+}

@@ -1,0 +1,66 @@
+{
+  "work_id": "REF-22cc5e5dc728c238aaf7",
+  "version_id": "REF-22cc5e5dc728c238aaf7:v1",
+  "title": "曲江二首（其二）",
+  "canonical_body_sha256": "ff65bf751c196e0ca022ab104bf296663c2e1c6e47f30ab73f8ef1a7c2b04cb3",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "b9075b12bfdef4dbaf958c8eeb704da6dccb3a6ce5206bac5026efc3653ea047",
+    "generated_at": "2026-10-25T10:01:04.643714+00:00",
+    "raw_result_sha256": "377165147a55e348d45306398857bd2acd81c9eeeb63b78a810adfddca01a0f6",
+    "batch_run": "batch-00064-b9075b12bfde-qvdldzj4",
+    "original_sources": [
+      {
+        "title": "曲江二首（其二）·原文底本",
+        "url": "https://haitang.app/works/83762",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "每天退朝回来，我便典当春天穿的衣服；每天都到江边饮酒，直到大醉才归。",
+    "平常走到哪里，哪里就有我欠下的酒钱；人生能够活到七十岁，自古以来就很少。",
+    "蝴蝶穿行在花丛深处，时隐时现；蜻蜓轻点水面，缓缓地飞翔。",
+    "让我传话给这美好的春光：请与我一同流连；让我们暂且相互欣赏，不要彼此背离。"
+  ],
+  "annotations": [
+    {
+      "term": "朝回",
+      "content": "退朝归来。"
+    },
+    {
+      "term": "典",
+      "content": "典当，以衣物换取钱财。"
+    },
+    {
+      "term": "寻常",
+      "content": "平常，经常。"
+    },
+    {
+      "term": "深深见",
+      "content": "在花丛深处显现。“见”同“现”。"
+    },
+    {
+      "term": "款款",
+      "content": "舒缓从容的样子。"
+    },
+    {
+      "term": "传语",
+      "content": "传话，捎话。"
+    },
+    {
+      "term": "相违",
+      "content": "彼此离开、辜负。"
+    }
+  ],
+  "background": "这首诗是《曲江二首》的第二首，写退朝后在江边饮酒赏春的生活。典衣、欠酒债与蝴蝶蜻蜓交织，显出困窘处境中的留春心情。正文可见诗人仍有朝廷职事，具体写作年月及相关政治遭际，不能只凭所给材料确定。",
+  "appreciation": "开头“日日”“每日”反复，写饮酒已成连续的生活状态；“典春衣”又使醉归带上经济窘迫的底色。“人生七十古来稀”看似旷达，实含年华有限的自我宽解。颈联忽然舒展为细腻春景，蛱蝶的“深深”与蜻蜓的“款款”让目光安静下来，也让读者看到诗人仍有敏锐的爱美之心。结尾直接向风光传话，“暂时”二字泄露留春无计的清醒，使相赏之愿更显珍惜。"
+}

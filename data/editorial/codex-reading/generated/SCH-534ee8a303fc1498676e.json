@@ -1,0 +1,56 @@
+{
+  "work_id": "SCH-534ee8a303fc1498676e",
+  "version_id": "SCH-534ee8a303fc1498676e:v1",
+  "title": "越中览古",
+  "canonical_body_sha256": "97a68b073eb58423802c2ed38b5a1d76cba718031305991ff83dbac10ca7c968",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "dee5987a65c0e24aba25bd9bf5648b97a291249eded8420ed17a9897a4281f92",
+    "generated_at": "2026-10-25T08:42:34.266404+00:00",
+    "raw_result_sha256": "9579c0ff45a33e8739482503c443437d3c6581d449da84cbb0a40305f6627e35",
+    "batch_run": "batch-00005-dee5987a65c0-jk1opqgi",
+    "original_sources": [
+      {
+        "title": "越中览古·原文底本",
+        "url": "https://haitang.app/works/88432",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "越王勾践打败吴国归来，战士们回到家乡，个个都穿着华美的锦衣。",
+    "如花般美丽的宫女挤满了春日宫殿，如今那里却只剩下鹧鸪飞来飞去。"
+  ],
+  "annotations": [
+    {
+      "term": "破吴",
+      "content": "打败吴国。"
+    },
+    {
+      "term": "锦衣",
+      "content": "用锦缎制成的华美衣服，这里表现凯旋后的荣耀与富贵。"
+    },
+    {
+      "term": "春殿",
+      "content": "春日的宫殿，也烘托宫廷生活的繁华。"
+    },
+    {
+      "term": "只今",
+      "content": "如今，现在。"
+    },
+    {
+      "term": "鹧鸪",
+      "content": "一种鸟，诗中以其飞翔衬出旧日宫殿的荒凉。"
+    }
+  ],
+  "background": "这是一首览古怀古的七言绝句。李白围绕越王勾践破吴后的胜利景象，想象战士衣锦归来、宫女满殿的盛况，再以眼前鹧鸪飞翔的荒凉收束。题目与正文表明诗在古迹观览中寄托兴亡之感，具体写作时间及所览地点，材料未作说明。",
+  "appreciation": "前面三句接连铺写胜利与繁华：“破吴归”点明功业，“尽锦衣”写出战士共享荣耀，“如花满春殿”又将富丽推到顶点。“尽”“满”使盛景显得充盈。最后一句突然落到“只今”，将历史想象切回眼前；“惟有”与前面的繁盛形成强烈落差。诗不叙述衰亡经过，也不直接议论，只让鹧鸪占据昔日人群所在之处，使兴亡的感慨从空寂中显现。"
+}

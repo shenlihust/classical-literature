@@ -1,0 +1,65 @@
+{
+  "work_id": "REF-1e1cbd13f8a06a5a1ba1",
+  "version_id": "REF-1e1cbd13f8a06a5a1ba1:v1",
+  "title": "大堤曲",
+  "canonical_body_sha256": "4fec7f452ebea7edd713f0a7384a02a68be6df5ff95505f1d297f4d0267c4089",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "8d1c05375baf249d0b6338b1c55de71e8d952bd017844c07d9b80226efbbbbab",
+    "generated_at": "2026-10-25T09:58:29.198674+00:00",
+    "raw_result_sha256": "797b34e73d0336469e45570a4da9683fe94e6d49838e478e79c758bb020a3cd6",
+    "batch_run": "batch-00059-8d1c05375baf-cfuybada",
+    "original_sources": [
+      {
+        "title": "大堤曲·原文底本",
+        "url": "https://haitang.app/works/89959",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "我家住在横塘，红纱帷帐里充满桂花的香气。让青云来绾作我头上的发髻，请明月来做我耳边的珠珰。",
+    "荷塘的风吹起，江边春意盎然。就在大堤上，我挽留北来的情郎。郎君吃鲤鱼尾，我吃猩猩唇，一同享用珍美的食物。",
+    "不要指着通往襄阳的道路，说你要离去；碧绿的水湾里，归来的帆船本来就少。今天还是菖蒲开花的时候，转眼明朝，枫树就要衰老入秋了。"
+  ],
+  "annotations": [
+    {
+      "term": "横塘",
+      "content": "水塘或堤塘之名，诗中是女子自述的居处。"
+    },
+    {
+      "term": "绾",
+      "content": "盘绕、挽结，这里指梳成发髻。"
+    },
+    {
+      "term": "珰",
+      "content": "耳饰。"
+    },
+    {
+      "term": "北人",
+      "content": "从北方来的男子，诗中为女子挽留的对象。"
+    },
+    {
+      "term": "猩猩唇",
+      "content": "古人所称的珍贵食物，与鲤鱼尾并写宴饮的丰美。"
+    },
+    {
+      "term": "绿浦",
+      "content": "水色碧绿的水湾。"
+    },
+    {
+      "term": "枫树老",
+      "content": "枫叶衰变、秋意已深，借以表现时光迅速流逝。"
+    }
+  ],
+  "background": "《大堤曲》采用乐府歌辞的口吻，由一位女子自述居处、装束与留客之意。横塘、大堤、襄阳道和归帆组成江边相会送别的场景，珍馐与盛装又突出欢会的浓艳。诗中没有交代女子的真实身份，也不能由此确定一次具体相会或写作年代。",
+  "appreciation": "开篇“妾家”确立女子自述的声音，红纱与桂香兼写色泽、气息，迅速铺开艳丽环境。随后以青云作髻、明月作珰，夸张地表现女子的美与自信。中段短句相接，“江畔春”紧承“大堤上”，节奏轻快，留客之情也直截了当。结尾却由宴饮转向离别忧虑：“归帆少”写等待的不可靠，“今日”与“明朝”压缩季节更替，使菖蒲花到枫树老仿佛只隔一夕，显出欢会易逝的焦灼。"
+}

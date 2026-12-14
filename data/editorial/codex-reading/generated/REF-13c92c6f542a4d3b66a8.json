@@ -1,0 +1,48 @@
+{
+  "work_id": "REF-13c92c6f542a4d3b66a8",
+  "version_id": "REF-13c92c6f542a4d3b66a8:v1",
+  "title": "诏问山中何所有赋诗以答",
+  "canonical_body_sha256": "d65335cae165375b5967d3da32b35d5df9a7cf2a9046b4db3dc08a43743fc878",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "3ab464f86225f073ed0088a817414211118e2823798dcff7bb45129270babd6d",
+    "generated_at": "2026-10-25T09:41:54.360442+00:00",
+    "raw_result_sha256": "01bd077a0712c6099daf3c59b85c6b53a57dd329d63c4b12f254d57dfb462f70",
+    "batch_run": "batch-00049-3ab464f86225-5zafau7s",
+    "original_sources": [
+      {
+        "title": "诏问山中何所有赋诗以答·原文底本",
+        "url": "https://haitang.app/works/633742",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "问我山中有什么？山岭上有许多白云。",
+    "这些白云只能让我自己欣赏而感到快乐，却没法拿来赠送给您。"
+  ],
+  "annotations": [
+    {
+      "term": "何所有",
+      "content": "有什么，回应题目中对山居生活的询问。"
+    },
+    {
+      "term": "怡悦",
+      "content": "使心情愉快，指欣赏白云所得的精神满足。"
+    },
+    {
+      "term": "不堪",
+      "content": "不能、无法，指白云无法像实物一样取来相赠。"
+    }
+  ],
+  "background": "题目显示，这首诗是针对诏书询问山中所有之物而作的回答。诗人不列举山中物产，只以白云说明山居的乐趣，并以无法持赠收束。所给材料没有交代问答的具体时间和经过，不能据此补写诏问者的动机或其他往来细节。",
+  "appreciation": "首句直接复述问题，第二句以最寻常又最不可占有的“白云”作答，语言浅近，意味却由此展开。后两句将“自怡悦”与“持赠君”相接：山居之乐可以亲身领受，却难以搬移和馈赠。白云因此既是眼前景物，也寄托自在自足的心境。末句用温和的不能相赠代替正面申说，保存了答诏的礼貌，又含蓄显出个人生活选择，使短短四句带有从容而清醒的分寸。"
+}

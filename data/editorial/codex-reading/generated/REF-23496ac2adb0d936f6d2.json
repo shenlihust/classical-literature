@@ -1,0 +1,59 @@
+{
+  "work_id": "REF-23496ac2adb0d936f6d2",
+  "version_id": "REF-23496ac2adb0d936f6d2:v1",
+  "title": "杨柳枝",
+  "canonical_body_sha256": "15e86d3868817d6ba11bb457dab17ac44ef42b1fe18d7433d7c06c698494c0de",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "b9075b12bfdef4dbaf958c8eeb704da6dccb3a6ce5206bac5026efc3653ea047",
+    "generated_at": "2026-10-25T10:01:04.647474+00:00",
+    "raw_result_sha256": "e045aa700ea1bf383bccb3e1b54b503b3e3fa48e7c81a6fa9e4b5048d0797dc0",
+    "batch_run": "batch-00064-b9075b12bfde-qvdldzj4",
+    "original_sources": [
+      {
+        "title": "杨柳枝·原文底本",
+        "url": "https://haitang.app/works/106172",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "馆娃宫外、邺城西边，处处都有杨柳：远处映衬着行船的帆影，近处轻拂着河堤。真正牵住远游人、使他归心急切的，是这杨柳，并不关那芳草长得多么繁密青绿。"
+  ],
+  "annotations": [
+    {
+      "term": "馆娃宫",
+      "content": "古代吴宫之名，此处作为杨柳生长的历史景物背景。"
+    },
+    {
+      "term": "邺城",
+      "content": "古代城名，与馆娃宫并举，拓展咏柳的空间。"
+    },
+    {
+      "term": "征帆",
+      "content": "远行船只的帆，借指行船。"
+    },
+    {
+      "term": "系得",
+      "content": "牵系住，使人的心意有所寄托。"
+    },
+    {
+      "term": "王孙",
+      "content": "原指贵族子弟，诗中泛指远游之人。"
+    },
+    {
+      "term": "萋萋",
+      "content": "草木生长繁密的样子，这里形容芳草。"
+    }
+  ],
+  "background": "这首《杨柳枝》以杨柳为咏写对象，将古迹、行帆、河堤与游子归意连在一起。诗末借芳草与王孙的传统联系，转而突出柳树牵动乡思的力量。馆娃宫和邺城是诗中并举的地名，不能据此认定作者实际行程或写作地点。",
+  "appreciation": "首句并列馆娃宫与邺城，使柳的形象跨越不同地域，并带上历史意味。次句“远映”“近拂”构成有层次的画面：远处帆影暗示行旅，近处柳条则有可触的柔情。第三句顺着行帆引出游子的归意，“系”字既让人想到系舟，也写柳牵住人心。末句把传统上唤起王孙情思的芳草暂且推开，强调杨柳自身的感发力量；短短四句由景入情，收束处尤其显出机巧。"
+}

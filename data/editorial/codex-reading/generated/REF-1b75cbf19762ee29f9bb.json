@@ -1,0 +1,64 @@
+{
+  "work_id": "REF-1b75cbf19762ee29f9bb",
+  "version_id": "REF-1b75cbf19762ee29f9bb:v1",
+  "title": "西江月·粉面都成醉梦",
+  "canonical_body_sha256": "fae65e3d305bbd27043ad1f051ccdcfaefb06cbfd31b46e3dc5a49d11fcf04e5",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "c9c9135bfd8b6a9b085c94ad215b7f4406a9a051a0600972510e91acd1060bd1",
+    "generated_at": "2026-10-25T09:51:48.635784+00:00",
+    "raw_result_sha256": "f0645d71a922c605d7154f2d36711615369973a2a05258035af6f20efda6c7f0",
+    "batch_run": "batch-00056-c9c9135bfd8b-igmcndjf",
+    "original_sources": [
+      {
+        "title": "西江月·粉面都成醉梦·原文底本",
+        "url": "https://haitang.app/works/468503",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "那些粉面佳人的旧事，都已化作醉中的梦；如今胡须如霜，这一生还能有多少春秋？你来时吟诵我的《伴牢愁》，我们在酒杯前才一见面，就亲切得像旧日相识。",
+    "你的诗可以与阴铿、何逊并列，书法还在罗晖、赵袭之上。我们用锦囊传递诗作，这样的往来什么时候才会停歇？我已经让歌女等候着，准备迎接你了。"
+  ],
+  "annotations": [
+    {
+      "term": "霜髯",
+      "content": "像霜一样白的胡须，点出年老。"
+    },
+    {
+      "term": "伴牢愁",
+      "content": "正文所提的作品名；“牢愁”有忧愁、愁闷之意。"
+    },
+    {
+      "term": "尊前",
+      "content": "酒杯之前，指饮酒相聚的时候；“尊”同“樽”。"
+    },
+    {
+      "term": "阴何",
+      "content": "南朝诗人阴铿、何逊的合称，这里用来赞对方诗才。"
+    },
+    {
+      "term": "罗赵",
+      "content": "古代书家罗晖、赵袭的合称，这里用作书法评价的参照。"
+    },
+    {
+      "term": "锦囊",
+      "content": "盛放诗稿的锦袋，这里代指诗作的传递往来。"
+    },
+    {
+      "term": "蛾眉",
+      "content": "本指女子秀美的眉毛，这里借指侍宴歌女。"
+    }
+  ],
+  "background": "这首词呈现文人相逢饮酒、彼此赏识的交往场景。来客能够吟诵词人的作品，词人则以古代诗人与书家赞其才艺，并表达继续唱和、设席相待的愿望。题目与正文没有提供来客姓名，具体交往背景及作年不能确定。",
+  "appreciation": "上片先以“醉梦”“霜髯”写旧事如梦、年华有限，语调略带苍凉；“来时诵我”随即带来转折，对方的理解使初见便如旧识，友情冲淡了迟暮之感。下片用“阴何”“罗赵”两个并列典故，集中赞美来客的诗与书，又从才艺评价转向锦囊传诗的实际交往。结句写歌女等候，把抽象的惜才落实为亲切邀约，使全词终于轻快而有生活气息。"
+}

@@ -1,0 +1,60 @@
+{
+  "work_id": "SCH-abc4d8bbd5aa042be316",
+  "version_id": "SCH-abc4d8bbd5aa042be316:v1",
+  "title": "后宫词",
+  "canonical_body_sha256": "b9f5ed74c28940db9791c9ec2811d90021042822de28bb8149f287c1c3c9ca50",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "75647d0e950a6fa098b290a4ff25658579c2e02ab395a3f4ae771847dab421d9",
+    "generated_at": "2026-10-25T08:56:05.476320+00:00",
+    "raw_result_sha256": "b8edd403f0086af806ed4057a4f9cdddf9e10f8709365e01c66ba3f2b99db48f",
+    "batch_run": "batch-00017-75647d0e950a-6yish54d",
+    "original_sources": [
+      {
+        "title": "后宫词·原文底本",
+        "url": "https://haitang.app/works/10665",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "泪水浸湿了丝绢手巾，想入梦也不能；夜已经深了，前殿还传来按着节拍演唱的歌声。",
+    "青春容颜还没有衰老，君王的恩宠却已经断绝；她斜靠着熏笼，一直坐到天明。"
+  ],
+  "annotations": [
+    {
+      "term": "罗巾",
+      "content": "薄丝织成的手巾。"
+    },
+    {
+      "term": "梦不成",
+      "content": "不能入睡成梦，写忧伤失眠。"
+    },
+    {
+      "term": "按歌声",
+      "content": "按着节拍演唱的歌声。"
+    },
+    {
+      "term": "红颜",
+      "content": "年轻女子的容貌，这里也指身处青春的宫中女子。"
+    },
+    {
+      "term": "恩",
+      "content": "君王给予的宠爱。"
+    },
+    {
+      "term": "熏笼",
+      "content": "罩在熏炉或火盆上的笼形器具，可用来熏衣、取暖。"
+    }
+  ],
+  "background": "本篇以宫中失宠女子为描写对象，属于借后宫生活表达幽怨的诗歌。正文把深夜前殿的歌声与女子独坐流泪并置，呈现恩宠断绝后的孤独。材料没有交代女子的具体身份，也不足以确定作品对应的宫廷事件、作年或作地。",
+  "appreciation": "开篇“泪湿罗巾”直接写出悲伤的痕迹，“梦不成”又把痛苦延伸到难以逃离的清醒之中。紧接着，前殿歌声穿过深夜传来，使独处者的冷落与他处的欢娱形成鲜明映照。“未老”与“先断”错开容颜和恩宠的时间，点出遭弃的无奈。末句不再诉说，只留下“斜倚”的姿态和“坐到明”的漫长过程；从夜深到天明，人物几乎没有动作，幽怨却因此积蓄得更深。"
+}

@@ -1,0 +1,52 @@
+{
+  "work_id": "REF-0af14882f32c94ec4b83",
+  "version_id": "REF-0af14882f32c94ec4b83:v1",
+  "title": "南园十三首（其一）",
+  "canonical_body_sha256": "c7bd2fcbcc20c83daa2ecdc025fb87a183b07562441259dbeaceb1a88f32c06f",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "e358cb9c92b43170f604036d5c7e2939752ed6799f5ba9be3442fed7e16c2778",
+    "generated_at": "2026-10-25T09:34:27.016612+00:00",
+    "raw_result_sha256": "251aab9a5ec2a156f7bf2b1a9acd028bd6bfe4d199370e940bd59559671f9714",
+    "batch_run": "batch-00042-e358cb9c92b4-ojs1bic6",
+    "original_sources": [
+      {
+        "title": "南园十三首（其一）·原文底本",
+        "url": "https://haitang.app/works/89772",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "花枝与蔓草就在眼前舒展开放，白花小巧，红花修长，娇艳得像越地少女的面颊。",
+    "可惜到了日暮，鲜艳芬芳的花朵便飘落了；它们嫁给春风，连媒人也用不着。"
+  ],
+  "annotations": [
+    {
+      "term": "小白长红",
+      "content": "以白、红代指不同形色的花朵，写花朵小巧或修长的姿态。"
+    },
+    {
+      "term": "越女腮",
+      "content": "越地少女的面颊，用来比喻花的娇美。"
+    },
+    {
+      "term": "可怜",
+      "content": "这里含有可惜、令人怜爱的意思。"
+    },
+    {
+      "term": "嫣香",
+      "content": "以鲜艳的颜色与芬芳的气息代指盛开的花朵。"
+    }
+  ],
+  "background": "此诗题为《南园十三首》其一，以园中花草为观察对象，写眼前盛放与日暮飘落。作品用少女容颜和婚嫁语汇描绘花事，是一首带有拟人意味的咏花短章。仅凭所给题目与正文，不能确定具体作年，也不宜落实为某一次个人遭遇。",
+  "appreciation": "前两句以“眼中开”突出花草逼近眼前的鲜活感，“小白长红”把颜色与姿态压缩在四字之中，再以“越女腮”赋予花朵青春的温度。后两句忽转日暮，盛放顷刻成为飘零，“可怜”由欣赏转入惋惜。“嫁与春风”把落花写成出嫁，看似轻巧自由，却暗含美好生命随风而去的无奈。全诗从开到落，时间短促，惜春之情因此格外集中。"
+}

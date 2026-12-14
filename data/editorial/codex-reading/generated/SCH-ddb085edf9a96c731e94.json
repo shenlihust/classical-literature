@@ -1,0 +1,55 @@
+{
+  "work_id": "SCH-ddb085edf9a96c731e94",
+  "version_id": "SCH-ddb085edf9a96c731e94:v1",
+  "title": "春日",
+  "canonical_body_sha256": "ab9f6a5ed1c849cf117d83c797320d16bc6ad31409d6d04f0f14befa8dd5f332",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "cc8245230530e09b81f54efa58f164f556b518ecd93b59872ed8ef23fa8ea0eb",
+    "generated_at": "2026-10-25T09:10:04.589635+00:00",
+    "raw_result_sha256": "abccd7e8fd3079b1f2e0d35dfea755cb905af394db00fe466fcf792973d171c0",
+    "batch_run": "batch-00026-cc8245230530-lnm0fwel",
+    "original_sources": [
+      {
+        "title": "春日·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "在风光美好的日子，我到泗水岸边寻访春景，无边的景色一下子焕然一新。轻易便能认出春风的面貌，那万紫千红的花朵，无处不是春天的呈现。"
+  ],
+  "annotations": [
+    {
+      "term": "胜日",
+      "content": "风光美好的日子。"
+    },
+    {
+      "term": "寻芳",
+      "content": "寻访美好的春景。"
+    },
+    {
+      "term": "泗水滨",
+      "content": "泗水岸边；“滨”指水边。"
+    },
+    {
+      "term": "等闲",
+      "content": "轻易、寻常地。"
+    },
+    {
+      "term": "东风面",
+      "content": "春风的面貌，指春天呈现出的生机与景象。"
+    }
+  ],
+  "background": "这首诗以春日寻芳为表层情境，从泗水岸边的焕新风光写到对春意的认识。泗水也容易引出与孔门文化相关的联想，因此可以从求道、识理的方向理解其寄意；但所给材料不能证明这是一次实际游踪，也未交代具体作年。",
+  "appreciation": "诗的前半交代寻芳的时地，并以“无边”“一时新”写出春光扑面而来的整体感受。后半由看景转向识春：“东风”本来不可见，却通过万紫千红显露面貌。“总是”把纷繁花色归结为共同的春意，使具体景象带出认识上的领会。全诗从主动寻访到欣然识得，既有赏春的明快，也留下由万象体会其内在生机的思考空间。"
+}

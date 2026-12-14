@@ -1,0 +1,51 @@
+{
+  "work_id": "SCH-0f063fa410a377c489c5",
+  "version_id": "SCH-0f063fa410a377c489c5:v1",
+  "title": "咏鹅",
+  "canonical_body_sha256": "423a789fe693b4692aa2ebacd9ac830642729bb74016db5bac32f76cfcfb87f1",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "3eed71c12a30af2cbe943676efde09d885006665f1aa69991c492e052dd40d96",
+    "generated_at": "2026-10-25T08:16:34.570155+00:00",
+    "raw_result_sha256": "5001f7b9e930460a0cc4778975291f4725b83f0cce448f4a65c387473092926e",
+    "original_sources": [
+      {
+        "title": "咏鹅·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "鹅呀，鹅呀，鹅呀，你弯着长长的脖子，朝着天空放声鸣叫。",
+    "雪白的羽毛浮在碧绿的水面上，红色的脚掌拨动着清澈的水波。"
+  ],
+  "annotations": [
+    {
+      "term": "曲项",
+      "content": "弯着脖子；项，脖颈。"
+    },
+    {
+      "term": "歌",
+      "content": "这里把鹅的鸣叫写成歌唱。"
+    },
+    {
+      "term": "红掌",
+      "content": "鹅的红色脚掌。"
+    },
+    {
+      "term": "拨",
+      "content": "划动、拨开，写鹅用脚掌划水。"
+    }
+  ],
+  "background": "《咏鹅》是一首咏物小诗，以水中游鹅为描写对象。正文从呼唤与鸣声写到颈项、羽毛和脚掌，呈现近距离观察动物的趣味。提供的材料没有交代创作年龄、具体作年或地点，因此不能仅凭通行传说补写这些背景。",
+  "appreciation": "开头三个“鹅”字连续呼唤，节奏短促鲜明，像是见到游鹅时脱口而出的惊喜。“曲项向天歌”把弯颈的姿态与鸣声连在一起，使形象有声有态。后两句转到水面，“白毛”映“绿水”，“红掌”衬“清波”，色彩清楚而明快。“浮”写身体轻稳，“拨”写脚掌运动，一静一动相互配合。全诗用极少的字抓住鹅最醒目的特征，亲近与喜爱都藏在具体观察里。"
+}

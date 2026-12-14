@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-09f8aca9c93442fe83bb",
+  "version_id": "REF-09f8aca9c93442fe83bb:v1",
+  "title": "忆秦娥·玉花骢",
+  "canonical_body_sha256": "909bfcb98dc4cfb81cedccbe1c4434d82cf0254f3973a7fb778f601160909051",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "6437f3aba50f3d8b72715cf8773e8b4484ffb2f37aa26d5d921188298df665b0",
+    "generated_at": "2026-10-25T09:30:13.450612+00:00",
+    "raw_result_sha256": "812ef48c554e91e9b1bf33327630f5eb5613bd3b59ba60362aad09f841e1fd4a",
+    "batch_run": "batch-00040-6437f3aba50f-g678i0ua",
+    "original_sources": [
+      {
+        "title": "忆秦娥·玉花骢·原文底本",
+        "url": "https://haitang.app/works/635539",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "骑着玉花骢马走过傍晚的街道，金饰马缰发出清脆的响声。响声清脆悦耳，我悠闲地斜戴黑帽，又经过城东。",
+    "富春的街巷繁花重重，我不惜千金买酒，酬答这春风。酬答这春风，在笙歌悠扬的园林里，在锦绣般的繁华花丛中。"
+  ],
+  "annotations": [
+    {
+      "term": "玉花骢",
+      "content": "毛色青白相杂的骏马之名。"
+    },
+    {
+      "term": "金辔",
+      "content": "有金属装饰的马缰。"
+    },
+    {
+      "term": "璁珑",
+      "content": "形容金属饰物相碰的清脆声音。"
+    },
+    {
+      "term": "敧",
+      "content": "倾斜，这里指斜戴帽子。"
+    },
+    {
+      "term": "沽酒",
+      "content": "买酒。"
+    }
+  ],
+  "background": "词中描写骑马经过暮色街市、饮酒酬春的场面，富春巷陌、城东园林和笙歌共同构成繁华游赏空间。《忆秦娥》词调的叠句强化了声情。材料未说明这是眼前实景还是追忆，也未提供可确定具体作年的信息。",
+  "appreciation": "上片以“玉花骢”突起，紧接“金辔声璁珑”，先从坐骑和声音写出鲜明气派。“闲敧乌帽”转写人物姿态，一个“闲”字将骑行化为自在游赏。下片从傍晚街道扩展到“花重重”的巷陌，再以“千金沽酒”夸张酬春的豪兴。两次叠句分别留住马饰清响与饮酒兴致，末尾笙歌、锦绣汇成感官交融的繁盛景象，全词节奏轻快而情绪纵逸。"
+}

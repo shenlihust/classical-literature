@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-2173f5e25fca301861e5",
+  "version_id": "REF-2173f5e25fca301861e5:v1",
+  "title": "踏莎行·庚戌中秋后二夕，带湖篆冈小酌",
+  "canonical_body_sha256": "5c8288893c3fbb4810230160cdce63b1fd14f0a8cbae0a534123453bb1da05c1",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "3ed1951892dbbefe5d9068bdb86cdd95a6fd4f59d682d1bfb90788c4dc2c7d4d",
+    "generated_at": "2026-10-25T10:03:36.618765+00:00",
+    "raw_result_sha256": "c9d6a68de484dff176cec5719dce56bec05ce4d567495ff181521e1c4eabf89d",
+    "batch_run": "batch-00063-3ed1951892db-8iui8_1w",
+    "original_sources": [
+      {
+        "title": "踏莎行·庚戌中秋后二夕，带湖篆冈小酌·原文底本",
+        "url": "https://haitang.app/works/12377",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "夜月照着楼台，秋花的香气充满庭院，人们满脸笑意地来来往往。是谁一到秋天就感到凄凉？当年的宋玉，竟悲伤到了那样的地步。",
+    "随意准备些酒菜，轻松地欣赏歌舞。倒要问问他，有什么值得悲伤的地方？仔细想来，却也有令人悲伤的时候：重阳节快到了，往往会有许多风雨。"
+  ],
+  "annotations": [
+    {
+      "term": "秋香",
+      "content": "秋日花木散发的香气，点出庭院中宜人的节候气息。"
+    },
+    {
+      "term": "宋玉",
+      "content": "古代辞赋作家，这里借其悲秋之作，作为秋来生悲的代表。"
+    },
+    {
+      "term": "随分",
+      "content": "随自己的条件，随意安排，不刻意求丰盛。"
+    },
+    {
+      "term": "等闲",
+      "content": "轻松随意地。"
+    },
+    {
+      "term": "思量",
+      "content": "思索，仔细想一想。"
+    },
+    {
+      "term": "重阳节",
+      "content": "农历九月初九，传统上有登高、赏菊等习俗。"
+    }
+  ],
+  "background": "题目交代这是庚戌年中秋后第二晚在带湖篆冈小酌时所作的词。正文写月夜庭院、宾客往来与杯盘歌舞，围绕是否应当悲秋展开自问自答。所给材料可见宴饮场景，却不足以确定席间人物及更具体的写作缘由。",
+  "appreciation": "上片用“夜月”“秋香”和“笑吟吟”铺成明净欢悦的宴饮气氛，随后突然向悲秋传统发问，以宋玉为对象，语气带着诙谐和不服。下片“随分”“等闲”延续自在情态，“有甚堪悲处”似乎要把悲意彻底推开。然而“思量却也”忽然折转，末句以重阳将近、风雨易来收束。悲情没有被直说透，既可落在节候变化上，也留下对欢乐难久的忧虑，使全词的轻快中含着低回。"
+}

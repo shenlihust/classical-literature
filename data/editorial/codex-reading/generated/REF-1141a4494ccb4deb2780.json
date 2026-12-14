@@ -1,0 +1,64 @@
+{
+  "work_id": "REF-1141a4494ccb4deb2780",
+  "version_id": "REF-1141a4494ccb4deb2780:v1",
+  "title": "临江仙·柳外轻雷池上雨",
+  "canonical_body_sha256": "f3558e455846f6d3bdad0901474c4f04a4fdab2cccce220e0beba09d9b37eb43",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "2313359f18ee99e1ce5a3d9120ca5daa6da555854d85cdf27fc0d34dc75a6da3",
+    "generated_at": "2026-10-25T09:41:10.297059+00:00",
+    "raw_result_sha256": "d0890ed3d8489bc15115338ace7bd61286414224df616810bfac68b4b4acfb1b",
+    "batch_run": "batch-00047-2313359f18ee-de8vbbqb",
+    "original_sources": [
+      {
+        "title": "临江仙·柳外轻雷池上雨·原文底本",
+        "url": "https://haitang.app/works/610336",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "柳树那边传来轻轻的雷声，池塘上下起雨来；雨点滴落，把荷叶上的声响敲得细碎。小楼西角，一段残虹明亮地显现。倚着栏杆，就在那里等到月光升起。",
+    "燕子飞来，探看彩绘的屋梁；玉制帘钩下面，帘子低垂着。竹席的纹理平展，像清凉的水波静止不动。床上放着一对水晶枕，旁边横着一支掉落的发钗。"
+  ],
+  "annotations": [
+    {
+      "term": "断虹",
+      "content": "雨后显现的一段彩虹。"
+    },
+    {
+      "term": "月华",
+      "content": "月光。"
+    },
+    {
+      "term": "画栋",
+      "content": "绘有彩饰的屋梁。"
+    },
+    {
+      "term": "帘旌",
+      "content": "垂挂的帘幕，因其下垂如旗而这样称呼。"
+    },
+    {
+      "term": "簟纹",
+      "content": "竹席上的纹理。"
+    },
+    {
+      "term": "水精",
+      "content": "即水晶。"
+    },
+    {
+      "term": "堕钗",
+      "content": "掉落的发钗。"
+    }
+  ],
+  "background": "本篇《临江仙》描写池塘夏雨前后至月出的景象，继而转入有画栋、帘幕和双枕的室内。正文以细密的声光与器物暗示人物生活，具有婉约词含蓄写情的特点。具体写作时间、地点以及室中人物之间的关系，所给材料均未明言。",
+  "appreciation": "上片的景物随时间推移：“轻雷”引出池雨，“滴碎”把雨打荷叶的声音写得细密而有层次；雨后“断虹明”，再到“月华生”，声响渐退，光色渐清。“待得”使景中隐约出现久久倚栏的人。下片由燕子窥梁引入室内，帘幕、竹席、双枕层层收近，动景最终归于静物。末句只写一支横卧的“堕钗”，不交代人物去向，留下亲密生活的痕迹，也使宁静中生出耐人寻味的情意。"
+}

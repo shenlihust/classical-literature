@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-186bcdc68c714be2aca7",
+  "version_id": "REF-186bcdc68c714be2aca7:v1",
+  "title": "望江南二首",
+  "canonical_body_sha256": "49af44baf3f0c6e0a5ad8a2fd60f04568469fcc6f9c92c2b1c6ba580cab310af",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "b49844e3a5eb25b1be5bb94eac4c92fc1e8f3f780a2b9ac5f5c54d1af86a89c0",
+    "generated_at": "2026-10-25T09:47:17.948759+00:00",
+    "raw_result_sha256": "81a7d46906874192a1f38cb759c0d26ee540bd7788c796b26859c5b670ed1472",
+    "batch_run": "batch-00053-b49844e3a5eb-5rcmc6_e",
+    "original_sources": [
+      {
+        "title": "望江南二首·原文底本",
+        "url": "https://haitang.app/works/11344",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "闲梦悠悠，飘向远方，南国正是一片芳菲的春天。船上传来管弦乐声，江面碧绿；满城柳絮飞舞，滚动着轻轻的尘土。可把那些赏花的人忙坏了！",
+    "闲梦悠悠，飘向远方，南国正值清朗的秋天。千里江山带着寒意，伸向远处；芦花深处停泊着一叶孤舟，明月照耀的楼上传来笛声。"
+  ],
+  "annotations": [
+    {
+      "term": "闲梦远",
+      "content": "闲梦悠悠，梦境延伸到遥远的地方。"
+    },
+    {
+      "term": "南国",
+      "content": "南方地域，是两首词共同追忆和描绘的梦中天地。"
+    },
+    {
+      "term": "辊",
+      "content": "滚动、翻卷，写飞絮带动轻尘的情态。"
+    },
+    {
+      "term": "忙杀",
+      "content": "忙得很；“杀”用来加重语气。"
+    },
+    {
+      "term": "寒色",
+      "content": "秋日江山呈现出的清冷色调与气氛。"
+    }
+  ],
+  "background": "这组《望江南》以同一句“闲梦远”领起，分别描画南国春景与秋景，属于以梦境承载怀想的小令。船乐、飞絮、孤舟和月楼构成不同季节的生活图景。仅据所给题文，不能落实其具体作年，也不宜把梦境中的人物逐一对应到生平事件。",
+  "appreciation": "两首以整齐的起句相互照应，却在声色与疏密上形成变化。春词把船上管弦、碧绿江面、满城飞絮连续铺开，末句“忙杀看花人”更添人物奔赴春光的热闹。秋词先以“千里”拓开清寒远景，再收向芦花中的“孤舟”，最后停在月楼笛声，画面逐渐幽静。两种景象都由“梦”引出，美景因距离而带上难以亲近的意味；情感不直接诉说，而藏在繁华与清寂的并置之中。"
+}

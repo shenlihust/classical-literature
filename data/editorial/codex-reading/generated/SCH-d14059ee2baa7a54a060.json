@@ -1,0 +1,56 @@
+{
+  "work_id": "SCH-d14059ee2baa7a54a060",
+  "version_id": "SCH-d14059ee2baa7a54a060:v1",
+  "title": "白云泉",
+  "canonical_body_sha256": "75ac8052807ceb528c294f6f78384ee7edd8d2d14858cf7b65f8115547440609",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "f17893b7edaa0f04527ab66f079c344f8e2604a9020d518446f1f96c6e500c03",
+    "generated_at": "2026-10-25T09:08:15.831467+00:00",
+    "raw_result_sha256": "bf6a7de2971c8a0e10e7832cda61ebf311f0497b801a1c4d7dcdb6bf89abedac",
+    "batch_run": "batch-00025-f17893b7edaa-xv_yeo_8",
+    "original_sources": [
+      {
+        "title": "白云泉·原文底本",
+        "url": "https://haitang.app/works/11337",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "天平山上有白云泉，白云自在飘浮，没有什么心事，泉水也悠闲地流淌。",
+    "泉水啊，何必急急奔向山下，到人间再去增添波浪呢？"
+  ],
+  "annotations": [
+    {
+      "term": "天平山",
+      "content": "山名，在今江苏苏州一带，白云泉所在之处。"
+    },
+    {
+      "term": "无心",
+      "content": "没有刻意的追求和牵挂，写白云自然自在的状态。"
+    },
+    {
+      "term": "闲",
+      "content": "悠然安适。"
+    },
+    {
+      "term": "奔冲",
+      "content": "迅急地奔流冲下。"
+    },
+    {
+      "term": "波浪",
+      "content": "本指水的波涛，在诗中也引出人间纷扰的联想。"
+    }
+  ],
+  "background": "这首诗以天平山白云泉为吟咏对象，从山上云水的自在，转向对泉水流入人间的设问。它借自然景物寄托对闲适生活的向往，并流露对尘世纷扰的感受。所给题目与正文没有说明具体作年及写作缘由，不能补入某次仕途事件。",
+  "appreciation": "首句点明泉水所在，次句以“云自”“水自”般的自在语势赋予景物性情。“无心”与“闲”既写云水，也透露观景者所欣赏的生活状态。后两句忽然向泉水发问，将山上与山下分成两个意味不同的空间。“奔冲”打破前面的舒缓，“波浪”又由实景引向人间风波。诗不直接陈述身世感慨，而让劝泉止步的口吻承载心愿，语气平易，寄意含蓄。"
+}

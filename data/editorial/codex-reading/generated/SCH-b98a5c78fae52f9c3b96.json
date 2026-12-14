@@ -1,0 +1,54 @@
+{
+  "work_id": "SCH-b98a5c78fae52f9c3b96",
+  "version_id": "SCH-b98a5c78fae52f9c3b96:v1",
+  "title": "山坡羊·潼关怀古",
+  "canonical_body_sha256": "aa09e13995fb17ee21f5a5ae3a2cb04183a4fa57a4f189f067d23d88589fdea9",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "d04d5e51ef8a5e0fd6ee3cf3e30c2a3ddc3faf498f1806a835fc6a55ffa9215c",
+    "generated_at": "2026-10-25T09:02:20.448306+00:00",
+    "raw_result_sha256": "a671690c75985fb99ca04e7ff78f4ba680f7f6692cc500cea7abb519dadbfe9f",
+    "batch_run": "batch-00020-d04d5e51ef8a-ispfumko",
+    "original_sources": [
+      {
+        "title": "山坡羊·潼关怀古·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "群峰像聚拢在一起，黄河波涛像在愤怒地奔涌；潼关的道路，外临大河，内依群山。",
+    "遥望西面的旧都长安，心中思绪起伏，久久不能平静。",
+    "经过秦汉王朝昔日所在之地，令人伤心；那成千上万的宫殿，如今都化作了泥土。",
+    "王朝兴起，百姓受苦；王朝灭亡，百姓也受苦！"
+  ],
+  "annotations": [
+    {
+      "term": "山河表里",
+      "content": "山与河互为内外，写潼关内依山岭、外临黄河的险要地势。"
+    },
+    {
+      "term": "西都",
+      "content": "指长安，秦汉等王朝曾在这一地区建都。"
+    },
+    {
+      "term": "踌躇",
+      "content": "这里指思绪翻涌、心情沉重的状态。"
+    },
+    {
+      "term": "宫阙",
+      "content": "宫殿及宫门前的楼观，这里泛指帝王宫殿。"
+    }
+  ],
+  "background": "这是一首以潼关山河为眼前景、追想秦汉兴亡的怀古散曲。“山坡羊”是曲牌。作品由关隘形势转入旧都遗迹，最终把关注点落在百姓身上。所给材料不能确定具体写作年月及行旅缘由。",
+  "appreciation": "开篇以“聚”“怒”赋予山峰、河涛强烈的动作与情绪，险峻景象中已蓄积悲愤。“望西都”将目光从眼前关路推向历史，“宫阙万间”与“都做了土”形成盛衰对照，把繁华消尽的过程压缩为一句。结尾却没有停在帝王成败的感伤中，而以两个“百姓苦”重新衡量兴亡。短促的判断与反复的节奏，使怀古之情转为对民众命运的深切关怀。"
+}

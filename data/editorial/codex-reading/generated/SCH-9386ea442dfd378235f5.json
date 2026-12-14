@@ -1,0 +1,57 @@
+{
+  "work_id": "SCH-9386ea442dfd378235f5",
+  "version_id": "SCH-9386ea442dfd378235f5:v1",
+  "title": "子夜吴歌 · 秋歌",
+  "canonical_body_sha256": "5403552e8e128295ab36e426598bfe5dcc22eafc3f82878d6a43994c250bfe66",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "45f2daedba982016143e52df5167fdcead05301193205e898212872fb91748e5",
+    "generated_at": "2026-10-25T08:52:14.701393+00:00",
+    "raw_result_sha256": "e0d302a41873b8c9c3bf630f847ae4966cd60f3fb814b9161a9eddaa4a880a7e",
+    "batch_run": "batch-00013-45f2daedba98-lol0umkr",
+    "original_sources": [
+      {
+        "title": "子夜吴歌 · 秋歌·原文底本",
+        "url": "https://haitang.app/works/11185",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "一片月光照着长安，千家万户传来捶捣衣料的声音。",
+    "秋风吹不散这绵延的声音，其中寄托的全是对玉门关一带征人的思念。",
+    "什么时候才能平定边境的敌人，让丈夫结束远征，回到家中？"
+  ],
+  "annotations": [
+    {
+      "term": "捣衣",
+      "content": "把衣料放在砧石上捶捣，使其柔软，以便裁制衣服；此处与为远征者准备衣物相联系。"
+    },
+    {
+      "term": "玉关",
+      "content": "玉门关，此处代指丈夫远征的边塞。"
+    },
+    {
+      "term": "胡虏",
+      "content": "古代对北方或西北敌对族群的贬称，此处指边境交战的敌人。"
+    },
+    {
+      "term": "良人",
+      "content": "妻子对丈夫的称呼。"
+    },
+    {
+      "term": "罢",
+      "content": "结束、停止，指结束远征。"
+    }
+  ],
+  "background": "这首诗采用乐府歌辞的形式，以长安秋夜的月色和捣衣声写思妇怀念征人。题中的“秋歌”与正文的秋风、制衣场景相应，末尾将思念归结为结束远征的愿望。材料没有说明具体作年及对应战事，不能把诗中的征役落实为某一次战争。",
+  "appreciation": "“一片月”把长安笼罩在共同的清光里，“万户”又把个人思念扩展为众多家庭的处境。捣衣声既是秋夜实景，也暗含为远人备衣的牵挂。“秋风吹不尽”让声音与愁情彼此交织，再由“玉关情”点明它们共同指向的远方。末尾以问句收束，情感从含蓄的月夜听觉转为直白的团聚愿望。诗中没有铺陈战场，却借家家户户的等待，显出长期远征给日常生活留下的空缺。"
+}

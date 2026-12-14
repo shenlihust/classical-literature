@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-090e5c4a788c05d4b214",
+  "version_id": "REF-090e5c4a788c05d4b214:v1",
+  "title": "花下醉",
+  "canonical_body_sha256": "eed98af97dea404c113c8f161e3357e284c74c3b3c08ba418ac1291997d694eb",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "5890b318a006251af2818273173f952fcdcc357333244beaae70ec120037697c",
+    "generated_at": "2026-10-25T09:26:39.081722+00:00",
+    "raw_result_sha256": "762c45aae5248a7aa4b6527594002078575a409b134ed85340b387b8de249b7b",
+    "batch_run": "batch-00039-5890b318a006-6h0uzwz7",
+    "original_sources": [
+      {
+        "title": "花下醉·原文底本",
+        "url": "https://haitang.app/works/10960",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "寻访鲜花美景，不知不觉喝醉了美酒，倚着花树沉沉睡去，醒觉时太阳已经西斜。",
+    "到了深夜，客人散去，酒意醒了，我又拿起红烛，去欣赏那些残留的花朵。"
+  ],
+  "annotations": [
+    {
+      "term": "寻芳",
+      "content": "寻访、欣赏鲜花美景。"
+    },
+    {
+      "term": "流霞",
+      "content": "传说中的仙酒名，这里借指美酒。"
+    },
+    {
+      "term": "沉眠",
+      "content": "沉沉入睡。"
+    },
+    {
+      "term": "日已斜",
+      "content": "太阳已经西斜，表明时间到了傍晚。"
+    },
+    {
+      "term": "更",
+      "content": "又，再。"
+    },
+    {
+      "term": "残花",
+      "content": "花期将尽时仍留存的花朵。"
+    }
+  ],
+  "background": "这首七绝围绕花下饮酒与夜间赏花展开，诗中时间由日斜推移到深夜，人物状态由醉眠转为酒醒。题目突出“醉”，结尾却着重写醒后仍不肯离花的举动。正文没有交代饮宴地点、同游者或具体作年，不能据此落实相关情事。",
+  "appreciation": "前两句用“不觉”写沉醉之深，赏花、饮酒、倚树入睡自然连成一气，“日已斜”显示人在兴会中忘却时间。后两句先以“客散酒醒”写热闹消退，再用“更持红烛”推出新的主动举动：白日未尽的赏花之情，延续到了深夜。红烛的暖色与残花相映，使珍惜花事的心情更为鲜明。全诗的醉意并未随着酒醒结束，反而转化为清醒而执着的留恋。"
+}

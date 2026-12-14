@@ -1,0 +1,60 @@
+{
+  "work_id": "SCH-4d44e49dafbaeebcf899",
+  "version_id": "SCH-4d44e49dafbaeebcf899:v1",
+  "title": "宿新市徐公店",
+  "canonical_body_sha256": "60be292721ee91a7a4e16c0198331736881969c7d8981f8ba15107405ad1ebe1",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "b34452bc7723bfeb504d0246b42128d5d0202718921b4f59e6442a36c4476e8e",
+    "generated_at": "2026-10-25T08:37:37.887968+00:00",
+    "raw_result_sha256": "a55f16594e1ef6ee7cb99ddb7adc27ea5b7c89dec3bc9a650e57b6610bd9358d",
+    "batch_run": "batch-00004-b34452bc7723-i43u3x1r",
+    "original_sources": [
+      {
+        "title": "宿新市徐公店·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "稀疏的篱笆旁，一条小路伸向深处；树枝上的花已经落了，叶子还没有长得浓密成荫。",
+    "孩子飞快地奔跑，追赶一只黄色的蝴蝶；蝴蝶飞进油菜花丛，就再也找不到了。"
+  ],
+  "annotations": [
+    {
+      "term": "篱落",
+      "content": "篱笆。"
+    },
+    {
+      "term": "疏疏",
+      "content": "稀疏的样子，形容篱笆间隙较大。"
+    },
+    {
+      "term": "一径深",
+      "content": "一条小路向远处、深处延伸。"
+    },
+    {
+      "term": "未成阴",
+      "content": "树叶尚未浓密到形成树荫。"
+    },
+    {
+      "term": "急走",
+      "content": "快速奔跑；“走”在这里是跑的意思。"
+    },
+    {
+      "term": "菜花",
+      "content": "这里指黄色的油菜花，与黄蝶颜色相近。"
+    }
+  ],
+  "background": "杨万里这首七言绝句题写投宿新市徐公店时所见的乡间景象。树花已落而叶荫未成，菜花正在盛开，显示春日的物候。作品把旅宿题材落在儿童追蝶的小场面上，正文并未交代徐公身份、旅行动因及具体写作日期。",
+  "appreciation": "前两句写篱笆、小径与树木，景物疏朗，纵深由“一径深”自然展开。“花落未成阴”细写春日过渡中的树态，也让画面保留充足光亮。后两句骤添儿童和黄蝶，“急走追”连续写出奔跑的速度与专注。结尾却不写捕获，而让黄蝶隐入同色菜花，以“无处寻”使动作停住。读者由此既能想见花丛的明黄，也能体会孩子追寻落空时的神情。"
+}

@@ -1,0 +1,73 @@
+{
+  "work_id": "REF-10cdd767ae6febaff697",
+  "version_id": "REF-10cdd767ae6febaff697:v1",
+  "title": "代朗月行",
+  "canonical_body_sha256": "f9f44bfb2d254c747dcfc3b3eb1066421a0a7f96cf418d9b33a973e4db484eff",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "a058c9965a4351cf05642ed96f9c186ea4eb86f769d2be710bb5f53b2a2321f9",
+    "generated_at": "2026-10-25T09:37:12.669325+00:00",
+    "raw_result_sha256": "b67e817c3b3b00ce3b56252dace716413831ca95ed12e9880c72ad97d18450f8",
+    "batch_run": "batch-00046-a058c9965a43-jkd0jpj1",
+    "original_sources": [
+      {
+        "title": "代朗月行·原文底本",
+        "url": "https://haitang.app/works/635339",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "明亮的月亮从东山升起，照在我那雕饰精美的窗前。",
+    "窗内有许多美人，她们的衣着打扮妩媚而美丽。",
+    "她们妆饰明艳，坐在帷帐里面，面对门户弹奏清亮的琴弦。",
+    "发鬓的美丽胜过卫国美女，体态的轻盈更在赵飞燕之上。",
+    "让我为你唱上一曲，就唱一篇歌咏明月的歌辞。",
+    "酒一送来，容颜便自然舒展；歌声和谐，心中的情意也得以畅快抒发。",
+    "千金又有什么值得看重的呢？真正放在心上的，是彼此意气相投的情谊。"
+  ],
+  "annotations": [
+    {
+      "term": "绮窗",
+      "content": "有精美纹饰的窗户。"
+    },
+    {
+      "term": "被服",
+      "content": "穿着的衣服及装束；被同披。"
+    },
+    {
+      "term": "靓妆",
+      "content": "美丽鲜明的妆饰。"
+    },
+    {
+      "term": "清弦",
+      "content": "清亮的弦乐声，也借指弦乐器。"
+    },
+    {
+      "term": "卫女",
+      "content": "卫国美女，此处用作美貌的比较对象。"
+    },
+    {
+      "term": "飞燕",
+      "content": "赵飞燕，以轻盈美好的体态成为诗中的比拟对象。"
+    },
+    {
+      "term": "颜自解",
+      "content": "神色自然舒展，显出欢悦。"
+    },
+    {
+      "term": "意气",
+      "content": "彼此相契的情意与胸怀。"
+    }
+  ],
+  "background": "这首作品采用乐府歌行形式，题中的“代”表示拟作。正文从月照绮窗写起，铺陈美人、妆饰、弦歌与酒宴，结尾转而申说意气情谊的价值。诗中的宴饮场景具有文学铺写性质，不能仅据此认定为作者某次真实宴会的记录。",
+  "appreciation": "首句明月升山，继而照到绮窗，视线由室外转入帐内，层层引出美人和清弦。中段借卫女、飞燕作比较，以夸饰强化人物的容貌与体态之美；“为君歌一曲”又使静态描写转成歌宴中的交流。“颜自解”“心亦宣”由外在神色深入内心，情感逐渐畅达。结尾忽然轻看千金，强调意气相投，因而前面的华美铺陈最终归结到人与人之间的情谊。"
+}

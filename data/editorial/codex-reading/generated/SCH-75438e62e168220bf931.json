@@ -1,0 +1,66 @@
+{
+  "work_id": "SCH-75438e62e168220bf931",
+  "version_id": "SCH-75438e62e168220bf931:v1",
+  "title": "王戎不取道旁李",
+  "canonical_body_sha256": "b8c188672a272ebe59f1aae714d7067b1385b8b2e8e109731bbbaf38342fbbd2",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "7961b007ce938f6ca0e45f317d80241873c5cfedc516d859a62a9fbdde9fdc62",
+    "generated_at": "2026-10-25T08:47:14.704559+00:00",
+    "raw_result_sha256": "49e4e40c9cc3b1000d48d2592c13d888deca7f2b4bbad3f5d6f9fc997de52046",
+    "batch_run": "batch-00009-7961b007ce93-_49mx_ns",
+    "original_sources": [
+      {
+        "title": "王戎不取道旁李·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "王戎七岁的时候，曾经和一群小孩子一起玩耍。",
+    "他们看见路边一棵李树结了许多果子，压弯了树枝，孩子们争着跑过去摘，只有王戎站着不动。",
+    "有人问他为什么不去，他回答说：“这棵树长在路边，却还结着这么多果子，这一定是苦李子。”",
+    "摘下李子一尝，果然是这样。"
+  ],
+  "annotations": [
+    {
+      "term": "尝",
+      "content": "曾经。"
+    },
+    {
+      "term": "诸",
+      "content": "众、各个，这里指一起游玩的孩子们。"
+    },
+    {
+      "term": "子",
+      "content": "果实，这里指李子。"
+    },
+    {
+      "term": "折枝",
+      "content": "果实太多，使树枝弯折。"
+    },
+    {
+      "term": "竞走",
+      "content": "争相奔跑，“走”在这里指跑。"
+    },
+    {
+      "term": "唯",
+      "content": "只有。"
+    },
+    {
+      "term": "信然",
+      "content": "确实如此，果然这样。"
+    }
+  ],
+  "background": "这是一则以儿童言行为中心的文言短篇，通过王戎不随众摘李的小事表现人物的判断能力。故事由路旁李树多果的反常现象引出推断，再以尝果验证收束。所给文字没有说明记述依据及具体发生地点，不宜补作史实细节。",
+  "appreciation": "故事先点出“七岁”，使后面的沉着判断与年幼身份形成照应。“诸儿竞走”与“唯戎不动”以动作对比制造悬念：面对同一棵果实累累的树，王戎为何反应不同？回答中的“道边”与“多子”构成推理的关键条件，隐含着甜美果实早会被行人摘取的经验。结尾“信然”简短验证判断，既完成叙事，也把人物的聪慧落实在观察与推断上，而不靠叙述者直接称赞。"
+}

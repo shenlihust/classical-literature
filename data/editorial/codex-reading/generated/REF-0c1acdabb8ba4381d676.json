@@ -1,0 +1,68 @@
+{
+  "work_id": "REF-0c1acdabb8ba4381d676",
+  "version_id": "REF-0c1acdabb8ba4381d676:v1",
+  "title": "满江红·暮春",
+  "canonical_body_sha256": "fd99ce70612142906592ca1b71b03c15fd1be95b91f1c3e0ab7e6eb3876d803c",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "1bcad901f3ed64cb5266b49b0ebb3fa8f3e042c8a6306aa76c53b05b216d7711",
+    "generated_at": "2026-10-25T09:32:35.426411+00:00",
+    "raw_result_sha256": "40dbfce9ed0f9794802712d0d31f615f5e2cfa23494afb8c4b82f0169799dbe6",
+    "batch_run": "batch-00043-1bcad901f3ed-y1mbp2db",
+    "original_sources": [
+      {
+        "title": "满江红·暮春·原文底本",
+        "url": "https://haitang.app/works/468187",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "真可恨那掌管春天的神，让春来春去，竟没有留下可以追寻的踪迹。转眼之间，一年便轻易失去了三分之一。白昼渐长，暖意中雨打红杏、花瓣翻落；风和日丽，垂杨也有了舒展扬起的力量。更使人动情的是伸向天涯的芳草，映衬着将落的夕阳。",
+    "湘水岸边，南塘驿站，遗恨没有尽头，愁绪交织如丝。算起来年年都辜负了春光，只能对着这寒食时节惆怅。即便就这样归来，又能有多少欢欣？昔日的风采情致，早已不复从前。我倚着彩绘栏杆，望着几只排成一线的飞雁，渐渐隐没在碧空深处。"
+  ],
+  "annotations": [
+    {
+      "term": "东君",
+      "content": "掌管春天的神。"
+    },
+    {
+      "term": "三分之一",
+      "content": "指春季约占一年的三分之一，感叹一年时光已流逝许多。"
+    },
+    {
+      "term": "昼永",
+      "content": "白昼渐长。"
+    },
+    {
+      "term": "湘浦",
+      "content": "湘水岸边。"
+    },
+    {
+      "term": "寒食",
+      "content": "清明前后的传统节日，在词中标明暮春时令。"
+    },
+    {
+      "term": "恁",
+      "content": "这样、如此。"
+    },
+    {
+      "term": "畴昔",
+      "content": "从前、往日。"
+    },
+    {
+      "term": "沈",
+      "content": "同“沉”，这里指飞雁渐远，隐没于碧空。"
+    }
+  ],
+  "background": "题为“暮春”，词中以红杏、垂杨、芳草与寒食点明春末时令，又写湘浦、驿站及归来的设想，带有行旅与怀归意味。正文没有明确交代所怀何人，也不足以确定具体作年、作地；可见的核心是伤春、惜时与今昔变化所引起的愁绪。",
+  "appreciation": "起句直接责怪“东君”，把留不住春天的无奈化成有对象的怨恨。“等闲输了”将时间流逝写得既轻易又令人痛惜。红杏雨、垂杨与芳草本是明丽春景，却在“残日”中染上迟暮意味。下片用短句与“愁如织”收紧情绪，再由年年辜负推到“风流早已非畴昔”，伤春转为自伤。结尾目送飞鸿沉入碧空，以渐远的景象承载无从收束的怅惘。"
+}

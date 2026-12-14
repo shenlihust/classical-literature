@@ -1,0 +1,52 @@
+{
+  "work_id": "SCH-9a8da48df92d96f0f040",
+  "version_id": "SCH-9a8da48df92d96f0f040:v1",
+  "title": "赠刘景文",
+  "canonical_body_sha256": "45289b8cf3e8c63c45d8153f8120e0f05da6a610a7abea651b09afc7b5fc9d3d",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "930a0cc671cd3006bc9cb2ab805c096018bc84d6976d04a5928f28b14d846a81",
+    "generated_at": "2026-10-25T08:55:04.009400+00:00",
+    "raw_result_sha256": "3b7ddbe6ffd9ad76a6a292c057ac30784d69f2a20e03159103f2e2f8069ed4cd",
+    "batch_run": "batch-00014-930a0cc671cd-g0two0_6",
+    "original_sources": [
+      {
+        "title": "赠刘景文·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "荷花凋尽，已经没有像伞盖一样托起雨水的荷叶；菊花虽已残败，仍有迎着寒霜挺立的枝条。",
+    "一年中的好景致，你一定要记住：最美的正是橙子金黄、橘子青绿的时节。"
+  ],
+  "annotations": [
+    {
+      "term": "擎雨盖",
+      "content": "托住雨水的伞盖，比喻舒展开来的荷叶。"
+    },
+    {
+      "term": "傲霜枝",
+      "content": "经受寒霜仍然挺立的菊枝。"
+    },
+    {
+      "term": "君须记",
+      "content": "你一定要记住，是对受赠者的亲切叮咛。"
+    },
+    {
+      "term": "橙黄橘绿",
+      "content": "橙子呈黄色、橘子尚带绿色，点出秋末冬初果实成熟的景象。"
+    }
+  ],
+  "background": "这是一首题赠刘景文的七言绝句，借荷败、菊残与橙橘的色彩变化，重新评价秋末冬初的景致。诗中的直接劝语使写景兼具慰勉意味。所给材料没有说明赠诗的具体缘由、受赠者处境及作年作地，不宜据此补定。",
+  "appreciation": "前两句各写一种衰残景物，却用“已无”与“犹有”形成转折：荷叶消失，菊枝仍能傲霜，萧瑟中已见坚韧。第三句以“君须记”从观景转向赠言，把诗人与友人的关系带入画面。末句的“橙黄橘绿”以明亮色彩改写前面的衰败印象，“最是”更明确肯定这个季节的价值。全诗从凋零写到成熟，既呈现迟暮时节的丰美，也让劝勉之意自然寄寓在景物变化之中。"
+}

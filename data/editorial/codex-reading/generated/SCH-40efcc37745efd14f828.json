@@ -1,0 +1,56 @@
+{
+  "work_id": "SCH-40efcc37745efd14f828",
+  "version_id": "SCH-40efcc37745efd14f828:v1",
+  "title": "三衢道中",
+  "canonical_body_sha256": "65e77b0848a5f23ae6a2cc62b10e25802000e3cfde8a9354fd0ee1840bce4516",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "bf3713e5859b863d55226e357efd80b01e58fdbe5215b57a874b05e7eb7f3413",
+    "generated_at": "2026-10-25T08:39:49.784634+00:00",
+    "raw_result_sha256": "466c82cd097346c77e13ea729fcd7bee4ba4e52933bfc6a8d3041f67e9c4c56b",
+    "batch_run": "batch-00003-bf3713e5859b-o_tx0qni",
+    "original_sources": [
+      {
+        "title": "三衢道中·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "梅子黄熟的时候，天天都是晴天；乘小船走到小溪的尽头，又改沿山路前行。",
+    "一路浓密的绿荫，不比来时路上少，还增添了几声黄鹂清脆的鸣叫。"
+  ],
+  "annotations": [
+    {
+      "term": "梅子黄时",
+      "content": "梅子成熟变黄的时节，点明初夏季候。"
+    },
+    {
+      "term": "泛",
+      "content": "乘船在水上行进。"
+    },
+    {
+      "term": "却",
+      "content": "又，再，写由水路转入山路。"
+    },
+    {
+      "term": "不减",
+      "content": "不比……少，这里说绿荫依然浓密。"
+    },
+    {
+      "term": "添得",
+      "content": "又增添了。"
+    }
+  ],
+  "background": "这首七言绝句写三衢道中的初夏行旅。诗人先乘舟沿溪而行，再转入山路，以晴日、绿荫和黄鹂声记录沿途感受。题目交代行旅范围，正文着重呈现路上景物的变化，并未说明出行缘由、同行者及具体年月，不宜另补行程故事。",
+  "appreciation": "“梅子黄时”先点出季节，“日日晴”又带来连续好天气的明快感受。“小溪泛尽却山行”把水路与山路连接起来，行程转换使短诗富有流动感。后两句以“不减”承接来时所见，说明山中绿荫仍然可喜；“添得”则更进一层，将视觉中的浓绿推进为听觉中的鸟鸣。“四五声”疏落而清晰，使山路显得幽静，也把旅人不断发现新趣的欣悦写得自然轻巧。"
+}

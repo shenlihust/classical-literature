@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-20aa3ec39a92489b7540",
+  "version_id": "REF-20aa3ec39a92489b7540:v1",
+  "title": "塞上听吹笛",
+  "canonical_body_sha256": "a8a55e98a62c34f36769c0d2611ef594a0fe19e23e99c8a8fd9d4102d3170616",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "7bdb111a2103f0b71be87264c55f22c9ea2afeffe2c592bff98d9335539d09dc",
+    "generated_at": "2026-10-25T09:57:39.852974+00:00",
+    "raw_result_sha256": "b4a196604c8e79151faf89c1acfe51d9cca08c0c88cfa46995e9d5f5dcda5ffb",
+    "batch_run": "batch-00062-7bdb111a2103-lb9z1jzl",
+    "original_sources": [
+      {
+        "title": "塞上听吹笛·原文底本",
+        "url": "https://haitang.app/works/11387",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "边地天空下，积雪已经消尽，牧马的人赶着马群归来；明月照耀，戍楼间传来羌笛声。",
+    "试问这《梅花落》的曲调从何处传来？仿佛片片梅花被风吹送，整整一夜飘满了关山。"
+  ],
+  "annotations": [
+    {
+      "term": "雪净",
+      "content": "积雪消尽，呈现边地晴明的景象。"
+    },
+    {
+      "term": "胡天",
+      "content": "边塞地区的天空。"
+    },
+    {
+      "term": "羌笛",
+      "content": "古代西北地区的一种吹奏乐器。"
+    },
+    {
+      "term": "戍楼",
+      "content": "边防驻军守望的楼台。"
+    },
+    {
+      "term": "梅花何处落",
+      "content": "把笛曲《梅花落》的名称拆入问句，既问曲声来处，又引出梅花飘落的想象。"
+    },
+    {
+      "term": "关山",
+      "content": "关隘山岭，这里泛指辽阔的边塞地域。"
+    }
+  ],
+  "background": "本篇是以边塞闻笛为中心的七绝。前半写雪消、马归、月照戍楼的夜景，后半借《梅花落》曲名展开想象，将笛声化成遍布关山的落梅。材料没有交代具体关隘、听笛时间或在场人物，不宜补写某次出塞的确切经历。",
+  "appreciation": "首句以雪净与牧马归来收束白日活动，次句在明月与戍楼间引出笛声，画面由可见景物转入听觉。后两句巧用《梅花落》曲名：“何处落”既像询问声音出处，又像寻找空中的花瓣。末句以风为媒介，让无形笛声化为落梅，飘遍关山。“一夜”“满”扩大了声音的时间与空间，也使听笛引起的悠远情思不必明说，便自然流露。"
+}

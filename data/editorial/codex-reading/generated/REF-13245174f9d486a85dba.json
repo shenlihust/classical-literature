@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-13245174f9d486a85dba",
+  "version_id": "REF-13245174f9d486a85dba:v1",
+  "title": "卜算子·其二",
+  "canonical_body_sha256": "eae2e1ef90b08ecd936141e0ec17dee3d18696963751b71cf02656d38d17db39",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "c2746ff6897d4150985e4a42e32271b4d83ea443fa31d9a572fa35a842f6d6bf",
+    "generated_at": "2026-10-25T09:38:54.643622+00:00",
+    "raw_result_sha256": "1ec563f44a6fa80e66a94f1bd53225469541d24c880111d56d3b246e653cb61f",
+    "batch_run": "batch-00048-c2746ff6897d-prt40ns0",
+    "original_sources": [
+      {
+        "title": "卜算子·其二·原文底本",
+        "url": "https://haitang.app/works/440473",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "羁旅中的大雁向南飞去，刚在风雨中失散了雁群。它又饥又渴，辛苦疲惫，两只翅膀低垂，独自落在寒冷的水边沙洲上站着。",
+    "鸥鸟和鹭鸟实在难以亲近，又担心系着丝绳的射鸟之箭逼近。云海茫茫，没有可以归去的地方；哀鸣如此急切，又有谁来听呢？"
+  ],
+  "annotations": [
+    {
+      "term": "旅雁",
+      "content": "迁徙途中、羁旅在外的大雁。"
+    },
+    {
+      "term": "群初失",
+      "content": "刚刚与雁群失散。"
+    },
+    {
+      "term": "辛勤",
+      "content": "辛苦劳累。"
+    },
+    {
+      "term": "寒汀",
+      "content": "寒冷的水边平地或沙洲。"
+    },
+    {
+      "term": "矰缴",
+      "content": "系着丝绳、用来射鸟的箭；“缴”指箭上所系的丝绳。"
+    },
+    {
+      "term": "云海",
+      "content": "云天辽阔如海，写归路渺茫。"
+    }
+  ],
+  "background": "这首词以南飞失群的旅雁为中心，写它在风雨中受困、独立寒汀、无处归依的处境，属于借物寄情的咏物词。雁的遭际具有身世寄托意味，但所给材料未交代具体作年和经历，不能将各个意象直接落实为特定人物或事件。",
+  "appreciation": "上片按飞行、失群、疲惫、落地的次序展开，“两翅垂”把饥渴劳顿化为可见姿态，“独下寒汀立”又让动态骤然凝住，突出孤单。下片将困境再推一层：身边鸥鹭难亲，外有矰缴威胁，既缺同伴也少安全。“云海茫茫”把视野放远，却仍找不到归处。结尾以“谁听”发问，使哀鸣从声音转为无人理解的悲哀，咏雁之中显出深沉的身世之感。"
+}

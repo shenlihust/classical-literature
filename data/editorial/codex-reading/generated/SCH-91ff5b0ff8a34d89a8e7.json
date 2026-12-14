@@ -1,0 +1,60 @@
+{
+  "work_id": "SCH-91ff5b0ff8a34d89a8e7",
+  "version_id": "SCH-91ff5b0ff8a34d89a8e7:v1",
+  "title": "梅花",
+  "canonical_body_sha256": "ada319f2dbdc08a208d8b3ee57d2c18e4cd5642a5dd64e062c10459a73982577",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "e38e1c681832d006cf123cba9d8f41de6c3465c91a6c6463443cfde0a437614a",
+    "generated_at": "2026-10-25T08:54:23.861983+00:00",
+    "raw_result_sha256": "802c8c067994d305ce22ec8e6562238c21e16da4b71142c4e7d448559011c53b",
+    "batch_run": "batch-00012-e38e1c681832-v3csg2cl",
+    "original_sources": [
+      {
+        "title": "梅花·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "墙角有几枝梅花，冒着严寒，独自开放。",
+    "远远就知道那不是白雪，因为有淡淡的香气飘来。"
+  ],
+  "annotations": [
+    {
+      "term": "数枝",
+      "content": "几枝，写梅花数量不多。"
+    },
+    {
+      "term": "凌寒",
+      "content": "冒着严寒。"
+    },
+    {
+      "term": "独自",
+      "content": "独自开放，突出寒冷中少有其他花木相伴的姿态。"
+    },
+    {
+      "term": "遥",
+      "content": "从远处。"
+    },
+    {
+      "term": "为",
+      "content": "因为。"
+    },
+    {
+      "term": "暗香",
+      "content": "清淡、隐约飘来的香气。"
+    }
+  ],
+  "background": "这首咏物绝句以寒天墙角的几枝梅花为对象，依次写其位置、开放姿态以及远处可闻的香气。正文从观花的细微感受表现梅花特征，没有交代具体作年、地点或相关生平事件，不能据花的品格直接推定写作缘由。",
+  "appreciation": "“墙角”把梅花安放在不显眼的地方，“数枝”又缩小了画面；紧接“凌寒独自开”，不起眼的花枝便显出迎寒开放的力量。后两句转换感官：远看花色似雪，却因闻到“暗香”而辨明是梅。“遥知”与“暗香来”一前一后，使静止的画面有了香气飘动的空间。诗不直接议论品格，而以幽僻位置、严寒环境和清淡香气相互映照，传出对坚贞自守之美的欣赏。"
+}

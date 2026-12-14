@@ -1,0 +1,58 @@
+{
+  "work_id": "REF-00260ea2b4b918df1bab",
+  "version_id": "REF-00260ea2b4b918df1bab:v1",
+  "title": "画盆石菖蒲",
+  "canonical_body_sha256": "494489bd8f7c384b70aef80092e0992a4ec21244a995ce33752dd13c1233a1d3",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "1dcb0c17653ce3d8c90dcb055c06aa936aea32676cb0eda294a1fb95687c2d4f",
+    "generated_at": "2026-10-25T09:18:28.143565+00:00",
+    "raw_result_sha256": "fdeb3341504ce737fbf9ccaab87bbea9f031be35cc36550d321ef69e3aa81f3b",
+    "batch_run": "batch-00031-1dcb0c17653c-a9480ufr",
+    "original_sources": [
+      {
+        "title": "画盆石菖蒲·原文底本",
+        "url": "https://haitang.app/works/635728",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "清水养育菖蒲的灵秀叶苗，石头护养它的根，根和叶苗都安顿在小小的池盆里。",
+    "它长久青翠不衰，真像仙草，另有一番和暖春日、雨露滋养的恩泽。",
+    "清早起来，在空静的庭院中吟咏隐居自适的《考槃》，新近纳入的稻田显得十分宽阔。",
+    "唤童子摘取菖蒲叶，用来占验到了秋天白露凝聚之时，庄稼的收成会怎样。"
+  ],
+  "annotations": [
+    {
+      "term": "灵苗",
+      "content": "灵秀的幼苗，这里美称菖蒲。"
+    },
+    {
+      "term": "阳春",
+      "content": "温暖的春天，突出适宜植物生长的和暖气候。"
+    },
+    {
+      "term": "考槃",
+      "content": "《诗经》篇名，写隐居者的自得生活；这里借吟咏该诗表明闲居情趣。"
+    },
+    {
+      "term": "新纳",
+      "content": "新近收进、纳入，句中指新纳入的稻田。"
+    },
+    {
+      "term": "验",
+      "content": "占验、预测；这里联系民间以菖蒲叶观察年成的习俗。"
+    }
+  ],
+  "background": "题目表明作品与盆石菖蒲画有关，正文前半细写水、石、根苗组成的盆景，后半则出现庭院、稻田、童子与占验秋收的活动。全篇将题画咏物与闲居生活相连。材料没有交代画作的来历，也不足以确定具体作年及“新纳”田地的现实背景。",
+  "appreciation": "开篇反复安排“水”“石”“根”“苗”，把菖蒲的生长条件写得清楚，又以“小池盆”收住空间，显出盆景的精巧。“青青不老”将普通植物提升为“仙草”，赞美中带着爱赏。后半由盆中小景转向庭院与稻田，尺度突然放大，“赋考槃”添入闲居自适的意味。结尾唤童摘叶，把赏玩植物进一步联系到占验秋收。菖蒲因此既是案头清供，也是连接自然节候与日常生计的媒介。"
+}

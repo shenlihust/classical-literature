@@ -1,0 +1,59 @@
+{
+  "work_id": "REF-12e930d35e664ec902e8",
+  "version_id": "REF-12e930d35e664ec902e8:v1",
+  "title": "双调·沉醉东风·咫尺的天南地北",
+  "canonical_body_sha256": "417a049bf5d1636a3312c46c3171f95bcac6c36a394ea2d42e65cde5489cc070",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "c2746ff6897d4150985e4a42e32271b4d83ea443fa31d9a572fa35a842f6d6bf",
+    "generated_at": "2026-10-25T09:38:54.643032+00:00",
+    "raw_result_sha256": "f5af2641cda30ed1f1f8c4f0bf85189d96c89659d32a10f3743d9473899ce733",
+    "batch_run": "batch-00048-c2746ff6897d-prt40ns0",
+    "original_sources": [
+      {
+        "title": "双调·沉醉东风·咫尺的天南地北·原文底本",
+        "url": "https://haitang.app/works/69518",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "眼下还近在咫尺，转眼就要一个天南、一个地北；顷刻间便像月亮残缺、花朵飘落，团聚就这样结束。手里握着送行的酒杯，眼里含着离别的泪，好不容易才说出一声：“多保重，好好照顾自己。”痛得叫人实在舍不得！你一路好走吧，愿你此去前程万里。"
+  ],
+  "annotations": [
+    {
+      "term": "咫尺",
+      "content": "极近的距离。"
+    },
+    {
+      "term": "月缺花飞",
+      "content": "以月不圆、花飘落比喻团聚破散、美好离散。"
+    },
+    {
+      "term": "饯行杯",
+      "content": "送行时所饮的酒杯。"
+    },
+    {
+      "term": "阁",
+      "content": "同“搁”，这里指眼中含着泪水而未落下。"
+    },
+    {
+      "term": "将息",
+      "content": "休养、保养身体。"
+    },
+    {
+      "term": "好去者",
+      "content": "临别的叮嘱语，意思是好好地去、一路走好；“者”为语气词。"
+    }
+  ],
+  "background": "这支散曲写临别送行，以执杯、含泪、叮嘱构成集中场景。“双调”是宫调，“沉醉东风”是曲牌，正文具有鲜明口语色彩。材料没有说明送别双方身份、离别缘由与去向，宜从文本呈现的依恋和祝愿理解。",
+  "appreciation": "起句把“咫尺”与“天南地北”并置，将尚在眼前的亲近和即将到来的遥隔压在同一瞬间。“霎时间月缺花飞”进一步写出离散来得突然。中段由手中的酒杯转到眼里的泪，再落到勉强说出的“保重将息”，情绪逐步逼近声音的哽咽。“舍不得”直露心曲，最后却仍说“好去者”，以万里前程相祝，使难舍之情中又见体贴与成全。"
+}

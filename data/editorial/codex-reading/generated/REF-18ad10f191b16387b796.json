@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-18ad10f191b16387b796",
+  "version_id": "REF-18ad10f191b16387b796:v1",
+  "title": "回乡偶书二首·其二",
+  "canonical_body_sha256": "b8d4545457741214ec71b71d17310dfb5b6912b2c1f63dab00d4c32c201f95c1",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "b49844e3a5eb25b1be5bb94eac4c92fc1e8f3f780a2b9ac5f5c54d1af86a89c0",
+    "generated_at": "2026-10-25T09:47:17.949318+00:00",
+    "raw_result_sha256": "4f386a3a8de0832c9ec281fa198469d5f415ea6ba362cb3b86dca47433628ff9",
+    "batch_run": "batch-00053-b49844e3a5eb-5rcmc6_e",
+    "original_sources": [
+      {
+        "title": "回乡偶书二首·其二·原文底本",
+        "url": "https://haitang.app/works/106494",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "离开家乡已经许多年了，这次回来才发现，故乡的人和事已有一半消逝、变迁。",
+    "只有门前镜湖的水，春风吹来，依旧泛起从前那样的波纹。"
+  ],
+  "annotations": [
+    {
+      "term": "岁月多",
+      "content": "经过的年月很多，说明离乡时间长久。"
+    },
+    {
+      "term": "人事",
+      "content": "故乡的人物及相关世事。"
+    },
+    {
+      "term": "消磨",
+      "content": "在岁月中逐渐消逝、改变。"
+    },
+    {
+      "term": "镜湖",
+      "content": "湖名，是诗中归乡后触目生情的故乡景物。"
+    },
+    {
+      "term": "旧时波",
+      "content": "仿佛与从前一样的湖面波纹。"
+    }
+  ],
+  "background": "这首诗属于《回乡偶书》组诗，写久别归乡后的感触。正文从故乡人事的变迁转向门前镜湖的春波，以归来者的眼光比较旧日与眼前。所给材料可确认其回乡怀旧的情境，不能据此补定具体归程或相关人物的遭际。",
+  "appreciation": "首句以“岁月多”拉开离乡与归来的时间距离，次句“半消磨”把漫长年月落实为人事的缺失与变化，语气平缓，感伤却深。后两句不再追数故人旧事，而转写镜湖。“惟有”既突出湖水的熟悉，也暗示能与记忆相接的事物已经不多。“春风不改旧时波”表面写自然如故，实际反照人事难复。全诗由变写到不变，借眼前春水承载归乡后的亲切与怅惘。"
+}

@@ -1,0 +1,59 @@
+{
+  "work_id": "SCH-0da01a79b11b50a14434",
+  "version_id": "SCH-0da01a79b11b50a14434:v1",
+  "title": "客中行",
+  "canonical_body_sha256": "77c4aed28b6edd242a746d3298b7bc47800aa620eeff390153e1da11a047f176",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "d2090ac3eabe0fd37feb9f4af9a54e382da7919ed46e229233d1bbe298b486de",
+    "generated_at": "2026-10-25T08:11:28.080536+00:00",
+    "raw_result_sha256": "b03a7bc38e7e4272cd1f58ef2dbdb9e4407a6a281ba9a7958e5e9f71ba6dd29f",
+    "original_sources": [
+      {
+        "title": "客中行·原文底本",
+        "url": "https://haitang.app/works/88429",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "兰陵的美酒散发着郁金般的芳香，盛在玉碗里，泛出琥珀般的光泽。",
+    "只要主人能让我这个客人尽情喝醉，我就不再觉得这里是异乡了。"
+  ],
+  "annotations": [
+    {
+      "term": "郁金香",
+      "content": "像郁金这种香草一样的香气，这里形容酒香浓郁。"
+    },
+    {
+      "term": "玉椀",
+      "content": "精美的玉碗；椀，同“碗”。"
+    },
+    {
+      "term": "琥珀光",
+      "content": "像琥珀一样晶莹、金黄的光泽。"
+    },
+    {
+      "term": "但使",
+      "content": "只要。"
+    },
+    {
+      "term": "醉客",
+      "content": "使客人喝醉。"
+    },
+    {
+      "term": "他乡",
+      "content": "故乡以外的地方。"
+    }
+  ],
+  "background": "题目点明客居身份，正文则以兰陵美酒和主客饮宴为场景，写饮酒兴会带来的亲近感。诗中的兰陵是美酒的地域标识，但材料没有交代宴饮的确切地点、主人姓名和作年，不能据此补出具体交游经历。",
+  "appreciation": "前两句分别从香气与色泽写酒：“郁金香”使人感到芬芳浓厚，“玉椀”“琥珀光”又营造晶莹华美的视觉效果，饮宴之乐由此可感。第三句用“但使”提出一个爽快的条件，把写酒转为写主客情意。结尾“不知何处是他乡”回应题目的客居身份，酒兴和款待消除了异地的疏离。全诗没有展开乡愁，而是在明快语调中写出随遇而欢、情至忘乡的豪放。"
+}

@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-07ebbf9e769332a07d65",
+  "version_id": "REF-07ebbf9e769332a07d65:v1",
+  "title": "西江月",
+  "canonical_body_sha256": "d73f1108118acb6d4e4a59e5ae7c6efba9d6817a06be751ef29be4bd915f31ed",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "744806e7806ae8590432ca325778b0422312e975728c209edcc122d7e3531fc8",
+    "generated_at": "2026-10-25T09:27:19.319072+00:00",
+    "raw_result_sha256": "be3f2ca2f6e409ce2ba19c790e51039b7cc8ba3f012162949bf8b4b675147b81",
+    "batch_run": "batch-00038-744806e7806a-yjwp66ju",
+    "original_sources": [
+      {
+        "title": "西江月·原文底本",
+        "url": "https://haitang.app/works/11739",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "华美的发髻松松挽起，脂粉淡淡地敷成。青烟翠雾般的衣饰笼罩着轻盈的身姿，整个人如飞絮游丝一般飘忽不定。",
+    "相见哪里比得上不见，多情又哪里比得上无情。笙歌停歇以后，酒意刚刚消退，深深的庭院里月亮已经西斜，四下寂静无人声。"
+  ],
+  "annotations": [
+    {
+      "term": "宝髻",
+      "content": "装饰华美的发髻。"
+    },
+    {
+      "term": "铅华",
+      "content": "旧时女子化妆用的粉，这里泛指脂粉。"
+    },
+    {
+      "term": "青烟翠雾",
+      "content": "以烟雾般的青翠色泽形容女子轻柔朦胧的衣饰。"
+    },
+    {
+      "term": "游丝",
+      "content": "飘浮空中的细蛛丝，与飞絮一起比喻身姿轻盈飘忽。"
+    },
+    {
+      "term": "争如",
+      "content": "怎如，哪里比得上。"
+    },
+    {
+      "term": "何似",
+      "content": "哪里比得上。"
+    }
+  ],
+  "background": "这首《西江月》围绕相见之后的情思展开，上片描写女子的妆容与风姿，下片转写笙歌散尽、酒醒独处的寂寞。词中可见宴饮歌乐的场景，但没有交代人物身份与相见经过，不能据此落实具体对象、时间或地点。",
+  "appreciation": "“松松”“淡淡”两个叠词写出不事浓饰的风致，随后的“青烟翠雾”“飞絮游丝”又使人物显得轻柔而难以把握。下片突然说“相见争如不见”，把上片的倾慕翻成相见后的苦恼；“有情何似无情”进一步显出情深而不能自解。结尾不再议论，只留下酒醒、月斜、院静的情境。外界由笙歌转为寂静，人物的思念与失落便在空旷夜色中加深。"
+}

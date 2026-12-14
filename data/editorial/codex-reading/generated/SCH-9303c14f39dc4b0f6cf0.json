@@ -1,0 +1,66 @@
+{
+  "work_id": "SCH-9303c14f39dc4b0f6cf0",
+  "version_id": "SCH-9303c14f39dc4b0f6cf0:v1",
+  "title": "春夜喜雨",
+  "canonical_body_sha256": "480eaf53034cfd3d7a9e4382d63f91d9aad9a09baf7fbb5b6ee75b17bd50e5f0",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "45f2daedba982016143e52df5167fdcead05301193205e898212872fb91748e5",
+    "generated_at": "2026-10-25T08:52:14.700971+00:00",
+    "raw_result_sha256": "386627a7d44593ff49991c6ff20488e7273ed8642136e159157ce1d323ed9097",
+    "batch_run": "batch-00013-45f2daedba98-lol0umkr",
+    "original_sources": [
+      {
+        "title": "春夜喜雨·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "这场好雨仿佛懂得时令，正当春天便降落下来。",
+    "它随着春风悄悄进入夜色，细细滋润万物，没有一点声响。",
+    "田野间的小路和天空的云层全都一片漆黑，只有江上船只的灯火独自明亮。",
+    "等到天亮去看那些被雨水润湿的红花，锦官城里的花朵一定饱含雨水，沉甸甸地盛开着。"
+  ],
+  "annotations": [
+    {
+      "term": "乃",
+      "content": "就，写雨恰在春天到来。"
+    },
+    {
+      "term": "发生",
+      "content": "降临、出现，这里指春雨降下。"
+    },
+    {
+      "term": "潜",
+      "content": "悄悄地，不知不觉地。"
+    },
+    {
+      "term": "野径",
+      "content": "田野间的小路。"
+    },
+    {
+      "term": "红湿处",
+      "content": "红花被雨水润湿的地方。"
+    },
+    {
+      "term": "花重",
+      "content": "花朵饱含雨水，显得沉重而丰润。"
+    },
+    {
+      "term": "锦官城",
+      "content": "成都的别称。"
+    }
+  ],
+  "background": "这首五言律诗以春夜降雨为中心，写雨来得及时、落得轻细，以及雨夜所见和次日花景的想象。正文以锦官城点明成都这一空间，题中的“喜”贯穿观察过程。所给材料没有具体作年及相关生活记述，不能据此补定写作年月。",
+  "appreciation": "诗以“好雨”直接定下欣喜的基调，“知时节”又赋予春雨体贴生灵的意味。“潜”写来得悄然，“细无声”写滋养的轻柔，喜悦因此落实到雨的益处。颈联忽然铺开黑暗，以一点船火衬出云浓夜深，也让持续降雨可感。末联由眼前转向明晨，用“红湿”“花重”想象雨后的丰润花色。全诗没有反复说喜，却从盼雨、听雨、看雨到想花，让喜意逐层生长。"
+}

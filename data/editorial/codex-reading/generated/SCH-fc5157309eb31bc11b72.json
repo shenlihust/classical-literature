@@ -1,0 +1,66 @@
+{
+  "work_id": "SCH-fc5157309eb31bc11b72",
+  "version_id": "SCH-fc5157309eb31bc11b72:v1",
+  "title": "相见欢·金陵城上西楼",
+  "canonical_body_sha256": "c77e2e409a4d1be6f22c29512ad674bd8940634920d6ce9ade30c0f68ab4a522",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "5f9875da8e2ef9ed62e06e6e5dd85d9645ebb930d3353e94abe16884f5467b5d",
+    "generated_at": "2026-10-25T09:17:30.460485+00:00",
+    "raw_result_sha256": "c9d655c6f81909e4090789a9472fdc10bc63040dcbd8533bc2eeb77cf863f415",
+    "batch_run": "batch-00030-5f9875da8e2e-5a01ahla",
+    "original_sources": [
+      {
+        "title": "相见欢·金陵城上西楼·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "我登上金陵城上的西楼，在清冷的秋日里倚楼远望。",
+    "万里长空下，夕阳低垂，仿佛贴近大地，浩荡的长江奔流不息。",
+    "中原陷于战乱，官员士人四散流离，失去的山河究竟什么时候才能收复？",
+    "姑且请这凄厉的秋风，把我的眼泪吹送过去，越过扬州。"
+  ],
+  "annotations": [
+    {
+      "term": "金陵",
+      "content": "今南京，词中登楼远望的地点。"
+    },
+    {
+      "term": "倚清秋",
+      "content": "在清秋时节倚楼远望，兼写凭倚的姿态与秋日的清冷。"
+    },
+    {
+      "term": "大江",
+      "content": "指长江。"
+    },
+    {
+      "term": "簪缨",
+      "content": "官员冠饰，借指官员和士人。"
+    },
+    {
+      "term": "收",
+      "content": "收复，指恢复失去的中原山河。"
+    },
+    {
+      "term": "倩",
+      "content": "请、托付。"
+    },
+    {
+      "term": "悲风",
+      "content": "凄厉的风，寄托词人的悲愤。"
+    }
+  ],
+  "background": "这首词写登金陵西楼所见所感。上片以清秋、夕阳、长江铺开远景，下片明言中原战乱、士人流散，并追问山河何时收复，因而登临之愁具有鲜明的家国内容。正文未注明具体作年及相关战事，不宜据此补定某一次事件。",
+  "appreciation": "“倚清秋”把登楼人的身姿与清冷季节融在一起，开篇已含孤独。“万里夕阳垂地”铺出低沉辽阔的视野，接以“大江流”，使静景中出现不断流逝的动势。下片“中原乱，簪缨散”以短句骤然点破愁因，将个人登临引向山河破碎与人群离散。“几时收”不是平静询问，而是焦灼期待。结尾托风送泪过扬州，把无法亲至的牵挂化成有方向的动作，余情随风伸向远方。"
+}

@@ -1,0 +1,66 @@
+{
+  "work_id": "REF-2393f37b93b8e3cb3fe2",
+  "version_id": "REF-2393f37b93b8e3cb3fe2:v1",
+  "title": "咏菊",
+  "canonical_body_sha256": "48b6a49e5d34d0780ddab6ba8fa478782903f6d6d166dd2232b6c790f1dd7d75",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "27aa35a348993ff9c966a9cd2c08cd9a2971a8f71572ea1fc5ace9bc2d15b456",
+    "generated_at": "2026-10-25T10:02:23.923964+00:00",
+    "raw_result_sha256": "a6c309a4daddb88a880036d5c91f8b850f974d077d8c55b89ab0fed14c08beb0",
+    "batch_run": "batch-00065-27aa35a34899-4oc0f8fm",
+    "original_sources": [
+      {
+        "title": "咏菊·原文底本",
+        "url": "https://haitang.app/works/11324",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "那缠人不休的作诗念头，从早到晚来侵扰我；我绕着篱笆，倚着石头，独自低声吟咏。",
+    "笔尖蕴藏着菊花的秀美，面对秋霜把它写下；口中仿佛含着花香，对着明月吟诵诗句。",
+    "满纸都是自伤自怜，写下清白幽洁的怨情；这寥寥话语诉说的秋日心事，又有谁能够理解？",
+    "自从陶渊明品评赞赏菊花以后，千百年来，人们一直称说它高洁的风范，直到今天。"
+  ],
+  "annotations": [
+    {
+      "term": "无赖",
+      "content": "缠人而难以摆脱，这里形容作诗冲动。"
+    },
+    {
+      "term": "欹石",
+      "content": "斜靠着石头。"
+    },
+    {
+      "term": "沉音",
+      "content": "低声吟咏。"
+    },
+    {
+      "term": "噙香",
+      "content": "口中含香，写吟菊时仿佛连言语也带着花香。"
+    },
+    {
+      "term": "素怨",
+      "content": "清白幽洁的怨情，兼含菊花与吟诗者的心绪。"
+    },
+    {
+      "term": "陶令",
+      "content": "陶渊明，曾任彭泽县令，以爱菊著称。"
+    },
+    {
+      "term": "评章",
+      "content": "品评、称赏。"
+    }
+  ],
+  "background": "本篇围绕菊花展开七律式咏物书写，从寻诗、写诗转入自诉心事，最后以陶渊明爱菊的传统收束。菊花兼具眼前观赏对象与人格寄托两重意义。提供的题目和诗句没有标明具体创作年月，也未交代小说中的题咏场合。",
+  "appreciation": "首联以“诗魔”写难以排遣的创作冲动，“绕篱欹石”则把寻思之态落到动作上。颔联让笔端之“秀”与口齿之“香”相互映发，人与菊的气质渐渐交融。颈联忽从吟咏的兴味转入“谁解”的追问，满纸诗句因无人理解而显得孤清。尾联借陶令与千古高风扩大意境，使个人幽怨连上爱菊尚洁的传统，清傲中仍留着知音难遇的感伤。"
+}

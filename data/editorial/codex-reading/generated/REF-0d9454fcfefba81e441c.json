@@ -1,0 +1,64 @@
+{
+  "work_id": "REF-0d9454fcfefba81e441c",
+  "version_id": "REF-0d9454fcfefba81e441c:v1",
+  "title": "渔家傲·临水纵横回晚鞚",
+  "canonical_body_sha256": "dc473e1abdd7ede6284dc2ee17258ac4bf3a9b001b7f18a3affef8c99a05f340",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "6d003161dcfc3d6b243d8c1fee632a939b31f485784d3f0af0ddfecde5060f77",
+    "generated_at": "2026-10-25T09:34:47.916391+00:00",
+    "raw_result_sha256": "f212ca215585f9d6ab190618ee10796cbd6f28733832e0245e680de20d103392",
+    "batch_run": "batch-00044-6d003161dcfc-1xelar69",
+    "original_sources": [
+      {
+        "title": "渔家傲·临水纵横回晚鞚·原文底本",
+        "url": "https://haitang.app/works/630639",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "傍晚骑马在水边纵横往来，回转缰绳归去，回来后反而更加心潮起伏。烟霭中传来几段《梅花落》的笛曲，秋日阴云浓重，西山的积雪显得淡白，云气仿佛也凝结冻结了。",
+    "这一杯美酒，有谁能够与我共饮？就在酒樽前如飞雪般起舞，放声高歌，送走眼前的时光。即使腰间佩着金鱼符，身旁有旌旗仪仗簇拥，又有什么用？不过是为这短暂的人生之梦增添一些装饰罢了。"
+  ],
+  "annotations": [
+    {
+      "term": "鞚",
+      "content": "马的笼头，这里借指控马的缰绳。"
+    },
+    {
+      "term": "梅笛",
+      "content": "吹奏《梅花落》曲调的笛声。"
+    },
+    {
+      "term": "秋阴",
+      "content": "秋日浓重阴沉的云气。"
+    },
+    {
+      "term": "舞雪",
+      "content": "形容起舞时轻扬回旋，如飞雪一般。"
+    },
+    {
+      "term": "金鱼",
+      "content": "金质鱼符，是官员身份与品秩的标志。"
+    },
+    {
+      "term": "旌旆",
+      "content": "旗帜，这里指随行的官府仪仗。"
+    },
+    {
+      "term": "浮生梦",
+      "content": "把短暂、变幻的人生比作一场梦。"
+    }
+  ],
+  "background": "此词写临水骑行后的感怀，上片以笛声、秋阴和西山淡雪构成寒冷景象，下片转入饮酒、歌舞及对官场荣显的思索。金鱼符与旌旗在词中是身份和排场的象征。所给材料没有明确作年、地点及同游者，不能仅凭景物补定。",
+  "appreciation": "“纵横”写骑行的舒展，“归来转觉”却使情绪折回内心，表明出游未能排遣感怀。笛声从烟中传来，接着落到秋阴、淡雪、冻云，听觉与视觉共同加深寒意。下片“谁与共”点明无人共饮的孤独，随即以舞与狂歌强行振起。最后忽然举出金鱼和旌旆，以“将何用”反问其价值，再用“妆点”将显赫排场轻轻化去。狂放外表之下，仍有对人生虚幻的清醒感受。"
+}

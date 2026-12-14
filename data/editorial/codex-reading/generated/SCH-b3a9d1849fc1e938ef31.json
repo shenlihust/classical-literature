@@ -1,0 +1,64 @@
+{
+  "work_id": "SCH-b3a9d1849fc1e938ef31",
+  "version_id": "SCH-b3a9d1849fc1e938ef31:v1",
+  "title": "穿井得一人",
+  "canonical_body_sha256": "09bb91ebbae1f5be9c7e32c71a089c4f0e80a99accce6eed25d4f5a1c489f490",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "7a18f27b2ea271ded50a4b37ba9249a8d2b3441a10eb5b2d5f92e9c8ed48c2b0",
+    "generated_at": "2026-10-25T08:59:51.084939+00:00",
+    "raw_result_sha256": "4fccaa730d1ade451c2feffe400122c5979f5999a40bb96e12cb1714691d818e",
+    "batch_run": "batch-00019-7a18f27b2ea2-1w2n5gt7",
+    "original_sources": [
+      {
+        "title": "穿井得一人·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "宋国有一户姓丁的人家，家里没有井，必须到外面打水浇灌，因此常常有一个人专门在外面负责取水。",
+    "等到家里打了井，丁家的人便告诉别人：“我家打井，得到了一个人。”",
+    "有人听到这句话，便把它传开说：“丁家打井，挖出了一个人。”",
+    "国都里的人都在谈论这件事，消息传到了宋国国君那里。",
+    "宋国国君派人向丁家询问这件事。丁家的人回答说：“是节省出了一个人的劳力，并不是从井里挖出了一个人。”",
+    "像这样寻求、听取传闻，还不如什么也没听到。"
+  ],
+  "annotations": [
+    {
+      "term": "溉汲",
+      "content": "打水浇灌。“汲”指从井中取水。"
+    },
+    {
+      "term": "居外",
+      "content": "在外面，这里指专门在外承担取水事务。"
+    },
+    {
+      "term": "穿井",
+      "content": "挖井、打井。"
+    },
+    {
+      "term": "国人",
+      "content": "国都中的人。"
+    },
+    {
+      "term": "闻之于宋君",
+      "content": "使宋国国君听说这件事，即消息传到宋君那里。"
+    },
+    {
+      "term": "一人之使",
+      "content": "一个人的劳力或差使，这里指原本需要一人承担的取水劳动。"
+    }
+  ],
+  "background": "本文以宋国丁家打井后的传闻为中心，是借短小故事说明道理的寓言。所给作者署为吕不韦，正文通过误传、议论和查问，讨论听取消息时应如何辨明实情。材料未交代事件的确切年代，也不足以将其中人物视为可考证的历史个体。",
+  "appreciation": "故事的关键在“得一人”的歧义：丁家原意是省下一人的劳力，传话者却把它理解为从井里得到一个人。开头“常一人居外”已经埋下正确解释的线索，随后消息从个人耳闻扩展到“国人道之”，再传入国君耳中，显示误解如何逐层放大。宋君派人询问，使叙事转入核实，丁家的回答才消除歧义。结尾“求闻之若此”把故事提升为判断，批评只求奇闻而不察原意的态度。"
+}

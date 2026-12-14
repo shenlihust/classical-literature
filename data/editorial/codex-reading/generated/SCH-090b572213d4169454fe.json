@@ -1,0 +1,59 @@
+{
+  "work_id": "SCH-090b572213d4169454fe",
+  "version_id": "SCH-090b572213d4169454fe:v1",
+  "title": "司马光",
+  "canonical_body_sha256": "901d29fb87d6441230299262518eb11e29b3cf5592b0aa3b271f5841723bcb8a",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "25b8e503e70e4c0bd66ab3bbd74978320cbde9f5c86bc7fc1d36518735a098ad",
+    "generated_at": "2026-10-25T08:05:15.256532+00:00",
+    "raw_result_sha256": "1950dcd46c2799f6a50c6f5fd6c8787117bee360270409a9a7993d0bc48bdfde",
+    "original_sources": [
+      {
+        "title": "司马光·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "一群孩子在庭院里玩耍，一个孩子爬上大瓮，失足跌进水里，身体没入水中，其他孩子都丢下他跑开了。",
+    "司马光拿起石头砸瓮，把瓮砸破，水一下子涌了出来，那个孩子因此得救了。"
+  ],
+  "annotations": [
+    {
+      "term": "庭",
+      "content": "庭院。"
+    },
+    {
+      "term": "瓮",
+      "content": "口较小、腹部较大的陶制容器，这里用来盛水。"
+    },
+    {
+      "term": "足跌",
+      "content": "失足，脚下滑落。"
+    },
+    {
+      "term": "弃去",
+      "content": "丢下落水的孩子离开。"
+    },
+    {
+      "term": "迸",
+      "content": "突然向外涌出。"
+    },
+    {
+      "term": "得活",
+      "content": "得以活命，获救。"
+    }
+  ],
+  "background": "这篇短文叙写司马光在儿童落水时击破水瓮救人的故事，以庭院游戏中的突发危险为场景，突出危急关头的行动与判断。正文没有交代司马光当时的年龄、具体地点及记述来源，因此不能据题目自行补充这些细节。",
+  "appreciation": "首段从“群儿戏于庭”的平常生活迅速转入“足跌没水中”的险情，“众皆弃去”写出孩子们惊慌逃散，也把救援的困难推到眼前。第二段以“持”“击”“破”连续动作表现司马光的果断，没有插入议论。“水迸”紧接“儿得活”，清楚交代破瓮、泄水与救人的因果关系。全文以众人的离去衬托一人的留下，靠行动而非赞语塑造人物，篇幅简短，转折与结果却完整有力。"
+}

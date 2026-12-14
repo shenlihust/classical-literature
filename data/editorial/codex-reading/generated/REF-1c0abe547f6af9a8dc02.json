@@ -1,0 +1,59 @@
+{
+  "work_id": "REF-1c0abe547f6af9a8dc02",
+  "version_id": "REF-1c0abe547f6af9a8dc02:v1",
+  "title": "道德经（第三十七章）",
+  "canonical_body_sha256": "9efdb0c208b4208998abbeb69460739fef26b274be3837342a14f214eb7f39ab",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "b1378b0edfb6345a5542651c10b0c94da35ce0e41f936aea6764fe259043acca",
+    "generated_at": "2026-10-25T09:51:20.324095+00:00",
+    "raw_result_sha256": "3482bc6cf5a0b17f63e2617b5b0af69f5c5aba7bbc07348a2326742f04eb8958",
+    "batch_run": "batch-00057-b1378b0edfb6-fci8gwjn",
+    "original_sources": [
+      {
+        "title": "道德经（第三十七章）·原文底本",
+        "url": "https://haitang.app/works/633688",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "道始终不刻意作为，却没有什么不能成就。侯王如果能够持守这一原则，万物就会自行化育。自行化育的过程中，如果欲望开始萌动，我便用不加名目、未经雕饰的质朴来安定它们。用这种质朴来安定它们，人们便会不再生起贪欲。没有贪欲而归于宁静，天下便会自行走上正轨。"
+  ],
+  "annotations": [
+    {
+      "term": "无为",
+      "content": "不凭主观意志强行干预，不以刻意造作扰乱事物的自然发展。"
+    },
+    {
+      "term": "守之",
+      "content": "持守道及其无为的原则。"
+    },
+    {
+      "term": "自化",
+      "content": "自行化育、自然转变。"
+    },
+    {
+      "term": "欲作",
+      "content": "欲望开始兴起、萌动。"
+    },
+    {
+      "term": "无名之朴",
+      "content": "未经人为名目划分和雕饰的本然质朴状态；“朴”本指未加工的木材。"
+    },
+    {
+      "term": "自正",
+      "content": "不靠强制整治而自行归于正常、有序。"
+    }
+  ],
+  "background": "本章以道的“无为”为起点，讨论侯王应如何治理，以及欲望萌生后如何使社会回到质朴宁静。篇幅短小，属于以哲理命题统摄政治主张的论说文字。所给材料可以说明本章的思想脉络，不能据此判定具体成篇时间或针对的历史事件。",
+  "appreciation": "开篇“无为而无不为”用表面相反的两面提出核心命题：不强作干预，反能使事物充分成就。随后把这一原则落实到“侯王”，以“自化”说明治理效果；再用“化而欲作”提出自然转化中可能出现的问题。“无名之朴”的重复，使质朴成为抑制欲望的关键环节。末尾由“不欲”推向“静”，再推向“自正”，层层收束。“自化”与“自正”前后呼应，突出秩序应从事物内部生成的思想。"
+}

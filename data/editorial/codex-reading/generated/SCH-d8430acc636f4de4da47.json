@@ -1,0 +1,58 @@
+{
+  "work_id": "SCH-d8430acc636f4de4da47",
+  "version_id": "SCH-d8430acc636f4de4da47:v1",
+  "title": "酬乐天扬州初逢席上见赠",
+  "canonical_body_sha256": "48212471594dd101acd6d8562a0b4604d27e74becc19c1574f6ae0eb1dc386ea",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "cc8245230530e09b81f54efa58f164f556b518ecd93b59872ed8ef23fa8ea0eb",
+    "generated_at": "2026-10-25T09:10:04.586666+00:00",
+    "raw_result_sha256": "ff6b192868142c9f662cef80951372b4ce8816016b330755dfd00d810881a2c3",
+    "batch_run": "batch-00026-cc8245230530-lnm0fwel",
+    "original_sources": [
+      {
+        "title": "酬乐天扬州初逢席上见赠·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "在巴山楚水这些凄凉的地方，我被弃置了二十三年。",
+    "怀念旧友，只能徒然吟诵那篇因闻笛而悼念故人的赋；回到故乡，反倒像那个看棋看到斧柄腐烂、归来发现人世已变的人。",
+    "沉船的旁边，千百艘船正驶过；病树的前面，千千万万棵树迎来了春天。",
+    "今天听您吟唱这一首诗，暂且借这一杯酒来振作精神。"
+  ],
+  "annotations": [
+    {
+      "term": "弃置身",
+      "content": "指自己长期被冷落、不得施展的处境。"
+    },
+    {
+      "term": "闻笛赋",
+      "content": "指向秀因听笛而怀念嵇康等故人的《思旧赋》，这里借以悼念旧友。"
+    },
+    {
+      "term": "烂柯人",
+      "content": "传说中王质看仙人下棋，斧柄已烂，归乡后人世已变；这里比喻久别归来的恍惚。"
+    },
+    {
+      "term": "侧畔",
+      "content": "旁边。"
+    },
+    {
+      "term": "长精神",
+      "content": "振作精神；“长”读zhǎng。"
+    }
+  ],
+  "background": "题目表明，这是一首在扬州初逢乐天、于宴席上答谢赠诗的酬答诗。正文回顾长期被弃置的经历，写怀旧与归来的陌生感，最后回应友人的歌诗和劝慰。材料没有列明具体作年及席间经过，背景以题目和诗句所见为限。",
+  "appreciation": "首联以“凄凉地”“弃置身”概括漫长失意，时间的重量由“二十三年”直接呈现。颔联连用闻笛、烂柯两个典故，把故友凋零与世事变迁写成切身感受。颈联忽然展开千帆、万木的景象，沉舟病树仍在，却已有向前运行的生机，情绪由沉痛转向开阔。尾联回到宴席，以杯酒承接友人的赠诗，振作之中仍留着“暂”字所含的感伤。"
+}

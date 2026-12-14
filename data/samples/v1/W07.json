@@ -1,0 +1,370 @@
+{
+  "id": "W07",
+  "title": "鹿柴",
+  "author_ids": [
+    "P08"
+  ],
+  "kind": "poem",
+  "form": "五言绝句",
+  "tune": null,
+  "status": "draft",
+  "revision": 2,
+  "script": "Hans",
+  "composition_date": null,
+  "version": {
+    "id": "W07-v1",
+    "primary_source_id": "SW07",
+    "supporting_source_ids": [],
+    "display_text": "空山不见人，但闻人语响。\n返景入深林，复照青苔上。",
+    "transform_note": "简体转写，标点和段落按阅读结构整理。保留返景，景在日光义下按现代普通话读jǐng；题名柴读zhài，不按常用字音chái。",
+    "review_status": "needs_editor_review"
+  },
+  "segments": [
+    {
+      "id": "W07-v1-title",
+      "version_id": "W07-v1",
+      "parent_id": null,
+      "kind": "title",
+      "ordinal": 0,
+      "text": "鹿柴"
+    },
+    {
+      "id": "W07-v1-p1",
+      "version_id": "W07-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 1,
+      "text": "空山不见人，但闻人语响。"
+    },
+    {
+      "id": "W07-v1-p1-s1",
+      "version_id": "W07-v1",
+      "parent_id": "W07-v1-p1",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "空山不见人，但闻人语响。"
+    },
+    {
+      "id": "W07-v1-p2",
+      "version_id": "W07-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 2,
+      "text": "返景入深林，复照青苔上。"
+    },
+    {
+      "id": "W07-v1-p2-s1",
+      "version_id": "W07-v1",
+      "parent_id": "W07-v1-p2",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "返景入深林，复照青苔上。"
+    }
+  ],
+  "pronunciations": [
+    {
+      "segment_id": "W07-v1-title",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "ai_authored",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "鹿",
+          "reading": "lù"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "柴",
+          "reading": "zhài"
+        }
+      ]
+    },
+    {
+      "segment_id": "W07-v1-p1-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "空",
+          "reading": "kōng"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "山",
+          "reading": "shān"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "不",
+          "reading": "bù"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "见",
+          "reading": "jiàn"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "人",
+          "reading": "rén"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "但",
+          "reading": "dàn"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "闻",
+          "reading": "wén"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "人",
+          "reading": "rén"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "语",
+          "reading": "yǔ"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "响",
+          "reading": "xiǎng"
+        }
+      ]
+    },
+    {
+      "segment_id": "W07-v1-p2-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "返",
+          "reading": "fǎn"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "景",
+          "reading": "jǐng"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "入",
+          "reading": "rù"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "深",
+          "reading": "shēn"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "林",
+          "reading": "lín"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "复",
+          "reading": "fù"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "照",
+          "reading": "zhào"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "青",
+          "reading": "qīng"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "苔",
+          "reading": "tái"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "上",
+          "reading": "shàng"
+        }
+      ]
+    }
+  ],
+  "teaching": [
+    {
+      "id": "W07-v1-tr1",
+      "kind": "translation",
+      "content": "幽静山中看不到人影，只听见说话声回响。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W07-v1-p1-s1",
+          "start": 0,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": "W07-v1-tr2",
+      "kind": "translation",
+      "content": "夕阳返照的光线透入深林，又照到青苔上。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W07-v1-p2-s1",
+          "start": 0,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": "W07-v1-note1",
+      "kind": "annotation",
+      "term": "柴",
+      "content": "同寨，指围栏；鹿柴为地名，读lù zhài。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W07-v1-title",
+          "start": 1,
+          "end": 2
+        }
+      ]
+    },
+    {
+      "id": "W07-v1-note2",
+      "kind": "annotation",
+      "term": "但",
+      "content": "只。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W07-v1-p1-s1",
+          "start": 6,
+          "end": 7
+        }
+      ]
+    },
+    {
+      "id": "W07-v1-note3",
+      "kind": "annotation",
+      "term": "返景",
+      "content": "夕阳返照的光。景在这里指日光。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W07-v1-p2-s1",
+          "start": 0,
+          "end": 2
+        }
+      ]
+    },
+    {
+      "id": "W07-v1-guide",
+      "kind": "guide",
+      "content": "诗先写看不见人而听得到声音，再写幽暗树林中一束落光。声音与光线都很短暂，反而显出山林深处的寂静。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W07-v1-p1",
+          "start": 0,
+          "end": 12
+        },
+        {
+          "segment_id": "W07-v1-p2",
+          "start": 0,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": "W07-v1-background",
+      "kind": "background",
+      "content": "鹿柴是王维辋川别业中的一处景点，柴在这里指围栏一类设施，题名读作鹿zhài。这首五言绝句属于《辋川集》，与诗人及友人围绕山居景点唱和的活动有关。它写的是一个局部空间中的短暂感受，而不是王维整个人生的缩影。\n\n诗中没有注明作年，也没有直接讨论佛理。王维与佛教的联系可以作为阅读背景，但应先依据诗句理解其声音、光线和空间，再谨慎谈论更深层的精神意味。",
+      "method": "ai_synthesized_from_chinese_references",
+      "status": "draft",
+      "source_ids": [
+        "EW07",
+        "EW07B"
+      ],
+      "anchors": [
+        {
+          "segment_id": "W07-v1-title",
+          "start": 0,
+          "end": 2
+        }
+      ]
+    },
+    {
+      "id": "W07-v1-appreciation",
+      "kind": "appreciation",
+      "content": "前两句先否定视觉中的人，再肯定听觉中的声音。看不见人，并不等于没有人；人语从林间传来，反而提示山林深密，声音的来源被空间遮住。这里的静不是绝对无声，而是少量声响使周围的安静变得可感。\n\n后两句把注意力转向光。返景指返照的日光，进入深林后，又落到青苔上。深林与一小片受光的青苔形成明暗对照，入、复照使光线具有移动和深入的过程。读者并没有看见整片树林，只在一个微小亮处感到林子的幽深。\n\n这首诗没有直接写我，也没有明确说我很宁静，却处处存在一个认真感受的人。声音和光线都短暂出现，让环境既幽静又富有变化。其耐读之处，在于把寻常容易忽略的瞬间放大：停下来听，停下来望，山林就呈现出不同于匆忙经过时的层次。\n\n可以把它与《山居秋暝》对读：后者有完整的晚景和人的活动，这首则把经验压缩到四句。两首都说明，王维的安静并非把变化消除，而是在变化中发现细微秩序。",
+      "method": "ai_synthesized_from_chinese_references",
+      "status": "draft",
+      "source_ids": [
+        "EW07",
+        "EW07B"
+      ],
+      "anchors": [
+        {
+          "segment_id": "W07-v1-title",
+          "start": 0,
+          "end": 2
+        }
+      ]
+    }
+  ],
+  "proofreading": {
+    "status": "completed",
+    "reviewer_kind": "ai",
+    "reviewed_on": "2026-10-24",
+    "scope": [
+      "固定版本古代原文对照",
+      "全篇逐字拼音语境校读",
+      "逐段译文、注释和导读复核"
+    ],
+    "source_ids": [
+      "SW07"
+    ],
+    "notes": [
+      "保留返景，景在日光义下按现代普通话读jǐng；题名柴读zhài，不按常用字音chái。",
+      "注音初稿来自pypinyin 0.55.0，语境覆盖见editorial/pinyin-context-overrides.json；未经过人工终审。"
+    ],
+    "publication_status": "unpublished"
+  }
+}

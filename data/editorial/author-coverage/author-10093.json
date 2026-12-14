@@ -1,0 +1,45 @@
+{
+  "author": "崔颢",
+  "id": "10093",
+  "url": "https://haitang.app/authors/10093",
+  "complete_page": true,
+  "reference_count": 4,
+  "reference_works": [
+    {
+      "title": "黄鹤楼",
+      "author": "崔颢",
+      "body": "昔人已乘黄鹤去，此地空余黄鹤楼。\n黄鹤一去不复返，白云千载空悠悠。\n晴川历历汉阳树，芳草萋萋鹦鹉洲。\n日暮乡关何处是？烟波江上使人愁。",
+      "url": "https://haitang.app/works/10350",
+      "author_page": "https://haitang.app/authors/10093?page=1"
+    },
+    {
+      "title": "行经华阴",
+      "author": "崔颢",
+      "body": "岧峣太华俯咸京，天外三峰削不成。\n武帝祠前云欲散，仙人掌上雨初晴。\n河山北枕秦关险，驿路西连汉畤平。\n借问路旁名利客，何如此处学长生。",
+      "url": "https://haitang.app/works/10589",
+      "author_page": "https://haitang.app/authors/10093?page=1"
+    },
+    {
+      "title": "长干行 其一",
+      "author": "崔颢",
+      "body": "君家何处住，妾住在横塘。\n停船暂借问，或恐是同乡。",
+      "url": "https://haitang.app/works/10648",
+      "author_page": "https://haitang.app/authors/10093?page=1"
+    },
+    {
+      "title": "长干行 其二",
+      "author": "崔颢",
+      "body": "家临九江水，来去九江侧。\n同是长干人，生小不相识。",
+      "url": "https://haitang.app/works/10649",
+      "author_page": "https://haitang.app/authors/10093?page=1"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://haitang.app/authors/10093?page=1",
+      "page": 1,
+      "declared_total": 4,
+      "html_sha256": "bf1b81ccedd27389f9695ee5f4968fd25ee41d26ad6b5e2c29b3256c9ea1c32d"
+    }
+  ]
+}

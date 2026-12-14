@@ -1,0 +1,62 @@
+{
+  "work_id": "REF-08f7a56eddaaac7d0196",
+  "version_id": "REF-08f7a56eddaaac7d0196:v1",
+  "title": "冬景",
+  "canonical_body_sha256": "675240d3d47a55d6a7f4dbe07ffaa818a14713cf512c49a31627fc482259f5cb",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "5890b318a006251af2818273173f952fcdcc357333244beaae70ec120037697c",
+    "generated_at": "2026-10-25T09:26:39.080258+00:00",
+    "raw_result_sha256": "05ac2b8a31442821c6071580747864a2825b21183b7bf30592fdd0c3ef0a04a8",
+    "batch_run": "batch-00039-5890b318a006-6h0uzwz7",
+    "original_sources": [
+      {
+        "title": "冬景·原文底本",
+        "url": "https://haitang.app/works/635568",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "晴朗的窗前，清早便觉得晨光格外可爱；竹林外带着秋意的风声，渐渐显出寒冷的威势。",
+    "吩咐仆人收拾好新暖阁，叫来童仆熨平整理旧日的御寒衣服。",
+    "新酒刚刚酿成，酒面浮着嫩绿的细沫；切开的橙子金黄芳香，螃蟹也正肥美。",
+    "满园的芙蓉和菊花都令人喜爱，从今以后，可不要辜负这些赏心的景物与时光。"
+  ],
+  "annotations": [
+    {
+      "term": "朝曦",
+      "content": "早晨的阳光。"
+    },
+    {
+      "term": "秋声",
+      "content": "带着秋意的风吹草木之声，此处显示寒意渐浓。"
+    },
+    {
+      "term": "暖阁",
+      "content": "为御寒而设置、布置得较温暖的房间。"
+    },
+    {
+      "term": "熨贴",
+      "content": "熨平、整理妥当。"
+    },
+    {
+      "term": "叶浮嫩绿",
+      "content": "写新酒表面浮着薄片般的嫩绿色细沫。"
+    },
+    {
+      "term": "蓉菊",
+      "content": "芙蓉和菊花。"
+    }
+  ],
+  "background": "这首七律以“冬景”为题，写寒意初盛时的居家生活。晨日、竹风、暖阁、寒衣与新酒、橙蟹、园花相继出现，呈现秋冬相接的物候和备寒情景。诗中未交代具体地点及写作缘由，不能据此补定作年或相关生平事件。",
+  "appreciation": "首联以“爱朝曦”写身体对暖意的亲近，以“渐作威”写竹外寒声逼来，一暖一寒构成全诗的起点。颔联转到安排暖阁、整理寒衣，把季节变化落在具体家事上。颈联的“嫩绿”“香黄”调动视觉与嗅觉，新酒和肥蟹又增添生活的丰足感。结尾由满园芙蓉菊花收束，提出莫负赏心时光的愿望。全诗没有一味渲染冬日萧瑟，而从备寒、饮食和赏花中写出安适的兴味。"
+}

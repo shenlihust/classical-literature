@@ -1,0 +1,62 @@
+{
+  "work_id": "SCH-a030e34307869a86d4fc",
+  "version_id": "SCH-a030e34307869a86d4fc:v1",
+  "title": "江村",
+  "canonical_body_sha256": "7d7e7c5325ca0ba31846013d1a78ca8429d7d1289778d5848b7b9c17b0504071",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "889a20a029192dd84f9624429368aa6c6cd35a99e1c283be8877d5f2b7c079f9",
+    "generated_at": "2026-10-25T08:57:09.076315+00:00",
+    "raw_result_sha256": "ccb064065938d808bea912cfd918cf5cb17641ae8ad370b431a4bc95c640d38e",
+    "batch_run": "batch-00016-889a20a02919-lsjs8w48",
+    "original_sources": [
+      {
+        "title": "江村·原文底本",
+        "url": "https://haitang.app/works/11179",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "清澈的江水曲折地环抱村庄流过，漫长的夏日里，江村的一切都显得幽静。",
+    "堂上的燕子自由地飞去飞来，水中的鸥鸟彼此亲近，相依相伴。",
+    "老伴在纸上画出棋盘，小孩子把针敲弯，做成钓鱼的钩子。",
+    "只要有老朋友把俸禄中的粮米分给我，供我生活，我这卑微之身除此以外，还有什么可求的呢？"
+  ],
+  "annotations": [
+    {
+      "term": "一曲",
+      "content": "一段弯曲的水流。"
+    },
+    {
+      "term": "长夏",
+      "content": "漫长的夏日。"
+    },
+    {
+      "term": "幽",
+      "content": "幽静、安闲。"
+    },
+    {
+      "term": "棋局",
+      "content": "这里指画在纸上的棋盘。"
+    },
+    {
+      "term": "禄米",
+      "content": "官员俸禄中的粮米，此处指朋友分赠以供生活的粮食。"
+    },
+    {
+      "term": "微躯",
+      "content": "对自身的谦称。"
+    }
+  ],
+  "background": "这首七言律诗以江村夏日的日常生活为题材，写村外江流、堂前水畔的鸟以及妻儿的活动。结尾提到故人供给粮米，说明诗中的安闲也有现实生活的依托。仅凭所给题目和正文，不能确定具体作年、村庄位置与供米者身份。",
+  "appreciation": "“抱”字使江流具有温柔的环护之态，“事事幽”则统领全篇。颔联以“自去自来”“相亲相近”的复叠节奏写燕鸥，表现生灵自在相处的气息。颈联由鸟转人，画棋盘、敲钓钩都是细小而具体的家常动作，使幽静中有了亲情与趣味。尾联“更何求”显出知足，然而“但有故人供禄米”也透露生活所需仍仰赖援助，因此这份平静更像艰难人生中值得珍惜的暂时安顿。"
+}

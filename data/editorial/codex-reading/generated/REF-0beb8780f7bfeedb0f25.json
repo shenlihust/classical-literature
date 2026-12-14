@@ -1,0 +1,58 @@
+{
+  "work_id": "REF-0beb8780f7bfeedb0f25",
+  "version_id": "REF-0beb8780f7bfeedb0f25:v1",
+  "title": "池鹤二首·其一",
+  "canonical_body_sha256": "53cfe83190b1506a7cc4b42108945d8ac9c288a1f25ca7df44ae8f4fea93ecf7",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "e358cb9c92b43170f604036d5c7e2939752ed6799f5ba9be3442fed7e16c2778",
+    "generated_at": "2026-10-25T09:34:27.019722+00:00",
+    "raw_result_sha256": "6c92ac899ac85a81b03a0f208538c8d7ae4a20e76cbf1327f0731647d710a13b",
+    "batch_run": "batch-00042-e358cb9c92b4-ojs1bic6",
+    "original_sources": [
+      {
+        "title": "池鹤二首·其一·原文底本",
+        "url": "https://haitang.app/works/78735",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "在高竹编成的笼子前，它没有同类相伴；置身杂乱的鸡群里，却自有出众的风姿。",
+    "它低下头时，猛然让人担心头顶的朱红会像丹砂一样掉落；它展开翅膀晒太阳时，又常让人疑心那雪白的羽毛会像白雪一样消融。",
+    "同它相比，越发觉得鸬鹚的毛色低了一等，也实在嫌鹦鹉的叫声过于娇媚。",
+    "它迎风长鸣一声，究竟在想什么？原来正惆怅地望着青田方向，那里的云天水乡是多么遥远。"
+  ],
+  "annotations": [
+    {
+      "term": "风标",
+      "content": "出众的风姿与格调，此处兼写鹤的外形和不群的气质。"
+    },
+    {
+      "term": "丹砂",
+      "content": "朱砂，这里比喻鹤顶鲜明的红色。"
+    },
+    {
+      "term": "毛色下",
+      "content": "羽毛颜色显得逊色。下，低一等。"
+    },
+    {
+      "term": "唳",
+      "content": "鹤等鸟类高亢地鸣叫。"
+    },
+    {
+      "term": "青田",
+      "content": "以产鹤著称的地名，诗中作为鹤所眷恋的云水故乡。"
+    }
+  ],
+  "background": "这首诗是《池鹤二首》的第一首，所写对象是处于池园圈养环境中的鹤。正文先写独处与不群，再写羽色、鸣声，最后引出对远方云水的眷恋，属于咏物而兼有寄意的作品。材料未交代池园所在及具体作年，不能据此作进一步落实。",
+  "appreciation": "首联以“无伴侣”点出孤独，以“乱鸡群”反衬风标，鹤的不群从处境中显现。颔联抓住低头、晒翅两种动作，用丹砂欲落、白雪将消的错觉写出红顶白羽的鲜明与洁净。颈联再与鸬鹚、鹦鹉比较，将形色之美推进到清高气质。尾联忽由观赏转向追问，“一唳”仿佛打破圈养环境的安静；遥望青田，使前面的孤独获得归乡、向往自由的情感指向。"
+}

@@ -1,0 +1,59 @@
+{
+  "work_id": "REF-0bdfd9a3e74ee6eb39fd",
+  "version_id": "REF-0bdfd9a3e74ee6eb39fd:v1",
+  "title": "归程小记",
+  "canonical_body_sha256": "c5acfd2f4857a44f89a58e8bd366f873589c8673e8b373637a1d152ef2c176a6",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "e358cb9c92b43170f604036d5c7e2939752ed6799f5ba9be3442fed7e16c2778",
+    "generated_at": "2026-10-25T09:34:27.019480+00:00",
+    "raw_result_sha256": "ad4ae4356c96dd0d2059bd2ad2881d386a79db0514b3f8892e6108e7f8e8ef9c",
+    "batch_run": "batch-00042-e358cb9c92b4-ojs1bic6",
+    "original_sources": [
+      {
+        "title": "归程小记·原文底本",
+        "url": "https://haitang.app/works/10236",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "我每次北上，常常自由自在地独自往来。一旦与别人同行，就免不了违背自己的心意去迁就对方，这很不合我的性情。杜甫诗里说：“眼前没有庸俗的事物，即使多病，也觉得身体轻快。”杜甫真是可以谈心的人。昨天从瓜洲渡过长江，四下没有旁人，独自观赏江山的美景，觉得十分畅快。经过浒墅时，风雨萧瑟，仿佛已是深秋，西山像屏风一样排列，远近山色彼此遮映。我靠着栏杆眺望，也算一次奇妙的游览；赏山并不一定非要登上去，才算美好。"
+  ],
+  "annotations": [
+    {
+      "term": "翛然",
+      "content": "自在无拘、超脱洒落的样子。"
+    },
+    {
+      "term": "屈意",
+      "content": "委屈自己的意愿，迁就别人。"
+    },
+    {
+      "term": "杜子美",
+      "content": "杜甫，字子美。文中引其诗句表明自己的独游心境。"
+    },
+    {
+      "term": "高秋",
+      "content": "深秋，此处借以形容风雨带来的清冷萧瑟。"
+    },
+    {
+      "term": "屏列",
+      "content": "像屏风一样排列。"
+    },
+    {
+      "term": "陟",
+      "content": "登高、登山。"
+    }
+  ],
+  "background": "《归程小记》是一则记游短文，虽在材料中标作诗，正文实际以散文记述归途中渡江、经过浒墅和远望西山的体验。作者由独行的性情谈起，以杜甫诗句作精神呼应。文中有“昨”的时间提示，但无法据此确定具体年月与北上事由。",
+  "appreciation": "文章先说独行自在、同行须迁就，将游览方式落实到个人性情，再引杜诗说明摆脱俗扰后的轻快。渡江一段用“四顾无人”与“独览”回应开头，快意来自景色，也来自不受牵制。浒墅风雨本有萧飒之感，作者却从屏列掩映的西山中发现“奇游”。末句“山不必陟乃佳也”由眼前远眺自然生出，说明审美所得并不依赖登临的形式；全文因此从行旅记录转为有个性的游赏见解。"
+}

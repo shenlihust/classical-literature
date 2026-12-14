@@ -1,0 +1,58 @@
+{
+  "work_id": "REF-01cc721421c1700dcfec",
+  "version_id": "REF-01cc721421c1700dcfec:v1",
+  "title": "观李固请司马弟山水图三首（其二）",
+  "canonical_body_sha256": "df1ad80968d08862217c31f3e9a5f4609dcd766ccb402bb0e21cce866270a1b3",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "ced71f5c72b31eae5a7631d183a092c32e6d1d723bb0997f63e41bf29e14cc36",
+    "generated_at": "2026-10-25T09:17:50.190992+00:00",
+    "raw_result_sha256": "d08548567c52acd79570782d0226f8a6581df48cc79730a19529b604b8f0573b",
+    "batch_run": "batch-00032-ced71f5c72b3-r6sspf6f",
+    "original_sources": [
+      {
+        "title": "观李固请司马弟山水图三首（其二）·原文底本",
+        "url": "https://haitang.app/works/83349",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "画中的方丈仙山完全与水色相连，天台山处处映衬着云气。",
+    "身在人间，常常能见到这样的图画；如今渐老，却遗憾这些胜境始终只是听说，未能亲往。",
+    "范蠡乘去的小舟显得格外轻小，王乔所乘的仙鹤卓然不与凡鸟同群。",
+    "这一生随着世间万物浮沉，又有什么道路能让我脱离尘世的纷扰？"
+  ],
+  "annotations": [
+    {
+      "term": "方丈",
+      "content": "传说中的海上仙山名称。"
+    },
+    {
+      "term": "天台",
+      "content": "天台山，此处作为画中云气缭绕的山岳胜境。"
+    },
+    {
+      "term": "范蠡舟",
+      "content": "用范蠡功成后泛舟离去的典故，寄托退隐之想。"
+    },
+    {
+      "term": "王乔鹤",
+      "content": "用王乔乘鹤的传说，表现超脱尘世的向往。"
+    },
+    {
+      "term": "尘氛",
+      "content": "尘世的纷扰与牵累。"
+    }
+  ],
+  "background": "这是一组观山水图诗中的第二首，正文由画中水云胜境引出退隐与超脱之思。方丈、天台以及范蠡、王乔的典故，使题画内容带有仙隐色彩。材料不足以确定图画的具体流传情况及本诗作年、作地。",
+  "appreciation": "首联以“浑连”“总映”写山水云气融为一体，使画境显得缥缈辽远。第二联忽从画面转回观画者自身，“长见画”与“恨空闻”相对，指出图像可见而胜境难至，老去之感因而突出。范蠡的小舟与王乔的仙鹤接着提供两种离尘的想象，一个泛舟退隐，一个乘鹤超举。尾联却以“何路”收束：画中出世之境越清晰，现实中无从脱身的困惑便越深，赞画最终转为自问。"
+}

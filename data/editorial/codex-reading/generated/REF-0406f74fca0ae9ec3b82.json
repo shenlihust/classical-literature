@@ -1,0 +1,66 @@
+{
+  "work_id": "REF-0406f74fca0ae9ec3b82",
+  "version_id": "REF-0406f74fca0ae9ec3b82:v1",
+  "title": "留别王侍御维 / 留别王维",
+  "canonical_body_sha256": "fdb03ed6fac7922ee5ae1375ecb59c5d35dbd36112dd6c517366e21db30f4227",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "e8964264fdf635e13f789b87f19f9ea28311c03a6a5efd15bcfb6399c70db45e",
+    "generated_at": "2026-10-25T09:21:58.526074+00:00",
+    "raw_result_sha256": "5df5251317af7e1e6d6d1b765ee2d4a0e0310d3c9b692452a1e72133db22482f",
+    "batch_run": "batch-00034-e8964264fdf6-rcrr80wa",
+    "original_sources": [
+      {
+        "title": "留别王侍御维 / 留别王维·原文底本",
+        "url": "https://haitang.app/works/10554",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "这样冷冷清清地，到底还等待什么呢？每天都只是空手失望而归。",
+    "想要去寻访芳草，离开这里，却又舍不得同老朋友分别。",
+    "身居要职的人，有谁肯帮助、提携我呢？世上能够理解我的知己实在稀少。",
+    "看来只好守着寂寞，回到故乡，再把家园的门关起来。"
+  ],
+  "annotations": [
+    {
+      "term": "寂寂",
+      "content": "冷清寂寞的样子，也透出无人赏识的失落。"
+    },
+    {
+      "term": "朝朝",
+      "content": "每天，日日。"
+    },
+    {
+      "term": "违",
+      "content": "离别，分离。"
+    },
+    {
+      "term": "当路",
+      "content": "身居要职、掌握权势的人。"
+    },
+    {
+      "term": "相假",
+      "content": "给予帮助、提携；“相”在此偏指自己。"
+    },
+    {
+      "term": "索寞",
+      "content": "孤独冷落。"
+    },
+    {
+      "term": "扉",
+      "content": "门，这里指故园的家门。"
+    }
+  ],
+  "background": "题目表明这是一首留别王维的诗。诗中说话者在冷清失意中萌生归意，又因珍惜故人而难舍，因而将离别之情与求知遇的感慨合写。正文能够说明归去与留恋的矛盾，不能据此确定具体作年、告别地点及失意事件的经过。",
+  "appreciation": "首联用“竟何待”的自问和“朝朝”的反复，写出等待无果的疲惫。次联“欲”与“惜”相对：芳草代表归去的吸引，故人又使脚步迟疑，离别因此有了内在拉扯。第三联把个人处境推向“当路”与“知音”的对照，也含蓄表明对友人的珍视。结尾“还掩故园扉”把抽象失意化为关门的动作，语气仿佛决断，却被“只应”二字染上无可奈何，余情仍在。"
+}

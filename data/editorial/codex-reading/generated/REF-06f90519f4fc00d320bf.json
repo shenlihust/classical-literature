@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-06f90519f4fc00d320bf",
+  "version_id": "REF-06f90519f4fc00d320bf:v1",
+  "title": "更漏子",
+  "canonical_body_sha256": "c6f8fe8ab7789be5b0686b7b7f76b7a09137ad94dc6850ce7aabfdf656b297ba",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "a7692e8690d9d6a0ed1a8225a83924c643d37b7b8d7ed0b47c745eb99411ed3e",
+    "generated_at": "2026-10-25T09:27:01.040819+00:00",
+    "raw_result_sha256": "b0aba68537cb99178b94cc3858f8e58da920c3085e1784a5c158f0b730446289",
+    "batch_run": "batch-00037-a7692e8690d9-t14e86e0",
+    "original_sources": [
+      {
+        "title": "更漏子·原文底本",
+        "url": "https://haitang.app/works/106220",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "相见的机会稀少，相思的日子却长久；她淡淡的眉毛仿佛轻烟，又像细柳。放下翠色帘幕，结起象征同心相爱的结子，熏香绣被，等待情郎到来。",
+    "城头的月亮洁白如雪，梳着蝉翼般轻薄鬓发的美人忧愁到了极点。宫苑中的树木沉在暗色里，天上鹊桥横亘；漏壶中的计时签刚刚报知天明。"
+  ],
+  "annotations": [
+    {
+      "term": "眉浅",
+      "content": "眉色浅淡，写女子淡妆的样子。"
+    },
+    {
+      "term": "结同心",
+      "content": "结成同心结，以寄托相爱不离的心愿。"
+    },
+    {
+      "term": "绣衾",
+      "content": "绣有花纹的被子。"
+    },
+    {
+      "term": "蝉鬓",
+      "content": "女子轻薄如蝉翼的鬓发。"
+    },
+    {
+      "term": "鹊桥",
+      "content": "传说中供牛郎织女相会的桥，这里用作夜空中的天河景象，并牵动相会之想。"
+    },
+    {
+      "term": "玉签",
+      "content": "漏壶中用于标示时刻的签筹，这里借指报时装置。"
+    }
+  ],
+  "background": "这首词以女子等待情郎为中心，从垂帘、结同心、熏绣被写到月夜将尽，属于以闺中相思为内容的词作。宫树、翠幕等构成华美而幽深的环境，但不能仅凭这些意象断定女子的具体身份，材料也未提供写作年月。",
+  "appreciation": "“相见稀，相忆久”以短句对举，开篇便把短暂相聚和漫长思念的失衡写出。随后淡眉、翠幕、同心结、绣衾逐层铺陈，女子的妆饰与动作都围绕期待相会展开。下片转向城月、宫树与鹊桥，视野扩大，人物却愈显孤单。“白如雪”给月色添上寒意，“愁绝”则点破华美景物中的苦闷。结尾以玉签报晓收束，不交代情郎是否到来，让彻夜等待的落空感从时间推移中自然显现。"
+}

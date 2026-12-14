@@ -1,0 +1,62 @@
+{
+  "work_id": "SCH-af802cb8bd096dd2d9fa",
+  "version_id": "SCH-af802cb8bd096dd2d9fa:v1",
+  "title": "旅夜书怀",
+  "canonical_body_sha256": "75b31c8e40f246a3f67528c917845a7d5c975b9f3bb2563bebc75d0b75e0ab3c",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "7a18f27b2ea271ded50a4b37ba9249a8d2b3441a10eb5b2d5f92e9c8ed48c2b0",
+    "generated_at": "2026-10-25T08:59:51.081511+00:00",
+    "raw_result_sha256": "d4e19c602a9e6097bc421c2348a9225355575ce52c00c52b6cfd262251150915",
+    "batch_run": "batch-00019-7a18f27b2ea2-1w2n5gt7",
+    "original_sources": [
+      {
+        "title": "旅夜书怀·原文底本",
+        "url": "https://haitang.app/works/10357",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "微风吹拂着岸边的细草，夜色中，一只高竖桅杆的小船孤独地停泊着。",
+    "原野辽阔，星辰仿佛低垂到天边；大江奔流，月影随着波涛涌动。",
+    "我的声名难道只该靠文章而显扬吗？退出官场，想来也只能说是因为年老多病吧。",
+    "这样漂泊无依的我像什么呢？就像广阔天地之间的一只沙鸥。"
+  ],
+  "annotations": [
+    {
+      "term": "危樯",
+      "content": "高高的船桅。“危”是高的意思。"
+    },
+    {
+      "term": "星垂",
+      "content": "星辰仿佛低垂，写平野辽阔时的视觉感受。"
+    },
+    {
+      "term": "月涌",
+      "content": "月影随江水波涛起伏，仿佛向前涌动。"
+    },
+    {
+      "term": "著",
+      "content": "显著、显扬。"
+    },
+    {
+      "term": "休",
+      "content": "停止任职，退出官场。"
+    },
+    {
+      "term": "飘飘",
+      "content": "漂泊无依的样子。"
+    }
+  ],
+  "background": "这首五言律诗写旅途中夜泊江上的所见与所感。诗中由岸草、孤舟写到平野、大江，再转入声名、仕途和漂泊身世，呈现年老多病者的孤独心境。仅据题目与正文，不能确定此次旅程的具体时间、地点及去官缘由。",
+  "appreciation": "首联以“细草”“微风”衬出夜泊的寂静，“危樯”与“独夜舟”使孤单的船影格外鲜明。颔联忽然展开辽阔天地：“垂”写星空低接平野，“涌”使月光与江流一同运动，壮景也反衬人的渺小。颈联转向自述，“岂”“应”带着反问与自嘲，透露对文章之外的抱负及仕途失意的不平。末联用一问一答把漂泊身世化为“天地一沙鸥”，既呼应孤舟，又把孤独推向整个天地。"
+}

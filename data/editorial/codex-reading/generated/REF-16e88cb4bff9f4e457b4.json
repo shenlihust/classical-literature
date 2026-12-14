@@ -1,0 +1,62 @@
+{
+  "work_id": "REF-16e88cb4bff9f4e457b4",
+  "version_id": "REF-16e88cb4bff9f4e457b4:v1",
+  "title": "晚晴",
+  "canonical_body_sha256": "afeb9adfbcff13c16cd2e42277929dfb8fc0e75d23824420da14793b8e42fac3",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "f3c7caa0f779ec055ee9743cb9512de55f5ae67cb619ee5dd5b0afdffa1d826b",
+    "generated_at": "2026-10-25T09:43:43.048694+00:00",
+    "raw_result_sha256": "5c5f2071609285dcf07cdbddd76bfa2ea70ba03cd27fe7755557dad7d8266255",
+    "batch_run": "batch-00051-f3c7caa0f779-kf4g_tfm",
+    "original_sources": [
+      {
+        "title": "晚晴·原文底本",
+        "url": "https://haitang.app/works/11603",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "夕阳的斜光刚刚穿透云层，淡薄的浮云还没有完全收去。",
+    "远处江上的彩虹明亮，像俯身饮水一般垂向江面；峡中的雨已经落过，剩下的雨丝还在飘飞。",
+    "野鸭和大雁终究高飞远去了，熊罴也在这时节渐渐养得肥壮。",
+    "时令已到秋分，我这个客居的人还滞留在这里；傍晚竹叶上的露水，正细细地凝结着。"
+  ],
+  "annotations": [
+    {
+      "term": "返照",
+      "content": "夕阳回照的光辉。"
+    },
+    {
+      "term": "远饮",
+      "content": "形容远处彩虹的一端垂接江面，如同饮水。"
+    },
+    {
+      "term": "馀飞",
+      "content": "雨后余下的细雨仍在空中飘飞。"
+    },
+    {
+      "term": "凫雁",
+      "content": "野鸭和大雁。"
+    },
+    {
+      "term": "熊罴",
+      "content": "熊类野兽，诗中写它们随秋季到来而养肥。"
+    },
+    {
+      "term": "客尚在",
+      "content": "客居的人仍然滞留，含有久未归去的感慨。"
+    }
+  ],
+  "background": "本诗围绕江峡雨后傍晚初晴的景象展开，夕照、薄云、江虹和余雨显示天气正在转换，末联点明秋分时节与诗人客居未归的处境。景物描写中含有羁旅情绪。具体写作地点和年份，所给题目与正文不足以确定。",
+  "appreciation": "首联用“初彻”“未归”捕捉晚晴尚未完全展开的瞬间，晴光与余云相持，使景色具有变化感。颔联一面写彩虹明亮，一面写余雨飘飞，远近、明暗相映。“饮”使虹有了俯向江面的姿态，“飞”又写出雨丝的轻动。颈联转向禽兽随季节各得其所，至“客尚在”才显出人的滞留。末句以竹间微露收住，不直接铺陈愁苦，却让清冷暮色承担了客居者的心情。"
+}

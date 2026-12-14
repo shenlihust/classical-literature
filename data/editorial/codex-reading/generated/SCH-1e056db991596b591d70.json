@@ -1,0 +1,69 @@
+{
+  "work_id": "SCH-1e056db991596b591d70",
+  "version_id": "SCH-1e056db991596b591d70:v1",
+  "title": "伯牙鼓琴",
+  "canonical_body_sha256": "516e58000a352f0b3c565c7ce1db800c061092dab42decf4541480177969c268",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "8e9b849bd975e2ce05f3b54b7cf7afd9099befb785499d6d7499951edc272e58",
+    "generated_at": "2026-10-25T08:22:36.571051+00:00",
+    "raw_result_sha256": "520d34f7567d1731d786c324feec7e6f9a8cf29d9cf3ed47d8d60d8299bbb7f5",
+    "original_sources": [
+      {
+        "title": "伯牙鼓琴·原文底本",
+        "url": "https://lywgyxx.szftedu.cn/xkjc/yw/202209/U020220910607209595293.pdf",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "伯牙弹琴，锺子期听他演奏。",
+    "伯牙正弹着琴，心中想着高大的太山，锺子期说：“弹得真好啊，那巍峨的气势，仿佛高大的太山！”",
+    "过了一小会儿，伯牙的心意转向流水，锺子期又说：“弹得真好啊，那浩荡的气势，仿佛奔流的水！”",
+    "锺子期去世后，伯牙摔破了琴，割断了琴弦，一辈子不再弹琴，因为他认为世上再没有值得自己为他弹琴的人了。"
+  ],
+  "annotations": [
+    {
+      "term": "鼓琴",
+      "content": "弹奏琴。"
+    },
+    {
+      "term": "志",
+      "content": "心中所想、所寄托的意念。"
+    },
+    {
+      "term": "太山",
+      "content": "即泰山，在这里作为高大山岳的形象。"
+    },
+    {
+      "term": "巍巍",
+      "content": "山势高大雄伟的样子。"
+    },
+    {
+      "term": "少选",
+      "content": "一小会儿。"
+    },
+    {
+      "term": "汤汤",
+      "content": "水流盛大浩荡的样子。"
+    },
+    {
+      "term": "绝弦",
+      "content": "弄断琴弦。"
+    },
+    {
+      "term": "足",
+      "content": "值得。"
+    }
+  ],
+  "background": "这则短篇叙事围绕伯牙弹琴、锺子期听琴展开，以高山流水的心意被准确理解，表现知音之间的精神相契；结尾通过子期死后伯牙绝弦，将知音的珍贵推到极处。所给材料未注明作者和出处，也未提供事件年代，不宜另行补定。",
+  "appreciation": "开篇只用弹琴与听琴两个动作建立人物关系。随后两次“志在”与两次“善哉”对应，表明子期听懂的并非单纯的声音，而是伯牙寄托其中的心意。“巍巍”与“汤汤”分别赋予琴声山的高度、水的流势，使无形音乐获得可感的形象。结尾突然由相契转为死亡，“破琴绝弦”及“终身”把失去知音的悲痛落实为不可挽回的行动，也反过来加深前文相知的分量。"
+}

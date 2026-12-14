@@ -1,0 +1,52 @@
+{
+  "work_id": "REF-06a8a606a45f42515f2d",
+  "version_id": "REF-06a8a606a45f42515f2d:v1",
+  "title": "谢亭送别",
+  "canonical_body_sha256": "5b548637a96ae1d018a41809101cfc6462e945b05dbd0b74f2f61bdbd6f2a994",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "a7692e8690d9d6a0ed1a8225a83924c643d37b7b8d7ed0b47c745eb99411ed3e",
+    "generated_at": "2026-10-25T09:27:01.040014+00:00",
+    "raw_result_sha256": "24a816a600b34cb922857bae8e8d5a2fd9148c03aa489b5d0566f95e4268d90f",
+    "batch_run": "batch-00037-a7692e8690d9-t14e86e0",
+    "original_sources": [
+      {
+        "title": "谢亭送别·原文底本",
+        "url": "https://haitang.app/works/103734",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "送别的歌唱过一曲，远行的船便解开缆绳出发了；两岸红叶映着青山，江水急急地流去。",
+    "傍晚酒醒时，离去的人早已走远；满天风雨之中，我独自走下西楼。"
+  ],
+  "annotations": [
+    {
+      "term": "劳歌",
+      "content": "送别时所唱的歌曲。"
+    },
+    {
+      "term": "解行舟",
+      "content": "解开船缆，让远行的船启程。"
+    },
+    {
+      "term": "人已远",
+      "content": "指所送别的人已经乘舟远去。"
+    },
+    {
+      "term": "下西楼",
+      "content": "走下西楼，承接酒醒后送别者的行动。"
+    }
+  ],
+  "background": "题目表明这是一首在谢亭送人的诗，正文呈现临水饯别、行舟远去与日暮酒醒的过程。红叶、青山提示秋日景色，末句转入风雨。材料未说明送别对象及具体写作年月，背景宜限于诗中能够确认的送别情境。",
+  "appreciation": "首句以歌声和解缆写别离发生的瞬间，随即用“水急流”把行舟迅速带离视野。红叶与青山色彩鲜明，却无法挽住离人，明丽景物因而含着惜别之意。后两句跳过饮酒与等待的过程，直接落在“日暮酒醒”，时间的空白强化了“人已远”的怅惘。末句不再直说情绪，只写满天风雨和独自下楼的动作。全诗由启程时的声色转为醒后的昏暗，离愁也从眼前送别沉入无人相伴的余境。"
+}

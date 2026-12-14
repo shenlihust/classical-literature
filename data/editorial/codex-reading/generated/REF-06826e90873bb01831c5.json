@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-06826e90873bb01831c5",
+  "version_id": "REF-06826e90873bb01831c5:v1",
+  "title": "忆秦娥·其四",
+  "canonical_body_sha256": "ba5e3ddadcdc91848d3d854ab1c262a40454b11a4e669534b086f665359eaf31",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "a7692e8690d9d6a0ed1a8225a83924c643d37b7b8d7ed0b47c745eb99411ed3e",
+    "generated_at": "2026-10-25T09:27:01.039616+00:00",
+    "raw_result_sha256": "6ed3b9b1b5efb9be3af0d7207013bf7a938cd84ddf7d2e6ecd5215f58f6023f1",
+    "batch_run": "batch-00037-a7692e8690d9-t14e86e0",
+    "original_sources": [
+      {
+        "title": "忆秦娥·其四·原文底本",
+        "url": "https://haitang.app/works/10849",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "楼阁的阴影缺开一角，栏杆的影子横卧在东厢的月光里。东厢月色之下，满天清风寒露，杏花洁白得如同积雪。",
+    "隔着烟霭，龙形漏壶传来低咽般的滴水声，催促着时光流逝；罗帐内灯光昏暗，灯芯结出了花。灯芯结花之际，短暂的春梦把人带到江南，那里天空辽阔无边。"
+  ],
+  "annotations": [
+    {
+      "term": "阑干",
+      "content": "栏杆。这里写栏杆投在月光中的横斜影子。"
+    },
+    {
+      "term": "一天",
+      "content": "满天，整个天空。"
+    },
+    {
+      "term": "金虬",
+      "content": "以金属龙形构件装饰的漏壶，这里借指计时的滴漏。虬为龙的一种。"
+    },
+    {
+      "term": "罗帏",
+      "content": "丝罗制成的帷帐。"
+    },
+    {
+      "term": "灯花",
+      "content": "灯芯燃烧后结成的花状余烬。"
+    }
+  ],
+  "background": "这首《忆秦娥》围绕春夜楼居与梦中江南展开，月影、杏花、漏声和残灯构成清冷幽静的环境。题目仅标“其四”，未提供组词全貌，无法据此确定具体写作时间、地点，也不宜将梦中江南落实为某次确定的行旅经历。",
+  "appreciation": "上片从“楼阴缺”的局部光影写起，移向栏杆、东厢，再展开为“一天风露”，空间由近而远。“杏花如雪”既见花色，也加深春夜的清寒。下片由视觉转入漏声，“咽”字使无情计时带上人的愁绪；罗帏、灯花又把视线收回室内。两处叠句延缓词调，使凝望与独处显得绵长。结尾忽由狭小帷帐转到“江南天阔”，梦境开阔而时间仅有“片时”，短梦与长夜相映，留下难以说尽的眷念。"
+}

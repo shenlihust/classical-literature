@@ -1,0 +1,66 @@
+{
+  "work_id": "REF-109f968ee9955157e926",
+  "version_id": "REF-109f968ee9955157e926:v1",
+  "title": "淮上喜会梁州故人",
+  "canonical_body_sha256": "ad0b9fa1606115e03fcfa0073eb85f55e10bc1917b61a892f1dbcee8b02fbc62",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "a058c9965a4351cf05642ed96f9c186ea4eb86f769d2be710bb5f53b2a2321f9",
+    "generated_at": "2026-10-25T09:37:12.668300+00:00",
+    "raw_result_sha256": "2fdd80c65f5e5dedffaf28a63d3a9b64c59e93d3be3018eff22cdc4a1a62b4c6",
+    "batch_run": "batch-00046-a058c9965a43-jkd0jpj1",
+    "original_sources": [
+      {
+        "title": "淮上喜会梁州故人·原文底本",
+        "url": "https://haitang.app/works/10561",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "我们曾一同客居江汉一带，每次相聚，总要喝醉了才回去。",
+    "自从像浮云般飘散离别，时光便如流水，一晃已经过去十年。",
+    "如今相见，欢笑中的情谊仍和从前一样，可两人的鬓发已经稀疏，夹杂着白发。",
+    "为何还要向北归去呢？且在这淮水之滨，一同面对秋日的山峦吧。"
+  ],
+  "annotations": [
+    {
+      "term": "江汉",
+      "content": "长江、汉水一带，指昔日客居之地。"
+    },
+    {
+      "term": "每",
+      "content": "每次、常常。"
+    },
+    {
+      "term": "浮云",
+      "content": "借飘浮不定的云写离别后各自漂泊。"
+    },
+    {
+      "term": "萧疏",
+      "content": "稀少疏落，此处形容鬓发。"
+    },
+    {
+      "term": "斑",
+      "content": "黑白相杂，指鬓发已经花白。"
+    },
+    {
+      "term": "何因",
+      "content": "为什么、因为什么。"
+    },
+    {
+      "term": "淮上",
+      "content": "淮水岸边。"
+    }
+  ],
+  "background": "题目交代诗人在淮水边与梁州旧友重逢，正文则追忆江汉客居时的饮酒相聚，以十年离别衬托眼前相见。诗由旧游写到衰颜，最后落在淮上秋山与去留之间。所给材料没有说明故人的姓名，也不足以确定此次相会的具体年月。",
+  "appreciation": "首联以“每醉还”写旧日交情，不作繁复叙事，便呈现相聚的亲密。颔联用浮云写人事飘散，用流水写十年消逝，把漫长离别压缩成两幅流动景象。重逢时“情如旧”紧接“鬓已斑”，友情的恒久与身体的变化形成全诗最动人的对照。结尾以问语生出挽留之意，再将人物置于秋山之前；喜会中因而含着迟暮与惜别，情绪温厚而不单一。"
+}

@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-05a6fba0574c867f0e11",
+  "version_id": "REF-05a6fba0574c867f0e11:v1",
+  "title": "西江月·梅",
+  "canonical_body_sha256": "769fe8bb9a0cae49e8b6fe6f550476fbec13b67ed6006cea45f8e4a5a345d7ca",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "261a2dfcea3d78338cd842412a7cbe2a5029b2c75177590dfe0eb72c35cd33d0",
+    "generated_at": "2026-10-25T09:24:43.466986+00:00",
+    "raw_result_sha256": "854618b117ea645c6ee81cbb557b44aa200639619eddd2315ff8c35f142a49a8",
+    "batch_run": "batch-00036-261a2dfcea3d-dtjvat68",
+    "original_sources": [
+      {
+        "title": "西江月·梅·原文底本",
+        "url": "https://haitang.app/works/10739",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "梅花有玉一般的骨格，哪里会怕瘴气迷雾？冰雪般洁净的肌肤，自然带着神仙的风姿。海上仙人不时派来探访花丛的使者，那是倒挂在枝间的绿色小鸟，宛如小小的凤凰。",
+    "它素净的面容，总嫌脂粉把自己弄脏；即使洗去妆饰，红唇般的花色也不会褪去。那高洁的情怀已经随着清晨的云彩远去，不再同梨花共入梦境。"
+  ],
+  "annotations": [
+    {
+      "term": "玉骨",
+      "content": "以玉比喻梅花清坚秀美的枝骨和品格。"
+    },
+    {
+      "term": "瘴雾",
+      "content": "湿热地区被古人认为可能致病的雾气。"
+    },
+    {
+      "term": "幺凤",
+      "content": "小凤凰，这里形容倒挂枝头的绿色小鸟。"
+    },
+    {
+      "term": "涴",
+      "content": "玷污、弄脏。"
+    },
+    {
+      "term": "唇红",
+      "content": "将梅花的红色部位比作美人的红唇。"
+    },
+    {
+      "term": "高情",
+      "content": "高洁超俗的情怀，此处兼写梅花的神韵。"
+    }
+  ],
+  "background": "这是一首咏梅词，以玉骨、冰肌、素面、红唇等描写，将梅花写成清雅的美人，又加入海仙、绿鸟、晓云等想象。瘴雾与芳丛构成特别的赏梅环境。具体作年、地点及是否另有寄托，不能单凭所给题目和正文确定。",
+  "appreciation": "上片以“玉骨”“冰肌”起笔，先立梅花清洁坚贞的形象；“那愁”与“自有”使这种美带着从容的自信。绿毛小鸟倒挂花间，又让仙境般的画面有了活泼细节。下片借美人洗妆写梅花不假修饰的天然颜色，“粉涴”尤其突出脂粉反成污染。末尾忽以“晓云空”转入飘逝之感，“不与梨花同梦”留下清冷余韵，使咏物由外形深入精神。"
+}

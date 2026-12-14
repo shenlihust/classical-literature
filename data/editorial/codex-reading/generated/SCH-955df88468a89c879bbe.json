@@ -1,0 +1,74 @@
+{
+  "work_id": "SCH-955df88468a89c879bbe",
+  "version_id": "SCH-955df88468a89c879bbe:v1",
+  "title": "声声慢·寻寻觅觅",
+  "canonical_body_sha256": "d1a0d5c730ffb8596ba03d5869aa6d01482ee0f10bce7bed2c9ec4b9ab3fc9be",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "5727fd5e785dd9682db5bcc8d695a2bd157d2f40b2f1177ea0023eb44a0c6225",
+    "generated_at": "2026-10-25T07:54:09.492100+00:00",
+    "raw_result_sha256": "63251b6d5cedffef635917ea2dea7d63e8b9336ef59d9ef48913eabf80433b1c",
+    "original_sources": [
+      {
+        "title": "声声慢·寻寻觅觅·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems_highschool.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "一遍遍地寻觅，四周却只有冷落与清静，心里满是凄凉、悲惨和忧伤。",
+    "天气刚有些暖意，又转为寒冷，这样的时候，最难调养身体、安顿自己。",
+    "喝下三两杯清淡的酒，怎么抵挡得住傍晚吹来的急风？",
+    "大雁飞过去了；我正伤心，偏偏又见到这仿佛从前就相识的雁儿。",
+    "地上到处都是密密丛丛的菊花。",
+    "花已经憔悴得厉害，如今还有谁有心思采摘呢？",
+    "守在窗前，独自一个人，怎样才能熬到天黑？",
+    "梧桐上又落着细雨，一直到黄昏，仍在一点一点、一滴一滴地响着。",
+    "这样的光景和心境，哪里是一个“愁”字能够说尽的！"
+  ],
+  "annotations": [
+    {
+      "term": "戚戚",
+      "content": "忧伤悲苦的样子，与前面的叠词共同加深凄凉之感。"
+    },
+    {
+      "term": "将息",
+      "content": "调养、休息，此处兼有安顿身心之意。"
+    },
+    {
+      "term": "敌",
+      "content": "抵挡，指借酒抵御急风带来的寒意。"
+    },
+    {
+      "term": "黄花",
+      "content": "菊花，点明词中的秋日景物。"
+    },
+    {
+      "term": "损",
+      "content": "表示程度很深，相当于“极了”。"
+    },
+    {
+      "term": "怎生",
+      "content": "怎样，如何。"
+    },
+    {
+      "term": "次第",
+      "content": "光景、情形，统指眼前景象与内心感受。"
+    },
+    {
+      "term": "了得",
+      "content": "能够说尽、概括得了。"
+    }
+  ],
+  "background": "《声声慢》是词牌名，本篇以秋日独处为主要场景，写饮酒、见雁、对菊、守窗与听雨，将日常所见所闻转为深重愁绪。“旧时相识”透露对往事的牵念，但具体所忆何人何事，以及确切写作年月，不能仅凭所给正文确定。",
+  "appreciation": "开篇七组叠词从“寻觅”的动作，推进到环境的冷清，再深入内心的悲苦，声音本身便显得徘徊难定。淡酒挡不住急风，过雁又牵动旧识之感，外物接连触发伤心。下文转向黄花与窗前独守，空间收拢，时间却因“怎生得黑”的等待而拉长。梧桐细雨的“点点滴滴”让黄昏有了难以摆脱的声响，也呼应起首叠字。结尾说一个“愁”字仍不足以概括，将此前累积的孤独推向语言难以尽述之处。"
+}

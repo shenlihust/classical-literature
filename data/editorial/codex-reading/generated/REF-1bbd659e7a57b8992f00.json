@@ -1,0 +1,66 @@
+{
+  "work_id": "REF-1bbd659e7a57b8992f00",
+  "version_id": "REF-1bbd659e7a57b8992f00:v1",
+  "title": "和董传留别",
+  "canonical_body_sha256": "8ad5646bd541f43602a97dadb5fbf88b9f3f4c28da1e6ebd5d1e528ef006200d",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "c9c9135bfd8b6a9b085c94ad215b7f4406a9a051a0600972510e91acd1060bd1",
+    "generated_at": "2026-10-25T09:51:48.637394+00:00",
+    "raw_result_sha256": "0fd0fcc6f86be97ea62dd920bb7e0a8bd372701af8286f221c82456433fb6079",
+    "batch_run": "batch-00056-c9c9135bfd8b-igmcndjf",
+    "original_sources": [
+      {
+        "title": "和董传留别·原文底本",
+        "url": "https://haitang.app/works/627797",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "你身穿粗丝织物和粗布衣裳度日，胸中充满诗书学问，气度自然光彩焕发。",
+    "你不愿总陪着贫老的儒生煮瓠叶充饥，勉力随着应试的士子，踏上槐花开放时的赴考之路。",
+    "如今钱袋空空，置办不起骑着寻春的马；日后及第时，想必会看得眼花缭乱，迎面尽是前来挑选女婿的车子。",
+    "得意之时，你还可以向世人夸耀：新下的黄纸诏书墨迹未干，上面的黑字像乌鸦一样醒目。"
+  ],
+  "annotations": [
+    {
+      "term": "粗缯大布",
+      "content": "粗制丝织物与粗布，代指朴素寒俭的衣着。"
+    },
+    {
+      "term": "气自华",
+      "content": "气度自然显得光彩俊雅。"
+    },
+    {
+      "term": "烹瓠叶",
+      "content": "煮瓠瓜叶作食物，写生活贫寒。"
+    },
+    {
+      "term": "踏槐花",
+      "content": "槐花开放的时节与士子赴考相联系，这里指参加科举。"
+    },
+    {
+      "term": "不办",
+      "content": "无力置办。"
+    },
+    {
+      "term": "择婿车",
+      "content": "富贵人家为从新科及第者中择婿而来的车子。"
+    },
+    {
+      "term": "诏黄",
+      "content": "用黄纸书写的诏书，这里指传达录取、授官喜讯的文书。"
+    }
+  ],
+  "background": "题目说明这是苏轼与董传唱和、临别相赠的诗。诗中写董传衣着粗朴而富有学问，又围绕应举、及第及受人青睐展开祝愿。具体作年、离别地点与董传当时的应试进程，不能仅凭所给正文完全确定。",
+  "appreciation": "首联以粗陋衣着衬托内在学养，“裹”写外表，“腹有”写内里，赞许的重心由物质贫困转向精神丰足。中间两联从烹瓠叶的寒俭写到赴考，再由囊空无马想象择婿车纷至，现实与未来交错，形成亲切的戏谑。结尾进一步设想黄诏新颁的得意情景，把临别祝愿写得鲜明有声色。全诗既肯定朋友的才学，也以幽默口吻鼓励他摆脱困顿。"
+}

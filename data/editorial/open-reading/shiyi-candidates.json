@@ -1,0 +1,2380 @@
+{
+  "works": [
+    {
+      "work_id": "SCH-5e9d811ef8fff1e414bb",
+      "version_id": "SCH-5e9d811ef8fff1e414bb:v1",
+      "title": "早发白帝城",
+      "canonical_body_sha256": "7977f5d80da04321ba208bf68bde53557752e51426a83941948e32d9ef6fc714",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "seed-tang-76fddedec15fe5992d27",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "朝辞",
+          "content": "清晨告别、出发。"
+        },
+        {
+          "term": "还",
+          "content": "返回；这里指到达江陵一带。"
+        },
+        {
+          "term": "啼不住",
+          "content": "猿声连续不断，也衬托舟行迅速。"
+        }
+      ],
+      "background": "乾元二年，李白在流放途中遇赦，由白帝城顺江东下。诗不直接写获释的喜悦，而用一日千里、猿声未歇和轻舟过山表现心境。",
+      "appreciation": "清晨离开白帝城，顺流疾下江陵，轻快旅程映出解脱后的喜悦。\n\n后两句把速度从数字“一日还”转化为连续可感的猿声和飞逝群山。\n\n“彩云间”写高，“万重山”写多；轻舟在高低远近之间飞驰，节奏本身就是情绪。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "李白",
+      "canonical_text": "朝辞白帝彩云间，千里江陵一日还。\n两岸猿声啼不住，轻舟已过万重山。"
+    },
+    {
+      "work_id": "SCH-02c14e171535ff173021",
+      "version_id": "SCH-02c14e171535ff173021:v1",
+      "title": "黄鹤楼 / 登黄鹤楼",
+      "canonical_body_sha256": "ba06e18b4eccbb4ffc0b969c6cbfbd8fa8b6720fb8c20755622048ea2bbe5981",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "seed-tang-6488ba5f2ae3d0cc8e9d",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "昔人",
+          "content": "传说中乘黄鹤离去的仙人。"
+        },
+        {
+          "term": "悠悠",
+          "content": "久远、飘荡不尽，此处兼有时间绵长之感。"
+        },
+        {
+          "term": "历历",
+          "content": "清楚分明的样子。"
+        },
+        {
+          "term": "乡关",
+          "content": "故乡、家乡所在之处。"
+        }
+      ],
+      "background": "崔颢登临黄鹤楼，从仙人乘鹤的传说写起。古迹带来时间流逝之感，眼前汉阳树与鹦鹉洲又把诗拉回现实，最终落在日暮乡愁。",
+      "appreciation": "登楼怀古，看清眼前江洲，却在黄昏烟波中找不到故乡方向。\n\n第三联由传说和千年白云转到清晰实景，尾联再由景物转为乡关之问。\n\n前半反复“黄鹤”“空”，形成回环；后半用“历历”“萋萋”加深空间层次。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "崔颢",
+      "canonical_text": "昔人已乘黄鹤去，此地空余黄鹤楼。\n黄鹤一去不复返，白云千载空悠悠。\n晴川历历汉阳树，芳草萋萋鹦鹉洲。\n日暮乡关何处是？\n烟波江上使人愁。"
+    },
+    {
+      "work_id": "SCH-0f00a0aaf101e5dd8feb",
+      "version_id": "SCH-0f00a0aaf101e5dd8feb:v1",
+      "title": "次北固山下",
+      "canonical_body_sha256": "7085fb8c0c6bec1e4b19475645358d0a514213f48d96f08b75efb2c00c26e9b7",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "seed-tang-06b251d27531ee75e12f",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "风正",
+          "content": "风向正合航行，风力平顺。"
+        },
+        {
+          "term": "生残夜",
+          "content": "夜色尚未完全退尽，太阳已经升起。"
+        },
+        {
+          "term": "归雁",
+          "content": "北归的大雁，古人常借雁传书寄意。"
+        }
+      ],
+      "background": "王湾舟行江南，停泊北固山下。诗把平潮、顺风、残夜与早春组织成连续的旅途感受，最后由新年将至转回寄信故乡。",
+      "appreciation": "江上行舟迎来新日与新春，旅人却仍惦记家书如何到达洛阳。\n\n“海日”“江春”把时间推向新生，尾联却以归雁把开阔景象收回乡思。\n\n“生残夜”“入旧年”让新旧时间重叠，是全诗最有张力的对偶。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "王湾",
+      "canonical_text": "客路青山外，行舟绿水前。\n潮平两岸阔，风正一帆悬。\n海日生残夜，江春入旧年。\n乡书何处达？\n归雁洛阳边。"
+    },
+    {
+      "work_id": "SCH-079a851b8a08a30bd43f",
+      "version_id": "SCH-079a851b8a08a30bd43f:v1",
+      "title": "滁州西涧",
+      "canonical_body_sha256": "50592b9ceb0bda7545b4babd86e1b02d964662b34892e85c65d767b2d04aeb97",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "seed-tang-e6331f3557562eca2951",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "独怜",
+          "content": "唯独喜爱、格外怜爱。"
+        },
+        {
+          "term": "深树",
+          "content": "树木茂密的深处，黄鹂声从中传来。"
+        },
+        {
+          "term": "野渡",
+          "content": "郊野的渡口，与前文春潮相连。"
+        },
+        {
+          "term": "舟自横",
+          "content": "无人操持的小船随水横斜，显得自在而寂静。"
+        }
+      ],
+      "background": "韦应物任滁州刺史时游西涧所见。幽草、黄鹂、急雨、春潮和无人横舟组成一幅从清幽到骤急、最终归于自在的画面。",
+      "appreciation": "诗人偏爱涧边幽草；傍晚雨急潮涨，空渡口只有一叶舟自在横着。\n\n第一句声音清丽，第二句风雨陡急；“无人”又让急景突然安静下来。\n\n“独怜”只轻点个人态度，末句不下判断；是否寄托身世可讨论，不必定为唯一寓意。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "韦应物",
+      "canonical_text": "独怜幽草涧边生，上有黄鹂深树鸣。\n春潮带雨晚来急，野渡无人舟自横。"
+    },
+    {
+      "work_id": "SCH-8a436c3066aa6269d0ed",
+      "version_id": "SCH-8a436c3066aa6269d0ed:v1",
+      "title": "夜雨寄北",
+      "canonical_body_sha256": "984a8511395aeaeaef8b4f7a46ffafe2673c522c7f0fc9b24690a59fc8353180",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "seed-tang-bc3d89f6bba6dcba9eac",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "涨秋池",
+          "content": "秋雨使池水上涨，也表现雨势与羁留感。"
+        },
+        {
+          "term": "何当",
+          "content": "什么时候才能，含盼望重聚的语气。"
+        },
+        {
+          "term": "却话",
+          "content": "回过头来再谈起。"
+        }
+      ],
+      "background": "李商隐滞留巴山时写给北方亲友，早期题名与受赠者说法不一。眼前是无法确定的归期和不断上涨的秋池，想象中却已经回到西窗共话。",
+      "appreciation": "夜雨阻隔归程，诗人预想重逢后再谈今日夜雨，以未来安慰现在。\n\n第一句困在“未有期”的现实，第二句用“何当”跳到未来重逢。\n\n“巴山夜雨”前后重现，第一次是孤独现场，第二次已成为共同回忆。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "李商隐",
+      "canonical_text": "君问归期未有期，巴山夜雨涨秋池。\n何当共剪西窗烛，却话巴山夜雨时。"
+    },
+    {
+      "work_id": "SCH-31f5f14f3105de83265f",
+      "version_id": "SCH-31f5f14f3105de83265f:v1",
+      "title": "无题·相见时难别亦难",
+      "canonical_body_sha256": "b03a6c230f4c272f7ec713e301d6dc240ab08d30c2394e816110b20a8014b5b4",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "seed-tang-0dd7cac1c6fe7e07d44c",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "东风无力",
+          "content": "暮春东风衰弱，百花凋残，也映照离别处境。"
+        },
+        {
+          "term": "丝",
+          "content": "与“思”谐音，使蚕丝兼有相思意味。"
+        },
+        {
+          "term": "云鬓改",
+          "content": "鬓发因忧愁而改变，可理解为憔悴或变白。"
+        },
+        {
+          "term": "青鸟",
+          "content": "神话中为西王母传信的鸟，诗中借指信使。"
+        }
+      ],
+      "background": "李商隐多首“无题”诗不明说具体人事，本篇围绕相见艰难、离别痛苦与相思不尽展开。末联借蓬山、青鸟神话想象传递消息。",
+      "appreciation": "相聚与离别都艰难，双方在耗尽自身的思念中盼望有信使往来。\n\n中间两联分别想象自己与对方的相思状态，末联才由自伤转为寻找沟通的希望。\n\n春蚕与蜡炬构成两组持续消耗的比喻；典故让现实阻隔带上遥远神话色彩。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "李商隐",
+      "canonical_text": "相见时难别亦难，东风无力百花残。\n春蚕到死丝方尽，蜡炬成灰泪始干。\n晓镜但愁云鬓改，夜吟应觉月光寒。\n蓬山此去无多路，青鸟殷勤为探看。"
+    },
+    {
+      "work_id": "SCH-2154c15c8cfa5130a206",
+      "version_id": "SCH-2154c15c8cfa5130a206:v1",
+      "title": "登幽州台歌",
+      "canonical_body_sha256": "ba3a42a7c96bb06423843af99ee72075e17b00522a4bc139ea1bc0fc782d26a7",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "tang-c244a5b4-0ed0-48fe-8694-95309acac184",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "古人",
+          "content": "常联系燕昭王等礼贤下士的前代人物。"
+        },
+        {
+          "term": "来者",
+          "content": "后世可能理解、赏识自己的人。"
+        },
+        {
+          "term": "怆然",
+          "content": "悲伤感慨的样子，承接独立天地间的孤独。"
+        },
+        {
+          "term": "涕",
+          "content": "眼泪；“涕下”即因感慨而落泪。"
+        }
+      ],
+      "background": "幽州台关联燕昭王招贤的历史故事。陈子昂登台远望，想到前代知贤之主不可见、后世知己也未出现，个人失意被放进无边时间。",
+      "appreciation": "诗人在古台上前后寻找知己而不得，面对悠悠天地独自落泪。\n\n前两句向历史前后追问，后两句突然转为天地尺度和当下孤身。\n\n句式从整齐短句扩展到“念天地之悠悠”，节奏的拉长本身表现宇宙苍茫。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "陈子昂",
+      "canonical_text": "前不见古人，后不见来者。\n念天地之悠悠，独怆然而涕下。"
+    },
+    {
+      "work_id": "SCH-ed77c433ceafda73e957",
+      "version_id": "SCH-ed77c433ceafda73e957:v1",
+      "title": "出塞二首·其一",
+      "canonical_body_sha256": "65e84c18568a12e8e02dbfbd43fc2d0e1dbae867add42ee43c2cd749a685ad09",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "tang-2d0385e7-0c72-423f-a538-f66acc9d4c46",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "秦时明月汉时关",
+          "content": "概括秦汉以来一直存在的明月、边关与征战。"
+        },
+        {
+          "term": "龙城飞将",
+          "content": "通常联系汉代名将卫青、李广，具体所指有不同解释。"
+        },
+        {
+          "term": "胡马",
+          "content": "古诗中对北方入侵骑兵的称呼。"
+        },
+        {
+          "term": "阴山",
+          "content": "北方重要山脉，诗中代表边防要地。"
+        }
+      ],
+      "background": "王昌龄借长久不变的边关明月，把眼前战争与秦汉以来的征戍历史连在一起。后句呼唤善守边塞的将领，表达止战安边的愿望。",
+      "appreciation": "边关征战延续千年，诗人盼望良将守住阴山，让士卒不再久征不归。\n\n前句写历史沉重与人未还，后句以“但使”提出改变现实的愿望。\n\n“秦时明月汉时关”是互文式概括，不是把月与关机械分属两个朝代。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "王昌龄",
+      "canonical_text": "秦时明月汉时关，万里长征人未还。\n但使龙城飞将在，不教胡马度阴山。"
+    },
+    {
+      "work_id": "SCH-8825feecc0d052c983ab",
+      "version_id": "SCH-8825feecc0d052c983ab:v1",
+      "title": "锦瑟",
+      "canonical_body_sha256": "a8ad89a59d299cf6164b93a15ebe1d99fe95682072d6f84d8a2cd3052ef19d7a",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "tang-e0eb3016-9288-4dc0-9257-3de36e5ad73c",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "无端",
+          "content": "无缘无故、没来由地；也带有触物伤情的突然。"
+        },
+        {
+          "term": "华年",
+          "content": "美好的年华、青春岁月。"
+        },
+        {
+          "term": "望帝",
+          "content": "传说中的蜀王杜宇，死后化为杜鹃，啼声常寄哀怨。"
+        }
+      ],
+      "background": "《锦瑟》以乐器起兴，连续使用庄周梦蝶、望帝杜鹃、沧海珠泪、蓝田玉烟等意象。诗所追忆的具体人事历来有多种解释，精读时不宜只锁定爱情或悼亡一种。",
+      "appreciation": "锦瑟声触发对华年的追忆，往事美丽、哀伤又难以确指，回望时只剩惘然。\n\n前三联不断铺展象征性画面，尾联忽然收回“此情”和“当时”，但仍不解释具体事件。\n\n四组典故不是谜底清单，而共同制造梦、怨、泪、烟的朦胧质感。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "李商隐",
+      "canonical_text": "锦瑟无端五十弦，一弦一柱思华年。\n庄生晓梦迷蝴蝶，望帝春心托杜鹃。\n沧海月明珠有泪，蓝田日暖玉生烟。\n此情可待成追忆，只是当时已惘然。"
+    },
+    {
+      "work_id": "REF-1c68f494c1b5c371a7bc",
+      "version_id": "REF-1c68f494c1b5c371a7bc:v1",
+      "title": "登乐游原",
+      "canonical_body_sha256": "a05fa7632f26017cd2c1b5489d05489cbd847e5d49fb0c9bb5c8a547f3ca9b9d",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "tang-d7c6d072-6e84-482e-856a-5a4c21226a3c",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "向晚",
+          "content": "接近傍晚，点明登临时的暮色。"
+        },
+        {
+          "term": "意不适",
+          "content": "心情不舒畅，因而驱车登高排遣。"
+        },
+        {
+          "term": "古原",
+          "content": "指长安城南的乐游原。"
+        }
+      ],
+      "background": "诗人傍晚心绪不佳，驱车登长安乐游原。高处夕阳开阔明丽，却正因为接近黄昏而显出短暂。",
+      "appreciation": "登高看见无限美好的夕阳，也同时意识到它即将消失。\n\n第一句从心情不适出发，第二句先赞叹“无限好”，再由“只是”转入惋惜。\n\n美与消逝被压在同一句中，后半不是否定夕阳，而让赞美更有时间重量。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "李商隐",
+      "canonical_text": "向晚意不适，驱车登古原。\n夕阳无限好，只是近黄昏。"
+    },
+    {
+      "work_id": "SCH-1c95ef21afe7c3f15057",
+      "version_id": "SCH-1c95ef21afe7c3f15057:v1",
+      "title": "贾生",
+      "canonical_body_sha256": "7f1eb6143cb7e9f1a70f142638bd10a2c02ce745678a6d0aacab2388f77a2560",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "tang-02456f60-6ab5-4de8-b9ed-f7519818f0ca",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "宣室",
+          "content": "汉代未央宫中的殿名。"
+        },
+        {
+          "term": "逐臣",
+          "content": "被贬逐的臣子，这里指贾谊。"
+        },
+        {
+          "term": "前席",
+          "content": "在坐席上向前移动，表示专注倾听。"
+        },
+        {
+          "term": "苍生",
+          "content": "百姓、民众；这里反衬统治者求仙问鬼。"
+        }
+      ],
+      "background": "汉文帝曾在宣室召见被贬的贾谊，却主要询问鬼神。李商隐借这段史事反转“求贤”表象，讽刺统治者不能把人才用于苍生实务。",
+      "appreciation": "皇帝仿佛礼贤下士，深夜倾身问策，最后问的却是鬼神而非百姓。\n\n“可怜”开启反转；“虚前席”揭示礼遇动作看似郑重却落空。\n\n前句先把求贤写足，后句才揭答案，讽刺因此不是直斥而是结构性的。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "李商隐",
+      "canonical_text": "宣室求贤访逐臣，贾生才调更无伦。\n可怜夜半虚前席，不问苍生问鬼神。"
+    },
+    {
+      "work_id": "SCH-54ce6c115ddf7f0e5c3a",
+      "version_id": "SCH-54ce6c115ddf7f0e5c3a:v1",
+      "title": "泊秦淮",
+      "canonical_body_sha256": "4267313fdea72e017455f4438bf0d09b31f90e08d4d007b544b6eeaf795b2834",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "tang-8de30193-fba7-4aef-9ff9-c3726a22104d",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "秦淮",
+          "content": "流经南京的秦淮河，六朝以来歌楼酒肆集中。"
+        },
+        {
+          "term": "商女",
+          "content": "以歌唱侍宴的歌女。"
+        },
+        {
+          "term": "后庭花",
+          "content": "陈后主《玉树后庭花》，后世常视为亡国之音。"
+        }
+      ],
+      "background": "杜牧夜泊秦淮，烟月笼罩的水岸与酒家歌声相接。诗借亡陈旧曲《玉树后庭花》，把眼前宴乐与晚唐的历史忧患叠在一起。",
+      "appreciation": "秦淮夜景看似迷人，隔江歌声却让诗人想到亡国旧事仍被当作宴乐。\n\n第一句是朦胧水夜，第二句由“后庭花”突然把美景转成历史批评。\n\n“烟笼”“月笼”写景工整；真正被批评的不只歌女，也包括点唱和沉迷宴乐的人。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "杜牧",
+      "canonical_text": "烟笼寒水月笼沙，夜泊秦淮近酒家。\n商女不知亡国恨，隔江犹唱《后庭花》。"
+    },
+    {
+      "work_id": "SCH-d2d4b7abdb1ce1d2c1b2",
+      "version_id": "SCH-d2d4b7abdb1ce1d2c1b2:v1",
+      "title": "凉州词二首·其一",
+      "canonical_body_sha256": "61355c9c9e013e18a8d6eb3b8cb175ca63a0ceb7dafbfb2e4bbf607afd83247a",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "tang-0445f296-5816-4ab9-a617-7d8ed29088ea",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "夜光杯",
+          "content": "传说能映光的精美酒杯，诗中突出边地宴饮的华丽。"
+        },
+        {
+          "term": "马上催",
+          "content": "琵琶声催促将士上马出发，也可理解为马上演奏助兴。"
+        },
+        {
+          "term": "沙场",
+          "content": "战场，点出饮酒之后仍要奔赴的去处。"
+        }
+      ],
+      "background": "边塞军中酒宴刚要开始，琵琶已催人上马。诗把华美酒杯、急促军乐和沙场生死并置，豪迈中始终带着战争的残酷。",
+      "appreciation": "将士纵酒出征，笑说即使醉卧沙场也不必见怪，因为征战本就少有人归。\n\n前句宴饮热烈，末尾“几人回”突然把豪情压到生死事实。\n\n语气像席间快语，不写恐惧，却用反问让豪迈和悲凉同时成立。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "王翰",
+      "canonical_text": "葡萄美酒夜光杯，欲饮琵琶马上催。\n醉卧沙场君莫笑，古来征战几人回？"
+    },
+    {
+      "work_id": "SCH-ed6a14c0a346cfdc995d",
+      "version_id": "SCH-ed6a14c0a346cfdc995d:v1",
+      "title": "寻隐者不遇",
+      "canonical_body_sha256": "a6ab903e88a6fe05c2f0491e911c9ce93df6375e706ed0cf59b84da4c849a932",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "tang-4f6575cc-12cc-4986-8bfc-5cedac7bb68f",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "言",
+          "content": "这里是“童子说”的意思。"
+        },
+        {
+          "term": "师",
+          "content": "童子的师父，即诗人前来寻访的隐者。"
+        },
+        {
+          "term": "云深",
+          "content": "山中云雾深密，既遮住道路，也增添隐逸意味。"
+        }
+      ],
+      "background": "诗用问答省略寻访者的话，只留下童子不断缩小范围又最终无法指明的回答。隐者仿佛就在山中，却被云深遮蔽。",
+      "appreciation": "访隐者只遇童子：知道他在山中采药，却不知道云深处的确切位置。\n\n“只在此山中”带来希望，“云深不知处”立即把希望化为不可抵达。\n\n三次回答层层推进，省略问句让二十字内同时存在两个人的对话。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "贾岛",
+      "canonical_text": "松下问童子，言师采药去。\n只在此山中，云深不知处。"
+    },
+    {
+      "work_id": "SCH-43ded3eeb4fc72fc07ef",
+      "version_id": "SCH-43ded3eeb4fc72fc07ef:v1",
+      "title": "月夜",
+      "canonical_body_sha256": "76fdd8771060e066b17c9958d87ee18df074621ea53c0622deae834c9792079d",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "tang-59c7eaa9-3c05-4857-8cff-10376706ccb9",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "鄜州",
+          "content": "唐代州名，在今陕西富县一带，杜甫家人当时寄居于此。"
+        },
+        {
+          "term": "未解",
+          "content": "还不懂得，写儿童天真而无机心。"
+        },
+        {
+          "term": "云鬟",
+          "content": "女子浓密如云的发髻。"
+        },
+        {
+          "term": "虚幌",
+          "content": "薄而透明的帷帐。"
+        }
+      ],
+      "background": "安史之乱中，杜甫困在长安，妻儿寄居鄜州。诗不从自己望月写起，而想象妻子独看月亮，再想象孩子尚不懂母亲为何思念长安。",
+      "appreciation": "诗人借妻子的视角写两地同月，盼望一家重聚时月光同时照干泪痕。\n\n前三联不断设身处地想象妻儿，尾联才出现“何时”，把遥想转为团聚愿望。\n\n本应是自己思家，却先写“闺中只独看”，视角倒置让牵挂更深。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "杜甫",
+      "canonical_text": "今夜鄜州月，闺中只独看。\n遥怜小儿女，未解忆长安。\n香雾云鬟湿，清辉玉臂寒。\n何时倚虚幌，双照泪痕干。"
+    },
+    {
+      "work_id": "SCH-c3701d5f8b6d0cccfdcb",
+      "version_id": "SCH-c3701d5f8b6d0cccfdcb:v1",
+      "title": "登岳阳楼",
+      "canonical_body_sha256": "7594c29a425b15befefa0654d42b6f1ebca1967d16710ae257c2fc25a4d2600f",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "tang-5d05fef6-e4aa-48e5-917d-c29d0e6d6b33",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "坼",
+          "content": "分裂、划开；洞庭湖仿佛把吴楚大地分在东南两边。"
+        },
+        {
+          "term": "乾坤",
+          "content": "天地，此处把洞庭湖面扩展到广阔世界。"
+        },
+        {
+          "term": "无一字",
+          "content": "没有收到一点亲友音信。"
+        },
+        {
+          "term": "涕泗",
+          "content": "眼泪和鼻涕，形容悲泣。"
+        }
+      ],
+      "background": "杜甫晚年漂泊到岳阳，终于登上久闻的岳阳楼。洞庭湖的壮阔并未冲淡现实：亲友无信、老病孤舟，北方战事仍让他落泪。",
+      "appreciation": "登楼见洞庭吞吐天地，诗人的孤老身世与国家战乱也同时涌来。\n\n前两联从个人“昔闻今上”推到天地，第三联骤然收回无信、老病和孤舟。\n\n“吴楚坼”“乾坤浮”极写湖势；越是宏阔，后面的孤舟越显渺小。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "杜甫",
+      "canonical_text": "昔闻洞庭水，今上岳阳楼。\n吴楚东南坼，乾坤日夜浮。\n亲朋无一字，老病有孤舟。\n戎马关山北，凭轩涕泗流。"
+    },
+    {
+      "work_id": "SCH-5302bbaa4ab7e6e16728",
+      "version_id": "SCH-5302bbaa4ab7e6e16728:v1",
+      "title": "寒食",
+      "canonical_body_sha256": "4924233e504a26bceba582c8f33c6515bdbaae726ee758de88fcdebce7b92a50",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "tang-77ac62ee-6396-4ac0-a3ab-cb84ba2e5cd0",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "寒食",
+          "content": "清明前后的传统节日，旧俗禁火、食冷食。"
+        },
+        {
+          "term": "御柳",
+          "content": "宫苑中的柳树，借宫中景物点明都城。"
+        },
+        {
+          "term": "传蜡烛",
+          "content": "宫中把新火通过蜡烛传赐近臣。"
+        },
+        {
+          "term": "五侯",
+          "content": "泛指受宠的权贵近臣。"
+        }
+      ],
+      "background": "寒食节禁火，宫中却在日暮传赐新火，烛烟进入权贵之家。诗表面写长安春景和宫廷习俗，末句也留下对特权的含蓄观照。",
+      "appreciation": "寒食春城飞花遍地，禁火日暮，宫中赐烛的轻烟却先进入权贵之家。\n\n第一句是全城春景，第二句由公共节令转到宫廷与“五侯”的特殊待遇。\n\n“无处不”扩大春城范围，“散入五侯家”则精准缩到权贵门第，空间变化暗含意味。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "韩翃",
+      "canonical_text": "春城无处不飞花，寒食东风御柳斜。\n日暮汉宫传蜡烛，轻烟散入五侯家。"
+    },
+    {
+      "work_id": "SCH-907852c0dc405009d864",
+      "version_id": "SCH-907852c0dc405009d864:v1",
+      "title": "逢入京使",
+      "canonical_body_sha256": "4cfe4f9c2f3a11a01d42030a662f1ce64b9b50198c255e21c6c193c148816e33",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "tang-07238ad9-c348-43d4-b1d7-25d89369286d",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "故园",
+          "content": "故乡家园，这里指长安一带的家。"
+        },
+        {
+          "term": "龙钟",
+          "content": "沾湿、淋漓的样子，此处形容泪湿衣袖。"
+        },
+        {
+          "term": "凭君",
+          "content": "烦请您、托您，是诗人对入京使者的请求。"
+        }
+      ],
+      "background": "岑参赴西域途中偶遇返京使者。思乡泪尚未干，偏偏马上相逢又没有纸笔，只能托一句口信报平安。",
+      "appreciation": "远行者回望故园泪湿双袖，偶遇入京人，只能托他带回一句平安。\n\n第一句把乡路写得漫长，第二句突然落到“无纸笔”的即时窘境。\n\n不写正式书信，只保留“传语报平安”，口语化结尾让军旅相逢更真实。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "岑参",
+      "canonical_text": "故园东望路漫漫，双袖龙钟泪不干。\n马上相逢无纸笔，凭君传语报平安。"
+    },
+    {
+      "work_id": "REF-e6aaec1ab0267e3161f1",
+      "version_id": "REF-e6aaec1ab0267e3161f1:v1",
+      "title": "乌衣巷",
+      "canonical_body_sha256": "93bb29946d294c3c4a4d06305b19e233b7f213962ed40e77e8e2381d203d6b49",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "tang-4fa92777-9bd6-45ca-9272-bac30459cf5e",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "朱雀桥",
+          "content": "六朝建康城南的旧桥名。"
+        },
+        {
+          "term": "乌衣巷",
+          "content": "金陵古巷，东晋王、谢等士族曾聚居于此。"
+        },
+        {
+          "term": "王谢",
+          "content": "东晋王导、谢安两大豪门家族的合称。"
+        }
+      ],
+      "background": "乌衣巷曾是东晋王、谢豪门聚居之地。刘禹锡只写野草、夕阳和飞燕，昔日门第兴盛与今日寻常人家便在同一地点形成对照。",
+      "appreciation": "旧日豪门所在已经衰落，堂前燕子飞入普通百姓家，见证人事变迁。\n\n第一句先给荒凉旧址，第二句借燕子跨越“旧时”与“寻常”的时间反差。\n\n燕子未必真是旧燕；诗借它的年年归来连接历史，避免直接议论兴亡。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "刘禹锡",
+      "canonical_text": "朱雀桥边野草花，乌衣巷口夕阳斜。\n旧时王谢堂前燕，飞入寻常百姓家。"
+    },
+    {
+      "work_id": "SCH-99d67890e335566a6e36",
+      "version_id": "SCH-99d67890e335566a6e36:v1",
+      "title": "浣溪沙·一曲新词酒一杯",
+      "canonical_body_sha256": "614440fb58723b587d319819f51815f97e5c5963d8ebeb8308d63a7d00dfffd6",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "seed-song-5797e86153b7dd132240",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "旧亭台",
+          "content": "去年曾来过的亭台，景物相同而时间已变。"
+        },
+        {
+          "term": "无可奈何",
+          "content": "没有办法挽回，写惜春却不能留春。"
+        },
+        {
+          "term": "香径",
+          "content": "落花飘香的小路。"
+        },
+        {
+          "term": "独徘徊",
+          "content": "独自在小园来回行走，承接对时光的沉思。"
+        }
+      ],
+      "background": "晏殊在旧亭台听新词、饮酒，眼前景物与去年相同，时间却已经流逝。花落与燕归一去一来，构成对无常和循环的双重感受。",
+      "appreciation": "旧地听新曲，面对夕阳花落与燕归，诗人在熟悉景物中感到时间不可追回。\n\n上片直接追问夕阳何时回，下片先承认花落无奈，又从燕归中看见似曾相识。\n\n“无可奈何”与“似曾相识”对偶，一失一得却都不能真正留住时间。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "晏殊",
+      "canonical_text": "一曲新词酒一杯，去年天气旧亭台。\n夕阳西下几时回？\n无可奈何花落去，似曾相识燕归来。\n小园香径独徘徊。"
+    },
+    {
+      "work_id": "SCH-5953432cfe9755e2e493",
+      "version_id": "SCH-5953432cfe9755e2e493:v1",
+      "title": "江城子·密州出猎",
+      "canonical_body_sha256": "11b182a2afbb404cba1b06063012802f4e74aa3f7c79e2f547c6c57dc8c92462",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "seed-song-cc4bcda6ffa2af83fe17",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "左牵黄，右擎苍",
+          "content": "左手牵黄犬，右臂托苍鹰。"
+        },
+        {
+          "term": "孙郎",
+          "content": "指孙权，史载他曾亲自射虎。"
+        },
+        {
+          "term": "遣冯唐",
+          "content": "用汉文帝派冯唐赦免并起用魏尚的故事，表达盼望获用。"
+        },
+        {
+          "term": "天狼",
+          "content": "星名，古代常借指西北方向的敌对势力。"
+        }
+      ],
+      "background": "苏轼任密州知州时出城打猎。上片写倾城随行的壮观场面，下片由酒后豪情转入希望被朝廷重新任用、建功西北的政治愿望。",
+      "appreciation": "一次出猎唤起少年豪气，词人借弯弓射猎表达报国与重新获用的愿望。\n\n“酒酣胸胆尚开张”从外部围猎转入内心抱负，“何日遣冯唐”点明期待召用。\n\n孙权射虎、冯唐持节、天狼星三个典故逐步把狩猎提升为政治想象。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "苏轼",
+      "canonical_text": "老夫聊发少年狂，左牵黄，右擎苍，锦帽貂裘，千骑卷平冈。\n为报倾城随太守，亲射虎，看孙郎。\n酒酣胸胆尚开张，鬓微霜，又何妨！\n持节云中，何日遣冯唐？\n会挽雕弓如满月，西北望，射天狼。"
+    },
+    {
+      "work_id": "SCH-574f09a598c44e2f74d6",
+      "version_id": "SCH-574f09a598c44e2f74d6:v1",
+      "title": "永遇乐·京口北固亭怀古",
+      "canonical_body_sha256": "361f0d0f0c326b34681d8a1bd72860e697a7393b8df999f631a222e155b68157",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "seed-song-bd14ba3ee7a91448af35",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "孙仲谋",
+          "content": "孙权，字仲谋，曾以京口为经营江东的重要基地。"
+        },
+        {
+          "term": "寄奴",
+          "content": "南朝宋武帝刘裕的小名，他早年居京口。"
+        },
+        {
+          "term": "元嘉草草",
+          "content": "刘义隆元嘉年间草率北伐，结果败退。"
+        },
+        {
+          "term": "廉颇老矣",
+          "content": "战国老将廉颇仍想报国的故事，词人借来自问是否还能被任用。"
+        }
+      ],
+      "background": "辛弃疾晚年登京口北固亭怀古，南宋正酝酿北伐。词以孙权、刘裕的功业鼓舞现实，又以刘义隆草率北伐失败示警，最后借廉颇自问尚能否被用。",
+      "appreciation": "登临旧地追怀英雄，既盼北伐复土，也警告轻率用兵，并表达老而思用。\n\n上片连写孙权、刘裕的雄姿，下片“元嘉草草”转为失败教训，结尾再落到自身。\n\n典故不是炫学：每个历史人物分别承担怀念、激励、警告和自况的功能。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "辛弃疾",
+      "canonical_text": "千古江山，英雄无觅，孙仲谋处。\n舞榭歌台，风流总被雨打风吹去。\n斜阳草树，寻常巷陌，人道寄奴曾住。\n想当年，金戈铁马，气吞万里如虎。\n元嘉草草，封狼居胥，赢得仓皇北顾。\n四十三年，望中犹记，烽火扬州路。\n可堪回首，佛狸祠下，一片神鸦社鼓。\n凭谁问，廉颇老矣，尚能饭否？"
+    },
+    {
+      "work_id": "REF-7573b505b4f7f9ea1b24",
+      "version_id": "REF-7573b505b4f7f9ea1b24:v1",
+      "title": "破阵子",
+      "canonical_body_sha256": "1f3dc5d6c46852a30f48f091f01fe65ace553f8a90aa650565a4cefc1ffd8c00",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "song-bf5625ab66d086c6ae25",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "新社",
+          "content": "春社，新年祭祀土地神的日子。"
+        },
+        {
+          "term": "逢迎",
+          "content": "相逢、迎面遇见，并非现代奉承义。"
+        },
+        {
+          "term": "元是",
+          "content": "原来是。“元”同“原”。"
+        },
+        {
+          "term": "斗草",
+          "content": "古代春日以花草名称或草茎韧性比赛的游戏。"
+        }
+      ],
+      "background": "晏殊写清明前后乡村春景与少女斗草。燕归、梨花落、苔点、黄鹂声先交代时令，后片才让东邻女伴带着笑声走入画面。",
+      "appreciation": "清明春日里，少女在采桑路上相逢，因昨夜好梦和今日斗草得胜而笑意满面。\n\n上片像安静物候画，后片“巧笑”使人物突然出现，春天由景物转成人的活力。\n\n“三四点”“一两声”数量极少，写早春疏朗；末句只写笑从脸上生，不作心理解释。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "晏殊",
+      "canonical_text": "燕子来时新社，梨花落后清明。池上碧苔三四点，叶底黄鹂一两声。日长飞絮轻。\n巧笑东邻女伴，采桑径里逢迎。疑怪昨宵春梦好，元是今朝斗草赢。笑从双脸生。"
+    },
+    {
+      "work_id": "SCH-8279426b267da651fc02",
+      "version_id": "SCH-8279426b267da651fc02:v1",
+      "title": "清平乐·春归何处",
+      "canonical_body_sha256": "c36bd6ebfd56db96ff8482c85e0f7d44783d668f20a5f31b8de8263cd9a58eb5",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "song-665728d13107d2b4e2bc",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "无行路",
+          "content": "没有留下可追寻的道路或踪迹。"
+        },
+        {
+          "term": "唤取",
+          "content": "唤来、叫回来，语气中含有惜春的急切。"
+        },
+        {
+          "term": "问取",
+          "content": "试着询问。“取”作助词，加强动作语气。"
+        },
+        {
+          "term": "百啭",
+          "content": "鸟声多次婉转变化，像在替春传话。"
+        }
+      ],
+      "background": "黄庭坚把惜春写成寻找春天的问答。春无踪迹，若有人知道便想把它唤回；最后只剩黄鹂啼啭，却无人能翻译它的回答。",
+      "appreciation": "诗人追问春天去了哪里，向黄鹂索问答案，黄鹂却随风飞过蔷薇。\n\n上片还想“唤取归来”，下片承认春无踪迹；希望从人转向鸟，最终仍不可解。\n\n连续问答把抽象惜春变成轻巧故事，结尾飞过蔷薇，以具体动作代替答案。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "黄庭坚",
+      "canonical_text": "春归何处。\n寂寞无行路。\n若有人知春去处。\n唤取归来同住。\n春无踪迹谁知。\n除非问取黄鹂。\n百啭无人能解，因风飞过蔷薇。"
+    },
+    {
+      "work_id": "REF-d44ba9bcdf1efc6e41e0",
+      "version_id": "REF-d44ba9bcdf1efc6e41e0:v1",
+      "title": "风雨",
+      "canonical_body_sha256": "af276dda67cab9386a024e8b061a3d91f70e7e23760c32e4dd7a7c8f712439e1",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "tang-d32a2610-09d7-49ad-8cdf-dd9c649144c7",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "宝剑篇",
+          "content": "借古人咏剑抒发才志的诗篇，暗含有志难伸之意。"
+        },
+        {
+          "term": "青楼",
+          "content": "这里偏指富贵人家的华丽楼阁，并非只取后世单一含义。"
+        },
+        {
+          "term": "新丰酒",
+          "content": "新丰以美酒著名，诗中借名酒写纵饮排愁。"
+        }
+      ],
+      "background": "李商隐羁旅失意时借风雨、黄叶与管弦写不同人生处境。自己长年漂泊、交游受阻，富贵楼台却照常奏乐，冷暖对照贯穿全诗。",
+      "appreciation": "漂泊者在风雨中感叹知交疏隔，只能借新丰酒排遣失意。\n\n颔联由个人羁泊推向“黄叶”与“青楼”的强烈对照，后两联再收回交游和内心。\n\n风雨既摧残黄叶也映照身世；末句夸张酒价和酒量，写销愁越急、愁反而越深。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "李商隐",
+      "canonical_text": "凄凉宝剑篇，羁泊欲穷年。\n黄叶仍风雨，青楼自管弦。\n新知遭薄俗，旧好隔良缘。\n心断新丰酒，销愁斗几千。"
+    },
+    {
+      "work_id": "REF-3b81ea2ddcde9e2a1a1b",
+      "version_id": "REF-3b81ea2ddcde9e2a1a1b:v1",
+      "title": "寄令狐郎中",
+      "canonical_body_sha256": "b5d18405f98c006b633a4804ed8f9196585f2a89047a32c735d84190c633fec7",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "tang-fb376b71-91c6-44ee-b2e4-40f5b3f71b8f",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "嵩云秦树",
+          "content": "嵩山云指洛阳一带，秦地树指长安，代写彼此相隔。"
+        },
+        {
+          "term": "双鲤",
+          "content": "古代书信的代称，这里指令狐绹从远方寄来的信。"
+        },
+        {
+          "term": "病相如",
+          "content": "司马相如晚年居茂陵多病，诗人借此写自己的病困。"
+        }
+      ],
+      "background": "令狐绹寄信问候时，李商隐正客居洛阳，处境困顿多病。诗先写两地云树与书信遥来，随后用司马相如旧事含蓄回答自己的近况。",
+      "appreciation": "远方书信唤起旧交之情，诗人以多病失意的古人自况。\n\n首句铺开洛阳、长安的距离，次句书信把两地连起；后句却转为不忍明说的病困。\n\n“嵩云秦树”以各自所在地的景物代人，“梁园”“茂陵”两个典故把身世压入短短十四字。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "李商隐",
+      "canonical_text": "嵩云秦树久离居，双鲤迢迢一纸书。\n休问梁园旧宾客，茂陵秋雨病相如。"
+    },
+    {
+      "work_id": "REF-ba4c87bd9f3a62104850",
+      "version_id": "REF-ba4c87bd9f3a62104850:v1",
+      "title": "无题",
+      "canonical_body_sha256": "7ecbf4eaade529c3df64e6e6c2800f40af0f5d7409ad4a6935a833efc8da8f27",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "tang-7377e34a-1aab-47e3-a6dd-376c98a5d6b7",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "五更钟",
+          "content": "天将明时的钟声，表明一夜将尽而等待仍无结果。"
+        },
+        {
+          "term": "墨未浓",
+          "content": "墨还没有磨浓便急着写信，突出梦醒后的仓促与迫切。"
+        },
+        {
+          "term": "金翡翠",
+          "content": "带有翡翠鸟纹饰的华美帷被，烛光只能照到一半。"
+        },
+        {
+          "term": "蓬山",
+          "content": "传说中的海上仙山，此处比喻所思之人所在遥不可及。"
+        }
+      ],
+      "background": "这首无题诗围绕梦醒后仓促写信展开。相会无凭、去踪难觅，人物只能在五更残月、半笼烛光和微度香气中追寻远人。",
+      "appreciation": "梦中远别，醒后急书，层层阻隔使相会愿望更加渺茫。\n\n前两联从失约写到梦醒作书，第三联忽写眼前幽暗室内，尾联再把距离推到仙山之外。\n\n残月、晓钟、烛影与香气共同制造半梦半醒的氛围；结尾连用蓬山，把无形阻隔空间化。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "李商隐",
+      "canonical_text": "来是空言去绝踪，月斜楼上五更钟。\n梦为远别啼难唤，书被催成墨未浓。\n蜡照半笼金翡翠，麝熏微度绣芙蓉。\n刘郎已恨蓬山远，更隔蓬山一万重。"
+    },
+    {
+      "work_id": "REF-f4d6920009c874661bd1",
+      "version_id": "REF-f4d6920009c874661bd1:v1",
+      "title": "隋宫",
+      "canonical_body_sha256": "0a07984878c37f6ed39c561a5b3684fe5962395f95253c5f3d675046a5228758",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "tang-91f95b30-c42f-470a-9df8-dd6284fca474",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "不戒严",
+          "content": "不为出巡谨慎设防，也写出乘兴而行、无所顾忌。"
+        },
+        {
+          "term": "九重",
+          "content": "层层宫禁，借指皇帝所居的深宫和最高权力中心。"
+        },
+        {
+          "term": "障泥",
+          "content": "垫在马鞍下、垂于马腹两侧用来遮挡泥土的织物。"
+        }
+      ],
+      "background": "李商隐咏隋炀帝南游，以不纳谏和举国裁锦两个场面概括奢侈劳民。诗不直接长篇议论，而让宫锦竟被拿去作马障泥与船帆。",
+      "appreciation": "隋炀帝执意南游、拒绝劝谏，全国耗费宫锦为巡游服务。\n\n前句写君主兴起便行，次句追问谁理谏书；后两句突然铺开举国裁锦的惊人规模。\n\n“半作……半作……”以整齐句式罗列荒唐用途，让华美材料与政治败象形成反讽。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "李商隐",
+      "canonical_text": "乘兴南游不戒严，九重谁省谏书函。\n春风举国裁宫锦，半作障泥半作帆。"
+    },
+    {
+      "work_id": "REF-e3c4cbec25935460fecd",
+      "version_id": "REF-e3c4cbec25935460fecd:v1",
+      "title": "送别",
+      "canonical_body_sha256": "304e188be44cac501f67f74a2710a1eb093bea784667cccb0ef8d9b369c84b3a",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "tang-31cc87f3-da0f-421d-8674-8753530077e2",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "何所之",
+          "content": "要到什么地方去；“之”在这里作动词，意为前往。"
+        },
+        {
+          "term": "南山陲",
+          "content": "终南山边，点明友人准备退居山林。"
+        },
+        {
+          "term": "白云无尽时",
+          "content": "山中白云绵延不尽，也象征远离尘俗的自在生活。"
+        }
+      ],
+      "background": "王维送别一位因不得意而准备归隐终南山的友人。诗从下马置酒、询问去向写起，最后不再追问世事，只让无尽白云陪伴归人。",
+      "appreciation": "友人失意归山，送行者以一杯酒和一句“但去”尊重他的选择。\n\n前四句有问有答，交代现实失意；末两句忽然停止追问，由人事转入无尽白云。\n\n对话口吻极朴素，“莫复问”既是安慰也是留白；白云让归隐生活获得开阔余韵。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "王维",
+      "canonical_text": "下马饮君酒，问君何所之。\n君言不得意，归卧南山陲。\n但去莫复问，白云无尽时。"
+    },
+    {
+      "work_id": "REF-cc7db3b781301e4bb018",
+      "version_id": "REF-cc7db3b781301e4bb018:v1",
+      "title": "渭川田家",
+      "canonical_body_sha256": "de16a8b9fe5bc9dc0c4dc2ca2b1029101e1d781b2ded185c2e855c6373c3f35f",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "tang-204e287b-8194-4c2d-808b-11cc260412ae",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "墟落",
+          "content": "村落、乡村聚居之处，夕阳照来更显安静。"
+        },
+        {
+          "term": "雉雊",
+          "content": "野鸡鸣叫；“雊”读作够，指雉的叫声。"
+        },
+        {
+          "term": "荷锄",
+          "content": "肩扛锄头，“荷”在这里是负担、扛着的意思。"
+        },
+        {
+          "term": "式微",
+          "content": "《诗经》篇名，有“何不归去”之意，借来表达归隐愿望。"
+        }
+      ],
+      "background": "王维傍晚经过渭水乡村，看见牛羊归巷、老人候童、农夫荷锄。万物各有归处的安稳图景，使仍在仕途中的诗人羡慕并生归隐之念。",
+      "appreciation": "夕阳下人畜次第归家，田园的闲逸安定触动了诗人的归意。\n\n前四联始终写村人和禽畜的“归”，尾联才出现观看者，以“羡”“怅”点明自身无归。\n\n诗用多个小场景拼成暮归长卷；反复的等待、相见和交谈，让田家生活显得有秩序而亲密。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "王维",
+      "canonical_text": "斜阳照墟落，穷巷牛羊归。\n野老念牧童，倚杖候荆扉。\n雉雊麦苗秀，蚕眠桑叶稀。\n田夫荷锄至，相见语依依。\n即此羡闲逸，怅然吟式微。"
+    },
+    {
+      "work_id": "REF-7a7a5c1f1283ffc52c78",
+      "version_id": "REF-7a7a5c1f1283ffc52c78:v1",
+      "title": "终南山",
+      "canonical_body_sha256": "0ca55da63fc80b53b41da76a66115a885f75fc658f026681db9b1efb348f7392",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "tang-a5b1f5c9-1ba7-4533-b497-55b1d4af1bbb",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "太乙",
+          "content": "终南山的主峰之一，这里也用来代指终南山。"
+        },
+        {
+          "term": "青霭",
+          "content": "山间青色云气，远看浓合，走近反而难以捉摸。"
+        },
+        {
+          "term": "分野",
+          "content": "古人把天上星宿区域与地上州国相对应的划分。"
+        },
+        {
+          "term": "投人处宿",
+          "content": "寻找有人居住的地方借宿，写游山已近傍晚。"
+        }
+      ],
+      "background": "王维从远望到入山，写终南山的高、广与气象变化。前三联不断扩张尺度，尾联忽然收回到隔水问樵夫投宿的旅行现场。",
+      "appreciation": "终南山连天接海、云霭变幻，入山人最后隔水寻找夜宿人家。\n\n前三联都是宏阔山势，尾联由天地分野骤然落到一问一答的生活细节。\n\n“回望合，入看无”随观察位置改变云霭形态；远观与身入共同写出山的深广。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "王维",
+      "canonical_text": "太乙近天都，连山接海隅。\n白云回望合，青霭入看无。\n分野中峰变，阴晴众壑殊。\n欲投人处宿，隔水问樵夫。"
+    },
+    {
+      "work_id": "REF-28f450467b20e897d8d6",
+      "version_id": "REF-28f450467b20e897d8d6:v1",
+      "title": "汉江临泛",
+      "canonical_body_sha256": "e17b7311862ab4cbdc739a633ee4fe9d12c04f392fe4696bd5d888db49a060b3",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "tang-9080a103-2750-4b9b-a4fa-1167cd670a0c",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "三湘",
+          "content": "湘水流域的概称，这里说明汉江与广阔楚地水系相接。"
+        },
+        {
+          "term": "九派",
+          "content": "众多支流，“九”常表数量多，不必拘泥为恰好九条。"
+        },
+        {
+          "term": "郡邑浮",
+          "content": "水面映照和舟行摇荡，使远处城郭看起来像浮在江上。"
+        },
+        {
+          "term": "山翁",
+          "content": "指晋代襄阳名士山简，常被用作纵酒游赏的典故。"
+        }
+      ],
+      "background": "王维泛舟汉江，从楚地水系交会写到江流仿佛伸出天地之外。城郭、远空都在波涛中摇动，尾联才以襄阳风日和山翁醉意收住。",
+      "appreciation": "泛舟所见水天无际、山城浮动，诗人愿留在襄阳与山翁共醉。\n\n中间两联把视野推向天地外，又让郡邑仿佛浮起；尾联忽从壮景转为亲切的留醉愿望。\n\n“有无中”“浮”“动”不按固定轮廓描画，而写舟行水面时景物随波变幻的视觉感受。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "王维",
+      "canonical_text": "楚塞三湘接，荆门九派通。\n江流天地外，山色有无中。\n郡邑浮前浦，波澜动远空。\n襄阳好风日，留醉与山翁。"
+    },
+    {
+      "work_id": "REF-d96717736a25493db37f",
+      "version_id": "REF-d96717736a25493db37f:v1",
+      "title": "积雨辋川庄作",
+      "canonical_body_sha256": "d967a6cc2baff948086dd7c7424690a86a7fbc0b4106bf702ebdcfb400dca6a7",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "tang-0949fe2a-aadf-4cd4-b1c3-25fcdaecdb96",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "饷东菑",
+          "content": "把饭食送给东边田里劳作的人；“菑”指初耕的田地。"
+        },
+        {
+          "term": "漠漠",
+          "content": "广布而苍茫的样子，用来写连片水田。"
+        },
+        {
+          "term": "朝槿",
+          "content": "早晨开花、很快凋谢的木槿，常引人观照荣枯无常。"
+        },
+        {
+          "term": "争席罢",
+          "content": "借《庄子》故事说机心已消，与人相处不再争位。"
+        }
+      ],
+      "background": "连雨初歇的辋川庄上，村人送饭下田，白鹭飞过水田，黄鹂啼于夏木。诗人再写自己的清斋习静，以无机心的海鸥作结。",
+      "appreciation": "积雨山庄中农事、禽鸟与清修生活各安其位，呈现幽静自足。\n\n前两联从村落农事写到广阔水田，后两联收进诗人松下清斋，并以典故说明心境。\n\n“漠漠”“阴阴”叠字铺出水田和夏木的面积，白鹭与黄鹂一白一黄、一动一声。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "王维",
+      "canonical_text": "积雨空林烟火迟，蒸藜炊黍饷东菑。\n漠漠水田飞白鹭，阴阴夏木啭黄鹂。\n山中习静观朝槿，松下清斋折露葵。\n野老与人争席罢，海鸥何事更相疑。"
+    },
+    {
+      "work_id": "REF-9a28eda1ec297c1739cf",
+      "version_id": "REF-9a28eda1ec297c1739cf:v1",
+      "title": "长干行 其一",
+      "canonical_body_sha256": "c5ed4a00314b794c2b5b6042cb5f839a66ee81b71d51e51f8ab5ffbb5cc6197b",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "tang-c39225f9-16b2-4713-a11c-d7030ec3b1c9",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "妾",
+          "content": "古代女子自称，这里是江上少女直率的口吻。"
+        },
+        {
+          "term": "横塘",
+          "content": "古地名，在今南京一带，水路交通发达。"
+        },
+        {
+          "term": "借问",
+          "content": "请问、打听，是古诗中常见的客气说法。"
+        }
+      ],
+      "background": "崔颢模拟江上女子向邻船男子问话。她先问家住何处，再自报横塘，最后说听口音或许是同乡，陌生人的接近被写得自然爽朗。",
+      "appreciation": "江上女子停船询问来客籍贯，希望偶遇的对方也是同乡。\n\n前两句一问一答似已完整，后两句“暂借问”才揭出她主动停船攀谈的现场。\n\n全诗几乎都是口语，没有旁白；人物的热情、好奇与一点含蓄，都由说话次序表现。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "崔颢",
+      "canonical_text": "君家何处住，妾住在横塘。\n停船暂借问，或恐是同乡。"
+    },
+    {
+      "work_id": "REF-43620eca0f74a766a93b",
+      "version_id": "REF-43620eca0f74a766a93b:v1",
+      "title": "塞下曲 其一",
+      "canonical_body_sha256": "dcab4674f8069d32cb62c49c1c6c46eeea1196f2fbc4d5afb20c78889a102c18",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "tang-ce491725-b96b-46a7-b83c-463d2094ef3f",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "金仆姑",
+          "content": "古代箭名，这里与鹫羽箭翎合写将领的精良武备。"
+        },
+        {
+          "term": "蝥弧",
+          "content": "古代军旗名，诗中写成燕尾形并饰以彩绣。"
+        },
+        {
+          "term": "新令",
+          "content": "主将刚刚发布的军令，也含整军出发的紧张意味。"
+        }
+      ],
+      "background": "卢纶这首塞下曲不写交战，而写主将立于军前发布新令。箭、旗先展示军容，随后千营一齐响应，统帅威严由集体声音显出。",
+      "appreciation": "装备鲜明的主将独立发令，成千军营同时高声响应。\n\n第一句细看箭羽与军旗，第二句由一位将军骤然扩展到千营将士。\n\n“独立”与“千营”形成一对一与多的对照，“一呼”把整齐军阵转化为震动全场的声音。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "卢纶",
+      "canonical_text": "鹫翎金仆姑，燕尾绣蝥弧。\n独立扬新令，千营共一呼。"
+    },
+    {
+      "work_id": "REF-d0715deb35ba0620250e",
+      "version_id": "REF-d0715deb35ba0620250e:v1",
+      "title": "塞下曲 其二",
+      "canonical_body_sha256": "61a7feede2c6fd136f39ba80def12df469858a3af9cb4d1d361b390861af1d93",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "tang-6d2e12c0-c1b8-4242-888c-9dba1a8f93ce",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "草惊风",
+          "content": "草被风吹动，昏暗中容易让人误以为猛兽潜伏。"
+        },
+        {
+          "term": "夜引弓",
+          "content": "将军在夜色中立即拉弓射箭，动作果断迅速。"
+        },
+        {
+          "term": "白羽",
+          "content": "以白色羽毛作箭翎的箭，这里以箭羽代指所射之箭。"
+        }
+      ],
+      "background": "诗取材于李广夜猎射石的故事。林暗风动使草丛仿佛伏虎，将军当夜引弓；天明寻找箭时，才发现箭已深没石棱。",
+      "appreciation": "将军夜里误把石头当虎射中，天明发现白羽箭竟深入石中。\n\n第一句制造昏暗中的惊疑和迅疾动作，第二句到平明才揭开真相，并把力量推到传奇高度。\n\n不正面夸将军勇武，而以“没在石棱中”的结果倒写臂力；昼夜转换也构成悬念。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "卢纶",
+      "canonical_text": "林暗草惊风，将军夜引弓。\n平明寻白羽，没在石棱中。"
+    },
+    {
+      "work_id": "SCH-5d0a202bac244b6630e1",
+      "version_id": "SCH-5d0a202bac244b6630e1:v1",
+      "title": "清平调（其一）",
+      "canonical_body_sha256": "22657eb8663fd46fabfd5be0316e2b9b78b71b50eb209c7efec558aba38ded01",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "tang-d5da9d7d-1e52-4992-8be5-73e556b07e0b",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "云想衣裳",
+          "content": "见云便联想到华美衣裳，也可读作云彩羡慕她的衣裳。"
+        },
+        {
+          "term": "露华浓",
+          "content": "牡丹带着浓润露水，既写花色也增添光泽。"
+        },
+        {
+          "term": "群玉山",
+          "content": "神话中西王母所居的仙山，用来抬高人物的仙姿。"
+        },
+        {
+          "term": "瑶台",
+          "content": "传说中的美玉楼台，常作为仙人居所。"
+        }
+      ],
+      "background": "李白奉诏为宫中牡丹与杨贵妃作《清平调》。诗让云想衣裳、花想容貌，再把眼前人比作群玉山或瑶台所见的仙子。",
+      "appreciation": "云、花、春风与露共同烘托人物之美，仿佛仙境中才能相逢。\n\n首句在人与花之间往返设想，次句落到春风露华的现实庭院；后两句又把人送入仙境。\n\n两个“想”让云花也有欣羡之心，“若非……会向……”的选择句把赞美推到非凡尺度。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "李白",
+      "canonical_text": "云想衣裳花想容，春风拂槛露华浓。\n若非群玉山头见，会向瑶台月下逢。"
+    },
+    {
+      "work_id": "REF-8371220afec0aaae540f",
+      "version_id": "REF-8371220afec0aaae540f:v1",
+      "title": "溪居",
+      "canonical_body_sha256": "b4a949468af0dfa397d9b4b1879779fea4fe869f026c2bd8f0874136529e503e",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "tang-469dec8b-ba5e-4faf-b52f-2ad203e38d81",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "簪组",
+          "content": "冠簪和印绶，借指官职以及官场对人的束缚。"
+        },
+        {
+          "term": "南夷谪",
+          "content": "被贬到南方偏远地区，是带有自嘲意味的说法。"
+        },
+        {
+          "term": "夜榜",
+          "content": "夜里撑船或划船；“榜”在这里作动词。"
+        },
+        {
+          "term": "楚天",
+          "content": "楚地天空，永州古属楚地，碧空衬出人的孤清。"
+        }
+      ],
+      "background": "柳宗元贬居永州后写溪边生活。他说自己摆脱簪组束缚，看似庆幸被贬，却又以“偶似”透露这份山林自在并非全然自愿。",
+      "appreciation": "被贬者耕作行舟、独来独往，在清旷山水中寻找自由。\n\n前两联从官场束缚转到农圃闲居，第三联写真实劳作，尾联的长歌把孤独放入碧空。\n\n“幸”“闲”表面旷达，“谪”“偶似”却保留苦涩；自我宽解与贬谪事实始终同时存在。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "柳宗元",
+      "canonical_text": "久为簪组累，幸此南夷谪。\n闲依农圃邻，偶似山林客。\n晓耕翻露草，夜榜响溪石。\n来往不逢人，长歌楚天碧。"
+    },
+    {
+      "work_id": "REF-cefcb703e16caca268b7",
+      "version_id": "REF-cefcb703e16caca268b7:v1",
+      "title": "渔翁",
+      "canonical_body_sha256": "90d8b04f62b16d847fc13315c54c6f81b9ccec5a5baf80b7329d5c6b35a3a1ac",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "tang-51b1aeeb-9a66-412d-b15c-4afaa6c6b1d7",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "汲清湘",
+          "content": "从清澈的湘江支流水域汲水，点明清晨生活动作。"
+        },
+        {
+          "term": "欸乃",
+          "content": "摇橹声或船歌声，读音与解释历来有不同说法。"
+        },
+        {
+          "term": "下中流",
+          "content": "驾船驶入江心顺流而下，视线随舟迅速远去。"
+        },
+        {
+          "term": "无心云",
+          "content": "自然舒卷、无所系恋的白云，也映照渔翁自在。"
+        }
+      ],
+      "background": "柳宗元写渔翁从西岩夜宿到清晨下滩。烟雾散开、日光出现时，人反而暂不可见，只听一声船歌，山水仿佛随之变绿。",
+      "appreciation": "渔翁汲水燃竹后驾舟而去，一声船歌唤醒清晨山水。\n\n首联按日常顺序写宿、汲、燃，次联突然用“不见人”和一声欸乃，把现实动作化成奇景。\n\n声音先于人物出现，绿色也像由声音触发；结尾无心云逐舟，进一步淡化人事机心。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "柳宗元",
+      "canonical_text": "渔翁夜傍西岩宿，晓汲清湘燃楚竹。\n烟销日出不见人，欸乃一声山水绿。\n回看天际下中流，岩上无心云相逐。"
+    },
+    {
+      "work_id": "SCH-96c4f50b5111094f1a48",
+      "version_id": "SCH-96c4f50b5111094f1a48:v1",
+      "title": "春宿左省",
+      "canonical_body_sha256": "c401688b3d2ff5fa1dd570682ad7a09191b49be1b8346ae086ea9eed628c9476",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "tang-2769113d-0cac-4e67-83cb-0c10685f8381",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "掖垣",
+          "content": "宫禁旁的官署墙垣，这里指门下省一带。"
+        },
+        {
+          "term": "九霄",
+          "content": "极高的天空，也用来形容宫殿高耸近月。"
+        },
+        {
+          "term": "金钥",
+          "content": "宫门锁钥，值夜时等待开门上朝的声响。"
+        },
+        {
+          "term": "封事",
+          "content": "密封呈给皇帝的奏章，诗人次日将上奏政事。"
+        }
+      ],
+      "background": "杜甫任左拾遗时夜宿门下省，次日准备上封事。暮鸟、星月和宫门声响都由值夜人的警觉感知，通宵不眠源于对职责的郑重。",
+      "appreciation": "宫省值夜者因次日要奏事而不眠，在星月与铃钥声中反复问时。\n\n前两联静观暮色宫苑，后两联从外景转到听觉和心理，“明朝”揭开不寝原因。\n\n花隐、鸟过、星动、月多逐层入夜；金钥与玉珂尚未真正到来，期待先把声音带入耳中。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "杜甫",
+      "canonical_text": "花隐掖垣暮，啾啾栖鸟过。\n星临万户动，月傍九霄多。\n不寝听金钥，因风想玉珂。\n明朝有封事，数问夜如何？"
+    },
+    {
+      "work_id": "SCH-10478f5be55f67ce1f99",
+      "version_id": "SCH-10478f5be55f67ce1f99:v1",
+      "title": "登楼",
+      "canonical_body_sha256": "d07e215cce32b67b2e7ffd7ef74ecac202c08d4f55a7a4a4f5b523d87c2bd772",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "tang-12919986-2d09-4d2e-b5ad-f2485e40ada5",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "万方多难",
+          "content": "各地灾难和战乱频仍，点明登楼所处的现实背景。"
+        },
+        {
+          "term": "玉垒",
+          "content": "成都西北的山名，浮云也暗合时局变化。"
+        },
+        {
+          "term": "北极",
+          "content": "北极星居中不移，诗中借指唐朝朝廷和国家正统。"
+        },
+        {
+          "term": "梁甫吟",
+          "content": "古乐府题，常与诸葛亮和忧时济世的情怀相联系。"
+        }
+      ],
+      "background": "杜甫客居成都登楼时，唐朝内有动荡、西有吐蕃威胁。眼前锦江春色壮阔明丽，却与“万方多难”的现实同时进入诗中。",
+      "appreciation": "登楼见春色而忧天下，诗人申明朝廷不改，也以蜀主旧事寄托讽意。\n\n首联由繁花触发忧患，中间两联把山河春色与时局并举，尾联借后主祠庙收回历史反思。\n\n“来天地”把春色写得奔涌，“变古今”把浮云化成时代变局；壮景并未消解沉忧。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "杜甫",
+      "canonical_text": "花近高楼伤客心，万方多难此登临。\n锦江春色来天地，玉垒浮云变古今。\n北极朝廷终不改，西山寇盗莫相侵。\n可怜后主还祠庙，日暮聊为梁甫吟。"
+    },
+    {
+      "work_id": "REF-392cc5a4edbebcc3552c",
+      "version_id": "REF-392cc5a4edbebcc3552c:v1",
+      "title": "寄全椒山中道士",
+      "canonical_body_sha256": "a0bcd25cb13e8fd1733c552dffb1d297e8516ca2c76ffee8a35f7f8f0d5efaf9",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "tang-46503396-3bb3-449c-9c84-f2ff232f7949",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "郡斋",
+          "content": "州郡官署中的居处，诗人在此与山中友人遥隔。"
+        },
+        {
+          "term": "荆薪",
+          "content": "荆条一类的柴薪，写道士在山中清苦自给。"
+        },
+        {
+          "term": "煮白石",
+          "content": "用神仙煮石典故写清苦修道生活，不必按实物饮食理解。"
+        },
+        {
+          "term": "空山",
+          "content": "落叶覆盖、少有人迹的山林，也强化寻友无从的感觉。"
+        }
+      ],
+      "background": "韦应物在郡斋寒冷的早晨忽然想起全椒山中道士。他设想友人拾柴煮食，想带酒远慰，却又面对落叶满山、行踪难寻。",
+      "appreciation": "郡斋念友，诗人想携酒入山，却在满山落叶前不知从何寻起。\n\n前两联从自己写到想象中的友人，第三联愿望似要付诸行动，尾联却以疑问让寻访停住。\n\n“冷”既是天气也是心境；一瓢酒很具体，空山行迹却不可得，关切因此更显悠远。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "韦应物",
+      "canonical_text": "今朝郡斋冷，忽念山中客。\n涧底束荆薪，归来煮白石。\n欲持一瓢酒，远慰风雨夕。\n落叶满空山，何处寻行迹？"
+    },
+    {
+      "work_id": "REF-b68c5dd3d46e75857f02",
+      "version_id": "REF-b68c5dd3d46e75857f02:v1",
+      "title": "赋得暮雨送李胄",
+      "canonical_body_sha256": "3faff348ad435d218005c56ff664df711a8ab339a88c0b7cdfe3832f538d9466",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "tang-83dcb67c-ccbc-4592-b232-368a6b5275ce",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "建业",
+          "content": "今南京的古称，暮钟点明城市与送别时刻。"
+        },
+        {
+          "term": "漠漠",
+          "content": "分别写水气广布和天色昏暗，营造低迷暮雨。"
+        },
+        {
+          "term": "冥冥",
+          "content": "分别写水气广布和天色昏暗，营造低迷暮雨。"
+        },
+        {
+          "term": "海门",
+          "content": "长江入海方向的遥远水口，雨中深远难见。"
+        },
+        {
+          "term": "散丝",
+          "content": "细密飘散的雨丝，诗中也与沾襟泪水相叠。"
+        }
+      ],
+      "background": "韦应物在建业暮雨中送李胄。微雨让船帆变重、飞鸟迟缓，江口与浦树都笼在水气里，送别之泪最终与雨丝相连。",
+      "appreciation": "暮钟微雨中帆重鸟迟，江面所有景物都被送别心情拖慢。\n\n前三联始终向远处追随离舟，尾联才直写相送无限，并把泪水比作散丝细雨。\n\n“重”“迟”“深不见”让雨景具有阻滞感；人虽未说留客，景物仿佛都不愿船远去。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "韦应物",
+      "canonical_text": "楚江微雨里，建业暮钟时。\n漠漠帆来重，冥冥鸟去迟。\n海门深不见，浦树远含滋。\n相送情无限，沾襟比散丝。"
+    },
+    {
+      "work_id": "SCH-95378c1a1725d57a7b92",
+      "version_id": "SCH-95378c1a1725d57a7b92:v1",
+      "title": "行路难·其三",
+      "canonical_body_sha256": "19da139154678f2275de8911915d757d9fa765481d6d76fbc9536458dd2f4663",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "tang-a7b8e17f-ee93-4bdc-a144-b1ba5ab32bb5",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "颍川水",
+          "content": "用许由听到尧让位后洗耳的传说，代表过度标榜清高。"
+        },
+        {
+          "term": "功成不退",
+          "content": "功业完成后仍留在权力场中，诗人认为容易招致祸患。"
+        },
+        {
+          "term": "华亭鹤唳",
+          "content": "陆机临刑前追忆故乡鹤声，借指仕途灾祸后的悔恨。"
+        },
+        {
+          "term": "张翰",
+          "content": "西晋人，见秋风而思乡归吴，被用作识时自适的代表。"
+        }
+      ],
+      "background": "李白在《行路难》第三首中连举许由、伯夷、伍子胥、屈原、陆机、李斯与张翰。诗对孤高清名和功成不退都提出疑问，最后选择珍惜生前一杯酒。",
+      "appreciation": "历史贤达多遭祸患，诗人不愿为虚名所困，转而肯定当下生命。\n\n前两句先拒绝极端高洁，中段密集列举功名之祸，末段张翰归江东成为转向自适的出口。\n\n一连串历史人物像快速展开的证据链；末两句忽然缩成“一杯酒”，以小而实在对抗千载虚名。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "李白",
+      "canonical_text": "有耳莫洗颍川水，有口莫食首阳蕨。\n含光混世贵无名，何用孤高比云月？\n吾观自古贤达人，功成不退皆殒身。\n子胥既弃吴江上，屈原终投湘水滨。\n陆机雄才岂自保？\n李斯税驾苦不早。\n华亭鹤唳讵可闻？\n上蔡苍鹰何足道？\n君不见吴中张翰称达生，秋风忽忆江东行。\n且乐生前一杯酒，何须身后千载名？"
+    },
+    {
+      "work_id": "SCH-6f3848ab7b6a7806f432",
+      "version_id": "SCH-6f3848ab7b6a7806f432:v1",
+      "title": "浪淘沙·九曲黄河万里沙",
+      "canonical_body_sha256": "340f780e05b4df24585e0704329504e1bc4b1ce06b947147c7424eff2ae1244b",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "tang-52598ca7-8d4b-40c4-9814-e82a51ec379d",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "浪淘风簸",
+          "content": "水浪淘洗、狂风簸荡，写黄河泥沙翻卷的力量。"
+        },
+        {
+          "term": "直上银河",
+          "content": "由黄河通天的古老想象展开，并非真实地理路线。"
+        },
+        {
+          "term": "牵牛织女",
+          "content": "牛郎星与织女星，诗中把天上星宿想成可以造访的人家。"
+        }
+      ],
+      "background": "刘禹锡从九曲黄河的泥沙与风浪起笔，却不止于写实。顺着黄河仿佛直上银河，现实中的淘沙之水被诗意想象接到牛郎织女家。",
+      "appreciation": "万里黄河挟沙奔腾，诗人借水势想象逆流直上银河访仙。\n\n前两句写黄河的曲折、遥远与风浪，后两句用“如今”突然把地上河流接入天上银河。\n\n“九曲”“万里”“天涯”不断放大尺度；结尾却以“同到家”的亲切语气化宏大为童话般邀约。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "刘禹锡",
+      "canonical_text": "九曲黄河万里沙，浪淘风簸自天涯。\n如今直上银河去，同到牵牛织女家。"
+    },
+    {
+      "work_id": "REF-e84a61e0debfbfacc12a",
+      "version_id": "REF-e84a61e0debfbfacc12a:v1",
+      "title": "逢雪宿芙蓉山主人",
+      "canonical_body_sha256": "3e7ddf5d8893940c0194c121e935cd30dbc4b42c2748a15f900ec2ebd79d0006",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "tang-5eac7283-4608-4d88-b0cb-ee7411c518c3",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "苍山",
+          "content": "暮色中显得青黑苍茫的山，兼写天晚路远。"
+        },
+        {
+          "term": "白屋",
+          "content": "简陋茅屋，也可泛指贫寒人家的住处。"
+        },
+        {
+          "term": "风雪夜归人",
+          "content": "冒着风雪夜归者是谁可有不同理解，诗意重在声响引出人物。"
+        }
+      ],
+      "background": "刘长卿写风雪黄昏投宿山家。远山、天寒与白屋先把旅人置于清冷画面，入夜后犬吠响起，才出现另一位冒雪归来的人。",
+      "appreciation": "日暮天寒，旅人投宿贫寒山屋，夜里犬吠迎来风雪归人。\n\n前两句都是旅人远望的静景，后两句由犬吠切入听觉，并让屋主人在风雪中出现。\n\n人物身份和视角留有讨论空间；诗只用远山、白屋、柴门、犬吠，便构成完整夜宿故事。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "刘长卿",
+      "canonical_text": "日暮苍山远，天寒白屋贫。\n柴门闻犬吠，风雪夜归人。"
+    },
+    {
+      "work_id": "SCH-88c122ef34867fa008bd",
+      "version_id": "SCH-88c122ef34867fa008bd:v1",
+      "title": "雁门太守行",
+      "canonical_body_sha256": "763989597b61bb78b088e29f62836f0ff16f05b4a36481205dc964b8ba2f64fc",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "tang-5ec77a99-b8d7-4845-b03e-47704d8f4fd9",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "黑云压城",
+          "content": "既写边地乌云，也比喻敌军逼近造成的沉重压力。"
+        },
+        {
+          "term": "燕脂凝夜紫",
+          "content": "燕脂色泥土在暮色中凝成紫色，也常使人联想到战血。"
+        },
+        {
+          "term": "半卷红旗",
+          "content": "为减少风阻或隐蔽行军而半卷军旗，写援军疾进。"
+        },
+        {
+          "term": "黄金台",
+          "content": "燕昭王招贤典故，诗中代表国君礼遇和知遇之恩。"
+        }
+      ],
+      "background": "李贺以浓烈色彩写雁门守军危急作战。黑云压城、甲光耀日、号角满天，援军半卷红旗奔赴易水，最后以报国死战收束。",
+      "appreciation": "孤城受压、号角震天，援军冒霜奔赴战场，将士决意以死报国。\n\n前两联写守城危势，第三联转到夜驰援军和寒鼓，尾联由战场画面升为将士誓言。\n\n黑、金、燕脂、紫、红密集碰撞，色彩不是装饰，而把天候、血战和军旗压入同一画面。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "李贺",
+      "canonical_text": "黑云压城城欲摧，甲光向日金鳞开。\n角声满天秋色里，塞上燕脂凝夜紫。\n半卷红旗临易水，霜重鼓寒声不起。\n报君黄金台上意，提携玉龙为君死！"
+    },
+    {
+      "work_id": "REF-f9fb0103d4713b36ed06",
+      "version_id": "REF-f9fb0103d4713b36ed06:v1",
+      "title": "木兰花",
+      "canonical_body_sha256": "7c3ab589ed2032939dc6f038c10576d7affea7a50ef6d82d5873b71aab1e6e96",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "song-839336153dca2223c183",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "燕鸿",
+          "content": "燕与鸿雁，候鸟来去标示季节变化与聚散。"
+        },
+        {
+          "term": "春梦",
+          "content": "短暂易醒的美梦，用来比喻人生欢会不久。"
+        },
+        {
+          "term": "闻琴解佩",
+          "content": "合用知音相遇与神女赠佩典故，概括难得的美好遇合。"
+        },
+        {
+          "term": "独醒人",
+          "content": "化用屈原众醉独醒之语，这里劝人暂且放下过度清醒。"
+        }
+      ],
+      "background": "晏殊由燕、鸿、莺相继离去感叹浮生聚散。春梦短、秋云散，神仙般的知己也挽留不住，最后转为劝人花间痛饮。",
+      "appreciation": "禽鸟与春光相继离散，人生好会难留，只能劝人莫独醒。\n\n上片从物候离去推到浮生无常，下片以古代遇合故事写人也难留，末句转向纵酒自解。\n\n春梦说短、秋云说散，跨季节的两个比喻压缩人生；“挽断罗衣”以夸张动作写挽留无效。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "晏殊",
+      "canonical_text": "燕鸿过后莺归去，细算浮生千万绪。长于春梦几多时，散似秋云无觅处。\n闻琴解佩神仙侣，挽断罗衣留不住。劝君莫作独醒人，烂醉花间应有数。"
+    },
+    {
+      "work_id": "REF-82ce4d9da4f83666384d",
+      "version_id": "REF-82ce4d9da4f83666384d:v1",
+      "title": "浣溪沙·集句",
+      "canonical_body_sha256": "8e9474e42fa014af698ba4a964d44bcb3c6edb84ccd0cfd2c5972e178d920b67",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "song-fe5a6046e29c792678bb",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "百亩中庭",
+          "content": "夸写庭院宽广，半为青苔更显示来往人少。"
+        },
+        {
+          "term": "白道",
+          "content": "白沙铺成的道路，沿着门前流水回绕。"
+        },
+        {
+          "term": "山桃溪杏",
+          "content": "山中桃花与溪边杏花，零星种在清静小院。"
+        },
+        {
+          "term": "为谁开",
+          "content": "花本自然开落，追问把无人共赏的心情投射到花上。"
+        }
+      ],
+      "background": "王安石写一座苔深人稀的宽大庭院。白沙路与流水环门，小院回廊寂静，只有零星桃杏自开自落，闲居也带着无人共赏的孤清。",
+      "appreciation": "苔庭水路少有人来，桃杏在寂静春院里不知为谁开落。\n\n上片从庭院尺度写到“几人来”的设问，下片收进小院花木，并以连续“为谁”追问。\n\n百亩之大与两三株之少形成疏落感；不直接说孤独，只让青苔面积和无人赏花替人物说明。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "王安石",
+      "canonical_text": "百亩中庭半是苔。门前白道水萦回。爱闲能有几人来。\n小院回廊春寂寂，山桃溪杏两三栽。为谁零落为谁开。"
+    },
+    {
+      "work_id": "REF-6d4c8607bad53f6c8697",
+      "version_id": "REF-6d4c8607bad53f6c8697:v1",
+      "title": "鹧鸪天·代人赋",
+      "canonical_body_sha256": "7d7e70e5bc1a289f9a0a596b282d1ed5b66c37212af353add98f99270fe8bbff",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "song-4b5ad04eb783ae456327",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "晚日寒鸦",
+          "content": "夕阳中的归鸦，传统上容易引出迟暮和愁绪。"
+        },
+        {
+          "term": "却温柔",
+          "content": "柳塘新绿与寒鸦愁景相反，柔美春色形成转折。"
+        },
+        {
+          "term": "小红楼",
+          "content": "女子再次登临远望的楼阁，色彩明丽却承载相思。"
+        },
+        {
+          "term": "不自由",
+          "content": "不能控制自己停止倚栏，写情感对行为的牵引。"
+        }
+      ],
+      "background": "辛弃疾写暮日寒鸦与新绿柳塘并存的春景。温柔春色未能消解离恨，人物明知远人已被山遮断，仍一次次登楼倚栏。",
+      "appreciation": "暮鸦与嫩柳一愁一柔，相思者明知山遮归路，仍不由自主地眺望。\n\n上片在愁景中插入“却温柔”的柳色，下片由断肠流泪转成登楼动作，并在明知无望时继续倚栏。\n\n“情知”是理智，“不自由”是情感和身体；词不靠奇景，而用理智无法约束动作写相思。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "辛弃疾",
+      "canonical_text": "晚日寒鸦一片愁。柳塘新绿却温柔。若教眼底无离恨，不信人间有白头。\n肠已断，泪难收。相思重上小红楼。情知已被山遮断，频倚阑干不自由。"
+    },
+    {
+      "work_id": "REF-4b4c56bf6f039834b4ff",
+      "version_id": "REF-4b4c56bf6f039834b4ff:v1",
+      "title": "好事近·湓口放船归",
+      "canonical_body_sha256": "d819450b6eb30ee0b1bb53d270711a8c5a10d7b859179a724a91d2c9251e87be",
+      "source": {
+        "path": "data/deep-readings.json",
+        "url": "https://raw.githubusercontent.com/Kua-Fu/shiyi-yike/9150eb49be1a935e16a4325cce5f54fcdca3e68e/data/deep-readings.json",
+        "git_blob_sha": "91b31c4ec1387de74def0d59cf9c0ef4d5731144",
+        "sha256": "d729ad27feef3045076e13703e9383cbe7f56e8e566f847bf408eb8d43e6a75b",
+        "bytes": 116836,
+        "repo": "Kua-Fu/shiyi-yike",
+        "revision": "9150eb49be1a935e16a4325cce5f54fcdca3e68e",
+        "record_key": "song-85d4b28a4537bf2b8579",
+        "license": "MIT",
+        "license_url": "https://github.com/Kua-Fu/shiyi-yike/blob/9150eb49be1a935e16a4325cce5f54fcdca3e68e/LICENSE",
+        "attribution": "Copyright (c) 2026 thewind",
+        "method": "upstream_editorial_reading",
+        "changes": "仅采用项目原创精读稿；按忽略标点的原文匹配；章法导览合并为赏析；复合注释词拆分。未采用第三方译文。"
+      },
+      "annotations": [
+        {
+          "term": "湓口",
+          "content": "湓水流入长江处，在今江西九江一带。"
+        },
+        {
+          "term": "白苹红蓼",
+          "content": "水边白色苹花与红色蓼花，构成鲜明秋江色彩。"
+        },
+        {
+          "term": "一蓑新绿",
+          "content": "可理解为蓑衣或小舟映在水草间的一片新绿。"
+        },
+        {
+          "term": "菱芡",
+          "content": "菱角和芡实，都是江南水乡常见食物。"
+        }
+      ],
+      "background": "陆游从湓口乘船归行，黄昏宿在散花洲。两岸白苹红蓼与一蓑新绿明艳清新，他把有酒、有菱芡之处都当作家，次日仍随风远去。",
+      "appreciation": "江行者随处宿舟，有酒有水乡食物便可为家，明日继续南北漂游。\n\n上片停舟细看两岸颜色，下片从“便为家”说当下安顿，又以“又乘风去”重新启程。\n\n白、红、绿三色先构成鲜活水乡；“任江南江北”把漂泊写成旷达选择，也保留身不由定。",
+      "missing_kinds": [
+        "annotation",
+        "appreciation",
+        "background"
+      ],
+      "author": "陆游",
+      "canonical_text": "湓口放船归，薄暮散花洲宿。两岸白苹红蓼，映一蓑新绿。\n有沽酒处便为家，菱芡四时足。明日又乘风去，任江南江北。"
+    }
+  ]
+}

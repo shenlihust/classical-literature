@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-18e44a7102e20b3dd85f",
+  "version_id": "REF-18e44a7102e20b3dd85f:v1",
+  "title": "浪淘沙·山寺夜半闻钟",
+  "canonical_body_sha256": "3a678c8f678d57d62761dec1cf3949f957f2fdd31d551735e33922b588a2f997",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "b49844e3a5eb25b1be5bb94eac4c92fc1e8f3f780a2b9ac5f5c54d1af86a89c0",
+    "generated_at": "2026-10-25T09:47:17.949779+00:00",
+    "raw_result_sha256": "73e8d27433639314ac525f5bcd3a1cea4b33d619e80b0aac008fb90f0499fbfc",
+    "batch_run": "batch-00053-b49844e3a5eb-5rcmc6_e",
+    "original_sources": [
+      {
+        "title": "浪淘沙·山寺夜半闻钟·原文底本",
+        "url": "https://haitang.app/works/10456",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "把一生的遭际都付给杯中酒吧，世间万事仿佛终归于空。自古以来，真正的英雄又有几个？经过风雨摧残，汉朝的殿宇、秦朝的宫室，如今都在哪里呢？",
+    "梦中又走进了少年伙伴中间，歌舞欢乐转眼就过去了。老僧在半夜误敲了钟，把我惊醒；我在西窗下再也睡不着，只听见西风席卷大地。"
+  ],
+  "annotations": [
+    {
+      "term": "身世",
+      "content": "自身一生的经历与遭际。"
+    },
+    {
+      "term": "三五个",
+      "content": "几个，极言真正的英雄稀少。"
+    },
+    {
+      "term": "汉殿秦宫",
+      "content": "汉、秦两代的宫殿，借指昔日显赫的帝业与繁华。"
+    },
+    {
+      "term": "少年丛",
+      "content": "少年伙伴的行列或聚集之处。"
+    },
+    {
+      "term": "误鸣钟",
+      "content": "误在夜半敲响钟声；词中由此惊破梦境。"
+    },
+    {
+      "term": "卷地",
+      "content": "贴着地面猛烈席卷，形容西风强劲。"
+    }
+  ],
+  "background": "这首《浪淘沙》以“山寺夜半闻钟”为题，围绕饮酒、入梦、钟惊和夜风展开。词把个人身世与古代宫殿的兴废相连，再由梦中少年欢乐回到现实失眠。正文足以呈现深夜感怀的场景，具体作年、山寺所在及所感事件则不能确定。",
+  "appreciation": "上片从“身世酒杯中”写借酒排遣，以“万事皆空”作沉重的自我劝解，继而追问英雄与秦汉宫殿的归宿，把个人失意推向历史兴亡。下片忽入少年歌舞之梦，短暂的欢乐又被“匆匆”压缩，钟声随即截断梦境。“惊起”之后不再议论，只留下西窗无眠与“卷地西风”。上片的“雨打风吹”到结尾化作耳边实有的风声，使历史感慨与当下孤寂相接，也显示所谓看空并未真正平息内心。"
+}

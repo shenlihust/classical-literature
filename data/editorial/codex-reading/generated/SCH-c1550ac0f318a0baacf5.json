@@ -1,0 +1,70 @@
+{
+  "work_id": "SCH-c1550ac0f318a0baacf5",
+  "version_id": "SCH-c1550ac0f318a0baacf5:v1",
+  "title": "行香子·树绕村庄",
+  "canonical_body_sha256": "f1747202101da9f8a75efc35c90a22fc08f083770b6ba0b03a8ac3121665daf6",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "6eb7be3ea2bd7cd07a71bcdbc8db42c20e95e16e9ce075b2dd8e0350f81a6cc5",
+    "generated_at": "2026-10-25T09:05:08.907269+00:00",
+    "raw_result_sha256": "e1edbbc1a468424e75be7dd4e955acc6fefa0700e5f5c6d59469a3f739953a3f",
+    "batch_run": "batch-00022-6eb7be3ea2bd-h3cdxfwo",
+    "original_sources": [
+      {
+        "title": "行香子·树绕村庄·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "绿树环绕着村庄，池塘里涨满了春水。",
+    "迎着东风，我兴致高昂，悠闲地漫步。",
+    "小园能有多大，却仿佛把春天的美好景色全都收在其中。",
+    "那里有鲜红的桃花、洁白的李花，还有金黄的菜花。",
+    "远处可以望见围墙，茅草屋舍隐隐约约地显露出来。",
+    "流水小桥旁，青色的酒旗迎风飘扬。",
+    "偶然间兴致来了，我便步行越过东边的山冈。",
+    "这时候，黄莺正在啼叫，燕子正在飞舞，蝴蝶也在花间忙碌。"
+  ],
+  "annotations": [
+    {
+      "term": "陂塘",
+      "content": "池塘，蓄水的塘。"
+    },
+    {
+      "term": "豪兴",
+      "content": "浓厚而高昂的游赏兴致。"
+    },
+    {
+      "term": "徜徉",
+      "content": "从容自在地来回漫步。"
+    },
+    {
+      "term": "几许",
+      "content": "多少，这里用反问语气突出园子虽小而春色丰富。"
+    },
+    {
+      "term": "飏",
+      "content": "随风飘动、飞扬。"
+    },
+    {
+      "term": "青旗",
+      "content": "青色的酒旗，酒店招引顾客的标志。"
+    },
+    {
+      "term": "东冈",
+      "content": "东边的山冈。"
+    }
+  ],
+  "background": "这首《行香子》写春日乡村漫游，词人沿村庄、小园、溪桥与山冈展开游赏。正文所见既有桃李菜花，也有酒旗茅舍和莺燕蝴蝶，呈现生活气息浓厚的田园春景。作品没有交代具体地名和写作缘由，不宜据此指定游览地点或作年。",
+  "appreciation": "起句用“绕”“满”写树木与春水，将村庄安放在丰润的春色中，随后“豪兴徜徉”点出游人的心情。上片由村景收向小园，以红、白、黄三色排句铺开花事，明快而有层次。下片视线转远，围墙、茅堂隐约可见，青旗又为静景添上风的动势。结尾随步行登冈而展开，以“啼”“舞”“忙”连续写出声音与动作。上下片各以三个短句收束，一写色彩，一写生机，兴致始终流动其中。"
+}

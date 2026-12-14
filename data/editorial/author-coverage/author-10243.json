@@ -1,0 +1,38 @@
+{
+  "author": "赵师秀",
+  "id": "10243",
+  "url": "https://haitang.app/authors/10243",
+  "complete_page": true,
+  "reference_count": 3,
+  "reference_works": [
+    {
+      "title": "约客/有约",
+      "author": "赵师秀",
+      "body": "黄梅时节家家雨，青草池塘处处蛙。\n有约不来过夜半，闲敲棋子落灯花。",
+      "url": "https://haitang.app/works/11038",
+      "author_page": "https://haitang.app/authors/10243?page=1"
+    },
+    {
+      "title": "无言师还道院求诗",
+      "author": "赵师秀",
+      "body": "师已无言矣，今吾何所云。\n惟知佛照子，曾管雁山云。\n天下闲为宝，人间热似焚。\n筠州郡斋近，安坐过秋分。",
+      "url": "https://haitang.app/works/11608",
+      "author_page": "https://haitang.app/authors/10243?page=1"
+    },
+    {
+      "title": "数日",
+      "author": "赵师秀",
+      "body": "数日秋风欺病夫，尽吹黄叶下庭芜。\n林疏放得遥山出，又被云遮一半无。",
+      "url": "https://haitang.app/works/586715",
+      "author_page": "https://haitang.app/authors/10243?page=1"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://haitang.app/authors/10243?page=1",
+      "page": 1,
+      "declared_total": 3,
+      "html_sha256": "e38017ff8431ae34c69043b9379f945b7c9cc1c976d1c12b12dee292a96a424e"
+    }
+  ]
+}

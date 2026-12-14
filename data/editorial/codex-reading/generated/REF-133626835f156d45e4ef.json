@@ -1,0 +1,52 @@
+{
+  "work_id": "REF-133626835f156d45e4ef",
+  "version_id": "REF-133626835f156d45e4ef:v1",
+  "title": "采桑子·宝钗楼上妆梳晚",
+  "canonical_body_sha256": "511e2e01dcb9dc5ae96ab259a10d9fad9fccd4e476ecbcf1fdadc2dbe8bc39c1",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "3ab464f86225f073ed0088a817414211118e2823798dcff7bb45129270babd6d",
+    "generated_at": "2026-10-25T09:41:54.358545+00:00",
+    "raw_result_sha256": "3d45488f9bc9094a1740700113f9cde51e133b9cb2c8a9673c8f7c5d83879fd4",
+    "batch_run": "batch-00049-3ab464f86225-5zafau7s",
+    "original_sources": [
+      {
+        "title": "采桑子·宝钗楼上妆梳晚·原文底本",
+        "url": "https://haitang.app/works/638227",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "楼上佩着宝钗的女子，迟迟才梳妆完毕，连秋千也懒得去荡。她无聊地拨弄着沉香的烟缕，金线绣成的衣衫显得宽松，睡后的发髻还偏斜着。",
+    "鱼雁始终没有捎来远在辽东之人的书信，转眼又过了一年。她在花前挥洒眼泪，满怀愁绪随着春风，融进了十四弦的琴声里。"
+  ],
+  "annotations": [
+    {
+      "term": "沉烟",
+      "content": "焚烧沉香所生的烟。闲拨香烟的动作，写出女子无事可做的愁闷。"
+    },
+    {
+      "term": "金缕衣",
+      "content": "以金线装饰的衣裳；“衣宽”兼可暗示相思消瘦。"
+    },
+    {
+      "term": "鳞鸿",
+      "content": "鱼与鸿雁，借古代鱼雁传书的说法指传递音信的使者。"
+    },
+    {
+      "term": "十四弦",
+      "content": "指十四根弦的筝一类弦乐器，这里以乐器代指寄托愁思的弹奏。"
+    }
+  ],
+  "background": "这是一首以闺中女子口吻写离愁的词。正文从楼上梳妆、闲拨香烟写起，转到远人经年无信，呈现春日独居的生活。辽东点出远隔的空间，花与春风衬出相思的处境；仅据所给材料，不能确定具体作年及人物原型。",
+  "appreciation": "上片不直接说愁，而以“妆梳晚”“懒上秋千”“闲拔沉烟”接连写出精神倦怠。“衣宽”与“髻偏”又把内心失落落实到身形和妆容。下片由“鳞鸿不寄”揭开缘由，“又是经年”使等待具有反复延长的重量。花前流泪之后，情绪没有止于哭泣，而转入“十四弦”的声音。结句使无形的愁绪仿佛随春风进入筝弦，春景的明媚反而加深了独处的凄清。"
+}

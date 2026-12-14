@@ -1,0 +1,59 @@
+{
+  "work_id": "SCH-25bc6f47ad0f278b76c1",
+  "version_id": "SCH-25bc6f47ad0f278b76c1:v1",
+  "title": "晚春二首·其一",
+  "canonical_body_sha256": "e0c6d73c1d73bbdd431b036d8c1759aeeb4f85202bae4091a22ff2bbcb1d2beb",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "c4fd026e646e6b89ccd8f8e263ba145f4a300a2db58a4ca215c1f43874ee6033",
+    "generated_at": "2026-10-25T08:27:13.147351+00:00",
+    "raw_result_sha256": "e7786fed17c4997a12d2ee0e6b99c8daa366ba9c113dbdb58c914cc216dda146",
+    "original_sources": [
+      {
+        "title": "晚春二首·其一·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "花草树木仿佛知道春天不久就要离去，便以千般红、万般紫，竞相展现鲜艳芳美的姿态。",
+    "杨花和榆荚没有争奇斗艳的本领，只懂得像雪花一样，漫天飞舞。"
+  ],
+  "annotations": [
+    {
+      "term": "不久归",
+      "content": "不久就要归去，指春天即将过去。"
+    },
+    {
+      "term": "斗芳菲",
+      "content": "竞相显示花草的芳香与艳丽。"
+    },
+    {
+      "term": "杨花",
+      "content": "这里指随风飘飞的柳絮。"
+    },
+    {
+      "term": "榆荚",
+      "content": "榆树的果实，形状扁圆，轻薄成片，成熟后可以随风飘落。"
+    },
+    {
+      "term": "才思",
+      "content": "才华、巧思，这里拟人化地指花木争艳的本领。"
+    },
+    {
+      "term": "惟解",
+      "content": "只知道、只会。"
+    }
+  ],
+  "background": "这首七言绝句写暮春草木竞相展现芳华的景象，是题为《晚春》的组诗中的第一首。诗人将花木拟人化，又特别写到杨花和榆荚的飞舞，带有轻快诙谐的意味。所给正文未说明具体写作时间、地点与缘起，不宜将某种人生寓意定为唯一背景。",
+  "appreciation": "诗不从落花残红写春将尽，而让草树先“知”春归，再以“斗”字写出争相开放的热闹，晚春因此显得充满生机。后两句从百般红紫中挑出杨花、榆荚，以“无才思”“惟解”作带笑的评说，却又用“漫天作雪飞”给它们安排了醒目的景象。前面是缤纷色彩，后面是轻盈飞动，彼此补足。看似拙朴的草木也以自己的方式加入春景，使惜春之意化为活泼而有趣的观察。"
+}

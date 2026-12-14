@@ -1,0 +1,70 @@
+{
+  "work_id": "SCH-c52b8627c06218f5b811",
+  "version_id": "SCH-c52b8627c06218f5b811:v1",
+  "title": "咏怀古迹（其三）",
+  "canonical_body_sha256": "861597e32c94c9e185b5d6c637ed3252b326968ec58868136b905a6cae54c5ea",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "6eb7be3ea2bd7cd07a71bcdbc8db42c20e95e16e9ce075b2dd8e0350f81a6cc5",
+    "generated_at": "2026-10-25T09:05:08.911628+00:00",
+    "raw_result_sha256": "8d8580824ff4961ba7671906d711cef636e0b6d8ca2e6421a4938b6dbbfca56e",
+    "batch_run": "batch-00022-6eb7be3ea2bd-h3cdxfwo",
+    "original_sources": [
+      {
+        "title": "咏怀古迹（其三）·原文底本",
+        "url": "https://haitang.app/works/10606",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "重重群山、万道沟壑仿佛一齐奔赴荆门，那里至今还留着明妃生长过的村庄。",
+    "她一旦离开汉宫，便远去北方沙漠，最终只留下一座青冢，独自面对黄昏。",
+    "当年汉帝只凭画像略略辨认她美丽的容颜，如今也只有她佩着环珮的魂灵，在月夜徒然归来。",
+    "千年以来，琵琶仍弹奏着胡地的曲调，那曲调分明在诉说她心中的怨恨。"
+  ],
+  "annotations": [
+    {
+      "term": "赴",
+      "content": "奔向、奔赴，赋予静止山川以雄健的动势。"
+    },
+    {
+      "term": "明妃",
+      "content": "王昭君的别称。"
+    },
+    {
+      "term": "紫台",
+      "content": "帝王的宫殿，这里指汉宫。"
+    },
+    {
+      "term": "朔漠",
+      "content": "北方的沙漠地带。"
+    },
+    {
+      "term": "青冢",
+      "content": "王昭君墓的称呼。"
+    },
+    {
+      "term": "省识",
+      "content": "略加辨认、识得，诗中指凭画像认识昭君的容貌。"
+    },
+    {
+      "term": "环珮",
+      "content": "女子佩戴的玉饰，这里借指佩饰的昭君及其归来之魂。"
+    },
+    {
+      "term": "胡语",
+      "content": "胡地的乐声、曲调，写琵琶声所带的边地意味。"
+    }
+  ],
+  "background": "这首咏史七律属于《咏怀古迹》组诗，围绕王昭君故村、出塞与青冢展开。诗把眼前古迹和关于昭君的历史传说相连接，以人物远离故土的遭际寄寓哀思。所给正文未注明诗人当时的具体行程和创作年月，不宜进一步补定写作地点与日期。",
+  "appreciation": "首联以“赴”字统摄群山万壑，先写山川的雄伟动势，再将视线落到昭君故村，为一位女子的命运设置厚重背景。颔联用“一去”与“独留”概括远嫁和身后寂寞，“朔漠”“黄昏”加深荒凉。颈联由身世转入不被真正认识的悲剧，“画图”写生前失遇，“空归”写死后归乡仍成虚愿。尾联让琵琶跨越千载发声，将此前含蓄铺陈的悲情归结为“怨恨”，使古迹、魂影与乐声共同承载乡土难归之痛。"
+}

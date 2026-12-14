@@ -1,0 +1,560 @@
+{
+  "author": "柳永",
+  "id": "10060",
+  "url": "https://haitang.app/authors/10060",
+  "complete_page": true,
+  "reference_count": 75,
+  "reference_works": [
+    {
+      "title": "雨霖铃·寒蝉凄切",
+      "author": "柳永",
+      "body": "寒蝉凄切，对长亭晚，骤雨初歇。都门帐饮无绪，留恋处，兰舟催发。执手相看泪眼，竟无语凝噎。念去去，千里烟波，暮霭沉沉楚天阔。\n多情自古伤离别，更那堪、冷落清秋节！今宵酒醒何处？杨柳岸，晓风残月。此去经年，应是良辰好景虚设。便纵有千种风情，更与何人说？",
+      "url": "https://haitang.app/works/10223",
+      "author_page": "https://haitang.app/authors/10060?page=1"
+    },
+    {
+      "title": "蝶恋花 · 伫倚危楼风细细",
+      "author": "柳永",
+      "body": "伫倚危楼风细细，望极春愁，黯黯生天际。草色烟光残照里，无言谁会凭阑意。\n拟把疏狂图一醉，对酒当歌，强乐还无味。衣带渐宽终不悔，为伊消得人憔悴。",
+      "url": "https://haitang.app/works/10224",
+      "author_page": "https://haitang.app/authors/10060?page=1"
+    },
+    {
+      "title": "八声甘州",
+      "author": "柳永",
+      "body": "对潇潇暮雨洒江天，一番洗清秋。渐霜风凄紧，关河冷落，残照当楼。是处红衰翠减，苒苒物华休。唯有长江水，无语东流。\n不忍登高临远，望故乡渺邈，归思难收。叹年来踪迹，何事苦淹留。想佳人、妆楼颙望，误几回、天际识归舟。争知我、倚阑干处，正恁凝愁。",
+      "url": "https://haitang.app/works/10225",
+      "author_page": "https://haitang.app/authors/10060?page=1"
+    },
+    {
+      "title": "鹤冲天",
+      "author": "柳永",
+      "body": "黄金榜上，偶失龙头望。明代暂遗贤，如何向？未遂风云便，争不恣狂荡。何须论得丧？才子词人，自是白衣卿相。\n烟花巷陌，依约丹青屏障。幸有意中人，堪寻访。且恁偎红倚翠，风流事，平生畅。青春都一饷。忍把浮名，换了浅斟低唱！",
+      "url": "https://haitang.app/works/10364",
+      "author_page": "https://haitang.app/authors/10060?page=1"
+    },
+    {
+      "title": "望海潮",
+      "author": "柳永",
+      "body": "东南形胜，三吴都会，钱塘自古繁华。烟柳画桥，风帘翠幕，参差十万人家。云树绕堤沙，怒涛卷霜雪，天堑无涯。市列珠玑，户盈罗绮，竞豪奢。\n重湖叠巘清嘉，有三秋桂子，十里荷花。羌管弄晴，菱歌泛夜，嬉嬉钓叟莲娃。千骑拥高牙，乘醉听箫鼓，吟赏烟霞。异日图将好景，归去凤池夸。",
+      "url": "https://haitang.app/works/10365",
+      "author_page": "https://haitang.app/authors/10060?page=1"
+    },
+    {
+      "title": "曲玉管",
+      "author": "柳永",
+      "body": "陇首云飞，江边日晚，烟波满目凭阑久。立望关河萧索，千里清秋，忍凝眸。\n杳杳神京，盈盈仙子，别来锦字终难偶。断雁无凭，冉冉飞下汀洲、思悠悠。\n暗想当初，有多少、幽欢佳会；岂知聚散难期，翻成雨恨云愁。阻追游，每登山临水，惹起平生心事，一场消黯，永日无言，却下层楼。",
+      "url": "https://haitang.app/works/10713",
+      "author_page": "https://haitang.app/authors/10060?page=1"
+    },
+    {
+      "title": "采莲令",
+      "author": "柳永",
+      "body": "月华收，云淡霜天曙。西征客、此时情苦。翠娥执手送临歧、轧轧开朱户。千娇面、盈盈伫立，无言有泪，断肠争忍回顾？\n一叶兰舟，便恁急桨凌波去。贪行色、岂知离绪。万般方寸，但饮恨、脉脉同谁语？更回首、重城不见，寒江天外，隐隐两三烟树。",
+      "url": "https://haitang.app/works/10714",
+      "author_page": "https://haitang.app/authors/10060?page=1"
+    },
+    {
+      "title": "浪淘沙慢",
+      "author": "柳永",
+      "body": "梦觉，透窗风一线，寒灯吹息。那堪酒醒，又闻空阶，夜雨频滴。嗟因循久作天涯客。负佳人、几许盟言，更忍把、从前欢会，陡顿翻成忧戚。\n愁极。再三追思，洞房深处，几度饮散歌阑，香暖鸳鸯被，岂暂时疏散，费伊心力。殢雨尤云，有万般千种，相怜相惜。恰到如今，天长漏永，无端自家疏隔。知何时、却拥秦云态，愿低帏昵枕，轻轻细说与，江乡夜夜，数寒更思忆。",
+      "url": "https://haitang.app/works/10715",
+      "author_page": "https://haitang.app/authors/10060?page=1"
+    },
+    {
+      "title": "定风波 · 自春来惨绿愁红",
+      "author": "柳永",
+      "body": "自春来、惨绿愁红，芳心是事可可。日上花梢，莺穿柳带，犹压香衾卧。暖酥消、腻云亸、终日厌厌倦梳裹。无那。恨薄情一去，音书无个。\n早知恁么，悔当初、不把雕鞍锁。向鸡窗，只与蛮笺象管，拘束教吟课。镇相随、莫抛躲，针线闲拈伴伊坐。和我，免使年少，光阴虚过。",
+      "url": "https://haitang.app/works/10716",
+      "author_page": "https://haitang.app/authors/10060?page=1"
+    },
+    {
+      "title": "少年游",
+      "author": "柳永",
+      "body": "长安古道马迟迟，高柳乱蝉嘶。夕阳鸟外，秋风原上，目断四天垂。\n归云一去无踪迹，何处是前期？狎兴生疏，酒徒萧索，不似少年时。",
+      "url": "https://haitang.app/works/10717",
+      "author_page": "https://haitang.app/authors/10060?page=1"
+    },
+    {
+      "title": "戚氏",
+      "author": "柳永",
+      "body": "晚秋天，一霎微雨洒庭轩。槛菊萧疏，井梧零乱，惹残烟。凄然，望江关，飞云黯淡夕阳间。当时宋玉悲感，向此临水与登山。远道迢递，行人凄楚，倦听陇水潺湲。正蝉吟败叶，蛩响衰草，相应喧喧。\n孤馆度日如年，风露渐变，悄悄至更阑。长天净，绛河清浅，皓月婵娟。思绵绵，夜永对景，那堪屈指暗想从前。未名未禄，绮陌红楼，往往经岁迁延。\n帝里风光好，当年少日，暮宴朝欢。况有狂朋怪侣，遇当歌对酒竞留连。别来迅景如梭，旧游似梦，烟水程何限？念利名、憔悴长萦绊，追往事、空惨愁颜。漏箭移，稍觉轻寒，渐呜咽、画角数声残。对闲窗畔，停灯向晓，抱影无眠。",
+      "url": "https://haitang.app/works/10718",
+      "author_page": "https://haitang.app/authors/10060?page=1"
+    },
+    {
+      "title": "夜半乐",
+      "author": "柳永",
+      "body": "冻云黯淡天气，扁舟一叶，乘兴离江渚。渡万壑千岩，越溪深处。怒涛渐息，樵风乍起，更闻商旅相呼。片帆高举，泛画鹢、翩翩过南浦。\n望中酒旆闪闪，一簇烟村，数行霜树。残日下、渔人鸣榔归去。败荷零落，衰杨掩映，岸边两两三三，浣纱游女，避行客、含羞笑相语。\n到此因念，绣阁轻抛，浪萍难驻。叹后约丁宁竟何据？惨离怀、空恨岁晚归期阻。凝泪眼、杳杳神京路，断鸿声远长天暮。",
+      "url": "https://haitang.app/works/10719",
+      "author_page": "https://haitang.app/authors/10060?page=1"
+    },
+    {
+      "title": "玉蝴蝶 · 望处雨收云断",
+      "author": "柳永",
+      "body": "望处雨收云断，凭栏悄悄，目送秋光。晚景萧疏，堪动宋玉悲凉。水风轻、蘋花渐老；月露冷、梧叶飘黄。遣情伤，故人何在？烟水茫茫。\n难忘，文期酒会，几孤风月，屡变星霜。海阔山遥，未知何处是潇湘？念双燕、难凭远信；指暮天、空识归航。黯相望，断鸿声里，立尽斜阳。",
+      "url": "https://haitang.app/works/10720",
+      "author_page": "https://haitang.app/authors/10060?page=1"
+    },
+    {
+      "title": "迷神引",
+      "author": "柳永",
+      "body": "一叶扁舟轻帆卷，暂泊楚江南岸。孤城暮角，引胡笳怨。水茫茫，平沙雁，旋惊散。烟敛寒林簇，画屏展，天际遥山小，黛眉浅。\n旧赏轻抛，到此成游宦。觉客程劳，年光晚。异乡风物，忍萧索，当愁眼。帝城赊，秦楼阻，旅魂乱。芳草连空阔，残照满，佳人无消息，断云远。",
+      "url": "https://haitang.app/works/10721",
+      "author_page": "https://haitang.app/authors/10060?page=1"
+    },
+    {
+      "title": "竹马子",
+      "author": "柳永",
+      "body": "登孤垒荒凉，危亭旷望，静临烟渚。对雌霓挂雨，雄风拂槛，微收烦暑。渐觉一叶惊秋，残蝉噪晚，素商时序。览景想前欢，指神京、非雾非烟深处。\n向此成追感，新愁易积，故人难聚。凭高尽日凝伫，赢得消魂无语。极目霁霭霏微，暝鸦零乱，萧索江城暮。南楼画角，又送残阳去。",
+      "url": "https://haitang.app/works/10722",
+      "author_page": "https://haitang.app/authors/10060?page=1"
+    },
+    {
+      "title": "木兰花慢",
+      "author": "柳永",
+      "body": "拆桐花烂漫，乍疏雨、洗清明。正艳杏烧林，缃桃绣野，芳景如屏。倾城。尽寻胜去，骤雕鞍绀幰出郊坰。风暖繁弦脆管，万家竞奏新声。\n盈盈。斗草踏青。人艳冶、递逢迎。向路傍往往，遗簪堕珥，珠翠纵横。欢情。对佳丽地，信金罍罄竭玉山倾。拚却明朝永日，画堂一枕春酲。",
+      "url": "https://haitang.app/works/11237",
+      "author_page": "https://haitang.app/authors/10060?page=1"
+    },
+    {
+      "title": "二郎神",
+      "author": "柳永",
+      "body": "炎光谢。过暮雨、芳尘轻洒。乍露冷风清庭户，爽天如水，玉钩遥挂。应是星娥嗟久阻，叙旧约、飙轮欲驾。极目处、微云暗度，耿耿银河高泻。\n闲雅。须知此景，古今无价。运巧思、穿针楼上女，抬粉面、云鬟相亚。钿合金钗私语处，算谁在、回廊影下。愿天上人间，占得欢娱，年年今夜。",
+      "url": "https://haitang.app/works/11244",
+      "author_page": "https://haitang.app/authors/10060?page=1"
+    },
+    {
+      "title": "昼夜乐",
+      "author": "柳永",
+      "body": "洞房记得初相遇。便只合、长相聚。何期小会幽欢，变作离情别绪。况值阑珊春色暮。对满目、乱花狂絮。直恐好风光，尽随伊归去。\n一场寂寞凭谁诉。算前言，总轻负。早知恁地难拼，悔不当时留住。其奈风流端正外，更别有、系人心处。一日不思量，也攒眉千度。",
+      "url": "https://haitang.app/works/11440",
+      "author_page": "https://haitang.app/authors/10060?page=1"
+    },
+    {
+      "title": "女冠子",
+      "author": "柳永",
+      "body": "断云残雨。洒微凉、生轩户。动清籁、萧萧庭树。银河浓淡，华星明灭，轻云时度。莎阶寂静无睹。幽蛩切切秋吟苦。疏篁一径，流萤几点，飞来又去。\n对月临风，空恁无眠耿耿，暗想旧日牵情处。绮罗丛里，有人人、那回饮散，略曾谐鸳侣。因循忍便睽阻。相思不得长相聚。好天良夜，无端惹起，千愁万绪。",
+      "url": "https://haitang.app/works/11703",
+      "author_page": "https://haitang.app/authors/10060?page=1"
+    },
+    {
+      "title": "迷仙引",
+      "author": "柳永",
+      "body": "才过笄年，初绾云鬟，便学歌舞。席上尊前，王孙随分相许。算等闲、酬一笑，便千金慵觑。常只恐、容易蕣华偷换，光阴虚度。\n已受君恩顾，好与花为主。万里丹霄，何妨携手同归去。永弃却、烟花伴侣。免教人见妾，朝云暮雨。",
+      "url": "https://haitang.app/works/11738",
+      "author_page": "https://haitang.app/authors/10060?page=1"
+    },
+    {
+      "title": "忆帝京 · 薄衾小枕凉天气",
+      "author": "柳永",
+      "body": "薄衾小枕凉天气，乍觉别离滋味。展转数寒更，起了还重睡。毕竟不成眠，一夜长如岁。\n也拟待、却回征辔；又争奈、已成行计。万种思量，多方开解，只恁寂寞厌厌地。系我一生心，负你千行泪。",
+      "url": "https://haitang.app/works/12059",
+      "author_page": "https://haitang.app/authors/10060?page=1"
+    },
+    {
+      "title": "雪梅香 · 景萧索",
+      "author": "柳永",
+      "body": "景萧索，危楼独立面晴空。动悲秋情绪，当时宋玉应同。渔市孤烟袅寒碧，水村残叶舞愁红。楚天阔，浪浸斜阳，千里溶溶。\n临风。想佳丽，别后愁颜，镇敛眉峰。可惜当年，顿乖雨迹云踪。雅态妍姿正欢洽，落花流水忽西东。无聊恨、相思意，尽分付征鸿。",
+      "url": "https://haitang.app/works/12394",
+      "author_page": "https://haitang.app/authors/10060?page=1"
+    },
+    {
+      "title": "西江月",
+      "author": "柳永",
+      "body": "凤额绣帘高卷，兽环朱户频摇。两竿红日上花梢。春睡厌厌难觉。\n好梦狂随飞絮，闲愁浓胜香醪。不成雨暮与云朝。又是韶光过了。",
+      "url": "https://haitang.app/works/486623",
+      "author_page": "https://haitang.app/authors/10060?page=1"
+    },
+    {
+      "title": "倾杯乐",
+      "author": "柳永",
+      "body": "禁漏花深，绣工日永，蕙风布暖。变韶景、都门十二，元宵三五，银蟾光满。连云复道凌飞观。耸皇居丽，嘉气瑞烟葱茜。翠华宵幸，是处层城阆苑。\n龙凤烛、交光星汉。对咫尺鳌山开羽扇。会乐府两籍神仙，梨园四部弦管。向晓色、都人未散。盈万井、山呼鳌抃。愿岁岁，天仗里，常瞻凤辇。",
+      "url": "https://haitang.app/works/486625",
+      "author_page": "https://haitang.app/authors/10060?page=1"
+    },
+    {
+      "title": "倾杯乐",
+      "author": "柳永",
+      "body": "皓月初圆，暮云飘散，分明夜色如晴昼。渐消尽、醺醺残酒。危阁回、凉生襟袖。追旧事、一饷凭阑久。如何媚容艳态，抵死孤欢偶。\n朝思暮想，自家空恁添清瘦。算到头、谁与伸剖。向道我别来，为伊牵系，度岁经年，偷眼觑、也不忍觑花柳。可惜恁、好景良宵，未曾略展双眉暂开口。问甚时与你，深怜痛惜还依旧。",
+      "url": "https://haitang.app/works/486627",
+      "author_page": "https://haitang.app/authors/10060?page=2"
+    },
+    {
+      "title": "迎新春",
+      "author": "柳永",
+      "body": "嶰管变青律，帝里阳和新布。晴景回轻煦。庆嘉节、当三五。列华灯、千门万户。遍九陌、罗绮香风微度。十里然绛树。鳌山耸、喧天箫鼓。\n渐天如水，素月当午。香径里、绝缨掷果无数。更阑烛影花阴下，少年人、往往奇遇。太平时、朝野多欢民康阜。随分良聚。堪对此景，争忍独醒归去。",
+      "url": "https://haitang.app/works/486628",
+      "author_page": "https://haitang.app/authors/10060?page=2"
+    },
+    {
+      "title": "鹤冲天 · 闲窗漏永",
+      "author": "柳永",
+      "body": "闲窗漏永，月冷霜华堕。悄悄下帘幕，残灯火。再三追往事，离魂乱，愁肠锁。无语沉吟坐。好天好景，未省展眉则个。\n从前早是多成破。何况经岁月，相抛亸。假使重相见，还得似、旧时么。悔恨无计那。迢迢良夜，自家只恁摧挫。",
+      "url": "https://haitang.app/works/486631",
+      "author_page": "https://haitang.app/authors/10060?page=2"
+    },
+    {
+      "title": "古倾杯",
+      "author": "柳永",
+      "body": "冻水消痕，晓风生暖，春满东郊道。迟迟淑景，烟和露润，偏绕长堤芳草。断鸿隐隐归飞，江天杳杳。遥山变色，妆眉淡扫。目极千里，闲倚危樯迥眺。\n动几许、伤春怀抱。念何处、韶阳偏早。想帝里看看，名园芳树，烂漫莺花好。追思往昔年少。继日恁、把酒听歌，量金买笑。别后暗负，光阴多少。",
+      "url": "https://haitang.app/works/486669",
+      "author_page": "https://haitang.app/authors/10060?page=2"
+    },
+    {
+      "title": "倾杯",
+      "author": "柳永",
+      "body": "离宴殷勤，兰舟凝滞，看看送行南浦。情知道世上，难使皓月长圆，彩云镇聚。算人生、悲莫悲于轻别，最苦正欢娱，便分鸳侣。泪流琼脸，梨花一枝春带雨。\n惨黛蛾、盈盈无绪。共黯然消魂，重携纤手，话别临行，犹自再三、问道君须去。频耳畔低语。知多少、他日深盟，平生丹素。从今尽把凭鳞羽。",
+      "url": "https://haitang.app/works/486670",
+      "author_page": "https://haitang.app/authors/10060?page=2"
+    },
+    {
+      "title": "诉衷情近 · 雨晴气爽",
+      "author": "柳永",
+      "body": "雨晴气爽，伫立江楼望处。澄明远水生光，重叠暮山耸翠。遥认断桥幽径，隐隐渔村，向晚孤烟起。\n残阳里。脉脉朱阑静倚。黯然情绪，未饮先如醉。愁无际。暮云过了，秋光老尽，故人千里。竟日空凝睇。",
+      "url": "https://haitang.app/works/486679",
+      "author_page": "https://haitang.app/authors/10060?page=2"
+    },
+    {
+      "title": "应天长",
+      "author": "柳永",
+      "body": "残蝉渐绝。傍碧砌修梧，败叶微脱。风露凄清，正是登高时节。东篱霜乍结。绽金蕊、嫩香堪折。聚宴处，落帽风流，未饶前哲。\n把酒与君说。恁好景佳辰，怎忍虚设。休效牛山，空对江天凝咽。尘劳无暂歇。遇良会、剩偷欢悦。歌声阕。杯兴方浓，莫便中辍。",
+      "url": "https://haitang.app/works/486686",
+      "author_page": "https://haitang.app/authors/10060?page=2"
+    },
+    {
+      "title": "少年游",
+      "author": "柳永",
+      "body": "参差烟树灞陵桥，风物尽前朝。衰杨古柳，几经攀折，憔悴楚宫腰。\n夕阳闲淡秋光老，离思满蘅皋。一曲阳关，断肠声尽，独自凭兰桡。",
+      "url": "https://haitang.app/works/486690",
+      "author_page": "https://haitang.app/authors/10060?page=2"
+    },
+    {
+      "title": "少年游",
+      "author": "柳永",
+      "body": "层波潋滟远山横。一笑一倾城。酒容红嫩，歌喉清丽，百媚坐中生。\n墙头马上初相见，不准拟、恁多情。昨夜怀阑，洞房深处，特地快逢迎。",
+      "url": "https://haitang.app/works/486691",
+      "author_page": "https://haitang.app/authors/10060?page=2"
+    },
+    {
+      "title": "少年游",
+      "author": "柳永",
+      "body": "世间尤物意中人。轻细好腰身。香帏睡起，发妆酒酽，红脸杏花春。\n娇多爱把齐纨扇，和笑掩朱唇。心性温柔，品流详雅，不称在风尘。",
+      "url": "https://haitang.app/works/486692",
+      "author_page": "https://haitang.app/authors/10060?page=2"
+    },
+    {
+      "title": "少年游",
+      "author": "柳永",
+      "body": "铃斋无讼宴游频。罗绮簇簪绅。施朱傅粉，丰肌清骨，容态尽天真。\n舞裀歌扇花光里，翻回雪、驻行云。绮席阑珊，凤灯明灭，谁是意中人。",
+      "url": "https://haitang.app/works/486694",
+      "author_page": "https://haitang.app/authors/10060?page=2"
+    },
+    {
+      "title": "少年游",
+      "author": "柳永",
+      "body": "一生赢得是凄凉。追前事、暗心伤。好天良夜，深屏香被，争忍便相忘。\n王孙动是经年去，贪迷恋、有何长。万种千般，把伊情分，颠倒尽猜量。",
+      "url": "https://haitang.app/works/486696",
+      "author_page": "https://haitang.app/authors/10060?page=2"
+    },
+    {
+      "title": "少年游",
+      "author": "柳永",
+      "body": "佳人巧笑值千金。当日偶情深。几回饮散，灯残香暖，好事尽鸳衾。\n如今万水千山阻，魂杳杳、信沉沉。孤棹烟波，小楼风月，两处一般心。",
+      "url": "https://haitang.app/works/486698",
+      "author_page": "https://haitang.app/authors/10060?page=2"
+    },
+    {
+      "title": "洞仙歌",
+      "author": "柳永",
+      "body": "佳景留心惯。况少年彼此，风情非浅。有笙歌巷陌，绮罗庭院。倾城巧笑如花面。恣雅态、明眸回美盼。同心绾。算国艳仙材，翻恨相逢晚。缱绻。\n洞房悄悄，绣被重重，夜永欢馀，共有海约山盟，记得翠云偷剪。和鸣彩凤于飞燕。间柳径花阴携手遍。情眷恋。向其间、密约轻怜事何限。忍聚散。况已结深深愿。愿人间天上，暮云朝雨长相见。",
+      "url": "https://haitang.app/works/486709",
+      "author_page": "https://haitang.app/authors/10060?page=2"
+    },
+    {
+      "title": "菊花新",
+      "author": "柳永",
+      "body": "欲掩香帏论缱绻。先敛双蛾愁夜短。催促少年郎，先去睡、鸳衾图暖。\n须臾放了残针线。脱罗裳、恣情无限。留取帐前灯，时时待、看伊娇面。",
+      "url": "https://haitang.app/works/486714",
+      "author_page": "https://haitang.app/authors/10060?page=2"
+    },
+    {
+      "title": "燕归梁",
+      "author": "柳永",
+      "body": "织锦裁编写意深。字值千金。一回披玩一愁吟。肠成结、泪盈襟。\n幽欢已散前期远，无憀赖、是而今。密凭归雁寄芳音。恐冷落、旧时心。",
+      "url": "https://haitang.app/works/486719",
+      "author_page": "https://haitang.app/authors/10060?page=2"
+    },
+    {
+      "title": "玉蝴蝶",
+      "author": "柳永",
+      "body": "渐觉芳郊明媚，夜来膏雨，一洒尘埃。满目浅桃深杏，露染风裁。银塘静、鱼鳞簟展，烟岫翠、龟甲屏开。殷晴雷。云中鼓吹，游遍蓬莱。\n徘徊。集?前后，三千珠履，十二金钗。雅俗熙熙，下车成宴尽春台。好雍容、东山妓女，堪笑傲、北海尊罍。且追陪。凤池归去，那更重来。",
+      "url": "https://haitang.app/works/486724",
+      "author_page": "https://haitang.app/authors/10060?page=2"
+    },
+    {
+      "title": "玉蝴蝶",
+      "author": "柳永",
+      "body": "是处小街斜巷，烂游花馆，连醉瑶卮。选得芳容端丽，冠绝吴姬。绛唇轻、笑歌尽雅，莲步稳、举措皆奇。出屏帏。倚风情态，约素腰肢。\n当时。绮罗丛里，知名虽久，识面何迟。见了千花万柳，比并不如伊。未同欢、寸心暗许，欲话别、纤手重携。结前期。美人才子，合是相知。",
+      "url": "https://haitang.app/works/486725",
+      "author_page": "https://haitang.app/authors/10060?page=2"
+    },
+    {
+      "title": "玉蝴蝶",
+      "author": "柳永",
+      "body": "误入平康小巷，画檐深处，珠箔微褰。罗绮丛中，偶认旧识婵娟。翠眉开、娇横远岫，绿鬓亸、浓染春烟。忆情牵。粉墙曾恁，窥宋三年。\n迁延。珊瑚筵上，亲持犀管，旋叠香笺。要索新词，?人含笑立尊前。按新声、珠喉渐稳，想旧意、波脸增妍。苦留连。凤衾鸳枕，忍负良天。",
+      "url": "https://haitang.app/works/486726",
+      "author_page": "https://haitang.app/authors/10060?page=2"
+    },
+    {
+      "title": "玉蝴蝶 · 其五 · 重阳",
+      "author": "柳永",
+      "body": "淡荡素商行暮，远空雨歇，平野烟收。满目江山，堪助楚客冥搜。素光动、云涛涨晚，紫翠冷、霜巘横秋。景清幽。渚兰香谢，汀树红愁。\n良俦。西风吹帽，东篱携酒，共结欢游。浅酌低吟，坐中俱是饮家流。对残晖、登临休叹，赏令节、酩酊方酬。且相留。眼前尤物，盏里忘忧。",
+      "url": "https://haitang.app/works/486728",
+      "author_page": "https://haitang.app/authors/10060?page=2"
+    },
+    {
+      "title": "满江红 · 暮雨初收",
+      "author": "柳永",
+      "body": "暮雨初收，长川静、征帆夜落。临岛屿、蓼烟疏淡，苇风萧索。几许渔人飞短艇，尽载灯火归村落。遣行客、当此念回程，伤漂泊。\n桐江好，烟漠漠。波似染，山如削。绕严陵滩畔，鹭飞鱼跃。游宦区区成底事，平生况有云泉约。归去来、一曲仲宣吟，从军乐。",
+      "url": "https://haitang.app/works/486730",
+      "author_page": "https://haitang.app/authors/10060?page=2"
+    },
+    {
+      "title": "六幺令 · 淡烟残照",
+      "author": "柳永",
+      "body": "淡烟残照，摇曳溪光碧。溪边浅桃深杏，迤逦染春色。昨夜扁舟泊处，枕底当滩碛。波声渔笛。惊回好梦，梦里欲归归不得。\n展转翻成无寐，因此伤行役。思念多媚多娇，咫尺千山隔。都为深情密爱，不忍轻离拆。好天良夕。鸳帷寂寞，算得也应暗相忆。",
+      "url": "https://haitang.app/works/486738",
+      "author_page": "https://haitang.app/authors/10060?page=2"
+    },
+    {
+      "title": "女冠子",
+      "author": "柳永",
+      "body": "淡烟飘薄。莺花谢、清和院落。树阴翠、密叶成幄。麦秋霁景，夏云忽变奇峰、倚寥廓。波暖银塘，涨新萍绿鱼跃。\n想端忧多暇，陈王是日，嫩苔生阁。正铄石天高，流金昼永，楚榭光风转蕙，披襟处、波翻翠幕。以文会友，沉李浮瓜忍轻诺。别馆清闲，避炎蒸、岂须河朔。但尊前随分，雅歌艳舞，尽成欢乐。",
+      "url": "https://haitang.app/works/486743",
+      "author_page": "https://haitang.app/authors/10060?page=2"
+    },
+    {
+      "title": "木兰花令 · 仙吕调",
+      "author": "柳永",
+      "body": "有个人人真攀羡。问著洋洋回却面。你若无意向他人，为甚梦中频相见。\n不如闻早还却愿。免使牵人虚魂乱。风流肠肚不坚牢，只恐被伊牵引断。",
+      "url": "https://haitang.app/works/486746",
+      "author_page": "https://haitang.app/authors/10060?page=2"
+    },
+    {
+      "title": "河传",
+      "author": "柳永",
+      "body": "翠深红浅。愁娥黛蹙，娇波刀剪。奇容妙妓，争逞舞裀歌扇。妆光生粉面。\n坐中醉客风流惯。尊前见。特地惊狂眼。不似少年时节，千金争选。相逢何太晚。",
+      "url": "https://haitang.app/works/486752",
+      "author_page": "https://haitang.app/authors/10060?page=3"
+    },
+    {
+      "title": "河传",
+      "author": "柳永",
+      "body": "淮岸。向晚。圆荷向背，芙蓉深浅。仙娥画舸，沾渍红芳交乱。难分花与面。\n采多渐觉轻船满。呼归伴。急桨烟村远。隐隐棹歌，渐被蒹葭遮断。曲终人不见。",
+      "url": "https://haitang.app/works/486753",
+      "author_page": "https://haitang.app/authors/10060?page=3"
+    },
+    {
+      "title": "瑞鹧鸪",
+      "author": "柳永",
+      "body": "天将奇艳与寒梅。乍惊繁杏腊前开。暗想花神、巧作江南信，鲜染燕脂细剪裁。\n寿阳妆罢无端饮，凌晨酒入香腮。恨听烟坞深中，谁恁吹羌管逐风来。绛雪纷纷落翠苔。",
+      "url": "https://haitang.app/works/486760",
+      "author_page": "https://haitang.app/authors/10060?page=3"
+    },
+    {
+      "title": "瑞鹧鸪",
+      "author": "柳永",
+      "body": "吴会风流。人烟好，高下水际山头。瑶台绛阙，依约蓬丘。万井千闾富庶，雄压十三州。触处青娥画舸，红粉朱楼。\n方面委元侯。致讼简时丰，继日欢游。襦温裤暖，已扇民讴。旦暮锋车命驾，重整济川舟。当恁时，沙堤路稳，归去难留。",
+      "url": "https://haitang.app/works/486761",
+      "author_page": "https://haitang.app/authors/10060?page=3"
+    },
+    {
+      "title": "瑞鹧鸪",
+      "author": "柳永",
+      "body": "宝髻瑶簪。严妆巧，天然绿媚红深。绮罗丛里，独逞讴吟。一曲阳春定价，何啻值千金。倾听处，王孙帝子，鹤盖成阴。\n凝态掩霞襟。动象板声声，怨思难任。嘹亮处，迥压弦管低沈。时恁回眸敛黛，空役五陵心。须信道，缘情寄意，别有知音。",
+      "url": "https://haitang.app/works/486762",
+      "author_page": "https://haitang.app/authors/10060?page=3"
+    },
+    {
+      "title": "瑞鹧鸪 · 全吴嘉会古风流",
+      "author": "柳永",
+      "body": "全吴嘉会古风流。渭南往岁忆来游。西子方来、越相功成去，千里沧江一叶舟。\n至今无限盈盈者，尽来拾翠芳洲。最是簇簇寒村，遥认南朝路、晚烟收。三两人家古渡头。",
+      "url": "https://haitang.app/works/486764",
+      "author_page": "https://haitang.app/authors/10060?page=3"
+    },
+    {
+      "title": "洞仙歌",
+      "author": "柳永",
+      "body": "嘉景，向少年彼此，争不雨沾云惹。奈傅粉英俊，梦兰品雅。金丝帐暖银屏亚。并粲枕、轻偎轻倚，绿娇红姹。算一笑，百琲明珠非价。\n闲暇。每只向、洞房深处，痛怜极宠，似觉些子轻孤，早恁背人沾洒。从来娇多猜讶。更对剪香云，须要深心同写。爱揾了双眉，索人重画。忍孤艳冶。断不等闲轻舍。鸳衾下。愿常恁、好天良夜。",
+      "url": "https://haitang.app/works/486765",
+      "author_page": "https://haitang.app/authors/10060?page=3"
+    },
+    {
+      "title": "倾杯",
+      "author": "柳永",
+      "body": "水乡天气，洒蒹葭、露结寒生早。客馆更堪秋杪。空阶下、木叶飘零，飒飒声干，狂风乱扫。当无绪、人静酒初醒，天外征鸿，知送谁家归信，穿云悲叫。\n蛩响幽窗，鼠窥寒砚，一点银釭闲照。梦枕频惊，愁衾半拥，万里归心悄悄。往事追思多少。赢得空使方寸挠。断不成眠，此夜厌厌，就中难晓。",
+      "url": "https://haitang.app/works/486769",
+      "author_page": "https://haitang.app/authors/10060?page=3"
+    },
+    {
+      "title": "倾杯",
+      "author": "柳永",
+      "body": "金风淡荡，渐秋光老、清宵永。小院新晴天气，轻烟乍敛，皓月当轩练净。对千里寒光，念幽期阻、当残景。早是多情多病。那堪细把，旧约前欢重省。\n最苦碧云信断，仙乡路杳，归鸿难倩。每高歌、强遣离怀，惨咽、翻成心耿耿。漏残露冷。空赢得、悄悄无言，愁绪终难整。又是立尽，梧桐碎影。",
+      "url": "https://haitang.app/works/486770",
+      "author_page": "https://haitang.app/authors/10060?page=3"
+    },
+    {
+      "title": "倾杯",
+      "author": "柳永",
+      "body": "鹜落霜洲，雁横烟渚，分明画出秋色。暮雨乍歇。小楫夜泊，宿苇村山驿。何人月下临风处，起一声羌笛。离愁万绪，闻岸草、切切蛩吟如织。\n为忆。芳容别后，水遥山远，何计凭鳞翼。想绣阁深沉，争知憔悴损、天涯行客。楚峡云归，高阳人散，寂寞狂踪迹。望京国。空目断远峰凝碧。",
+      "url": "https://haitang.app/works/486771",
+      "author_page": "https://haitang.app/authors/10060?page=3"
+    },
+    {
+      "title": "倾杯乐",
+      "author": "柳永",
+      "body": "楼锁轻烟，水横斜照，遥山半隐愁碧。片帆岸远，行客路杳，簇一天寒色。楚梅映雪数枝艳，报青春消息。年华梦促，音信断、声远飞鸿南北。算伊别来无绪，翠消红减，双带长抛掷。\n但泪眼沈迷，看朱成碧。惹闲愁堆积。雨意云情，酒心花态，孤负高阳客。梦难极。和梦也、多时间隔。",
+      "url": "https://haitang.app/works/486773",
+      "author_page": "https://haitang.app/authors/10060?page=3"
+    },
+    {
+      "title": "鹧鸪天",
+      "author": "柳永",
+      "body": "吹破残烟入夜风。一轩明月上帘栊。因惊路远人还远，纵得心同寝未同。\n情脉脉，意忡忡。碧云归去认无踪。只应会向前生里，爱把鸳鸯两处笼。",
+      "url": "https://haitang.app/works/486777",
+      "author_page": "https://haitang.app/authors/10060?page=3"
+    },
+    {
+      "title": "女冠子 · 夏景",
+      "author": "柳永",
+      "body": "火云初布。迟迟永日炎暑。浓阴高树。黄鹂叶底，羽毛学整，方调娇语。薰风时渐动，峻阁池塘，芰荷争吐。画梁紫燕，对对衔泥，飞来又去。\n想佳期、容易成辜负。共人人、同上画楼斟香醑。恨花无主。卧象床犀枕，成何情绪。有时魂梦断，半窗残月，透帘穿户。去年今夜，扇儿扇我，情人何处。",
+      "url": "https://haitang.app/works/486784",
+      "author_page": "https://haitang.app/authors/10060?page=3"
+    },
+    {
+      "title": "蝶恋花",
+      "author": "柳永",
+      "body": "蜀锦地衣丝步障。屈曲回廊，静夜闲寻访。玉砌雕阑新月上，朱扉半掩人相望。\n旋暖熏炉温斗帐。玉树琼枝，迤逦相偎傍。酒力渐浓春思荡，鸳鸯绣被翻红浪。",
+      "url": "https://haitang.app/works/486791",
+      "author_page": "https://haitang.app/authors/10060?page=3"
+    },
+    {
+      "title": "永遇乐",
+      "author": "柳永",
+      "body": "薰风解愠，昼景清和，新霁时候。火德流光，萝图荐祉，累庆金枝秀。璇枢绕电，华渚流虹，是日挺生元后。缵唐虞垂拱，千载应期，万灵敷佑。\n殊方异域，争贡琛赆，架巘航波奔凑。三殿称觞，九仪就列，韶頀锵金奏。藩侯瞻望彤庭，亲携僚吏，竞歌元首。祝尧龄、北极齐尊，南山共久。",
+      "url": "https://haitang.app/works/486792",
+      "author_page": "https://haitang.app/authors/10060?page=3"
+    },
+    {
+      "title": "永遇乐",
+      "author": "柳永",
+      "body": "天阁英游，内朝密侍，当世荣遇。汉守分麾，尧庭请瑞，方面凭心膂。风驰千骑，云拥双旌，向晓洞开严署。拥朱轓、喜色欢声，处处竞歌来暮。\n吴王旧国，今古江山秀异，人烟繁富。甘雨车行，仁风扇动，雅称安黎庶。棠郊成政，槐府登贤，非久定须归去。且乘闲、孙阁长开，融尊盛举。",
+      "url": "https://haitang.app/works/486793",
+      "author_page": "https://haitang.app/authors/10060?page=3"
+    },
+    {
+      "title": "醉蓬莱 · 渐亭皋叶下",
+      "author": "柳永",
+      "body": "渐亭皋叶下，陇首云飞，素秋新霁。华阙中天，锁葱葱佳气。嫩菊黄深，拒霜红浅，近宝阶香砌。玉宇无尘，金茎有露，碧天如水。\n正值升平，万几多暇，夜色澄鲜，漏声迢递。南极星中，有老人呈瑞。此际宸游，凤辇何处，度管弦清脆。太液波翻，披香帘卷，月明风细。",
+      "url": "https://haitang.app/works/486796",
+      "author_page": "https://haitang.app/authors/10060?page=3"
+    },
+    {
+      "title": "卜算子慢",
+      "author": "柳永",
+      "body": "江枫渐老，汀蕙半凋，满目败红衰翠。楚客登临，正是暮秋天气，引疏砧，断续残阳里。对晚景，伤怀念远，新愁旧恨相继。\n脉脉人千里。念两处风情，万重烟水。雨歇天高，望断翠峰十二。尽无言，谁会凭高意？纵写得，离肠万种，奈归云谁寄？",
+      "url": "https://haitang.app/works/486799",
+      "author_page": "https://haitang.app/authors/10060?page=3"
+    },
+    {
+      "title": "燕归梁",
+      "author": "柳永",
+      "body": "轻蹑罗鞋掩绛绡。传音耗、苦相招。语声犹颤不成娇。乍得见、两魂消。\n匆匆草草难留恋，还归去又无聊。若谐雨夕与云朝。得似个、有嚣嚣。",
+      "url": "https://haitang.app/works/486800",
+      "author_page": "https://haitang.app/authors/10060?page=3"
+    },
+    {
+      "title": "定风波 · 双调",
+      "author": "柳永",
+      "body": "伫立长堤，淡荡晚风起。骤雨歇，极目萧疏，塞柳万株，掩映箭波千里。走舟车向此，人人奔名竞利。念荡子、终日驱驱，争觉乡关转迢递。\n何意。绣阁轻抛，锦字难逢，等闲度岁。奈泛泛旅迹，厌厌病绪，迩来谙尽，宦游滋味。此情怀、纵写香笺，凭谁与寄。算孟光、争得知我，继日添憔悴。",
+      "url": "https://haitang.app/works/634097",
+      "author_page": "https://haitang.app/authors/10060?page=3"
+    },
+    {
+      "title": "婆罗门令 · 昨宵里恁和衣睡",
+      "author": "柳永",
+      "body": "昨宵里恁和衣睡，今宵里又恁和衣睡。小饮归来，初更过，醺醺醉。中夜后、何事还惊起？霜天冷，风细细，触疏窗、闪闪灯摇曳。\n空床展转重追想，云雨梦、任攲枕难继。寸心万绪，咫尺千里。好景良天，彼此，空有相怜意，未有相怜计。",
+      "url": "https://haitang.app/works/634379",
+      "author_page": "https://haitang.app/authors/10060?page=3"
+    },
+    {
+      "title": "归朝欢 · 别岸扁舟三两只",
+      "author": "柳永",
+      "body": "别岸扁舟三两只。葭苇萧萧风淅淅。沙汀宿雁破烟飞，溪桥残月和霜白。渐渐分曙色。路遥山远多行役。往来人，只轮双桨，尽是利名客。\n一望乡关烟水隔。转觉归心生羽翼。愁云恨雨两牵萦，新春残腊相催逼。岁华都瞬息。浪萍风梗诚何益。归去来，玉楼深处，有个人相忆。",
+      "url": "https://haitang.app/works/634998",
+      "author_page": "https://haitang.app/authors/10060?page=3"
+    },
+    {
+      "title": "御街行 · 前时小饮春庭院",
+      "author": "柳永",
+      "body": "前时小饮春庭院。悔放笙歌散。归来中夜酒醺醺，惹起旧愁无限。虽看坠楼换马，争奈不是鸳鸯伴。\n朦胧暗想如花面。欲梦还惊断。和衣拥被不成眠，一枕万回千转。惟有画梁，新来双燕，彻曙闻长欢。",
+      "url": "https://haitang.app/works/638663",
+      "author_page": "https://haitang.app/authors/10060?page=3"
+    },
+    {
+      "title": "御街行（圣寿 · 二之一 · 双调）",
+      "author": "柳永",
+      "body": "燔柴烟断星河曙。宝辇回天步。端门羽卫簇雕阑，六乐舜韶先举。鹤书飞下，鸡竿高耸，恩霈均寰寓。\n赤霜袍烂飘香雾。喜色成春煦。九仪三事仰天颜，八彩旋生眉宇。椿龄无尽，萝图有庆，常作乾坤主。",
+      "url": "https://haitang.app/works/638664",
+      "author_page": "https://haitang.app/authors/10060?page=3"
+    },
+    {
+      "title": "巫山一段云 · 阆苑年华永",
+      "author": "柳永",
+      "body": "阆苑年华永，嬉游别是情。人间三度见河清。一番碧桃成。\n金母忍将轻摘。留宴鳌峰真客。红狵闲卧吠斜阳。方朔敢偷尝。",
+      "url": "https://haitang.app/works/640629",
+      "author_page": "https://haitang.app/authors/10060?page=4"
+    },
+    {
+      "title": "巫山一段云 · 萧氏贤夫妇",
+      "author": "柳永",
+      "body": "萧氏贤夫妇，茅家好弟兄。羽轮飙驾赴层城。高会尽仙卿。\n一曲云谣为寿。倒尽金壶碧酒。醺酣争撼白榆花。踏碎九光霞。",
+      "url": "https://haitang.app/works/640630",
+      "author_page": "https://haitang.app/authors/10060?page=4"
+    },
+    {
+      "title": "巫山一段云 · 六六真游洞",
+      "author": "柳永",
+      "body": "六六真游洞，三三物外天。九班麟稳破非烟。何处按云轩。\n昨夜麻姑陪宴。又话蓬莱清浅。几回山脚弄云涛。仿佛见金鳌。",
+      "url": "https://haitang.app/works/640631",
+      "author_page": "https://haitang.app/authors/10060?page=4"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://haitang.app/authors/10060?page=1",
+      "page": 1,
+      "declared_total": 75,
+      "html_sha256": "23858e865b59aa093df561fd14793a9fa07d6dc5a7eec94dd2f422f749e58339"
+    },
+    {
+      "url": "https://haitang.app/authors/10060?page=2",
+      "page": 2,
+      "declared_total": 75,
+      "html_sha256": "be6742aae8c6866a61d4dd3ec376712f543b7ea553d02946000933e3bca4009b"
+    },
+    {
+      "url": "https://haitang.app/authors/10060?page=3",
+      "page": 3,
+      "declared_total": 75,
+      "html_sha256": "fd5950296410deccf11b702e1a3f663307f2d6e45d4dd5c3de204f64742aba69"
+    },
+    {
+      "url": "https://haitang.app/authors/10060?page=4",
+      "page": 4,
+      "declared_total": 75,
+      "html_sha256": "191c9dabcab34f6bacbcf0a3766120092feb0a4d96c6b41353fe5e1df03ae50c"
+    }
+  ]
+}

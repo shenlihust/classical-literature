@@ -1,0 +1,62 @@
+{
+  "work_id": "SCH-df23e123b81e5448dd14",
+  "version_id": "SCH-df23e123b81e5448dd14:v1",
+  "title": "秋兴八首（其一）",
+  "canonical_body_sha256": "a0e1c94c3d661a08d96e051fb59fa18a190d3d6aae2a51e8a9367be713ece416",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "dcedca87a7135502a23331f110b058113725004cfbd4b05e570ceeffcde0c6af",
+    "generated_at": "2026-10-25T09:13:16.275070+00:00",
+    "raw_result_sha256": "7cc5f8301e16d35fbe5415ccd2cbde2454060767e9c38665e1e67e5d632ef0ab",
+    "batch_run": "batch-00027-dcedca87a713-duqqv_f3",
+    "original_sources": [
+      {
+        "title": "秋兴八首（其一）·原文底本",
+        "url": "https://haitang.app/works/11114",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "清冷的露水使枫树林凋零，巫山巫峡笼罩着萧瑟阴森的秋气。",
+    "江中的波浪汹涌而起，仿佛与天相连；山塞上的风云低压下来，使大地一片阴沉。",
+    "丛丛菊花已经两度开放，又催落往日伤心的眼泪；孤舟系在岸边，也牵系着我思念故园的心。",
+    "处处赶制寒衣，裁衣的刀尺忙个不停；高高的白帝城中，傍晚的捣衣声一阵紧似一阵。"
+  ],
+  "annotations": [
+    {
+      "term": "玉露",
+      "content": "秋日清冷晶莹的露水。"
+    },
+    {
+      "term": "萧森",
+      "content": "萧瑟阴森，形容秋景的冷落肃杀。"
+    },
+    {
+      "term": "兼天",
+      "content": "连天，形容波浪高涌。"
+    },
+    {
+      "term": "两开",
+      "content": "指菊花已两度开放，暗示羁留经历了两个秋天。"
+    },
+    {
+      "term": "故园",
+      "content": "旧日家园，寄托诗人的归乡之思。"
+    },
+    {
+      "term": "暮砧",
+      "content": "傍晚捣衣的声音；砧是捣衣用的石板。"
+    }
+  ],
+  "background": "这是杜甫《秋兴八首》的第一首，以巫山巫峡的秋景起笔，写到孤舟、故园与赶制寒衣的声响。作品采用七言律诗形式，将羁旅所见与思乡之情交织。正文能够显示诗人久留异乡的处境，具体写作年月及相关行程，所给材料不足以确定。",
+  "appreciation": "首联以“凋伤”“萧森”奠定沉郁基调，秋意既侵入树林，也笼罩整个峡江。颔联把视野推向天地，“涌”与“阴”使江涛、风云形成上下逼迫的气势。颈联由宏阔景象收向“丛菊”“孤舟”，“两开”写岁月迁延，“一系”兼写舟被系住与心系故园。结尾转入听觉，处处刀尺与急促暮砧提醒寒冬将至，使归期难定的愁绪在日常声音中愈显深长。"
+}

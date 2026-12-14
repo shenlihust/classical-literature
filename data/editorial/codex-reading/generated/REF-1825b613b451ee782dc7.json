@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-1825b613b451ee782dc7",
+  "version_id": "REF-1825b613b451ee782dc7:v1",
+  "title": "题青泥市寺壁",
+  "canonical_body_sha256": "aa141d5fe97d8640ec9a4e0639431ed33b6c314eb961f849292b234780b33f6f",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "4f860c6909faa1a3244584a8ee5c4be8ed8d48f7b58670957121b2914ef9bf97",
+    "generated_at": "2026-10-25T09:46:05.012407+00:00",
+    "raw_result_sha256": "a55803a3b700683220d58c1f80b13d3c7abd3bf486945a3a2d4e2761859c9cc2",
+    "batch_run": "batch-00052-4f860c6909fa-udh39jwa",
+    "original_sources": [
+      {
+        "title": "题青泥市寺壁·原文底本",
+        "url": "https://haitang.app/works/11743",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "堂堂雄壮之气直冲斗、牛星宿，我发誓以刚直不屈的节操，为君主报仇雪耻。",
+    "我要铲除顽固凶恶的敌人，迎回帝王的车驾，并不计较登坛拜将、受封万户侯。"
+  ],
+  "annotations": [
+    {
+      "term": "斗牛",
+      "content": "斗宿与牛宿，均为星宿名，这里借指高空。"
+    },
+    {
+      "term": "直节",
+      "content": "刚正不屈的节操。"
+    },
+    {
+      "term": "顽恶",
+      "content": "顽固凶恶的敌对者。"
+    },
+    {
+      "term": "车驾",
+      "content": "帝王所乘的车，这里借指帝王本人。"
+    },
+    {
+      "term": "登坛",
+      "content": "登坛受命，指拜将掌兵。"
+    },
+    {
+      "term": "万户侯",
+      "content": "享有万户封邑的侯爵，这里泛指显赫的爵禄。"
+    }
+  ],
+  "background": "题目表明这是一首题写在青泥市寺院墙壁上的诗。正文以誓言形式表达报君仇、除强敌、迎回车驾的志向，并申明不以将位爵禄为目的，具有鲜明的报国主题。具体题壁时间、行军经过及相关人物，所给材料不足以确定。",
+  "appreciation": "首句以“贯斗牛”的夸张写雄气上冲，将精神力量化为直达星空的壮观形象。第二句用“誓”字把气势落实为道德承诺，“直节”点出支撑行动的品格。第三句连续使用“斩除”“还”两个有力动词，明确铲敌、迎驾的目标。末句“不问”又把目光从功业带来的地位和封赏移开，突出行动所为。四句由气概到誓愿、由目标到取舍，节奏紧凑，形成慷慨坚决的自我表白。"
+}

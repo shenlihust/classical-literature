@@ -1,0 +1,51 @@
+{
+  "work_id": "REF-078ff84d255c6d223311",
+  "version_id": "REF-078ff84d255c6d223311:v1",
+  "title": "题白云岩书院联",
+  "canonical_body_sha256": "7469b93d8c68f58a8e779a029a2cb38fde03262e183088f5a1be362272da6bb2",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "744806e7806ae8590432ca325778b0422312e975728c209edcc122d7e3531fc8",
+    "generated_at": "2026-10-25T09:27:19.317002+00:00",
+    "raw_result_sha256": "8706d2c4a2a52bdaae970bbf123c2fb22ff84a4d0dbc663ab1e159a5518f6c4f",
+    "batch_run": "batch-00038-744806e7806a-yjwp66ju",
+    "original_sources": [
+      {
+        "title": "题白云岩书院联·原文底本",
+        "url": "https://haitang.app/works/640819",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "这里地势高峻，环境清幽，太阳和月亮仿佛常从人的肩头经过；门前庭院开阔敞亮，江山景色常可尽收眼底，好像就在掌中观赏。"
+  ],
+  "annotations": [
+    {
+      "term": "地位",
+      "content": "指书院所在的位置、地势。"
+    },
+    {
+      "term": "清高",
+      "content": "形容地势高而环境清幽，也隐含品格清正高洁之意。"
+    },
+    {
+      "term": "开豁",
+      "content": "开阔敞亮，没有遮蔽。"
+    },
+    {
+      "term": "掌中看",
+      "content": "把辽阔江山写得仿佛可以放在手掌中观赏，突出登临处视野的高远。"
+    }
+  ],
+  "background": "此联题为白云岩书院而作，以对联形式描写书院的地势与视野。正文把日月、江山纳入书院门庭，既写高处景观，也寄寓读书人开拓胸襟、涵养品格的期待。所给材料不足以确定题写的具体时间及相关经过。",
+  "appreciation": "上联由“地位清高”起笔，先交代书院所处环境，再用日月从肩上经过的夸张，写出人在高处的感受。“肩上”把遥远天体拉近，境界因而显得峻拔。下联从高度转向广度，“门庭开豁”与“江山”相接，又以“掌中看”收拢辽阔景色。两联一仰观、一俯览，空间舒展而对仗整齐；清高与开豁也自然引向人格和学养，使题院之语兼具写景与劝勉意味。"
+}

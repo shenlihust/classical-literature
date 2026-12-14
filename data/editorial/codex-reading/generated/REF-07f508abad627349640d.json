@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-07f508abad627349640d",
+  "version_id": "REF-07f508abad627349640d:v1",
+  "title": "板桥晓别",
+  "canonical_body_sha256": "d909ccd73ace35bb5b2a85ec955a3b5da49e33f78e58910e969742b7989b4c85",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "744806e7806ae8590432ca325778b0422312e975728c209edcc122d7e3531fc8",
+    "generated_at": "2026-10-25T09:27:19.319834+00:00",
+    "raw_result_sha256": "95e2154d6973ac9346f4104cc073602a65237be8a7f4852d27ec2d150d683baf",
+    "batch_run": "batch-00038-744806e7806a-yjwp66ju",
+    "original_sources": [
+      {
+        "title": "板桥晓别·原文底本",
+        "url": "https://haitang.app/works/87281",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "回头望向高高的城郭，拂晓的银河正渐渐低落；临水长亭的窗户贴近微微起伏的水面。",
+    "那水仙般的人儿就要乘着鲤鱼离去了，经过一夜伤别，芙蓉般的面容流下了多少带着胭脂的泪水。"
+  ],
+  "annotations": [
+    {
+      "term": "晓河",
+      "content": "拂晓时的银河。"
+    },
+    {
+      "term": "压",
+      "content": "逼近、贴近，写长亭临水而建的形势。"
+    },
+    {
+      "term": "水仙",
+      "content": "水中仙人，这里用来比拟即将离去的人。"
+    },
+    {
+      "term": "鲤鱼",
+      "content": "在此作为仙人乘骑的意象，为离别添上神话色彩。"
+    },
+    {
+      "term": "芙蓉",
+      "content": "荷花，这里借喻女子美丽的面容。"
+    },
+    {
+      "term": "红泪",
+      "content": "带着胭脂色的泪，写女子伤别流泪。"
+    }
+  ],
+  "background": "题目点出在板桥清晨告别，正文写回望城郭、临水长亭以及一夜伤别的泪痕。诗人以水仙乘鲤的想象表现离人的远去，使现实送别带上朦胧的神话色彩。所给材料没有明确交代离别双方的身份，也不足以确定具体行程与写作时间。",
+  "appreciation": "首句“回望”先写留恋的动作，“落晓河”又点明长夜已尽、分别将临。次句以“压”写亭窗贴水，把城郭的远景引向送别的近处。后两句忽然转入水仙乘鲤的想象，离去者仿佛将脱离尘世，显得美好而难以挽留。“芙蓉红泪”则将神话重新牵回人的面容与情感。“晓”与“一夜”相照应，使读者从清晨景色回想到整夜惜别，短章因此有了深长的时间感。"
+}

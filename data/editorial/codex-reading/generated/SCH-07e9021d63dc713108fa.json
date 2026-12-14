@@ -1,0 +1,61 @@
+{
+  "work_id": "SCH-07e9021d63dc713108fa",
+  "version_id": "SCH-07e9021d63dc713108fa:v1",
+  "title": "咸阳城东楼 / 咸阳城西楼晚眺 / 西门",
+  "canonical_body_sha256": "faea825272bbb98f1ee0464d4755aca6682e31d12e02ca494677d9bbb1c38baf",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "25b8e503e70e4c0bd66ab3bbd74978320cbde9f5c86bc7fc1d36518735a098ad",
+    "generated_at": "2026-10-25T08:05:15.255932+00:00",
+    "raw_result_sha256": "0c5d57fea2b02f080bcc66391d23d350b0945fba7d74ca63ec67939fdbf40b72",
+    "original_sources": [
+      {
+        "title": "咸阳城东楼 / 咸阳城西楼晚眺 / 西门·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "一登上高高的城楼，绵延万里的愁思便涌上心头；眼前的芦苇和杨柳，使这里仿佛成了水边的沙洲。",
+    "溪边的云刚刚升起，落日已沉到楼阁后面；山雨将要到来，风已吹满城楼。",
+    "暮色里，鸟儿落进秦代苑囿遗址上的绿草中；秋意中，蝉在汉代宫殿遗址的黄叶间鸣叫。",
+    "过往的人啊，不必追问当年的往事，只见渭水从东方流来，依旧流经这片故都。"
+  ],
+  "annotations": [
+    {
+      "term": "蒹葭",
+      "content": "芦苇一类水边植物。"
+    },
+    {
+      "term": "汀洲",
+      "content": "水边或水中的平地、沙洲。"
+    },
+    {
+      "term": "绿芜",
+      "content": "丛生的绿色野草。"
+    },
+    {
+      "term": "秦苑",
+      "content": "秦代的皇家园林，此处写其遗址。"
+    },
+    {
+      "term": "故国",
+      "content": "旧日国都，这里指秦汉故都一带。"
+    },
+    {
+      "term": "东来",
+      "content": "从东方来到。这里按所给原文字面理解渭水的来向。"
+    }
+  ],
+  "background": "这首登楼诗以咸阳城楼晚眺为场景，将暮云、风雨与秦苑、汉宫遗迹联结，写眼前秋色中的历史感慨。所给标题列有不同名称，但正文未说明确切登临位置和写作时间，不能据此判定某一题名所对应的具体情境。",
+  "appreciation": "首句“一上”与“万里愁”相接，登临动作立即引出广阔而沉重的情绪。颔联以云起、日沉、风满楼层层推进，尤其“欲来”与“满楼”写出雨尚未至、压力已迫近的瞬间。颈联把目光移向秦苑、汉宫，鸟落野草、蝉鸣黄叶使昔日繁华在当下的荒凉中显影。结尾“莫问”看似止住追怀，渭水的长流却延续了思绪；个人登临之愁由此扩展为对兴亡无常的感受。"
+}

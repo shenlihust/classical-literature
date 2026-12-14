@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-1cd98ca4c8be2f792c9d",
+  "version_id": "REF-1cd98ca4c8be2f792c9d:v1",
+  "title": "渔家傲·送吉守江郎中",
+  "canonical_body_sha256": "a2bc8ae4c45995e1c09d25f9e8a8d8b5543176674c215fba83b68e46d0d84401",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "e37b6d38415391ff37c7a14470d585aa7df7fdd66ab6628d50befc5415be828c",
+    "generated_at": "2026-10-25T09:52:57.357282+00:00",
+    "raw_result_sha256": "d7c27b666835eb1540d4374b06d2f9bfe7c78d4716eaa8cf4e9c218939b7db5b",
+    "batch_run": "batch-00058-e37b6d384153-1md_ag5s",
+    "original_sources": [
+      {
+        "title": "渔家傲·送吉守江郎中·原文底本",
+        "url": "https://haitang.app/works/630589",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "送别客人回来，灯火已经燃尽，西楼上淡淡的月亮带着清凉的光晕。明天潮水何时到来还没有准信；等潮势平稳时，船便横停渡口，离那重重城郭已经很近。",
+    "江水仿佛懂得孤客心中的遗憾，像《南风》歌那样，替人排解这位友人的郁闷。不要学世俗之人，轻视长久困顿失意的朋友，要常常寄信问候；在钱塘江上往来，更须以忠诚守信自持。"
+  ],
+  "annotations": [
+    {
+      "term": "生晕",
+      "content": "月亮周围出现朦胧的光圈。"
+    },
+    {
+      "term": "重城",
+      "content": "重重城郭，指设有多重城垣的城市。"
+    },
+    {
+      "term": "《南风》",
+      "content": "相传为舜所作的歌，有以南风解除民众愠怨之意，此处借来说排解友人的忧闷。"
+    },
+    {
+      "term": "佳人",
+      "content": "这里是对友人的美称。"
+    },
+    {
+      "term": "时流",
+      "content": "当时随世俗风气行事的人。"
+    },
+    {
+      "term": "忠信",
+      "content": "忠诚而守信用；在江上行舟的语境中，也含凭德行面对险阻的劝勉。"
+    }
+  ],
+  "background": "题目表明这是一首送别江郎中赴任吉州守的词。正文从送客归来后的夜景写起，涉及潮水、渡口与钱塘江，并以古歌与忠信之语寄托慰勉。所给材料不足以确定江郎中的名字、此次送别的具体时间及完整行程。",
+  "appreciation": "“灯火尽”“淡月”写出送别归来后的清寂，“凉生晕”又把夜色转化为切身的凉意。接着写明日潮水与渡口行舟，思绪由眼前西楼移向友人旅途。下片让江水“知”恨，并借《南风》排愠，使自然景物承担安慰之意。末尾“莫学时流”忽然转为直率叮咛，“频寄问”见交情之重，“须忠信”则把惜别提升为品行上的互勉，情意深厚而语气坦诚。"
+}

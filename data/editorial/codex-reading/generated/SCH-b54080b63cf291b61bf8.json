@@ -1,0 +1,60 @@
+{
+  "work_id": "SCH-b54080b63cf291b61bf8",
+  "version_id": "SCH-b54080b63cf291b61bf8:v1",
+  "title": "十五夜望月",
+  "canonical_body_sha256": "014eba025330a187355078b2a84c5322fc5e16f8b10896f6c8f58a1e817a8f31",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "7a18f27b2ea271ded50a4b37ba9249a8d2b3441a10eb5b2d5f92e9c8ed48c2b0",
+    "generated_at": "2026-10-25T08:59:51.085351+00:00",
+    "raw_result_sha256": "68ba8cf1ef8d1a3041fc20e86b4a1eeed78f65e7f5fb5393410e539c27407eb3",
+    "batch_run": "batch-00019-7a18f27b2ea2-1w2n5gt7",
+    "original_sources": [
+      {
+        "title": "十五夜望月·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "庭院中央的地面被月光照得一片洁白，树上栖息着乌鸦；清冷的露水无声地沾湿了桂花。",
+    "今夜月色明亮，人人都在仰望，不知道这秋夜的思念会落到谁的家中。"
+  ],
+  "annotations": [
+    {
+      "term": "中庭",
+      "content": "庭院中央。"
+    },
+    {
+      "term": "地白",
+      "content": "月光照在地面上，使地面显得洁白。"
+    },
+    {
+      "term": "栖",
+      "content": "鸟停留、歇息。"
+    },
+    {
+      "term": "冷露",
+      "content": "清冷的露水，点出秋夜的凉意。"
+    },
+    {
+      "term": "秋思",
+      "content": "秋夜引起的思念，在此主要是怀人、思乡的情绪。"
+    },
+    {
+      "term": "落",
+      "content": "降落、落到，把无形的思念写得仿佛有形可感。"
+    }
+  ],
+  "background": "题目表明作品写十五夜望月，正文中的明月、桂花和清露共同构成秋夜景象。诗先写庭院所见，再由个人所在之处想到普天下的望月人，寄寓秋日怀人之思。材料未提供具体作年、地点或明确的思念对象。",
+  "appreciation": "首句不直接写月，而以“地白”呈现月光，树上栖鸦又衬出庭院的安静。次句“无声”与“冷露”相配，把秋夜的静与凉写得细密，也使桂花带上清幽气息。后两句由一处中庭推向“人尽望”，视野从个人扩展到众人。末句不明说自己的思念，却问秋思落向谁家，使怀人之情更含蓄。“落”字尤其灵动，把看不见的心绪化作随月光而来的事物，让各地望月者的情感在同一夜色中相通。"
+}

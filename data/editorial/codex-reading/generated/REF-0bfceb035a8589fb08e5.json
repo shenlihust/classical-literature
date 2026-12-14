@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-0bfceb035a8589fb08e5",
+  "version_id": "REF-0bfceb035a8589fb08e5:v1",
+  "title": "摊破浣溪沙",
+  "canonical_body_sha256": "696a15f54e4ef0e534abc11ebed9ddc28b0ac7aa85d732bd3c1b5c18e3837654",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "1bcad901f3ed64cb5266b49b0ebb3fa8f3e042c8a6306aa76c53b05b216d7711",
+    "generated_at": "2026-10-25T09:32:35.424884+00:00",
+    "raw_result_sha256": "6da5c7e89bd89b46dbae41873c21ba8ecc9f2f56257df884e637112325cbfefa",
+    "batch_run": "batch-00043-1bcad901f3ed-y1mbp2db",
+    "original_sources": [
+      {
+        "title": "摊破浣溪沙·原文底本",
+        "url": "https://haitang.app/works/10302",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "病后刚刚起身，两鬓已经稀疏斑白；躺着望见一弯残月映上窗纱。把豆蔻连同梢枝煎成饮水就好，不必再费事点茶了。",
+    "闲静时靠在枕上读读诗书，十分惬意；雨落下来，门前的景色格外美好。整天向人显露出这样深厚含蓄的风致的，正是那桂花。"
+  ],
+  "annotations": [
+    {
+      "term": "萧萧",
+      "content": "形容鬓发稀疏。"
+    },
+    {
+      "term": "华",
+      "content": "指头发花白。"
+    },
+    {
+      "term": "熟水",
+      "content": "用香料等煎制、供饮用的水。"
+    },
+    {
+      "term": "分茶",
+      "content": "一种点茶技艺，调弄茶汤，使汤面呈现纹样；这里泛指费心制茶。"
+    },
+    {
+      "term": "酝藉",
+      "content": "含蓄蕴蓄而富有风致，这里用来形容桂花。"
+    },
+    {
+      "term": "木犀花",
+      "content": "桂花。"
+    }
+  ],
+  "background": "这首词写病后静养中的日常生活，由卧床望月、煎水饮用，写到枕上读书、雨中赏景和亲近桂花。题目是词牌，正文未交代具体作年与地点。病体与华发构成底色，诗书、雨景和花香则呈现清静生活中的慰藉。",
+  "appreciation": "开篇以“两鬓华”写病后衰弱，又让“残月”隔着窗纱进入卧室，境界清冷而细密。“莫分茶”不是抽象诉苦，而从饮食起居见出精神与体力的变化。下片的“好”“佳”使词意转向对日常美感的领受，诗书与雨景都能安顿心绪。结尾先说“终日向人多酝藉”，最后才点出“木犀花”，让花仿佛成为沉静相伴的知己，也映照出词人含蓄自持的情怀。"
+}

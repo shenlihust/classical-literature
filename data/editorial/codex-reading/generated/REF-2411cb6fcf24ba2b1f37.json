@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-2411cb6fcf24ba2b1f37",
+  "version_id": "REF-2411cb6fcf24ba2b1f37:v1",
+  "title": "题春晚",
+  "canonical_body_sha256": "35ad023d6403d48d47afc36eea2bef58d407a04e714422929ab499259d18b13a",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "27aa35a348993ff9c966a9cd2c08cd9a2971a8f71572ea1fc5ace9bc2d15b456",
+    "generated_at": "2026-10-25T10:02:23.924737+00:00",
+    "raw_result_sha256": "8c56172590aedb2bc0bb46d0479382f5491ecae2196cdec2e0288f2f5c9e3ab1",
+    "batch_run": "batch-00065-27aa35a34899-4oc0f8fm",
+    "original_sources": [
+      {
+        "title": "题春晚·原文底本",
+        "url": "https://haitang.app/works/470483",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "花朵飘落，柴门掩闭着夕阳的余晖；几只暮鸦像远处的黑点，傍着树林飞翔。",
+    "吟诗之后，我在栏杆外站了片刻，远远看见打柴的人和捕鱼的人沿着一路归来。"
+  ],
+  "annotations": [
+    {
+      "term": "柴门",
+      "content": "用柴木编成的简陋院门。"
+    },
+    {
+      "term": "夕晖",
+      "content": "傍晚的阳光。"
+    },
+    {
+      "term": "昏鸦",
+      "content": "黄昏时飞翔的乌鸦。"
+    },
+    {
+      "term": "吟馀",
+      "content": "吟诗之后。"
+    },
+    {
+      "term": "小立",
+      "content": "短时间站立。"
+    },
+    {
+      "term": "樵渔",
+      "content": "打柴的人和捕鱼的人。"
+    }
+  ],
+  "background": "这首七言绝句写春日傍晚的乡居所见，落花、夕照、归鸦与樵渔归人共同构成暮色中的生活图景。诗人以吟罢伫立者的视角观察村野，题中的“晚”也由夕晖与归途得到落实。具体写作年份和地点，所给材料不足以确定。",
+  "appreciation": "前两句从柴门近景写到林边远景，落花的轻微动势与暮鸦的飞翔，让寂静并不凝滞。“数点”把乌鸦写成暮色中的小小墨痕，视野清疏。第三句才出现吟罢小立的诗人，说明前景来自闲静的凝望。末句由鸟归转到人归，樵渔沿路返回，使自然暮景接上日常生活。全诗情绪不直说，而在夕照渐收、万物归息的次序中显出安适。"
+}

@@ -1,0 +1,62 @@
+{
+  "work_id": "REF-0abc95502cbf26dfabc6",
+  "version_id": "REF-0abc95502cbf26dfabc6:v1",
+  "title": "病起书怀二首",
+  "canonical_body_sha256": "553f062f48c7bace00552dfa58fef7bcfbb4db0afe387a8934603f5adf4bff94",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "a9c0ff319091d0a859a5b496cfdec9e6dfee7fa5cf83b1beb47fe8b22665fabf",
+    "generated_at": "2026-10-25T09:30:49.713411+00:00",
+    "raw_result_sha256": "4b61c0544b357f26eb66af4f492c9d58edf48357963d99a450fd466aa3783efe",
+    "batch_run": "batch-00041-a9c0ff319091-6poxq2mb",
+    "original_sources": [
+      {
+        "title": "病起书怀二首·原文底本",
+        "url": "https://haitang.app/works/524026",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "酒喝得畅快时，我端详宝剑，凛然豪气仿佛使周围生风；可自身却只是漂泊天涯的一个秃头老翁。",
+    "我自许能像古人那样一边捉虱一边纵谈天下大事，却只是空负抱负；听见鸡鸣便慷慨长叹，这份心情又能同谁相通？",
+    "年岁将尽，遥远边关仍没有使者到来；沙苑春意萌生，只见鸿雁向远方飞去。",
+    "人的寿命终究不能像金石那样长久，难道能让自己毫无作为地死在蜀地群山之中吗？"
+  ],
+  "annotations": [
+    {
+      "term": "酒酣",
+      "content": "饮酒正畅快、酒意浓厚的时候。"
+    },
+    {
+      "term": "扪虱剧谈",
+      "content": "借王猛捉虱而纵谈天下大事的典故，表现不拘小节、胸怀大略的自许。"
+    },
+    {
+      "term": "闻鸡",
+      "content": "借闻鸡起舞的典故，寄托及时奋发、建功报国的志向。"
+    },
+    {
+      "term": "玉关",
+      "content": "玉门关，此处借指遥远的边关。"
+    },
+    {
+      "term": "沙苑",
+      "content": "地名，位于关中；在诗中与边关相映，牵动诗人对北方的关注。"
+    },
+    {
+      "term": "虚死",
+      "content": "未能实现志愿、没有建立功业便死去。"
+    }
+  ],
+  "background": "题目称“二首”，所给正文为一首七言律诗，应就这首独立理解。诗以病后抒怀为题，写饮酒看剑、衰老漂泊及遥望边地的心事，结尾明确提到蜀山。具体作年和写作地点，单凭这些材料不能确定。",
+  "appreciation": "首联把“看剑”的凛然气势与“一秃翁”的衰老形象并置，豪情刚起便遭现实压迫。颔联连用“扪虱”“闻鸡”的典故，却以“空自许”“与谁同”收束，写出抱负无从施展、知音难遇的孤独。颈联由自身转向远方，“无来使”与“有去鸿”相对，人的消息断绝，飞鸟却能远行，更添怅惘。尾联直面寿命有限，以反问逼出不甘虚度的决心，使全诗从自伤转为激切自励。"
+}

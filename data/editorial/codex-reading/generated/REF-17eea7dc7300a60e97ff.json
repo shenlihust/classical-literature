@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-17eea7dc7300a60e97ff",
+  "version_id": "REF-17eea7dc7300a60e97ff:v1",
+  "title": "卜算子·片片蝶衣轻",
+  "canonical_body_sha256": "e641465c16fa8da2db8f9a4eb7588c8e323fd3b068be432c8af5f8bad6ea978b",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "4f860c6909faa1a3244584a8ee5c4be8ed8d48f7b58670957121b2914ef9bf97",
+    "generated_at": "2026-10-25T09:46:05.011369+00:00",
+    "raw_result_sha256": "c1f81705e751054f1081dffd2cc7dad34756ed798e64a5b8f8deabbd9132c78a",
+    "batch_run": "batch-00052-4f860c6909fa-udh39jwa",
+    "original_sources": [
+      {
+        "title": "卜算子·片片蝶衣轻·原文底本",
+        "url": "https://haitang.app/works/605851",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "花瓣一片片轻得像蝴蝶的翅衣，一点点鲜红的花朵小巧可爱。若说老天不爱惜花，怎么又把它们造得千姿百态、如此精巧？",
+    "早晨看见树上花朵繁盛，傍晚再看枝头却少了许多。若说老天果真爱惜花，怎么又让风雨把花摧残得凋零了？"
+  ],
+  "annotations": [
+    {
+      "term": "蝶衣",
+      "content": "蝴蝶的翅衣，这里比喻轻薄的花瓣。"
+    },
+    {
+      "term": "猩红",
+      "content": "鲜艳的红色，写花朵的颜色。"
+    },
+    {
+      "term": "道是",
+      "content": "若说是，带有推想、设问的语气。"
+    },
+    {
+      "term": "惜",
+      "content": "爱惜、珍惜。"
+    },
+    {
+      "term": "了",
+      "content": "表示动作完成，写花已经被风雨吹洗凋落。"
+    }
+  ],
+  "background": "这首咏花词以花开精巧与风雨摧花的矛盾现象为中心，通过上下片相反的设问，表达爱花、惜花而又难解自然安排的心情。正文没有点明花的品种，也未交代具体作年与地点，不宜据花色或作者经历作进一步坐实。",
+  "appreciation": "上片先写“片片”“点点”，叠词把视线引向花瓣的轻盈和红花的小巧，再以“百种千般巧”赞叹造化。下片用“朝见”与“暮见”骤然压缩时间，“繁”“少”的对照使凋谢显得格外迅速。两处“道是”构成回环：说天不惜花，却创造得精美；说天果惜花，又任风雨摧残。词中没有替矛盾作答，反让怜惜与疑惑彼此加深，在浅近口吻中显出对美好易逝的惋叹。"
+}

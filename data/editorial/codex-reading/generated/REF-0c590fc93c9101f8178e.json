@@ -1,0 +1,62 @@
+{
+  "work_id": "REF-0c590fc93c9101f8178e",
+  "version_id": "REF-0c590fc93c9101f8178e:v1",
+  "title": "醉后赠张九旭",
+  "canonical_body_sha256": "303963f85137b1d496cce030c054732410599d3db8fc782af9c89199d4e89219",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "1bcad901f3ed64cb5266b49b0ebb3fa8f3e042c8a6306aa76c53b05b216d7711",
+    "generated_at": "2026-10-25T09:32:35.428624+00:00",
+    "raw_result_sha256": "1c1599a1f206b68f2313eb451fbfdda6ae1f70bd83495f384416f6d8a2696feb",
+    "batch_run": "batch-00043-1bcad901f3ed-y1mbp2db",
+    "original_sources": [
+      {
+        "title": "醉后赠张九旭·原文底本",
+        "url": "https://haitang.app/works/99008",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "世间的人往往只是徒有相识的名分，这位老人却全然不同。",
+    "兴致一来，他的书法自然达到出神入化的境界；喝醉以后，说话尤其狂放不拘。",
+    "头发白了，年纪老了，都不过是无须介怀的小事；高远的志趣仍在眼前。",
+    "床头摆着一壶酒，人生还能有几回这样醉后酣眠呢？"
+  ],
+  "annotations": [
+    {
+      "term": "谩相识",
+      "content": "徒然相识，指交往浮泛，不能真正相知。"
+    },
+    {
+      "term": "书自圣",
+      "content": "书法自然达到极高境界。"
+    },
+    {
+      "term": "颠",
+      "content": "狂放不拘，不受通常礼法约束。"
+    },
+    {
+      "term": "闲事",
+      "content": "不值得挂心的事。"
+    },
+    {
+      "term": "青云",
+      "content": "借指高远志趣与超俗胸襟。"
+    },
+    {
+      "term": "能更",
+      "content": "还能再。"
+    }
+  ],
+  "background": "这是一首醉后赠友诗，题目中的“张九旭”指张旭，“九”为排行称呼。诗中着重描写他的书法、醉态及不以衰老为意的胸襟，呈现饮酒相知的交友情境。所给材料未交代具体宴饮地点、作年或交往经过，不宜据此补写生平故事。",
+  "appreciation": "首联先写世间交往的浮泛，再以“殊不然”突出张旭的可贵，把赠诗建立在真正相知之上。“书自圣”与“语尤颠”并举，使艺术创造和狂放性情互相照亮。第三联以白发对青云，衰老的形貌与高远精神形成张力，“闲事”二字尤其显出旷达。末联落到床头一壶酒，以“几回眠”的问语流露人生有限的感慨，豪放之中含着珍惜相聚的温情。"
+}

@@ -1,0 +1,63 @@
+{
+  "work_id": "SCH-50a0d71ff58f272dec46",
+  "version_id": "SCH-50a0d71ff58f272dec46:v1",
+  "title": "长歌行",
+  "canonical_body_sha256": "cc9fbee1dd51c8bb9aeed0d1ee1446939f20c2d2dcefbb56acde17ad202f037e",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "dee5987a65c0e24aba25bd9bf5648b97a291249eded8420ed17a9897a4281f92",
+    "generated_at": "2026-10-25T08:42:34.265431+00:00",
+    "raw_result_sha256": "14983bb96928891564b30b85dd14eae7d287e15c700553ecfe34fddb50af4e66",
+    "batch_run": "batch-00005-dee5987a65c0-jk1opqgi",
+    "original_sources": [
+      {
+        "title": "长歌行·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "园中的葵菜长得青翠茂盛，清晨的露珠等太阳出来便会晒干。",
+    "温暖的春天遍施恩惠，万物都焕发出明亮的生机。",
+    "常常担心秋天到来，花叶变得枯黄，渐渐衰败。",
+    "无数河流向东奔入大海，什么时候还能重新向西流回呢？",
+    "年轻力壮时不奋发努力，到了年老时便只能白白悲伤。"
+  ],
+  "annotations": [
+    {
+      "term": "葵",
+      "content": "这里指葵菜，一种古人常食用的蔬菜。"
+    },
+    {
+      "term": "晞",
+      "content": "被阳光晒干。"
+    },
+    {
+      "term": "德泽",
+      "content": "恩惠，这里指春天带给万物的阳光、雨露等滋养。"
+    },
+    {
+      "term": "焜黄",
+      "content": "色泽衰败而枯黄。"
+    },
+    {
+      "term": "华",
+      "content": "同“花”，指花朵。"
+    },
+    {
+      "term": "徒",
+      "content": "白白地，表示悲伤已不能挽回失去的时光。"
+    }
+  ],
+  "background": "《长歌行》以歌行体展开劝勉，先写园中葵菜、朝露与春日生机，再由秋来花叶衰败、百川入海，引出珍惜青春的道理。所给材料未署作者，也未交代创作时间与地点，宜依据诗中四时变化和生命感受理解其劝学惜时的旨意。",
+  "appreciation": "诗从“青青园中葵”写起，把抽象的年华安放在可见的草木生长中。“朝露”易干，已在蓬勃春景里暗示短暂；“常恐”继而将情绪转向秋日衰败。由花叶到“百川东到海”，视野扩大，时间不可逆的意味也随之加重。末句才直接劝诫，因有前面自然景象的铺垫，便不显生硬。“徒伤悲”尤其指出，未来的悔恨无法代替当下的努力。"
+}

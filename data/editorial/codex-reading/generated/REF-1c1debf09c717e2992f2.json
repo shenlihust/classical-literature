@@ -1,0 +1,52 @@
+{
+  "work_id": "REF-1c1debf09c717e2992f2",
+  "version_id": "REF-1c1debf09c717e2992f2:v1",
+  "title": "四时",
+  "canonical_body_sha256": "72266ade76008cb788477f3be01e5c1ee944f4d8611f01ef6e2ebddfea3eff28",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "b1378b0edfb6345a5542651c10b0c94da35ce0e41f936aea6764fe259043acca",
+    "generated_at": "2026-10-25T09:51:20.325411+00:00",
+    "raw_result_sha256": "36ec10b7f328454952160f132a528d759a8de361971553915527dffa82d51838",
+    "batch_run": "batch-00057-b1378b0edfb6-fci8gwjn",
+    "original_sources": [
+      {
+        "title": "四时·原文底本",
+        "url": "https://haitang.app/works/633821",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "春天的水涨满四周的湖泽，夏天的云变幻出许多奇异的山峰。",
+    "秋天的月亮洒下明亮的清辉，冬天的山岭上，耐寒的松树显得格外挺秀。"
+  ],
+  "annotations": [
+    {
+      "term": "四泽",
+      "content": "四周的湖泊水泽。"
+    },
+    {
+      "term": "奇峰",
+      "content": "奇异的山峰，这里形容夏云堆叠变幻的形状。"
+    },
+    {
+      "term": "扬",
+      "content": "散发、播洒。"
+    },
+    {
+      "term": "秀",
+      "content": "挺秀、显得突出，写冬岭上的松树格外醒目。"
+    }
+  ],
+  "background": "本诗依春、夏、秋、冬的次序，分别选取水泽、云峰、月辉与寒松，构成四季景物的简短组画。作品题为《四时》，所给材料署名陶渊明；材料本身未提供成篇年代、写作地点或其他创作缘起，宜以正文展示的四季观察为理解基础。",
+  "appreciation": "全诗每句各写一季，结构整齐而景象各具重心。春以“满”写水势充盈，夏以“多”写云形丰富，呈现蓬勃流动的气象；秋转为月光的澄明，冬则突出寒松的挺秀。“奇峰”把无定形的云写成山岳，使夏景富于想象；“秀寒松”又从冬岭中挑出常青之物，避免把冬天写成一味萧瑟。四句没有直接抒情，却通过景物的选择与动词的安排，显出对四时各有佳趣的欣赏。"
+}

@@ -1,0 +1,3202 @@
+[
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "1",
+    "title": "江南",
+    "incipit": "江南可采莲",
+    "author": "汉乐府",
+    "candidate_keys": [
+      "6a422afebc83223895c7"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-6a422afebc83223895c7"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "2",
+    "title": "长歌行",
+    "incipit": "青青园中葵",
+    "author": "汉乐府",
+    "candidate_keys": [
+      "50a0d71ff58f272dec46"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-50a0d71ff58f272dec46"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "3",
+    "title": "敕勒歌",
+    "incipit": "敕勒川",
+    "author": "北朝民歌",
+    "candidate_keys": [
+      "78b5c59eafed4dbad391"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-78b5c59eafed4dbad391"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "4",
+    "title": "咏鹅",
+    "incipit": "鹅鹅鹅",
+    "author": "骆宾王",
+    "candidate_keys": [
+      "0f063fa410a377c489c5"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-0f063fa410a377c489c5"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "5",
+    "title": "风",
+    "incipit": "解落三秋叶",
+    "author": "李峤",
+    "candidate_keys": [
+      "be17bdecec9efedcd0d4"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-be17bdecec9efedcd0d4"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "6",
+    "title": "咏柳",
+    "incipit": "碧玉妆成一树高",
+    "author": "贺知章",
+    "candidate_keys": [
+      "77b48a5ecd94270a240d"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-77b48a5ecd94270a240d"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "7",
+    "title": "回乡偶书",
+    "incipit": "少小离家老大回",
+    "author": "贺知章",
+    "candidate_keys": [
+      "c04c6c721001cf74d406"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-c04c6c721001cf74d406"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "8",
+    "title": "凉州词",
+    "incipit": "黄河远上白云间",
+    "author": "王之涣",
+    "candidate_keys": [
+      "25b972692707c0fac7f2"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-25b972692707c0fac7f2"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "9",
+    "title": "登鹳雀楼",
+    "incipit": "白日依山尽",
+    "author": "王之涣",
+    "candidate_keys": [
+      "ba5b239194e7a1e50725"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-ba5b239194e7a1e50725"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "10",
+    "title": "春晓",
+    "incipit": "春眠不觉晓",
+    "author": "孟浩然",
+    "candidate_keys": [
+      "8d6101a18cc9fcbb74b9"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-8d6101a18cc9fcbb74b9"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "11",
+    "title": "凉州词",
+    "incipit": "葡萄美酒夜光杯",
+    "author": "王翰",
+    "candidate_keys": [
+      "d2d4b7abdb1ce1d2c1b2"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-d2d4b7abdb1ce1d2c1b2"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "12",
+    "title": "出塞",
+    "incipit": "秦时明月汉时关",
+    "author": "王昌龄",
+    "candidate_keys": [
+      "ed77c433ceafda73e957"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-ed77c433ceafda73e957"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "13",
+    "title": "芙蓉楼送辛渐",
+    "incipit": "寒雨连江夜入吴",
+    "author": "王昌龄",
+    "candidate_keys": [
+      "1f3f5c836c008b9f5795"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-1f3f5c836c008b9f5795"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "14",
+    "title": "鹿柴",
+    "incipit": "空山不见人",
+    "author": "王维",
+    "candidate_keys": [
+      "8fe8c53a31f35834f2ce"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "W07"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "15",
+    "title": "送元二使安西",
+    "incipit": "渭城朝雨浥轻尘",
+    "author": "王维",
+    "candidate_keys": [
+      "eba08fd2dc3c9f1aac2f"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-eba08fd2dc3c9f1aac2f"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "16",
+    "title": "九月九日忆山东兄弟",
+    "incipit": "独在异乡为异客",
+    "author": "王维",
+    "candidate_keys": [
+      "f10293b661ee47b0fab2"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-f10293b661ee47b0fab2"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "17",
+    "title": "静夜思",
+    "incipit": "床前明月光",
+    "author": "李白",
+    "candidate_keys": [
+      "85bb93eb5baa3849fa99"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "W01"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "18",
+    "title": "古朗月行",
+    "incipit": "小时不识月",
+    "author": "李白",
+    "candidate_keys": [
+      "022e48bfce575ff0e7e7"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-022e48bfce575ff0e7e7"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "19",
+    "title": "望庐山瀑布",
+    "incipit": "日照香炉生紫烟",
+    "author": "李白",
+    "candidate_keys": [
+      "52d5e1cf423ec0d1b5ae"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "W02"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "20",
+    "title": "赠汪伦",
+    "incipit": "李白乘舟将欲行",
+    "author": "李白",
+    "candidate_keys": [
+      "21dee75a0455ae19f3e2"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-21dee75a0455ae19f3e2"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "21",
+    "title": "黄鹤楼送孟浩然之广陵",
+    "incipit": "故人西辞黄鹤楼",
+    "author": "李白",
+    "candidate_keys": [
+      "1ce8be42d9ba316a1e45"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-1ce8be42d9ba316a1e45"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "22",
+    "title": "早发白帝城",
+    "incipit": "朝辞白帝彩云间",
+    "author": "李白",
+    "candidate_keys": [
+      "5e9d811ef8fff1e414bb"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-5e9d811ef8fff1e414bb"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "23",
+    "title": "望天门山",
+    "incipit": "天门中断楚江开",
+    "author": "李白",
+    "candidate_keys": [
+      "f723137e2c0d9889d22c"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-f723137e2c0d9889d22c"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "24",
+    "title": "别董大",
+    "incipit": "千里黄云白日曛",
+    "author": "高适",
+    "candidate_keys": [
+      "6ea38629e614df99d4e0"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-6ea38629e614df99d4e0"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "25",
+    "title": "绝句",
+    "incipit": "两个黄鹂鸣翠柳",
+    "author": "杜甫",
+    "candidate_keys": [
+      "314cd05c02ca426fa6b8"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-314cd05c02ca426fa6b8"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "26",
+    "title": "春夜喜雨",
+    "incipit": "好雨知时节",
+    "author": "杜甫",
+    "candidate_keys": [
+      "9303c14f39dc4b0f6cf0"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-9303c14f39dc4b0f6cf0"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "27",
+    "title": "绝句",
+    "incipit": "迟日江山丽",
+    "author": "杜甫",
+    "candidate_keys": [
+      "82e103452dde4d6c6ead"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-82e103452dde4d6c6ead"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "28",
+    "title": "江畔独步寻花",
+    "incipit": "黄师塔前江水东",
+    "author": "杜甫",
+    "candidate_keys": [
+      "762ea413d05da92dcbab"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-762ea413d05da92dcbab"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "29",
+    "title": "枫桥夜泊",
+    "incipit": "月落乌啼霜满天",
+    "author": "张继",
+    "candidate_keys": [
+      "c61dd42739fa184b9ce7"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-c61dd42739fa184b9ce7"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "30",
+    "title": "滁州西涧",
+    "incipit": "独怜幽草涧边生",
+    "author": "韦应物",
+    "candidate_keys": [
+      "079a851b8a08a30bd43f"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-079a851b8a08a30bd43f"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "31",
+    "title": "渔歌子",
+    "incipit": "西塞山前白鹭飞",
+    "author": "张志和",
+    "candidate_keys": [
+      "0feac415e4f79fb3eaf6",
+      "71bf4bce8df7676d4df1"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-0feac415e4f79fb3eaf6",
+      "SCH-71bf4bce8df7676d4df1"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "32",
+    "title": "塞下曲",
+    "incipit": "月黑雁飞高",
+    "author": "卢纶",
+    "candidate_keys": [
+      "54fc2c0fde64e64a1c69"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-54fc2c0fde64e64a1c69"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "33",
+    "title": "游子吟",
+    "incipit": "慈母手中线",
+    "author": "孟郊",
+    "candidate_keys": [
+      "414d8c447049de6aea41"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-414d8c447049de6aea41"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "34",
+    "title": "早春呈水部张十八员外",
+    "incipit": "天街小雨润如酥",
+    "author": "韩愈",
+    "candidate_keys": [
+      "32eace0fe709cc14245e"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-32eace0fe709cc14245e"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "35",
+    "title": "望洞庭",
+    "incipit": "湖光秋月两相和",
+    "author": "刘禹锡",
+    "candidate_keys": [
+      "17b3766d8c9ea089805c"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-17b3766d8c9ea089805c"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "36",
+    "title": "浪淘沙",
+    "incipit": "九曲黄河万里沙",
+    "author": "刘禹锡",
+    "candidate_keys": [
+      "6f3848ab7b6a7806f432"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-6f3848ab7b6a7806f432"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "37",
+    "title": "赋得古原草送别",
+    "incipit": "离离原上草",
+    "author": "白居易",
+    "candidate_keys": [
+      "4b483cee5f8d41f2356b"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-4b483cee5f8d41f2356b"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "38",
+    "title": "池上",
+    "incipit": "小娃撑小艇",
+    "author": "白居易",
+    "candidate_keys": [
+      "b8a58ce7f76ae170b297"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-b8a58ce7f76ae170b297"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "39",
+    "title": "忆江南",
+    "incipit": "江南好",
+    "author": "白居易",
+    "candidate_keys": [
+      "603bb52a21b8a5b81b2c",
+      "c5794061afe1713411e2"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-603bb52a21b8a5b81b2c",
+      "SCH-c5794061afe1713411e2"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "40",
+    "title": "小儿垂钓",
+    "incipit": "蓬头稚子学垂纶",
+    "author": "胡令能",
+    "candidate_keys": [
+      "2861c76125ce125a009a"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-2861c76125ce125a009a"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "41",
+    "title": "悯农",
+    "incipit": "锄禾日当午",
+    "author": "李绅",
+    "candidate_keys": [
+      "d012959691e973ea91db"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-d012959691e973ea91db"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "42",
+    "title": "悯农",
+    "incipit": "春种一粒粟",
+    "author": "李绅",
+    "candidate_keys": [
+      "3dd1194086b73e76b3c6"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-3dd1194086b73e76b3c6"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "43",
+    "title": "江雪",
+    "incipit": "千山鸟飞绝",
+    "author": "柳宗元",
+    "candidate_keys": [
+      "3b44b5b5db890fdd7314"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-3b44b5b5db890fdd7314"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "44",
+    "title": "寻隐者不遇",
+    "incipit": "松下问童子",
+    "author": "贾岛",
+    "candidate_keys": [
+      "ed6a14c0a346cfdc995d"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-ed6a14c0a346cfdc995d"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "45",
+    "title": "山行",
+    "incipit": "远上寒山石径斜",
+    "author": "杜牧",
+    "candidate_keys": [
+      "ef3a9e4f0a1a1e61d23e"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-ef3a9e4f0a1a1e61d23e"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "46",
+    "title": "清明",
+    "incipit": "清明时节雨纷纷",
+    "author": "杜牧",
+    "candidate_keys": [
+      "98613edcaf320a8c45eb"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-98613edcaf320a8c45eb"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "47",
+    "title": "江南春",
+    "incipit": "千里莺啼绿映红",
+    "author": "杜牧",
+    "candidate_keys": [
+      "6555213b83499e6c2f2a"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-6555213b83499e6c2f2a"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "48",
+    "title": "蜂",
+    "incipit": "不论平地与山尖",
+    "author": "罗隐",
+    "candidate_keys": [
+      "832795106f312f267059"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-832795106f312f267059"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "49",
+    "title": "江上渔者",
+    "incipit": "江上往来人",
+    "author": "范仲淹",
+    "candidate_keys": [
+      "d36cfd77502a7803ce27"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-d36cfd77502a7803ce27"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "50",
+    "title": "元日",
+    "incipit": "爆竹声中一岁除",
+    "author": "王安石",
+    "candidate_keys": [
+      "4703d210479e7b9f40bb"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-4703d210479e7b9f40bb"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "51",
+    "title": "泊船瓜洲",
+    "incipit": "京口瓜洲一水间",
+    "author": "王安石",
+    "candidate_keys": [
+      "421f958329e1460624d7"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-421f958329e1460624d7"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "52",
+    "title": "书湖阴先生壁",
+    "incipit": "茅檐长扫净无苔",
+    "author": "王安石",
+    "candidate_keys": [
+      "4940aaff76cc2934a47d"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-4940aaff76cc2934a47d"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "53",
+    "title": "六月二十七日望湖楼醉书",
+    "incipit": "黑云翻墨未遮山",
+    "author": "苏轼",
+    "candidate_keys": [
+      "ae4f38afec0df2582f27"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-ae4f38afec0df2582f27"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "54",
+    "title": "饮湖上初晴后雨",
+    "incipit": "水光潋滟晴方好",
+    "author": "苏轼",
+    "candidate_keys": [
+      "65ee30337e49937a16cf"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-65ee30337e49937a16cf"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "55",
+    "title": "惠崇春江晚景",
+    "incipit": "竹外桃花三两枝",
+    "author": "苏轼",
+    "candidate_keys": [
+      "bb5a2456bf54974501ba"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-bb5a2456bf54974501ba"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "56",
+    "title": "题西林壁",
+    "incipit": "横看成岭侧成峰",
+    "author": "苏轼",
+    "candidate_keys": [
+      "268ea639708d3594447e"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "W08"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "57",
+    "title": "夏日绝句",
+    "incipit": "生当作人杰",
+    "author": "李清照",
+    "candidate_keys": [
+      "f62f40007e5c1283f445"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-f62f40007e5c1283f445"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "58",
+    "title": "三衢道中",
+    "incipit": "梅子黄时日日晴",
+    "author": "曾几",
+    "candidate_keys": [
+      "40efcc37745efd14f828"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-40efcc37745efd14f828"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "59",
+    "title": "示儿",
+    "incipit": "死去元知万事空",
+    "author": "陆游",
+    "candidate_keys": [
+      "c4cee10c43ddb7c6efd9"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-c4cee10c43ddb7c6efd9"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "60",
+    "title": "秋夜将晓出篱门迎凉有感",
+    "incipit": "三万里河东入海",
+    "author": "陆游",
+    "candidate_keys": [
+      "ad47060202f60ad354f6"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-ad47060202f60ad354f6"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "61",
+    "title": "四时田园杂兴",
+    "incipit": "昼出耘田夜绩麻",
+    "author": "范成大",
+    "candidate_keys": [
+      "9147c09f72a03ecf0383"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-9147c09f72a03ecf0383"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "62",
+    "title": "四时田园杂兴",
+    "incipit": "梅子金黄杏子肥",
+    "author": "范成大",
+    "candidate_keys": [
+      "0df4bd45cf991d31e86e"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-0df4bd45cf991d31e86e"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "63",
+    "title": "小池",
+    "incipit": "泉眼无声惜细流",
+    "author": "杨万里",
+    "candidate_keys": [
+      "1c97e9e09539c06814c2"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-1c97e9e09539c06814c2"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "64",
+    "title": "晓出净慈寺送林子方",
+    "incipit": "毕竟西湖六月中",
+    "author": "杨万里",
+    "candidate_keys": [
+      "6be15990c8be232ea50b"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-6be15990c8be232ea50b"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "65",
+    "title": "春日",
+    "incipit": "胜日寻芳泗水滨",
+    "author": "朱熹",
+    "candidate_keys": [
+      "ddb085edf9a96c731e94"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-ddb085edf9a96c731e94"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "66",
+    "title": "观书有感",
+    "incipit": "半亩方塘一鉴开",
+    "author": "朱熹",
+    "candidate_keys": [
+      "f431f6000d8519074e58"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-f431f6000d8519074e58"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "67",
+    "title": "题临安邸",
+    "incipit": "山外青山楼外楼",
+    "author": "林升",
+    "candidate_keys": [
+      "15972b422957177d95ce"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-15972b422957177d95ce"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "68",
+    "title": "游园不值",
+    "incipit": "应怜屐齿印苍苔",
+    "author": "叶绍翁",
+    "candidate_keys": [
+      "56a0f5d83c1e8f9b3203"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-56a0f5d83c1e8f9b3203"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "69",
+    "title": "乡村四月",
+    "incipit": "绿遍山原白满川",
+    "author": "翁卷",
+    "candidate_keys": [
+      "cffa11521926f343455d"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-cffa11521926f343455d"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "70",
+    "title": "墨梅",
+    "incipit": "我家洗砚池头树",
+    "author": "王冕",
+    "candidate_keys": [
+      "adf8698873df04f674da"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-adf8698873df04f674da"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "71",
+    "title": "石灰吟",
+    "incipit": "千锤万凿出深山",
+    "author": "于谦",
+    "candidate_keys": [
+      "e86ce84e6e00e0498211"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-e86ce84e6e00e0498211"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "72",
+    "title": "竹石",
+    "incipit": "咬定青山不放松",
+    "author": "郑燮",
+    "candidate_keys": [
+      "a487e51dbeba08f9ab5f"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-a487e51dbeba08f9ab5f"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "73",
+    "title": "所见",
+    "incipit": "牧童骑黄牛",
+    "author": "袁枚",
+    "candidate_keys": [
+      "053877d0990e5a256438"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-053877d0990e5a256438"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "74",
+    "title": "己亥杂诗",
+    "incipit": "九州生气恃风雷",
+    "author": "龚自珍",
+    "candidate_keys": [
+      "00467b4e8260f3b5c589"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-00467b4e8260f3b5c589"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "primary",
+    "ordinal": "75",
+    "title": "村居",
+    "incipit": "草长莺飞二月天",
+    "author": "高鼎",
+    "candidate_keys": [
+      "489172197541e5135833"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-489172197541e5135833"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "1",
+    "title": "关雎",
+    "incipit": "关关雎鸠",
+    "author": "诗经",
+    "candidate_keys": [
+      "ae5c40db23486274301f"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-ae5c40db23486274301f"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "2",
+    "title": "蒹葭",
+    "incipit": "蒹葭苍苍",
+    "author": "诗经",
+    "candidate_keys": [
+      "a572c7d5653f6dc16c8e"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-a572c7d5653f6dc16c8e"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "3",
+    "title": "十五从军征",
+    "incipit": "十五从军征",
+    "author": "汉乐府",
+    "candidate_keys": [
+      "a42bedfd1674d13292ff"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-a42bedfd1674d13292ff"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "4",
+    "title": "观沧海",
+    "incipit": "东临碣石",
+    "author": "曹操",
+    "candidate_keys": [
+      "165408809fa5c0a44b67"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-165408809fa5c0a44b67"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "5",
+    "title": "饮酒",
+    "incipit": "结庐在人境",
+    "author": "陶渊明",
+    "candidate_keys": [
+      "bda9507d4256adb5818f"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-bda9507d4256adb5818f"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "6",
+    "title": "木兰辞",
+    "incipit": "唧唧复唧唧",
+    "author": "北朝民歌",
+    "candidate_keys": [
+      "2bb81aa452f88539e58b"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-2bb81aa452f88539e58b"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "7",
+    "title": "送杜少府之任蜀州",
+    "incipit": "城阙辅三秦",
+    "author": "王勃",
+    "candidate_keys": [
+      "ad083f1553932c30c7bf"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-ad083f1553932c30c7bf"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "8",
+    "title": "登幽州台歌",
+    "incipit": "前不见古人",
+    "author": "陈子昂",
+    "candidate_keys": [
+      "2154c15c8cfa5130a206"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-2154c15c8cfa5130a206"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "9",
+    "title": "次北固山下",
+    "incipit": "客路青山外",
+    "author": "王湾",
+    "candidate_keys": [
+      "0f00a0aaf101e5dd8feb"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-0f00a0aaf101e5dd8feb"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "10",
+    "title": "使至塞上",
+    "incipit": "单车欲问边",
+    "author": "王维",
+    "candidate_keys": [
+      "ee58163d38cd4f9d3876"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-ee58163d38cd4f9d3876"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "11",
+    "title": "闻王昌龄左迁龙标遥有此寄",
+    "incipit": "杨花落尽子规啼",
+    "author": "李白",
+    "candidate_keys": [
+      "b20ddf36194f2e654b65"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-b20ddf36194f2e654b65"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "12",
+    "title": "行路难",
+    "incipit": "金樽清酒斗十千",
+    "author": "李白",
+    "candidate_keys": [
+      "4c6c457c1c4d7806a297"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-4c6c457c1c4d7806a297"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "13",
+    "title": "黄鹤楼",
+    "incipit": "昔人已乘黄鹤去",
+    "author": "崔颢",
+    "candidate_keys": [
+      "02c14e171535ff173021"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-02c14e171535ff173021"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "14",
+    "title": "望岳",
+    "incipit": "岱宗夫如何",
+    "author": "杜甫",
+    "candidate_keys": [
+      "b38b694bc753027328c6"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-b38b694bc753027328c6"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "15",
+    "title": "春望",
+    "incipit": "国破山河在",
+    "author": "杜甫",
+    "candidate_keys": [
+      "ec377484c7110cdb3f94"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "W04"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "16",
+    "title": "茅屋为秋风所破歌",
+    "incipit": "八月秋高风怒号",
+    "author": "杜甫",
+    "candidate_keys": [
+      "4e924a59e0977c3e9cdc"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-4e924a59e0977c3e9cdc"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "17",
+    "title": "白雪歌送武判官归京",
+    "incipit": "北风卷地白草折",
+    "author": "岑参",
+    "candidate_keys": [
+      "f860255d076c4cc2e020"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-f860255d076c4cc2e020"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "18",
+    "title": "酬乐天扬州初逢席上见赠",
+    "incipit": "巴山楚水凄凉地",
+    "author": "刘禹锡",
+    "candidate_keys": [
+      "d8430acc636f4de4da47"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-d8430acc636f4de4da47"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "19",
+    "title": "卖炭翁",
+    "incipit": "卖炭翁",
+    "author": "白居易",
+    "candidate_keys": [
+      "0e5825bc2dd8ee27608e"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-0e5825bc2dd8ee27608e"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "20",
+    "title": "钱塘湖春行",
+    "incipit": "孤山寺北贾亭西",
+    "author": "白居易",
+    "candidate_keys": [
+      "1419ca4fafd483e1a509"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-1419ca4fafd483e1a509"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "21",
+    "title": "雁门太守行",
+    "incipit": "黑云压城城欲摧",
+    "author": "李贺",
+    "candidate_keys": [
+      "88c122ef34867fa008bd"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-88c122ef34867fa008bd"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "22",
+    "title": "赤壁",
+    "incipit": "折戟沉沙铁未销",
+    "author": "杜牧",
+    "candidate_keys": [
+      "ee0164925c64af1048a1"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-ee0164925c64af1048a1"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "23",
+    "title": "泊秦淮",
+    "incipit": "烟笼寒水月笼沙",
+    "author": "杜牧",
+    "candidate_keys": [
+      "54ce6c115ddf7f0e5c3a"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-54ce6c115ddf7f0e5c3a"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "24",
+    "title": "夜雨寄北",
+    "incipit": "君问归期未有期",
+    "author": "李商隐",
+    "candidate_keys": [
+      "8a436c3066aa6269d0ed"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-8a436c3066aa6269d0ed"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "25",
+    "title": "无题",
+    "incipit": "相见时难别亦难",
+    "author": "李商隐",
+    "candidate_keys": [
+      "31f5f14f3105de83265f"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-31f5f14f3105de83265f"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "26",
+    "title": "相见欢",
+    "incipit": "无言独上西楼",
+    "author": "李煜",
+    "candidate_keys": [
+      "61d8a87cc0cec629e0da"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-61d8a87cc0cec629e0da"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "27",
+    "title": "渔家傲",
+    "incipit": "塞下秋来风景异",
+    "author": "范仲淹",
+    "candidate_keys": [
+      "7ff244fd6f0ccb760ac9"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "W15"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "28",
+    "title": "浣溪沙",
+    "incipit": "一曲新词酒一杯",
+    "author": "晏殊",
+    "candidate_keys": [
+      "99d67890e335566a6e36"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-99d67890e335566a6e36"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "29",
+    "title": "登飞来峰",
+    "incipit": "飞来山上千寻塔",
+    "author": "王安石",
+    "candidate_keys": [
+      "29e069992a5e3ea759c3"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-29e069992a5e3ea759c3"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "30",
+    "title": "江城子",
+    "incipit": "老夫聊发少年狂",
+    "author": "苏轼",
+    "candidate_keys": [
+      "5953432cfe9755e2e493"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-5953432cfe9755e2e493"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "31",
+    "title": "水调歌头",
+    "incipit": "明月几时有",
+    "author": "苏轼",
+    "candidate_keys": [
+      "df86e56c992da44f04f2"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "W09"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "32",
+    "title": "渔家傲",
+    "incipit": "天接云涛连晓雾",
+    "author": "李清照",
+    "candidate_keys": [
+      "9e15ff533eedcb02388f"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-9e15ff533eedcb02388f"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "33",
+    "title": "游山西村",
+    "incipit": "莫笑农家腊酒浑",
+    "author": "陆游",
+    "candidate_keys": [
+      "8f893907e94e7a8c80ab"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-8f893907e94e7a8c80ab"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "34",
+    "title": "南乡子",
+    "incipit": "何处望神州",
+    "author": "辛弃疾",
+    "candidate_keys": [
+      "5d7c3cf598755a6252fc"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-5d7c3cf598755a6252fc"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "35",
+    "title": "破阵子",
+    "incipit": "醉里挑灯看剑",
+    "author": "辛弃疾",
+    "candidate_keys": [
+      "5a1b7da6cccf223f5f08"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-5a1b7da6cccf223f5f08"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "36",
+    "title": "过零丁洋",
+    "incipit": "辛苦遭逢起一经",
+    "author": "文天祥",
+    "candidate_keys": [
+      "ae57f91eb4136e40cc54"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-ae57f91eb4136e40cc54"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "37",
+    "title": "天净沙·秋思",
+    "incipit": "枯藤老树昏鸦",
+    "author": "马致远",
+    "candidate_keys": [
+      "b660944951581d00a23e"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-b660944951581d00a23e"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "38",
+    "title": "山坡羊·潼关怀古",
+    "incipit": "峰峦如聚",
+    "author": "张养浩",
+    "candidate_keys": [
+      "b98a5c78fae52f9c3b96"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-b98a5c78fae52f9c3b96"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "39",
+    "title": "己亥杂诗",
+    "incipit": "浩荡离愁白日斜",
+    "author": "龚自珍",
+    "candidate_keys": [
+      "d89092fa251748e97be6"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-d89092fa251748e97be6"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "40",
+    "title": "满江红",
+    "incipit": "小住京华",
+    "author": "秋瑾",
+    "candidate_keys": [
+      "cb7b59558ec8464eb202"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-cb7b59558ec8464eb202"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "41",
+    "title": "论语十二章",
+    "incipit": "学而时习之",
+    "author": "论语",
+    "candidate_keys": [
+      "e57a3009b128ce729a23"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-e57a3009b128ce729a23"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "42",
+    "title": "曹刿论战",
+    "incipit": "十年春齐师伐我",
+    "author": "左传",
+    "candidate_keys": [
+      "54c63a34af6e7eb25937"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-54c63a34af6e7eb25937"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "43",
+    "title": "孟子三则",
+    "incipit": "鱼我所欲也|天时不如地利|故天将降大任于是人也",
+    "author": "孟子",
+    "candidate_keys": [
+      "0d106def1f92ddc99cf8",
+      "464de006563315667886",
+      "6b7c6e13001cb604a3a9"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-0d106def1f92ddc99cf8",
+      "SCH-464de006563315667886",
+      "SCH-6b7c6e13001cb604a3a9"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "44",
+    "title": "庄子一则",
+    "incipit": "北冥有鱼",
+    "author": "庄子",
+    "candidate_keys": [
+      "c5a8edd646dc81400819"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-c5a8edd646dc81400819"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "45",
+    "title": "礼记一则",
+    "incipit": "虽有嘉肴",
+    "author": "礼记",
+    "candidate_keys": [
+      "e7878e4e909de1cb7844"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-e7878e4e909de1cb7844"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "46",
+    "title": "吕氏春秋一则",
+    "incipit": "伯牙鼓琴",
+    "author": "吕氏春秋",
+    "candidate_keys": [
+      "1e056db991596b591d70",
+      "e0576a589b357c58951b"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-1e056db991596b591d70",
+      "SCH-e0576a589b357c58951b"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "47",
+    "title": "邹忌讽齐王纳谏",
+    "incipit": "邹忌修八尺有余",
+    "author": "战国策",
+    "candidate_keys": [
+      "f68369da7793734c8468"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-f68369da7793734c8468"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "48",
+    "title": "出师表",
+    "incipit": "先帝创业未半",
+    "author": "诸葛亮",
+    "candidate_keys": [
+      "f870c2863939e3faea55"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-f870c2863939e3faea55"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "49",
+    "title": "桃花源记",
+    "incipit": "晋太元中",
+    "author": "陶渊明",
+    "candidate_keys": [
+      "8f97041751648ad4735d"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "W19"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "50",
+    "title": "答谢中书书",
+    "incipit": "山川之美",
+    "author": "陶弘景",
+    "candidate_keys": [
+      "92c853760a1fd35ba7bb"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-92c853760a1fd35ba7bb"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "51",
+    "title": "三峡",
+    "incipit": "自三峡七百里中",
+    "author": "郦道元",
+    "candidate_keys": [
+      "32529c3385ee20cbe1e2"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-32529c3385ee20cbe1e2"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "52",
+    "title": "杂说四",
+    "incipit": "世有伯乐",
+    "author": "韩愈",
+    "candidate_keys": [
+      "77b37672420bf250e621"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-77b37672420bf250e621"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "53",
+    "title": "陋室铭",
+    "incipit": "山不在高",
+    "author": "刘禹锡",
+    "candidate_keys": [
+      "689a76cd9d1b770eff50"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-689a76cd9d1b770eff50"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "54",
+    "title": "小石潭记",
+    "incipit": "从小丘西行百二十步",
+    "author": "柳宗元",
+    "candidate_keys": [
+      "dc7dfe27a674988cfefb"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-dc7dfe27a674988cfefb"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "55",
+    "title": "岳阳楼记",
+    "incipit": "庆历四年春",
+    "author": "范仲淹",
+    "candidate_keys": [
+      "b01e80aa919890f219cd"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "W14"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "56",
+    "title": "醉翁亭记",
+    "incipit": "环滁皆山也",
+    "author": "欧阳修",
+    "candidate_keys": [
+      "4eb5d559a74671364c28"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "W16"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "57",
+    "title": "爱莲说",
+    "incipit": "水陆草木之花",
+    "author": "周敦颐",
+    "candidate_keys": [
+      "7553c792289f87044fa2"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-7553c792289f87044fa2"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "58",
+    "title": "记承天寺夜游",
+    "incipit": "元丰六年十月十二日夜",
+    "author": "苏轼",
+    "candidate_keys": [
+      "3fae874587a400a0c565"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "W11"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "59",
+    "title": "送东阳马生序",
+    "incipit": "余幼时即嗜学",
+    "author": "宋濂",
+    "candidate_keys": [
+      "9da4da5e1a06bb109f30",
+      "c7558bcd52e7a9230ec5"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-9da4da5e1a06bb109f30",
+      "SCH-c7558bcd52e7a9230ec5"
+    ]
+  },
+  {
+    "checklist": "curriculum-compulsory-2025.tsv",
+    "stage": "junior",
+    "ordinal": "60",
+    "title": "湖心亭看雪",
+    "incipit": "崇祯五年十二月",
+    "author": "张岱",
+    "candidate_keys": [
+      "d0ebb21fb1ff28829488"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-d0ebb21fb1ff28829488"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "1",
+    "part": "required",
+    "title": "论语十二章（高中选章）",
+    "incipit": "君子食无求饱|人而不仁|朝闻道|君子喻于义|见贤思齐焉|质胜文则野|士不可以不弘毅|譬如为山|知者不惑|克己复礼为仁|有一言而可以终身行之者乎|小子何莫学夫诗",
+    "author": "论语",
+    "candidate_keys": [
+      "0c48d4d2904a4a8d4c90"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-0c48d4d2904a4a8d4c90"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "2",
+    "part": "required",
+    "title": "劝学",
+    "incipit": "学不可以已|吾尝终日而思矣|积土成山",
+    "author": "荀子",
+    "candidate_keys": [
+      "e0576a589b357c58951b"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-e0576a589b357c58951b"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "3",
+    "part": "required",
+    "title": "屈原列传",
+    "incipit": "屈平疾王听之不聪也",
+    "author": "司马迁",
+    "candidate_keys": [
+      "570e5c5a2ce91c8b991b"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-570e5c5a2ce91c8b991b"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "4",
+    "part": "required",
+    "title": "谏太宗十思疏",
+    "incipit": "臣闻求木之长者",
+    "author": "魏征",
+    "candidate_keys": [
+      "d57fa9d0b05cd3f5afcd"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-d57fa9d0b05cd3f5afcd"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "5",
+    "part": "required",
+    "title": "师说",
+    "incipit": "古之学者必有师",
+    "author": "韩愈",
+    "candidate_keys": [
+      "9f51e28e8bb8715de27e"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "W20"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "6",
+    "part": "required",
+    "title": "阿房宫赋",
+    "incipit": "六王毕四海一",
+    "author": "杜牧",
+    "candidate_keys": [
+      "16f699ec170aa3867505"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-16f699ec170aa3867505"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "7",
+    "part": "required",
+    "title": "六国论",
+    "incipit": "六国破灭",
+    "author": "苏洵",
+    "candidate_keys": [
+      "1cbffb16e861aa5afb62"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "W13"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "8",
+    "part": "required",
+    "title": "答司马谏议书",
+    "incipit": "某启昨日蒙教",
+    "author": "王安石",
+    "candidate_keys": [
+      "d5383ee12c8b4de6d8a6"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-d5383ee12c8b4de6d8a6"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "9",
+    "part": "required",
+    "title": "赤壁赋",
+    "incipit": "壬戌之秋",
+    "author": "苏轼",
+    "candidate_keys": [
+      "ee10a9ad27608c230b0c"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "W10"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "10",
+    "part": "required",
+    "title": "项脊轩志",
+    "incipit": "项脊轩旧南阁子也",
+    "author": "归有光",
+    "candidate_keys": [
+      "aba9ccfc81db5bb8115a"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-aba9ccfc81db5bb8115a"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "11",
+    "part": "selective_required",
+    "title": "子路、曾皙、冉有、公西华侍坐",
+    "incipit": "子路曾皙冉有公西华侍坐",
+    "author": "论语",
+    "candidate_keys": [
+      "3942847ff5f1a36593d0"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-3942847ff5f1a36593d0"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "12",
+    "part": "selective_required",
+    "title": "礼运",
+    "incipit": "大道之行也",
+    "author": "礼记",
+    "candidate_keys": [
+      "6de6763e3efb74e6c8b3"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-6de6763e3efb74e6c8b3"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "13",
+    "part": "selective_required",
+    "title": "过秦论（上）",
+    "incipit": "秦孝公据崤函之固",
+    "author": "贾谊",
+    "candidate_keys": [
+      "07eceea61901716d4590"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-07eceea61901716d4590"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "14",
+    "part": "selective_required",
+    "title": "报任安书",
+    "incipit": "古者富贵而名摩灭",
+    "author": "司马迁",
+    "candidate_keys": [
+      "3f0e1c2abd4ca93303cb"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-3f0e1c2abd4ca93303cb"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "15",
+    "part": "selective_required",
+    "title": "陈情表",
+    "incipit": "臣密言",
+    "author": "李密",
+    "candidate_keys": [
+      "f914f93a433136c91824"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-f914f93a433136c91824"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "16",
+    "part": "selective_required",
+    "title": "归去来兮辞（并序）",
+    "incipit": "余家贫",
+    "author": "陶渊明",
+    "candidate_keys": [
+      "e7ef63287bddc2c752ea"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-e7ef63287bddc2c752ea"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "17",
+    "part": "selective_required",
+    "title": "种树郭橐驼传",
+    "incipit": "郭橐驼不知始何名",
+    "author": "柳宗元",
+    "candidate_keys": [
+      "bd55ce2130280aa0a9ec"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-bd55ce2130280aa0a9ec"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "18",
+    "part": "selective_required",
+    "title": "五代史伶官传序",
+    "incipit": "盛衰之理",
+    "author": "欧阳修",
+    "candidate_keys": [
+      "d241902126bfe156b915"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-d241902126bfe156b915"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "19",
+    "part": "selective_required",
+    "title": "石钟山记",
+    "incipit": "水经云",
+    "author": "苏轼",
+    "candidate_keys": [
+      "a182fdf24ce2f2be5307"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-a182fdf24ce2f2be5307"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "20",
+    "part": "selective_required",
+    "title": "登泰山记",
+    "incipit": "泰山之阳",
+    "author": "姚鼐",
+    "candidate_keys": [
+      "90d167c6cd0baa3f5f41"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-90d167c6cd0baa3f5f41"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "21",
+    "part": "elective",
+    "title": "老子八章",
+    "incipit": "上善若水|五色令人目盲|古之善为士者|曲则全|跂者不立|善行无辙迹|知人者智|信言不美",
+    "author": "老子",
+    "candidate_keys": [
+      "502821287a1609fa30ce",
+      "bbd1c9c956e3e7790a5d"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-502821287a1609fa30ce",
+      "SCH-bbd1c9c956e3e7790a5d"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "22",
+    "part": "elective",
+    "title": "季氏将伐颛臾",
+    "incipit": "季氏将伐颛臾",
+    "author": "论语",
+    "candidate_keys": [
+      "c6566c10ed3036e6327f"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-c6566c10ed3036e6327f"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "23",
+    "part": "elective",
+    "title": "大学（修身选段）",
+    "incipit": "古之欲明明德于天下者",
+    "author": "礼记",
+    "candidate_keys": [
+      "8ce68725d4c719a454d5"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-8ce68725d4c719a454d5"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "24",
+    "part": "elective",
+    "title": "中庸（选段）",
+    "incipit": "喜怒哀乐之未发|博学之审问之",
+    "author": "礼记",
+    "candidate_keys": [
+      "8d592ab047a95cc440f5"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-8d592ab047a95cc440f5"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "25",
+    "part": "elective",
+    "title": "孟子（浩然之气选段）",
+    "incipit": "敢问何谓浩然之气",
+    "author": "孟子",
+    "candidate_keys": [
+      "4183a7642bb06ddc41c2"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-4183a7642bb06ddc41c2"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "26",
+    "part": "elective",
+    "title": "逍遥游（五石之瓠）",
+    "incipit": "惠子谓庄子曰",
+    "author": "庄子",
+    "candidate_keys": [
+      "b81d889346fffba45664"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-b81d889346fffba45664"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "27",
+    "part": "elective",
+    "title": "谏逐客书",
+    "incipit": "臣闻吏议逐客",
+    "author": "李斯",
+    "candidate_keys": [
+      "d62e987596979384442d"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-d62e987596979384442d"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "28",
+    "part": "elective",
+    "title": "兰亭集序",
+    "incipit": "永和九年",
+    "author": "王羲之",
+    "candidate_keys": [
+      "e7485c6b2e0c7d1d1c5a"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-e7485c6b2e0c7d1d1c5a"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "29",
+    "part": "elective",
+    "title": "滕王阁序",
+    "incipit": "豫章故郡",
+    "author": "王勃",
+    "candidate_keys": [
+      "9d79dac0c2a387c9ea3a"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-9d79dac0c2a387c9ea3a"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "30",
+    "part": "elective",
+    "title": "黄冈竹楼记",
+    "incipit": "黄冈之地多竹",
+    "author": "王禹偁",
+    "candidate_keys": [
+      "e2eaf315f7f71a103ae5"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-e2eaf315f7f71a103ae5"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "31",
+    "part": "elective",
+    "title": "上枢密韩太尉书",
+    "incipit": "太尉执事",
+    "author": "苏辙",
+    "candidate_keys": [
+      "7f9b01ebd543b5df8114"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "W12"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "32",
+    "part": "elective",
+    "title": "毛诗序（选段）",
+    "incipit": "诗者志之所之也",
+    "author": "毛诗序",
+    "candidate_keys": [
+      "de596976ff9cdbc2ac46"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-de596976ff9cdbc2ac46"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "32",
+    "part": "elective",
+    "title": "典论·论文（选段）",
+    "incipit": "盖文章经国之大业",
+    "author": "曹丕",
+    "candidate_keys": [
+      "eb5b29d039b1b1a5fdf2"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-eb5b29d039b1b1a5fdf2"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "32",
+    "part": "elective",
+    "title": "诗品序（选段）",
+    "incipit": "若乃春风春鸟",
+    "author": "钟嵘",
+    "candidate_keys": [
+      "aed7a330ed576946abbb"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-aed7a330ed576946abbb"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "32",
+    "part": "elective",
+    "title": "与元九书（选段）",
+    "incipit": "感人心者莫先乎情",
+    "author": "白居易",
+    "candidate_keys": [
+      "a6d90ca7ca97171938ce"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-a6d90ca7ca97171938ce"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "32",
+    "part": "elective",
+    "title": "题画（选段）",
+    "incipit": "江馆清秋",
+    "author": "郑燮",
+    "candidate_keys": [
+      "1b60f60fb4a64d140ab8"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-1b60f60fb4a64d140ab8"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "32",
+    "part": "elective",
+    "title": "人间词话（选段）",
+    "incipit": "词以境界为最上|境非独谓景物也|古今之成大事业大学问者",
+    "author": "王国维",
+    "candidate_keys": [
+      "1daa9bb554be6fcf3242"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-1daa9bb554be6fcf3242"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "33",
+    "part": "poetry",
+    "title": "静女",
+    "incipit": "静女其姝",
+    "author": "诗经",
+    "candidate_keys": [
+      "825b9bc5630599db7185"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-825b9bc5630599db7185"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "34",
+    "part": "poetry",
+    "title": "无衣",
+    "incipit": "岂曰无衣",
+    "author": "诗经",
+    "candidate_keys": [
+      "484e23805d92ac75ccb8",
+      "8119e0ea8ff43fdee590"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-484e23805d92ac75ccb8",
+      "SCH-8119e0ea8ff43fdee590"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "35",
+    "part": "poetry",
+    "title": "离骚",
+    "incipit": "帝高阳之苗裔兮",
+    "author": "屈原",
+    "candidate_keys": [
+      "3be2a1f4a88f48e164f1",
+      "f0b62192eeddabe2c85a"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-3be2a1f4a88f48e164f1",
+      "SCH-f0b62192eeddabe2c85a"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "36",
+    "part": "poetry",
+    "title": "涉江采芙蓉",
+    "incipit": "涉江采芙蓉",
+    "author": "古诗十九首",
+    "candidate_keys": [
+      "48d646108af0796f44f4"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-48d646108af0796f44f4"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "37",
+    "part": "poetry",
+    "title": "短歌行",
+    "incipit": "对酒当歌",
+    "author": "曹操",
+    "candidate_keys": [
+      "817df832f0b73ba882b4",
+      "d9a17375bb2b20d686c9"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-817df832f0b73ba882b4",
+      "SCH-d9a17375bb2b20d686c9"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "38",
+    "part": "poetry",
+    "title": "归园田居·其一",
+    "incipit": "少无适俗韵",
+    "author": "陶渊明",
+    "candidate_keys": [
+      "b0faf8700b7960685780"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "W18"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "39",
+    "part": "poetry",
+    "title": "拟行路难·其四",
+    "incipit": "泻水置平地",
+    "author": "鲍照",
+    "candidate_keys": [
+      "5457473d1f72a1328383"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-5457473d1f72a1328383"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "40",
+    "part": "poetry",
+    "title": "春江花月夜",
+    "incipit": "春江潮水连海平",
+    "author": "张若虚",
+    "candidate_keys": [
+      "15eb8062c778e9d92624"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-15eb8062c778e9d92624"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "41",
+    "part": "poetry",
+    "title": "山居秋暝",
+    "incipit": "空山新雨后",
+    "author": "王维",
+    "candidate_keys": [
+      "0b3292d02f8f2abd1094"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "W06"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "42",
+    "part": "poetry",
+    "title": "蜀道难",
+    "incipit": "噫吁嚱",
+    "author": "李白",
+    "candidate_keys": [
+      "66deca296b6fb802a29e"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-66deca296b6fb802a29e"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "43",
+    "part": "poetry",
+    "title": "梦游天姥吟留别",
+    "incipit": "海客谈瀛洲",
+    "author": "李白",
+    "candidate_keys": [
+      "2434ccae92be6f611356"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-2434ccae92be6f611356"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "44",
+    "part": "poetry",
+    "title": "将进酒",
+    "incipit": "君不见黄河之水天上来",
+    "author": "李白",
+    "candidate_keys": [
+      "5bcfaf4d2b176ea8b6f4"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "W03"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "45",
+    "part": "poetry",
+    "title": "燕歌行",
+    "incipit": "汉家烟尘在东北",
+    "author": "高适",
+    "candidate_keys": [
+      "9b2851a3464707f3677a"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-9b2851a3464707f3677a"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "46",
+    "part": "poetry",
+    "title": "蜀相",
+    "incipit": "丞相祠堂何处寻",
+    "author": "杜甫",
+    "candidate_keys": [
+      "28eda2fa7c390034a0b3"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-28eda2fa7c390034a0b3"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "47",
+    "part": "poetry",
+    "title": "客至",
+    "incipit": "舍南舍北皆春水",
+    "author": "杜甫",
+    "candidate_keys": [
+      "c63209361c323a68e6ea"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-c63209361c323a68e6ea"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "48",
+    "part": "poetry",
+    "title": "登高",
+    "incipit": "风急天高猿啸哀",
+    "author": "杜甫",
+    "candidate_keys": [
+      "fb462540af878efdc32d"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "W05"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "49",
+    "part": "poetry",
+    "title": "登岳阳楼",
+    "incipit": "昔闻洞庭水",
+    "author": "杜甫",
+    "candidate_keys": [
+      "c3701d5f8b6d0cccfdcb"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-c3701d5f8b6d0cccfdcb"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "50",
+    "part": "poetry",
+    "title": "琵琶行（并序）",
+    "incipit": "元和十年",
+    "author": "白居易",
+    "candidate_keys": [
+      "5eb7d643328fa03898e9"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-5eb7d643328fa03898e9"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "51",
+    "part": "poetry",
+    "title": "李凭箜篌引",
+    "incipit": "吴丝蜀桐张高秋",
+    "author": "李贺",
+    "candidate_keys": [
+      "54d9c5d8401eae710b78"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-54d9c5d8401eae710b78"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "52",
+    "part": "poetry",
+    "title": "菩萨蛮",
+    "incipit": "小山重叠金明灭",
+    "author": "温庭筠",
+    "candidate_keys": [
+      "78bbc3ecd7e6dca94f10"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-78bbc3ecd7e6dca94f10"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "53",
+    "part": "poetry",
+    "title": "锦瑟",
+    "incipit": "锦瑟无端五十弦",
+    "author": "李商隐",
+    "candidate_keys": [
+      "8825feecc0d052c983ab"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-8825feecc0d052c983ab"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "54",
+    "part": "poetry",
+    "title": "虞美人",
+    "incipit": "春花秋月何时了",
+    "author": "李煜",
+    "candidate_keys": [
+      "2359efe77451b66c2623"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-2359efe77451b66c2623"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "55",
+    "part": "poetry",
+    "title": "望海潮",
+    "incipit": "东南形胜",
+    "author": "柳永",
+    "candidate_keys": [
+      "df9a98de6db14818935a"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-df9a98de6db14818935a"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "56",
+    "part": "poetry",
+    "title": "桂枝香·金陵怀古",
+    "incipit": "登临送目",
+    "author": "王安石",
+    "candidate_keys": [
+      "3d8c4e7acf773736a053"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-3d8c4e7acf773736a053"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "57",
+    "part": "poetry",
+    "title": "江城子·乙卯正月二十日夜记梦",
+    "incipit": "十年生死两茫茫",
+    "author": "苏轼",
+    "candidate_keys": [
+      "5f33b7c70edade993446"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-5f33b7c70edade993446"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "58",
+    "part": "poetry",
+    "title": "念奴娇·赤壁怀古",
+    "incipit": "大江东去",
+    "author": "苏轼",
+    "candidate_keys": [
+      "44392109c7732b205f76"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-44392109c7732b205f76"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "59",
+    "part": "poetry",
+    "title": "登快阁",
+    "incipit": "痴儿了却公家事",
+    "author": "黄庭坚",
+    "candidate_keys": [
+      "9521037880bb41f8f7ed"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-9521037880bb41f8f7ed"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "60",
+    "part": "poetry",
+    "title": "鹊桥仙",
+    "incipit": "纤云弄巧",
+    "author": "秦观",
+    "candidate_keys": [
+      "9b9cbac5bccf1bcfea5d"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-9b9cbac5bccf1bcfea5d"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "61",
+    "part": "poetry",
+    "title": "苏幕遮",
+    "incipit": "燎沉香",
+    "author": "周邦彦",
+    "candidate_keys": [
+      "b11d5ecebb3d7b5defca"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-b11d5ecebb3d7b5defca"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "62",
+    "part": "poetry",
+    "title": "声声慢",
+    "incipit": "寻寻觅觅",
+    "author": "李清照",
+    "candidate_keys": [
+      "955df88468a89c879bbe"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-955df88468a89c879bbe"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "63",
+    "part": "poetry",
+    "title": "书愤·其一",
+    "incipit": "早岁那知世事艰",
+    "author": "陆游",
+    "candidate_keys": [
+      "b5ee71d889b8ef2c449f"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-b5ee71d889b8ef2c449f"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "64",
+    "part": "poetry",
+    "title": "临安春雨初霁",
+    "incipit": "世味年来薄似纱",
+    "author": "陆游",
+    "candidate_keys": [
+      "fd3bd1a84366d1b07f98"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-fd3bd1a84366d1b07f98"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "65",
+    "part": "poetry",
+    "title": "念奴娇·过洞庭",
+    "incipit": "洞庭青草",
+    "author": "张孝祥",
+    "candidate_keys": [
+      "31dce4db82302adedaec"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-31dce4db82302adedaec"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "66",
+    "part": "poetry",
+    "title": "永遇乐·京口北固亭怀古",
+    "incipit": "千古江山",
+    "author": "辛弃疾",
+    "candidate_keys": [
+      "574f09a598c44e2f74d6"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-574f09a598c44e2f74d6"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "67",
+    "part": "poetry",
+    "title": "菩萨蛮·书江西造口壁",
+    "incipit": "郁孤台下清江水",
+    "author": "辛弃疾",
+    "candidate_keys": [
+      "df5cc210d7693dceaf57"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-df5cc210d7693dceaf57"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "68",
+    "part": "poetry",
+    "title": "青玉案·元夕",
+    "incipit": "东风夜放花千树",
+    "author": "辛弃疾",
+    "candidate_keys": [
+      "36e7c7d73543393e1954"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-36e7c7d73543393e1954"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "69",
+    "part": "poetry",
+    "title": "扬州慢",
+    "incipit": "淮左名都",
+    "author": "姜夔",
+    "candidate_keys": [
+      "b247c1c96a430a903e0b"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-b247c1c96a430a903e0b"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "70",
+    "part": "poetry",
+    "title": "贺新郎",
+    "incipit": "国脉微如缕",
+    "author": "刘克庄",
+    "candidate_keys": [
+      "87889bb9989d345f96d7"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-87889bb9989d345f96d7"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "71",
+    "part": "poetry",
+    "title": "长亭送别（端正好）",
+    "incipit": "碧云天黄花地",
+    "author": "王实甫",
+    "candidate_keys": [
+      "a4070692d36e3aefe8fe"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-a4070692d36e3aefe8fe"
+    ]
+  },
+  {
+    "checklist": "curriculum-highschool-2025.tsv",
+    "unit": "72",
+    "part": "poetry",
+    "title": "朝天子·咏喇叭",
+    "incipit": "喇叭唢呐",
+    "author": "王磐",
+    "candidate_keys": [
+      "e6af852acfffd71ccdf2"
+    ],
+    "state": "opening_matched",
+    "work_ids": [
+      "SCH-e6af852acfffd71ccdf2"
+    ]
+  }
+]

@@ -1,0 +1,55 @@
+{
+  "work_id": "SCH-0ac9822cc286a4beb8de",
+  "version_id": "SCH-0ac9822cc286a4beb8de:v1",
+  "title": "十一月四日风雨大作二首·其二",
+  "canonical_body_sha256": "2501035d11b4632dd550b1b9690034a4f8af683f31d58cb70b436f6cb6810e0c",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "d2090ac3eabe0fd37feb9f4af9a54e382da7919ed46e229233d1bbe298b486de",
+    "generated_at": "2026-10-25T08:11:28.077080+00:00",
+    "raw_result_sha256": "f512d853398912ed3cc2e9b3aebe9d6f2fb6188b3e81c5a072be99dc699c4547",
+    "original_sources": [
+      {
+        "title": "十一月四日风雨大作二首·其二·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "我身体僵直地躺在偏僻的村庄里，并不为自己悲伤，仍想着替国家戍守轮台那样的边疆。",
+    "深夜躺着听风吹雨打，披甲战马奔驰、将士渡过冰封河流的景象进入了我的梦中。"
+  ],
+  "annotations": [
+    {
+      "term": "僵卧",
+      "content": "身体僵直地躺着，表现衰弱困顿的状态。"
+    },
+    {
+      "term": "戍",
+      "content": "守卫边疆。"
+    },
+    {
+      "term": "轮台",
+      "content": "古代边地地名，这里借指需要戍守的边疆。"
+    },
+    {
+      "term": "夜阑",
+      "content": "夜深。"
+    },
+    {
+      "term": "铁马",
+      "content": "披着铁甲的战马，代指雄壮的军旅。"
+    }
+  ],
+  "background": "题目标明这是十一月四日风雨中所作组诗的第二首。正文写诗人独卧孤村，在夜间风雨声中梦见边疆征战，呈现衰弱处境与报国愿望的并存。所给材料未列年份和地点，不能仅凭日期进一步确定具体作年、作地。",
+  "appreciation": "首句“僵卧孤村”将身体困顿与环境孤寂同时写出，“不自哀”却立即扭转情绪，第二句再用“尚思”点明报国之志未衰。后两句从清醒时的愿望转入梦境：“风吹雨”既是耳边实声，也为战马奔驰、冰河征战提供听觉联想。现实中的静卧与梦中的奔赴相互映照，结尾不直抒悲愤，却让无法亲赴战场的遗憾和始终不息的热望一并显现。"
+}

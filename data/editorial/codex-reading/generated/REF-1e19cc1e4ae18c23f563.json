@@ -1,0 +1,65 @@
+{
+  "work_id": "REF-1e19cc1e4ae18c23f563",
+  "version_id": "REF-1e19cc1e4ae18c23f563:v1",
+  "title": "野田黄雀行",
+  "canonical_body_sha256": "99fe41d1c275442de0b171aa0428ed8427aace2c101a8ec212ad6d35973d6360",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "8d1c05375baf249d0b6338b1c55de71e8d952bd017844c07d9b80226efbbbbab",
+    "generated_at": "2026-10-25T09:58:29.198217+00:00",
+    "raw_result_sha256": "d47b8a81d227c4403a0b5f9cc3fecd488f91527a7b1c347c70415bb780b43d97",
+    "batch_run": "batch-00059-8d1c05375baf-cfuybada",
+    "original_sources": [
+      {
+        "title": "野田黄雀行·原文底本",
+        "url": "https://haitang.app/works/88553",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "飞游时不要追随炎洲的翠鸟，栖息时不要靠近吴宫的燕子。",
+    "吴宫一旦起火，燕子的巢穴就被焚毁；炎洲的翠鸟被追捕，也会落入罗网。",
+    "不如收敛双翅，寂寂地藏在蓬蒿下面；即使有鹰隼一类猛禽，又能把你怎么样呢？"
+  ],
+  "annotations": [
+    {
+      "term": "炎洲翠",
+      "content": "炎热南方之地的翠鸟，因羽毛美丽而易遭捕捉。"
+    },
+    {
+      "term": "吴宫燕",
+      "content": "栖居吴地宫殿的燕子，借指依附显贵处所者。"
+    },
+    {
+      "term": "巢窠",
+      "content": "鸟巢。"
+    },
+    {
+      "term": "网罗",
+      "content": "捕鸟的网具。"
+    },
+    {
+      "term": "萧条",
+      "content": "这里写收敛双翅、寂寂自处的状态。"
+    },
+    {
+      "term": "鹰鹯",
+      "content": "鹰与鹯一类捕食小鸟的猛禽。"
+    },
+    {
+      "term": "奈若何",
+      "content": "能把你怎么样；“若”指被劝告的鸟。"
+    }
+  ],
+  "background": "《野田黄雀行》借乐府旧题写鸟的处境。诗中以翠鸟、宫燕遭害和蓬蒿下的小鸟相对照，形成对依附华贵、显露美质的警告，带有寓言性质。正文没有直指某个人物或事件，具体寄托与写作年月不能单凭这些鸟类意象确定。",
+  "appreciation": "起句连用两个“莫”字，像对小鸟当面告诫，先提出避祸原则。中间两句再分别说明理由：宫燕虽居华屋，却逃不过宫火；翠鸟虽有美羽，却因此招来网罗。华贵与美丽由优势转为危险，构成寓意的关键。末句改写蓬蒿下收翅自处的鸟，以反问“奈若何”回应强敌威胁。全诗由劝诫到举证，再到选择处身方式，语气简劲，呈现对隐退自保的向往，也暗含现实环境的险恶。"
+}

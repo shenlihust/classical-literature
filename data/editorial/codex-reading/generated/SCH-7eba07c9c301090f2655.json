@@ -1,0 +1,56 @@
+{
+  "work_id": "SCH-7eba07c9c301090f2655",
+  "version_id": "SCH-7eba07c9c301090f2655:v1",
+  "title": "赠花卿",
+  "canonical_body_sha256": "e8eb29f8ea18f67da06edf42f2999ae665e0c266d69674fe9fbf34ba69957dc1",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "2dc3e66ef16e844cc19aa808224080f79158012bd063559f0868e7633268cb7c",
+    "generated_at": "2026-10-25T08:48:25.665583+00:00",
+    "raw_result_sha256": "d95be6a89ff002fdb471ca79b3f006088a983fe5b4acbb8594bf2ba90c167106",
+    "batch_run": "batch-00010-2dc3e66ef16e-k8_hrviv",
+    "original_sources": [
+      {
+        "title": "赠花卿·原文底本",
+        "url": "https://haitang.app/works/10987",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "锦城里弦乐管乐天天繁密地奏响，乐声一半飘入江风，一半升入云间。",
+    "这样的乐曲只该在天上才有，人间能够有几次机会听到呢？"
+  ],
+  "annotations": [
+    {
+      "term": "锦城",
+      "content": "成都的别称。"
+    },
+    {
+      "term": "丝管",
+      "content": "弦乐器和管乐器，这里代指演奏的音乐。"
+    },
+    {
+      "term": "纷纷",
+      "content": "形容乐声繁密、接连不断。"
+    },
+    {
+      "term": "天上",
+      "content": "字面指天界，以天乐赞美乐曲非凡；也给宫廷意味的解读留下余地。"
+    },
+    {
+      "term": "几回",
+      "content": "几次，反问中强调难得听闻。"
+    }
+  ],
+  "background": "这首七言绝句题为赠花卿，正文围绕锦城中的音乐展开，以天上与人间作比较。所给材料没有说明花卿的具体身份、演奏场合及作年。诗意可以从赞美乐曲入手理解，是否另含讽意，仅凭题目与正文尚不能断定。",
+  "appreciation": "前两句从“丝管日纷纷”写起，先呈现音乐繁盛的现实场景，再以两个“半入”写声音随风而远、向云而升。无形的乐声因此获得了可以想象的空间轨迹。后两句顺势由云间推到“天上”，把赞美提到极高处，再用“几回闻”的反问强调听觉经验的珍贵。“日纷纷”与“几回闻”之间又形成意味深长的张力，使全诗既有轻盈的赞叹，也保留进一步理解语气的余地。"
+}

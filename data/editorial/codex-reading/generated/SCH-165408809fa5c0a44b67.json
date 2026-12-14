@@ -1,0 +1,59 @@
+{
+  "work_id": "SCH-165408809fa5c0a44b67",
+  "version_id": "SCH-165408809fa5c0a44b67:v1",
+  "title": "步出夏门行·观沧海",
+  "canonical_body_sha256": "3a123ed92b18248324e09a72d10b45aa1617b87778c50d2543ae81fda6501f07",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "8e9b849bd975e2ce05f3b54b7cf7afd9099befb785499d6d7499951edc272e58",
+    "generated_at": "2026-10-25T08:22:36.567050+00:00",
+    "raw_result_sha256": "12205ae2ee3b229106c6c14553a6339fc3d729c2990828ceefc2b8643b096c91",
+    "original_sources": [
+      {
+        "title": "步出夏门行·观沧海·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "向东登上碣石山，来观看苍茫的大海。",
+    "海水多么浩荡，波浪摇动；山与海岛高高耸立。",
+    "树木聚集生长，各种草木繁盛茂密。",
+    "秋风吹来，发出萧瑟的声响，巨大的波涛奔涌而起。",
+    "太阳和月亮的运行，仿佛都从这大海中发出；灿烂的银河，也仿佛从这大海里面涌现。",
+    "真是幸运极了，就用这首歌来抒发心中的志向。"
+  ],
+  "annotations": [
+    {
+      "term": "临",
+      "content": "登上，到达高处。"
+    },
+    {
+      "term": "澹澹",
+      "content": "水面起伏动荡的样子。"
+    },
+    {
+      "term": "竦峙",
+      "content": "高高耸立。"
+    },
+    {
+      "term": "星汉",
+      "content": "银河。"
+    },
+    {
+      "term": "幸甚至哉",
+      "content": "幸运到了极点，是乐府歌辞中的收束语。"
+    }
+  ],
+  "background": "本篇属于《步出夏门行》的乐府歌辞，以登临碣石观看大海为基本场景。正文写到秋风、草木和海上洪波，又把视野推向日月星汉，表现观海时开阔的胸襟。具体作年及登临行程，仅凭题目和正文不能确定。",
+  "appreciation": "诗以“东临碣石”交代观看的位置，随后先写海水的动荡与山岛的挺立，形成动静相衬。树木百草使秋景保持旺盛生机，“洪波涌起”则把气势进一步推高。到了“日月之行”“星汉灿烂”，眼前实景转入宏阔想象，大海仿佛包容整个天空。两处“若”标明想象，也使胸中的壮志自然融入海的形象，末句再以歌辞点明抒志之意。"
+}

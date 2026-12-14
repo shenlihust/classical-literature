@@ -1,0 +1,67 @@
+{
+  "work_id": "REF-2425bcd856d092243162",
+  "version_id": "REF-2425bcd856d092243162:v1",
+  "title": "归园田居（其五）",
+  "canonical_body_sha256": "aa3c8ca77813e871a8a11f0258bba22e21414a954405b56a3bb45bb355438add",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "27aa35a348993ff9c966a9cd2c08cd9a2971a8f71572ea1fc5ace9bc2d15b456",
+    "generated_at": "2026-10-25T10:02:23.925444+00:00",
+    "raw_result_sha256": "cb08af5b158557028e294d4e3a3951f287bcddd89039d5d594efe3232ca426e2",
+    "batch_run": "batch-00065-27aa35a34899-4oc0f8fm",
+    "original_sources": [
+      {
+        "title": "归园田居（其五）·原文底本",
+        "url": "https://haitang.app/works/634751",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "我怀着惆怅，独自拄杖归来，沿崎岖道路穿过灌木丛生的曲折小径。",
+    "山间溪涧清澈而又浅，可以用来洗洗我的脚。",
+    "滤好我新酿成的酒，备上一只鸡，邀请近邻来相聚。",
+    "太阳落山，屋里暗了下来，就燃起荆柴来代替明亮的蜡烛。",
+    "兴致上来，只嫌夜晚太短；不知不觉，又已经到了天亮的时候。"
+  ],
+  "annotations": [
+    {
+      "term": "策",
+      "content": "拄着手杖。"
+    },
+    {
+      "term": "榛曲",
+      "content": "杂木丛生的曲折小径。"
+    },
+    {
+      "term": "濯",
+      "content": "洗涤。"
+    },
+    {
+      "term": "漉",
+      "content": "过滤，指滤去酒中的糟滓。"
+    },
+    {
+      "term": "近局",
+      "content": "近邻，指住在附近的人。"
+    },
+    {
+      "term": "荆薪",
+      "content": "用作燃料的荆条柴木。"
+    },
+    {
+      "term": "天旭",
+      "content": "天亮、太阳初升的时候。"
+    }
+  ],
+  "background": "本篇属于《归园田居》组诗，围绕归途、洗足、备酒邀邻及夜饮展开，呈现乡居中的日常交往。诗的起点是独归的怅恨，终点却是欢聚达旦，情绪转换与田园生活紧密相连。仅据所给文字，不能确定这次归来前的具体经历。",
+  "appreciation": "开篇“怅恨”“独”使崎岖归途染上低落情绪，清浅山涧随即提供一个舒展身心的停顿。第三联转入家常款客，新酒与只鸡并不丰盛，却足以招来近邻。日落室暗原可引向寂寥，诗人却以荆薪照明，让交谈饮酒继续。末句直到天旭，把起初的独归变为通宵欢聚；“苦夕短”中的“苦”，反衬出朴素生活所带来的深切快乐。"
+}

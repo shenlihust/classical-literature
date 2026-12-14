@@ -1,0 +1,446 @@
+{
+  "id": "W02",
+  "title": "望庐山瀑布·其二",
+  "author_ids": [
+    "P06"
+  ],
+  "kind": "poem",
+  "form": "七言绝句",
+  "tune": null,
+  "status": "draft",
+  "revision": 2,
+  "script": "Hans",
+  "composition_date": null,
+  "version": {
+    "id": "W02-v1",
+    "primary_source_id": "SW02",
+    "supporting_source_ids": [],
+    "display_text": "日照香炉生紫烟，遥看瀑布挂前川。\n飞流直下三千尺，疑是银河落九天。",
+    "transform_note": "简体转写，标点和段落按阅读结构整理。仅取二首中的其二，首句为日照香炉生紫烟；采用前川、九天，不采长川、半天异文。",
+    "review_status": "needs_editor_review"
+  },
+  "segments": [
+    {
+      "id": "W02-v1-title",
+      "version_id": "W02-v1",
+      "parent_id": null,
+      "kind": "title",
+      "ordinal": 0,
+      "text": "望庐山瀑布·其二"
+    },
+    {
+      "id": "W02-v1-p1",
+      "version_id": "W02-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 1,
+      "text": "日照香炉生紫烟，遥看瀑布挂前川。"
+    },
+    {
+      "id": "W02-v1-p1-s1",
+      "version_id": "W02-v1",
+      "parent_id": "W02-v1-p1",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "日照香炉生紫烟，遥看瀑布挂前川。"
+    },
+    {
+      "id": "W02-v1-p2",
+      "version_id": "W02-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 2,
+      "text": "飞流直下三千尺，疑是银河落九天。"
+    },
+    {
+      "id": "W02-v1-p2-s1",
+      "version_id": "W02-v1",
+      "parent_id": "W02-v1-p2",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "飞流直下三千尺，疑是银河落九天。"
+    }
+  ],
+  "pronunciations": [
+    {
+      "segment_id": "W02-v1-title",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "ai_authored",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "望",
+          "reading": "wàng"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "庐",
+          "reading": "lú"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "山",
+          "reading": "shān"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "瀑",
+          "reading": "pù"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "布",
+          "reading": "bù"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "其",
+          "reading": "qí"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "char": "二",
+          "reading": "èr"
+        }
+      ]
+    },
+    {
+      "segment_id": "W02-v1-p1-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "日",
+          "reading": "rì"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "照",
+          "reading": "zhào"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "香",
+          "reading": "xiāng"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "炉",
+          "reading": "lú"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "生",
+          "reading": "shēng"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "紫",
+          "reading": "zǐ"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "烟",
+          "reading": "yān"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "遥",
+          "reading": "yáo"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "看",
+          "reading": "kàn"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "瀑",
+          "reading": "pù"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "布",
+          "reading": "bù"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "挂",
+          "reading": "guà"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "前",
+          "reading": "qián"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "川",
+          "reading": "chuān"
+        }
+      ]
+    },
+    {
+      "segment_id": "W02-v1-p2-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "dictionary_assisted_ai_reviewed",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "飞",
+          "reading": "fēi"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "流",
+          "reading": "liú"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "直",
+          "reading": "zhí"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "下",
+          "reading": "xià"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "三",
+          "reading": "sān"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "千",
+          "reading": "qiān"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "尺",
+          "reading": "chǐ"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "疑",
+          "reading": "yí"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "是",
+          "reading": "shì"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "银",
+          "reading": "yín"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "河",
+          "reading": "hé"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "落",
+          "reading": "luò"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "九",
+          "reading": "jiǔ"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "天",
+          "reading": "tiān"
+        }
+      ]
+    }
+  ],
+  "teaching": [
+    {
+      "id": "W02-v1-tr1",
+      "kind": "translation",
+      "content": "阳光照着香炉峰，升起紫色的烟霞；从远处看去，瀑布如同一幅长帘悬挂在前方山川之间。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W02-v1-p1-s1",
+          "start": 0,
+          "end": 16
+        }
+      ]
+    },
+    {
+      "id": "W02-v1-tr2",
+      "kind": "translation",
+      "content": "飞泻的水流直落而下，仿佛有三千尺高，让人以为是银河从极高的天空倾泻下来。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W02-v1-p2-s1",
+          "start": 0,
+          "end": 16
+        }
+      ]
+    },
+    {
+      "id": "W02-v1-note1",
+      "kind": "annotation",
+      "term": "香炉",
+      "content": "指庐山香炉峰。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W02-v1-p1-s1",
+          "start": 2,
+          "end": 4
+        }
+      ]
+    },
+    {
+      "id": "W02-v1-note2",
+      "kind": "annotation",
+      "term": "三千尺",
+      "content": "以夸张突出落差之大，不是测量数据。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W02-v1-p2-s1",
+          "start": 4,
+          "end": 7
+        }
+      ]
+    },
+    {
+      "id": "W02-v1-note3",
+      "kind": "annotation",
+      "term": "九天",
+      "content": "极高的天空。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W02-v1-p2-s1",
+          "start": 13,
+          "end": 15
+        }
+      ]
+    },
+    {
+      "id": "W02-v1-guide",
+      "kind": "guide",
+      "content": "先远望瀑布的颜色与形态，再写水流直下的气势。最后由眼前瀑布联想到天上银河，夸张与想象共同扩大了画面。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W02-v1-p1",
+          "start": 0,
+          "end": 16
+        },
+        {
+          "segment_id": "W02-v1-p2",
+          "start": 0,
+          "end": 16
+        }
+      ]
+    },
+    {
+      "id": "W02-v1-background",
+      "kind": "background",
+      "content": "《望庐山瀑布》是一组诗，现收录的是七言绝句这一首。庐山的香炉峰与瀑布构成眼前景观，题目中的望提示读者：作品写的是从一定距离观看时形成的整体印象。李白多次游历山川，山水诗也常把实景与想象结合，但这首诗的具体作年有不同说法，此处不强行指定。\n\n读者不必先知道全部庐山地理，先把握观看条件即可：日光照着山峰，水汽在光线中显出色彩，瀑布从高处垂落。诗人由这些真实可感的材料出发，逐步把视野推向超出日常尺度的世界。",
+      "method": "ai_synthesized_from_chinese_references",
+      "status": "draft",
+      "source_ids": [
+        "EW02"
+      ],
+      "anchors": [
+        {
+          "segment_id": "W02-v1-title",
+          "start": 0,
+          "end": 8
+        }
+      ]
+    },
+    {
+      "id": "W02-v1-appreciation",
+      "kind": "appreciation",
+      "content": "开篇没有立即写水的冲击，而先写日照、香炉与紫烟。生字使水汽仿佛正在峰间不断涌起，色彩和光线给瀑布设置了背景。第二句的挂又把奔流暂时凝成一个远望的整体：距离足够远，流动的水就像悬在山间的长幅。这与下一句的飞并不矛盾，而是观看重点发生了变化。\n\n飞流直下把静观骤然转成速度感，三千尺则放大了高度。它是诗歌中的夸张，不能当作瀑布测量数据。最后一句从水势联想到银河，把地上的景物与天上的星河连接起来；疑字保留惊叹的瞬间，像是眼前景象太壮观，以至于普通经验一时无法解释。\n\n全诗的推进可以看成从光色到形态、从形态到运动、从运动到想象。四句不断扩大感受，却没有脱离水从高处落下这一核心。李白的想象力在这里不是凭空添加神话，而是沿着实景的高度、亮度和气势继续生长，让读者在短短一首诗中经历由看见到惊奇的过程。",
+      "method": "ai_synthesized_from_chinese_references",
+      "status": "draft",
+      "source_ids": [
+        "EW02"
+      ],
+      "anchors": [
+        {
+          "segment_id": "W02-v1-title",
+          "start": 0,
+          "end": 8
+        }
+      ]
+    }
+  ],
+  "proofreading": {
+    "status": "completed",
+    "reviewer_kind": "ai",
+    "reviewed_on": "2026-10-24",
+    "scope": [
+      "固定版本古代原文对照",
+      "全篇逐字拼音语境校读",
+      "逐段译文、注释和导读复核"
+    ],
+    "source_ids": [
+      "SW02"
+    ],
+    "notes": [
+      "仅取二首中的其二，首句为日照香炉生紫烟；采用前川、九天，不采长川、半天异文。",
+      "注音初稿来自pypinyin 0.55.0，语境覆盖见editorial/pinyin-context-overrides.json；未经过人工终审。"
+    ],
+    "publication_status": "unpublished"
+  }
+}

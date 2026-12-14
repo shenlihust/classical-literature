@@ -1,0 +1,55 @@
+{
+  "work_id": "SCH-0df4bd45cf991d31e86e",
+  "version_id": "SCH-0df4bd45cf991d31e86e:v1",
+  "title": "四时田园杂兴·其二十五",
+  "canonical_body_sha256": "a5fb2d63d464f05e8298cbe03efebe3bc903bda8589fb3e029f4178ca467db8d",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "3eed71c12a30af2cbe943676efde09d885006665f1aa69991c492e052dd40d96",
+    "generated_at": "2026-10-25T08:16:34.569153+00:00",
+    "raw_result_sha256": "d3513d3a0e12012d18fb8fb6c549cb0b3910a64ec51024a2f93b03a039f47061",
+    "original_sources": [
+      {
+        "title": "四时田园杂兴·其二十五·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "梅子已经金黄，杏子长得饱满；麦花一片雪白，油菜花却已经稀疏了。",
+    "白昼漫长，篱笆边没有人走过，只有蜻蜓和蝴蝶飞来飞去。"
+  ],
+  "annotations": [
+    {
+      "term": "肥",
+      "content": "指杏子果实饱满、长势丰实。"
+    },
+    {
+      "term": "麦花",
+      "content": "麦子开的花，诗中以“雪白”形容其颜色。"
+    },
+    {
+      "term": "日长",
+      "content": "白昼时间长，点明夏日的时令特点。"
+    },
+    {
+      "term": "篱落",
+      "content": "篱笆。"
+    },
+    {
+      "term": "蛱蝶",
+      "content": "蝴蝶。"
+    }
+  ],
+  "background": "本篇属于《四时田园杂兴》组诗，是描写乡村时令景物的七言绝句。梅黄、杏肥、麦花白与菜花稀共同呈现初夏景象，后半转向篱边的清静。题目和正文未交代具体写作年月、地点，也未直接叙写农人的活动。",
+  "appreciation": "前两句以四种作物铺陈初夏：梅子的“金黄”、麦花的“雪白”鲜明相映，“肥”写果实充盈，“稀”写花事渐退，静物中包含生长变化。后两句从田间移向篱落，“日长”延展了时间，“无人过”使环境安静下来。结尾只留下蜻蜓蛱蝶的轻盈飞动，既以动衬静，也让空寂的村居保有鲜活气息。全诗不直接议论田园之乐，而让时令、色彩和细小生命自然传达感受。"
+}

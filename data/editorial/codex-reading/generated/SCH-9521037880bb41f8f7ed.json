@@ -1,0 +1,70 @@
+{
+  "work_id": "SCH-9521037880bb41f8f7ed",
+  "version_id": "SCH-9521037880bb41f8f7ed:v1",
+  "title": "登快阁",
+  "canonical_body_sha256": "b0f97b9a4f7d998518de48ebe6287c8aeda318ee3281b4789c8fefc646113c53",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "45f2daedba982016143e52df5167fdcead05301193205e898212872fb91748e5",
+    "generated_at": "2026-10-25T08:52:14.703289+00:00",
+    "raw_result_sha256": "0595d8d2ad7566851bcc4ffca940f0c3e399a9ddf5d9cb8ffbd844b9aa11c16b",
+    "batch_run": "batch-00013-45f2daedba98-lol0umkr",
+    "original_sources": [
+      {
+        "title": "登快阁·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems_highschool.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "我这个痴人办完了公家的事务，登上快阁，在晚晴中东西游目，倚栏观赏。",
+    "树叶凋落，千山显露，天空愈加辽远开阔；一道江水清澈，月色分外明亮。",
+    "因为失去了知音，我已不再弹奏朱弦；姑且见到美酒，才以青眼表示欢喜。",
+    "真想登上归船，在万里水路上吹奏长笛；我愿把这颗心交给白鸥，与它们结盟相伴。"
+  ],
+  "annotations": [
+    {
+      "term": "痴儿",
+      "content": "诗人的自嘲之称，含有对自己忙于公事的调侃。"
+    },
+    {
+      "term": "了却",
+      "content": "办完、结束。"
+    },
+    {
+      "term": "落木",
+      "content": "树木落叶，诗中借以写出秋山疏朗的景象。"
+    },
+    {
+      "term": "朱弦",
+      "content": "琴上的丝弦，借指琴及弹琴。"
+    },
+    {
+      "term": "佳人",
+      "content": "这里指能够理解自己、欣赏琴声的知音。"
+    },
+    {
+      "term": "青眼",
+      "content": "正眼相看，表示喜爱或看重，与表示轻视的白眼相对。"
+    },
+    {
+      "term": "聊",
+      "content": "姑且，含有暂以此自我排遣的意味。"
+    },
+    {
+      "term": "白鸥盟",
+      "content": "与白鸥结盟，寄托远离机心、自在生活的愿望。"
+    }
+  ],
+  "background": "这首七言律诗写黄庭坚处理公事后登快阁览景，由晚晴中的山江月色转向知音难遇与乘舟归去的愿望。题目和正文可见登临、官事与退居心意之间的联系，但材料未说明具体作年、任职情形及快阁所在地，不能据此补定。",
+  "appreciation": "首联以“痴儿”自嘲，用“了却”显出摆脱公事后的松动，随即转入倚阁看晴。“落木千山”与“澄江一道”分别展开广阔山势和清亮水线，景境疏朗而开远。颈联忽从大景收回内心：朱弦为知音而绝，青眼只向美酒而开，透露孤独与自遣。尾联把眼前江水延伸为归舟的想象，长笛与白鸥组成自由生活的图景，完成从公务束缚到精神舒展的转折。"
+}

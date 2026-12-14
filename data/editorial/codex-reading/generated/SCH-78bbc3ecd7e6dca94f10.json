@@ -1,0 +1,70 @@
+{
+  "work_id": "SCH-78bbc3ecd7e6dca94f10",
+  "version_id": "SCH-78bbc3ecd7e6dca94f10:v1",
+  "title": "菩萨蛮·小山重叠金明灭",
+  "canonical_body_sha256": "fd9e46e272cf7912908426932fe1ba48cb9d177deed86978298dac46b5ab9055",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "2dc3e66ef16e844cc19aa808224080f79158012bd063559f0868e7633268cb7c",
+    "generated_at": "2026-10-25T08:48:25.663930+00:00",
+    "raw_result_sha256": "de5c90bc863b6510eb6aef5e7fbd1c293f9a5996718dcc11b47fa448fdec72da",
+    "batch_run": "batch-00010-2dc3e66ef16e-k8_hrviv",
+    "original_sources": [
+      {
+        "title": "菩萨蛮·小山重叠金明灭·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "屏风上小山般的纹样层层重叠，金色光彩时明时暗；蓬松如云的鬓发垂下来，几乎要掩过她白雪般的芳香面颊。",
+    "她懒懒地起身描画细长的眉毛，梳洗打扮也迟迟缓缓。",
+    "她用前后两面镜子照看鬓边的花，花朵与美丽的面容交相映衬。",
+    "新穿上的绣花丝罗短袄上，绣着一对又一对金色的鹧鸪。"
+  ],
+  "annotations": [
+    {
+      "term": "小山",
+      "content": "这里取屏风上重叠山形纹样的解释；此句历来亦有其他解读。"
+    },
+    {
+      "term": "鬓云",
+      "content": "以云比喻浓密蓬松的鬓发。"
+    },
+    {
+      "term": "香腮雪",
+      "content": "形容女子面颊芳香而洁白如雪。"
+    },
+    {
+      "term": "蛾眉",
+      "content": "细长弯曲的眉毛。"
+    },
+    {
+      "term": "弄妆",
+      "content": "修饰妆容、梳妆打扮。"
+    },
+    {
+      "term": "帖",
+      "content": "这里指穿着、贴身，承接梳妆后的着衣动作。"
+    },
+    {
+      "term": "罗襦",
+      "content": "用丝罗制成的短袄。"
+    },
+    {
+      "term": "金鹧鸪",
+      "content": "衣上以金色丝线绣成的鹧鸪图案。"
+    }
+  ],
+  "background": "这首《菩萨蛮》以女子晨起梳妆为中心，连续描写屏风、鬓发、眉妆、镜子与绣衣，是借闺中生活细节传达情绪的词作。正文没有交代女子身份及具体处境，创作年月也无法从材料中确定；理解其心情应主要依据动作与物象的安排。",
+  "appreciation": "开篇以金色明灭与鬓发、雪腮交织，营造精致而略显朦胧的室内景象。接着“懒”“迟”放慢动作，使外在华美之下的倦怠浮现。下片“照花”写得细密，前后镜中的花与面容反复相映，人物似乎用心妆饰，却始终没有与他人交流。结尾忽然定格在“双双金鹧鸪”，衣上成双的鸟与独自梳妆的女子形成含蓄映照。全词不直说愁情，而让情绪从动作节奏和成双图案间透出。"
+}

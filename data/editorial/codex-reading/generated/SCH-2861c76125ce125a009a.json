@@ -1,0 +1,59 @@
+{
+  "work_id": "SCH-2861c76125ce125a009a",
+  "version_id": "SCH-2861c76125ce125a009a:v1",
+  "title": "小儿垂钓",
+  "canonical_body_sha256": "a361d00b96c1d1d9fbf44e118081795d5ce85335da11fbdbb9b4767fd8d1daf6",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "285c780dc524dfd6b2243389714d87e8c4d502615cc988d16ba06258b3691cba",
+    "generated_at": "2026-10-25T08:33:18.144703+00:00",
+    "raw_result_sha256": "e93dccdbcc3369db4d871a0bdfaa60a777d98a42b15c6436e6aa98a47cbc3e10",
+    "original_sources": [
+      {
+        "title": "小儿垂钓·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "一个头发蓬乱的小孩子正在学钓鱼，侧着身子坐在长着苔藓的地方，青草掩映着他的身体。",
+    "有过路人向他问路，他远远地摆手示意，生怕出声惊动了鱼，不敢开口回答。"
+  ],
+  "annotations": [
+    {
+      "term": "蓬头",
+      "content": "头发蓬乱，写孩子不事修饰的样子。"
+    },
+    {
+      "term": "稚子",
+      "content": "年幼的孩子。"
+    },
+    {
+      "term": "垂纶",
+      "content": "垂下钓线，指钓鱼；纶，钓鱼的丝线。"
+    },
+    {
+      "term": "莓苔",
+      "content": "苔藓一类贴地生长的植物。"
+    },
+    {
+      "term": "借问",
+      "content": "向人询问，这里指问路。"
+    },
+    {
+      "term": "遥招手",
+      "content": "远远地用手示意，结合下句看，是示意不要惊扰鱼儿。"
+    }
+  ],
+  "background": "这首七言绝句描绘乡间儿童学钓鱼的生活片段。诗人选择路人问路时孩子的反应，通过外貌、坐姿和手势表现童趣。正文没有提供具体时间、地点，也没有交代儿童身份，阅读重点在这一瞬间的细致观察。",
+  "appreciation": "开头“蓬头”写出孩子自然随意的外貌，“学”字点明他还是初学者。“侧坐”与“草映身”使人物姿态和周围环境融在一起，也显出他钓鱼时的专注。后两句引入路人，让静止画面忽然有了交流。孩子有手势却无言语，直到“怕得鱼惊”才揭开原因。这一小小悬念把动作与心理扣紧，使读者从不回答的举动中看见孩子认真又天真的心思。"
+}

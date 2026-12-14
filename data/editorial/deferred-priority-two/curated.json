@@ -1,0 +1,387 @@
+{
+  "checked_on": "2026-10-28",
+  "scope": "第二优先级八位暂缓作者和代表作",
+  "people": [
+    {
+      "name": "郑思肖",
+      "dynasty": "宋末元初",
+      "aliases": [
+        "郑所南"
+      ],
+      "biography": "宋末元初诗人、画家，号所南，诗画多寄寓故国之思。",
+      "style": "作品题材与表达可由所关联作品查阅；整体风格待进一步核订。",
+      "is_author": true,
+      "birth": null,
+      "death": null,
+      "source": {
+        "page": "Author:鄭思肖",
+        "revision": 2422677,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2422677",
+        "locator": "作者资料",
+        "html_sha256": "ed27ddcdf48749f2d7bdb1d9f7e02d1d5361130df4536bc069d8358cf0569f05"
+      },
+      "source_note": "生卒年份暂不录入；人物资料为草稿。"
+    },
+    {
+      "name": "睢景臣",
+      "dynasty": "元",
+      "aliases": [
+        "雎景臣"
+      ],
+      "biography": "元代散曲作家，所作《哨遍·高祖还乡》为著名散套。",
+      "style": "作品题材与表达可由所关联作品查阅；整体风格待进一步核订。",
+      "is_author": true,
+      "birth": null,
+      "death": null,
+      "source": {
+        "page": "元人的曲子",
+        "revision": 2598347,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2598347",
+        "locator": "睢景臣《汉高祖还乡》署名",
+        "html_sha256": "de7d682c3efefbaf87695cf6a1c302c5f1ccfd27051f6345c31f8addac3dee03"
+      },
+      "source_note": "生卒年份暂不录入；人物资料为草稿。"
+    },
+    {
+      "name": "萨都剌",
+      "dynasty": "元",
+      "aliases": [
+        "萨都拉"
+      ],
+      "biography": "元代诗人、词人，字天锡，作品有金陵怀古之作。",
+      "style": "作品题材与表达可由所关联作品查阅；整体风格待进一步核订。",
+      "is_author": true,
+      "birth": null,
+      "death": null,
+      "source": {
+        "page": "Author:薩都剌",
+        "revision": 2492625,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2492625",
+        "locator": "作者资料",
+        "html_sha256": "99fb323093c09f7ce210a414f816c70c8669b02d2c2bf8f52aca99c2b8e44b65"
+      },
+      "source_note": "生卒年份暂不录入；人物资料为草稿。"
+    },
+    {
+      "name": "顾炎武",
+      "dynasty": "明末清初",
+      "aliases": [
+        "顾绛"
+      ],
+      "biography": "明末清初学者、诗人，字宁人，著有《日知录》。",
+      "style": "作品题材与表达可由所关联作品查阅；整体风格待进一步核订。",
+      "is_author": true,
+      "birth": null,
+      "death": null,
+      "source": {
+        "page": "Author:顧炎武",
+        "revision": 2687974,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2687974",
+        "locator": "作者资料",
+        "html_sha256": "65881399e789cf389070f657eedf79a3da031b390fe6995406bcf790dd675f19"
+      },
+      "source_note": "生卒年份暂不录入；人物资料为草稿。"
+    },
+    {
+      "name": "朱彝尊",
+      "dynasty": "清",
+      "aliases": [],
+      "biography": "清代词人、学者，字锡鬯，号竹垞，著有《曝书亭集》。",
+      "style": "作品题材与表达可由所关联作品查阅；整体风格待进一步核订。",
+      "is_author": true,
+      "birth": null,
+      "death": null,
+      "source": {
+        "page": "Author:朱彝尊",
+        "revision": 1490892,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1490892",
+        "locator": "作者资料",
+        "html_sha256": "9e76363fcbae55235215e84b3cedeed3f2c4676e7fdfeb91682df6ab1994c22a"
+      },
+      "source_note": "生卒年份暂不录入；人物资料为草稿。"
+    },
+    {
+      "name": "陈维崧",
+      "dynasty": "清",
+      "aliases": [],
+      "biography": "清代词人，字其年，号迦陵，著有《迦陵词》。",
+      "style": "作品题材与表达可由所关联作品查阅；整体风格待进一步核订。",
+      "is_author": true,
+      "birth": null,
+      "death": null,
+      "source": {
+        "page": "Author:陳維崧",
+        "revision": 2115768,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2115768",
+        "locator": "作者资料",
+        "html_sha256": "8ebf362514aa8e8f90577130f8fb84ae22a951ac55db62acad3e32fe6278cb5e"
+      },
+      "source_note": "生卒年份暂不录入；人物资料为草稿。"
+    },
+    {
+      "name": "王士禛",
+      "dynasty": "清",
+      "aliases": [
+        "王士祯"
+      ],
+      "biography": "清代诗人，号渔洋山人，所论诗学重神韵。",
+      "style": "作品题材与表达可由所关联作品查阅；整体风格待进一步核订。",
+      "is_author": true,
+      "birth": null,
+      "death": null,
+      "source": {
+        "page": "Author:王士禛",
+        "revision": 2115761,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2115761",
+        "locator": "作者资料",
+        "html_sha256": "0997635e52f78e49c4c86c625e257000e25d3166e79c80d93ed3b7e2da1007f5"
+      },
+      "source_note": "生卒年份暂不录入；人物资料为草稿。"
+    },
+    {
+      "name": "苏曼殊",
+      "dynasty": "清末民初",
+      "aliases": [
+        "苏戬"
+      ],
+      "biography": "清末民初诗人、翻译家，原名苏戬，法号曼殊。",
+      "style": "作品题材与表达可由所关联作品查阅；整体风格待进一步核订。",
+      "is_author": true,
+      "birth": null,
+      "death": null,
+      "source": {
+        "page": "Author:蘇曼殊",
+        "revision": 2173660,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2173660",
+        "locator": "作者资料",
+        "html_sha256": "7d6e00903f42354a9738d65c0fdc1ca7b53df958de311f357ad3435b589beca6"
+      },
+      "source_note": "生卒年份暂不录入；人物资料为草稿。"
+    }
+  ],
+  "works": [
+    {
+      "author": "郑思肖",
+      "dynasty": "宋末元初",
+      "title": "画菊·花开不并百花丛",
+      "kind": "poem",
+      "body": [
+        "花开不并百花丛，独立疏篱趣未穷。",
+        "宁可枝头抱香死，何曾吹落北风中。"
+      ],
+      "source": {
+        "page": "寒菊原文、翻译及赏析、拼音版及朗读_郑思肖古诗_古文岛_原古诗文网",
+        "revision": "snapshot-2026-10-28",
+        "url": "https://www.gushiwen.cn/shiwenv_0a65b1091d79.aspx",
+        "locator": "寒菊／题画菊·原文",
+        "html_sha256": "ecedd022da62f48847bcc196de5b1d0dfa13015976771aadb34cda779238f7bf",
+        "body_sha256": "409a99eb5c0bfb2037241dc8b4b14ae8728359a1d9997145f9b71e1602a811c2",
+        "source_header": "郑思肖\n\n〔宋代〕",
+        "variants": [
+          "独立疏篱趣无穷（见《郑思肖集》引文）"
+        ]
+      },
+      "aliases": [
+        "画菊",
+        "寒菊",
+        "题画菊"
+      ],
+      "collective": false,
+      "note": "采用该页“趣未穷”本；《郑思肖集》另见“趣无穷”，不混用；简体转换；草稿，未经人工终审。"
+    },
+    {
+      "author": "睢景臣",
+      "dynasty": "元",
+      "title": "哨遍·高祖还乡",
+      "kind": "poem",
+      "body": [
+        "（哨遍）社长排门告示：但有的差使无推故。这差使不寻常，一壁厢纳草也根，一边又要差夫索应付。又言是车驾，都说是銮舆，今日还乡故。王乡老执定瓦台盘，赵忙郎抱著酒葫芦，新刷来的头巾，恰糨来的绸衫，畅好是妆么大户！",
+        "（耍孩儿）瞎王留引定伙乔男女，胡踢蹬吹笛擂鼓。见一彪人马到庄门，匹头里几面旗舒：一面旗白胡阑套住个迎霜兔，一面旗红曲连打著个毕月乌，一面旗鸡学舞，一面旗狗生双翅，一面旗蛇缠葫芦。",
+        "（五煞）红漆了叉，银铮了斧；甜瓜苦瓜黄金镀。明晃晃马镫，枪尖上挑；白雪雪鹅毛扇上铺。这几个乔人物，拿著些不曾见的器仗，穿著些大作怪的衣服！",
+        "（四）辕条上都是马，套头上不见驴。黄罗伞柄天生曲。车前八个天曹判，车后若干递送夫。更几个多娇女，一般穿著，一样妆梳。",
+        "（三）那大汉下的车，众人施礼数。那大汉觑得人如无物。众乡老屈脚舒腰拜。那大汉挪身著手扶。猛可里抬头觑，觑多时，认得熟，气破我胸脯。",
+        "（二）你身须姓刘，您妻须姓吕，——把你两家儿根脚从头数。——你本身做亭长耽几盏酒，你丈人教村学读几卷书；曾在俺庄东住，也曾与我喂牛切草，拽坝扶锄。",
+        "（一）春采了桑，冬借了俺粟，零支了米麦无重数。换田契，强秤了麻三秤；还酒债，偷量了豆几斛。有甚胡突处，明标著册历，见放著文书！",
+        "（尾）少我的钱，差发内旋拨还；欠我的粟，税粮中私准除。只道刘三，谁肯把你揪捽住？白什么改了姓，更了名，唤做汉高祖！"
+      ],
+      "source": {
+        "page": "元人的曲子",
+        "revision": 2598347,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2598347",
+        "locator": "《哨遍（睢景臣〈汉高祖还乡〉）》八支曲",
+        "html_sha256": "de7d682c3efefbaf87695cf6a1c302c5f1ccfd27051f6345c31f8addac3dee03",
+        "body_sha256": "4f31320ca2fd9c14e5730da35ed46c0b5e205e5efa0f8f316a779608d4680858",
+        "source_header": "哨遍（睢景臣《汉高祖还乡》）",
+        "variants": []
+      },
+      "aliases": [
+        "高祖还乡",
+        "汉高祖还乡"
+      ],
+      "collective": false,
+      "note": "采用1922年《元人的曲子》所引套曲八支；将原页“【革+登】”转写为“镫”，未采文章评论；简体转换；草稿，未经人工终审。",
+      "form": "散曲"
+    },
+    {
+      "author": "萨都剌",
+      "dynasty": "元",
+      "title": "满江红·金陵怀古",
+      "kind": "ci",
+      "body": [
+        "六代豪华，春去也、更无消息。空怅望，山川形胜，已非畴昔。王谢堂前双燕子，乌衣巷口曾相识。听夜深、寂寞打孤城，春潮急。",
+        "思往事，愁如织。怀故国，空陈迹。但荒烟衰草，乱鸦斜日。玉树歌残秋露冷，胭脂井坏寒螀泣。到如今、只有蒋山青，秦淮碧！"
+      ],
+      "source": {
+        "page": "满江红·金陵怀古原文、翻译及赏析、拼音版及朗读_萨都剌_古文岛_原古诗文网",
+        "revision": "snapshot-2026-10-28",
+        "url": "https://www.gushiwen.cn/shiwenv_ce4c0eb72027.aspx",
+        "locator": "满江红·金陵怀古·原文",
+        "html_sha256": "dc2cddb284202a2b2801fa65b3f3aee2d63d510ec27b32138fb0907eb292338b",
+        "body_sha256": "49b05d30772b5961554d573afcbcb097ef010f980d370106f3a64dd5f619f446",
+        "source_header": "萨都剌\n\n〔元代〕",
+        "variants": [
+          "寒蛩（页面异文）",
+          "白香词谱作寒□"
+        ]
+      },
+      "aliases": [
+        "满江红·金陵怀古"
+      ],
+      "collective": false,
+      "note": "采用页面寒螀本；《白香词谱》同词排有平仄符号且该字作方框，未混入正文；简体转换；草稿，未经人工终审。"
+    },
+    {
+      "author": "顾炎武",
+      "dynasty": "明末清初",
+      "title": "精卫",
+      "kind": "poem",
+      "body": [
+        "万事有不平，尔何空自苦。",
+        "长将一寸身，衔木到终古？",
+        "我愿平东海，身沉心不改。",
+        "大海无平期，我心无绝时。",
+        "呜呼！君不见，",
+        "西山衔木众鸟多，鹊来燕去自成窠。"
+      ],
+      "source": {
+        "page": "精卫·万事有不平原文、翻译及赏析、拼音版及朗读_顾炎武古诗_古文岛_原古诗文网",
+        "revision": "snapshot-2026-10-28",
+        "url": "https://www.gushiwen.cn/shiwenv_ee4e75fa13e0.aspx",
+        "locator": "精卫·原文",
+        "html_sha256": "c763272faebd3ec7dae036866fab8de10227d439ba8efc9a761b46bce0ff41c4",
+        "body_sha256": "a3cef381be3bb3c245f01af148c464719fa48e1b28f906f15e03fb26c29565cd",
+        "source_header": "顾炎武\n\n〔明代〕",
+        "variants": []
+      },
+      "aliases": [
+        "精卫"
+      ],
+      "collective": false,
+      "note": "采用该页完整本；此前维基文库单篇页缺“身沉心不改”等句，未使用其残缺正文；简体转换；草稿，未经人工终审。"
+    },
+    {
+      "author": "朱彝尊",
+      "dynasty": "清",
+      "title": "桂殿秋·思往事",
+      "kind": "ci",
+      "body": [
+        "思往事渡江干青蛾低映越山看共眠一舸听秋雨小簟轻衾各自寒"
+      ],
+      "source": {
+        "page": "曝書亭集_(四部叢刊本)/卷第二十四",
+        "revision": 2660443,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2660443",
+        "locator": "桂殿秋，思往事一阕",
+        "html_sha256": "8799c23540c56f868594509ce85a16d169e0c437c5e0bdcb1ac24d13799c4e28",
+        "body_sha256": "42dbb42832e92d20d6ad2623570bbfc36ccd4cfda8ab6e547079600d4be88231",
+        "source_header": "← 卷第二十三\n\n曝书亭集　卷第二十四 清 朱彜尊 撰 清 子朱昆田 撰附录 景上海涵芬楼藏原刊本\n\n卷第二十五 →\n\n\n​\n曝书亭集卷第二十四\n　　　　　　　　　　　　秀水　朱彝尊　锡鬯\n　词\n　　江湖载酒集〈上〉\n　　　霜天晓角〈早秋放鹤洲池上作〉\n青桐垂乳容易凝珠露一缕金风飘落添㡬豆花雨　帘\n戸翦灯语草虫飞不去坐",
+        "variants": [
+          "各处寒（《听秋声馆词话》）"
+        ]
+      },
+      "aliases": [
+        "桂殿秋·思往事"
+      ],
+      "collective": false,
+      "note": "采用四部丛刊本《曝书亭集》卷二十四；《听秋声馆词话》引文末句作“各处寒”；简体转换；草稿，未经人工终审。"
+    },
+    {
+      "author": "陈维崧",
+      "dynasty": "清",
+      "title": "醉落魄·咏鹰",
+      "kind": "ci",
+      "body": [
+        "寒山几堵风低削碎中原路秋空一碧无今古醉袒貂裘略记寻呼处男儿身手和谁赌老来猛气还轩举人间多少闲狐兔月黑沙黄此际偏思汝"
+      ],
+      "source": {
+        "page": "迦陵詞全集_(四部叢刊本)/卷第五",
+        "revision": 2660551,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2660551",
+        "locator": "醉落魄·咏鹰",
+        "html_sha256": "8a59d65f832695ebd7763280a0e6bec73e9a287b2d9688963322421ccc0d723d",
+        "body_sha256": "bb8dcb38f635fd9415f586679a135b70dbaf209eaff5e3fcae8470ff057c6f69",
+        "source_header": "← 卷第四\n\n迦陵词全集　卷第五 清 陈维崧 撰 景上海涵芬楼藏患立堂刊本\n\n卷第六 →\n\n\n​\n迦陵词全集卷五\n　宜兴陈维崧其年著\n　柏乡魏　勷亮采　　　　　　　维岳纬云\n　德州谢重辉方山　　　　　　　宗石子万\n　平湖陆　葇义山　　　　　　　男履端\n　如皋冒丹书青若　　　　　　　侄赐薛\n　　鹧鸪天\n　　　赠吴中狎客\n",
+        "variants": []
+      },
+      "aliases": [
+        "醉落魄·咏鹰"
+      ],
+      "collective": false,
+      "note": "采用四部丛刊本《迦陵词全集》卷第五原文，排除相邻曲目；简体转换；草稿，未经人工终审。"
+    },
+    {
+      "author": "王士禛",
+      "dynasty": "清",
+      "title": "题秋江独钓图·一蓑一笠一扁舟",
+      "kind": "poem",
+      "body": [
+        "一蓑一笠一扁舟，一丈丝纶一寸钩。",
+        "一曲高歌一樽酒，一人独钓一江秋。"
+      ],
+      "source": {
+        "page": "题秋江独钓图原文、翻译及赏析、拼音版及朗读_王士祯古诗_古文岛_原古诗文网",
+        "revision": "snapshot-2026-10-28",
+        "url": "https://www.gushiwen.cn/shiwenv_32c4c7921ebe.aspx",
+        "locator": "题秋江独钓图·原文",
+        "html_sha256": "bff5db78e8c6a2ca2c37b372b30068bba7f9f3f5be013b88e4aeba5dd81f4208",
+        "body_sha256": "5c4de60d721d47b4b1074a1d37e0e9fd17f2091977fceeced401f222a4c8917e",
+        "source_header": "王士祯\n\n〔清代〕",
+        "variants": []
+      },
+      "aliases": [
+        "题秋江独钓图"
+      ],
+      "collective": false,
+      "note": "页面署王士祯，即王士禛；钱福同题诗首句不同，属异作；简体转换；草稿，未经人工终审。"
+    },
+    {
+      "author": "苏曼殊",
+      "dynasty": "清末民初",
+      "title": "本事诗·春雨楼头尺八箫",
+      "kind": "poem",
+      "body": [
+        "春雨楼头尺八箫，何时归看浙江潮？",
+        "芒鞋破钵无人识，踏过樱花第几桥？"
+      ],
+      "source": {
+        "page": "本事诗十首·选二原文、翻译及赏析、拼音版及朗读_苏曼殊古诗_古文岛_原古诗文网",
+        "revision": "snapshot-2026-10-28",
+        "url": "https://www.gushiwen.cn/shiwenv_e40c9506653b.aspx",
+        "locator": "本事诗十首选二·春雨楼头一首",
+        "html_sha256": "3f0b756a292c30bb389ff1f0e3a15262ec0eab3eb74eb6738b5a89a9aac6419a",
+        "body_sha256": "34ea8d9b64b016dc2df69c7d02345c18915034d65fb5d21325da2613a1df7f46",
+        "source_header": "苏曼殊\n\n〔近现代〕",
+        "variants": [
+          "破衲（《古今》月刊引文）",
+          "破铃（国立台湾美术馆文献引文）"
+        ]
+      },
+      "aliases": [
+        "本事诗",
+        "春雨"
+      ],
+      "collective": false,
+      "note": "仅取春雨楼头一首；页面作“破钵”，另有“破衲”“破铃”异文，不拼接；简体转换；草稿，未经人工终审。"
+    }
+  ]
+}

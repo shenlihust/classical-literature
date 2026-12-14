@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-0e0f26a52f301df6b71a",
+  "version_id": "REF-0e0f26a52f301df6b71a:v1",
+  "title": "春夜",
+  "canonical_body_sha256": "cccdc10949c8f0ce761c96f9794d5d2db671aa344b0ea84b2c2c1b4d0348635b",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "6d003161dcfc3d6b243d8c1fee632a939b31f485784d3f0af0ddfecde5060f77",
+    "generated_at": "2026-10-25T09:34:47.917840+00:00",
+    "raw_result_sha256": "d1298b4913371b7105c996f7715530559b3deb0d34aa1ab9284eec037cfa3a05",
+    "batch_run": "batch-00044-6d003161dcfc-1xelar69",
+    "original_sources": [
+      {
+        "title": "春夜·原文底本",
+        "url": "https://haitang.app/works/323255",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "金属香炉里的香已经燃尽，漏壶报时的声音也到了夜将尽的时候，轻风微微吹动，带来一阵阵寒意。",
+    "春夜的景色撩动心绪，使人无法入睡；月亮渐渐移动，把花的影子送上栏杆。"
+  ],
+  "annotations": [
+    {
+      "term": "金炉",
+      "content": "金属制成的香炉，不一定是纯金所制。"
+    },
+    {
+      "term": "漏声残",
+      "content": "漏壶计时的声音已近夜末，暗示夜深将晓。"
+    },
+    {
+      "term": "翦翦",
+      "content": "形容春风轻微而带寒意的样子。"
+    },
+    {
+      "term": "恼人",
+      "content": "撩拨人的心绪，使人难以平静。"
+    },
+    {
+      "term": "栏干",
+      "content": "栏杆。"
+    }
+  ],
+  "background": "这首七言绝句描写春夜久坐不眠的情境，由香尽、漏残和微寒写到月移花影。题目与正文都没有交代具体地点、年月或失眠缘由，因而宜将它理解为对春夜景物及敏感心绪的凝练书写，不必附会某次政治遭际或特定人物。",
+  "appreciation": "前两句用香已燃尽、漏声将残表现夜的深长，再让轻风带来阵阵寒意，使时间流逝可以从嗅觉、听觉和触觉中感到。“春色恼人”点出不眠，却不直说究竟为何烦恼，留下情绪的空白。末句随月亮移动写花影登上栏杆，以极轻的景物变化结束全诗。花影本身安静，人在长夜里却始终留意着它；这份持续凝望，使春景的美与难以安睡的心绪自然交融。"
+}

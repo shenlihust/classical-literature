@@ -1,0 +1,73 @@
+{
+  "work_id": "SCH-92c853760a1fd35ba7bb",
+  "version_id": "SCH-92c853760a1fd35ba7bb:v1",
+  "title": "答谢中书书",
+  "canonical_body_sha256": "e442125627df51e53cf79a2e245d32ebd28a7bfda262bebc48ea1f9c6b91b7f4",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "45f2daedba982016143e52df5167fdcead05301193205e898212872fb91748e5",
+    "generated_at": "2026-10-25T08:52:14.700548+00:00",
+    "raw_result_sha256": "812f87f5648795bff3bea9072df060ab17cb5451e3be83b4fe3cd56f761a80c8",
+    "batch_run": "batch-00013-45f2daedba98-lol0umkr",
+    "original_sources": [
+      {
+        "title": "答谢中书书·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "山川的美，自古以来就是人们共同谈论的话题。",
+    "高耸的山峰伸入云间，清澈的溪流可以看见水底。",
+    "两岸的石壁，各种颜色交相辉映。",
+    "青葱的树林、翠绿的竹子，一年四季都能见到。",
+    "清晨的雾气将要消散，猿和鸟纷纷鸣叫；傍晚的太阳将要落山，水中的鱼儿争相跃出水面。",
+    "这里实在是人世间的神仙都会。",
+    "自从谢灵运以后，就再没有能够欣赏这番奇妙景致的人了。"
+  ],
+  "annotations": [
+    {
+      "term": "五色交辉",
+      "content": "多种色彩相互映照，形容石壁色彩丰富鲜明。"
+    },
+    {
+      "term": "四时",
+      "content": "春、夏、秋、冬四季。"
+    },
+    {
+      "term": "歇",
+      "content": "消散，指清晨雾气散去。"
+    },
+    {
+      "term": "颓",
+      "content": "坠落，指太阳落山。"
+    },
+    {
+      "term": "沉鳞",
+      "content": "水中的鱼；“鳞”借指鱼。"
+    },
+    {
+      "term": "欲界",
+      "content": "佛教所说的世界层次之一，这里借指人间。"
+    },
+    {
+      "term": "康乐",
+      "content": "指谢灵运，他曾承袭康乐公爵位。"
+    },
+    {
+      "term": "与",
+      "content": "参与，此处指能够领略、欣赏山水的奇妙。"
+    }
+  ],
+  "background": "题目表明，这篇短文是陶弘景回复谢中书的书信。正文集中描绘山峰、溪流、石壁和晨昏生物，以骈偶句式交流山水之美及赏景之乐。所给材料未交代书信的具体写作时间、所写山川的位置，也不足以确定收信人的更多情况。",
+  "appreciation": "文章由“古来共谈”总起，把山川之美放进悠久的欣赏传统。随后“高峰入云”与“清流见底”一上一下，展开空间；石壁的斑斓与林竹的青翠相映，又补足色彩。“晓雾”“夕日”转入时间变化，猿鸟鸣叫与游鱼竞跃使静景活了起来。“仙都”将赞美推向高处，结尾再提康乐，把写景转为知音之感，既含欣赏奇景的自得，也流露能够共同领略者稀少的感慨。"
+}

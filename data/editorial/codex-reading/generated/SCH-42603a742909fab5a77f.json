@@ -1,0 +1,56 @@
+{
+  "work_id": "SCH-42603a742909fab5a77f",
+  "version_id": "SCH-42603a742909fab5a77f:v1",
+  "title": "夏日山中",
+  "canonical_body_sha256": "cb003a046fd2278b633568f745096ddacf4f67b48c97442fb5e8a5a4f10339e6",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "bf3713e5859b863d55226e357efd80b01e58fdbe5215b57a874b05e7eb7f3413",
+    "generated_at": "2026-10-25T08:39:49.785858+00:00",
+    "raw_result_sha256": "ac309584e66aab35509cfebfe2e0d03ed71d2abc19f3d02bc2747c129732c384",
+    "batch_run": "batch-00003-bf3713e5859b-o_tx0qni",
+    "original_sources": [
+      {
+        "title": "夏日山中·原文底本",
+        "url": "https://haitang.app/works/11176",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "连白羽扇也懒得摇动，我敞露着身体，待在青翠的树林之中。",
+    "摘下头巾挂在石壁上，露着头顶，任松林间的清风吹洒。"
+  ],
+  "annotations": [
+    {
+      "term": "白羽扇",
+      "content": "用白色羽毛制作的扇子。"
+    },
+    {
+      "term": "裸袒",
+      "content": "敞露身体。"
+    },
+    {
+      "term": "巾",
+      "content": "束发或裹头用的头巾。"
+    },
+    {
+      "term": "露顶",
+      "content": "不戴头巾，露出头顶。"
+    },
+    {
+      "term": "松风",
+      "content": "吹过松林的风。"
+    }
+  ],
+  "background": "这首五言绝句以夏日山林为场景，写诗人纳凉时摇扇、袒身、脱巾、受风的动作。全诗没有叙述复杂事件，而把身体感受与山中环境直接相连，呈现闲适自在的片刻。题目与正文只能确定夏日山中这一情境，具体作年、作地均未交代。",
+  "appreciation": "首句从“懒摇”落笔，连消暑的扇子都不愿摇，先写出松弛的状态；“裸袒青林中”接着让身体直接融入林间环境。后两句由手中羽扇转向自然松风，“脱巾”“露顶”连续解除衣饰束缚，动作简短而明确。“挂石壁”使山石成为随手可用的生活空间，“洒松风”则把清风写得仿佛能够倾洒下来。全诗以少量动作传达任性自适之情，清凉感也随之可触。"
+}

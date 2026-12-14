@@ -1,0 +1,45 @@
+{
+  "author": "常建",
+  "id": "10117",
+  "url": "https://haitang.app/authors/10117",
+  "complete_page": true,
+  "reference_count": 4,
+  "reference_works": [
+    {
+      "title": "题破山寺后禅院",
+      "author": "常建",
+      "body": "清晨入古寺，初日照高林。\n曲径通幽处，禅房花木深。\n山光悦鸟性，潭影空人心。\n万籁此都寂，但余钟磬音。",
+      "url": "https://haitang.app/works/10447",
+      "author_page": "https://haitang.app/authors/10117?page=1"
+    },
+    {
+      "title": "宿王昌龄隐居",
+      "author": "常建",
+      "body": "清溪深不测，隐处唯孤云。\n松际露微月，清光犹为君。\n茅亭宿花影，药院滋苔纹。\n余亦谢时去，西山鸾鹤群。",
+      "url": "https://haitang.app/works/10476",
+      "author_page": "https://haitang.app/authors/10117?page=1"
+    },
+    {
+      "title": "泊舟盱眙",
+      "author": "常建",
+      "body": "泊舟淮水次，霜降夕流清。\n夜久潮侵岸，天寒月近城。\n平沙依雁宿，候馆听鸡鸣。\n乡国云霄外，谁堪羁旅情。",
+      "url": "https://haitang.app/works/11618",
+      "author_page": "https://haitang.app/authors/10117?page=1"
+    },
+    {
+      "title": "塞下曲四首",
+      "author": "常建",
+      "body": "北海阴风动地来，明君祠上望龙堆。\n髑髅皆是长城卒，日暮沙场飞作灰。",
+      "url": "https://haitang.app/works/101001",
+      "author_page": "https://haitang.app/authors/10117?page=1"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://haitang.app/authors/10117?page=1",
+      "page": 1,
+      "declared_total": 4,
+      "html_sha256": "11855be7218367ed333bcb0c31a03dd645b3b86947c429fafddb2f23f86da082"
+    }
+  ]
+}

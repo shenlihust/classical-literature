@@ -1,0 +1,53 @@
+{
+  "work_id": "SCH-6a422afebc83223895c7",
+  "version_id": "SCH-6a422afebc83223895c7:v1",
+  "title": "江南",
+  "canonical_body_sha256": "e4311e4565120118591950dd121d326e6a03fcf077e23bdaa04b1ee0ebd423bc",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "ce1e48f59dd09753b578b3da59d146f9a2a8d7d21abf805425a1a2091f24633e",
+    "generated_at": "2026-10-25T08:46:16.468897+00:00",
+    "raw_result_sha256": "67146068104df868687b0905500b9dd5ec614fd3ea8933c342e94ddc4fa9bf8f",
+    "batch_run": "batch-00008-ce1e48f59dd0-i0llkbhb",
+    "original_sources": [
+      {
+        "title": "江南·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "江南正适合采莲，莲叶长得多么繁盛，彼此相连。",
+    "鱼儿在莲叶之间嬉戏。",
+    "鱼儿游到莲叶东边嬉戏，游到莲叶西边嬉戏，游到莲叶南边嬉戏，游到莲叶北边嬉戏。"
+  ],
+  "annotations": [
+    {
+      "term": "可",
+      "content": "适宜，可以。"
+    },
+    {
+      "term": "何",
+      "content": "多么，表示赞叹。"
+    },
+    {
+      "term": "田田",
+      "content": "形容莲叶茂盛相连的样子。"
+    },
+    {
+      "term": "戏",
+      "content": "嬉游，写鱼往来游动的活泼姿态。"
+    }
+  ],
+  "background": "作品以江南采莲为题材，采用短句与反复咏唱的形式，呈现水乡莲叶繁盛、鱼儿游动的景象。提供材料没有署明作者，也未交代创作时间与具体地点。诗中主要通过自然景物传达采莲时节的生机与欢悦。",
+  "appreciation": "起句直接点出江南采莲的生活场景，“何田田”用赞叹语气突出莲叶的繁茂。随后视线由水面转入叶间，鱼儿的游动使原本静态的绿叶活了起来。末段把“鱼戏莲叶”反复铺向东、西、南、北，内容虽简单，节奏却不断回旋，仿佛鱼儿在四处穿梭。全篇不直接描绘采莲人的神情，而让蓬勃水景传出轻快愉悦的气息。"
+}

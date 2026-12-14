@@ -1,0 +1,31 @@
+{
+  "author": "张继",
+  "id": "10068",
+  "url": "https://haitang.app/authors/10068",
+  "complete_page": true,
+  "reference_count": 2,
+  "reference_works": [
+    {
+      "title": "枫桥夜泊",
+      "author": "张继",
+      "body": "月落乌啼霜满天，江枫渔火对愁眠。\n姑苏城外寒山寺，夜半钟声到客船。",
+      "url": "https://haitang.app/works/10270",
+      "author_page": "https://haitang.app/authors/10068?page=1"
+    },
+    {
+      "title": "闾门即事",
+      "author": "张继",
+      "body": "耕夫召募逐楼船，春草青青万顷田。\n试上吴门窥郡郭，清明几处有新烟。",
+      "url": "https://haitang.app/works/11551",
+      "author_page": "https://haitang.app/authors/10068?page=1"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://haitang.app/authors/10068?page=1",
+      "page": 1,
+      "declared_total": 2,
+      "html_sha256": "925e35642c96666aacefefb79fca7d1f5b197446129379d76e942e8577c764af"
+    }
+  ]
+}

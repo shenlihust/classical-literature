@@ -1,0 +1,61 @@
+{
+  "work_id": "SCH-0c5950120eda379e3da1",
+  "version_id": "SCH-0c5950120eda379e3da1:v1",
+  "title": "庭中有奇树",
+  "canonical_body_sha256": "6d3af6535bde5b6aed4697029c203898caeb4a84e175bf07542344a9c84869cf",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "d2090ac3eabe0fd37feb9f4af9a54e382da7919ed46e229233d1bbe298b486de",
+    "generated_at": "2026-10-25T08:11:28.078652+00:00",
+    "raw_result_sha256": "d9550b0d4e20ac29858c61d3b24637df975d7a684660b6b11aa71c43461f2231",
+    "original_sources": [
+      {
+        "title": "庭中有奇树·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "庭院里有一株美好的树，绿叶间花朵开得繁盛。",
+    "我拉下枝条，折取树上的花，想把它赠给思念的人。",
+    "花香充满我的怀抱和衣袖，可是路途遥远，无法送到那人手里。",
+    "这花本身哪里值得珍重，只是借它感伤我们已经分别了很久。"
+  ],
+  "annotations": [
+    {
+      "term": "奇树",
+      "content": "美好的树，并非专指怪异的树。"
+    },
+    {
+      "term": "华滋",
+      "content": "花朵繁盛；华，同“花”。"
+    },
+    {
+      "term": "荣",
+      "content": "花。"
+    },
+    {
+      "term": "遗",
+      "content": "赠送，读wèi。"
+    },
+    {
+      "term": "致",
+      "content": "送达。"
+    },
+    {
+      "term": "经时",
+      "content": "经过了较长的时间。"
+    }
+  ],
+  "background": "这首五言诗未提供作者姓名，以庭院花树为起点，写折花赠送远人的愿望，以及路远不能送达的失落。作品没有交代所思者的身份，重点在久别者的日常触景与内心变化；具体作年、作地和人物关系无法由正文确定。",
+  "appreciation": "诗从“绿叶发华滋”的繁盛春景写起，随即以攀枝折花的动作显出赠人的心愿，景物因此带上明确的情意。“馨香盈怀袖”写香气近在身边，“路远莫致之”却指出所思者远不可及，一近一远，使折花的喜悦转为无奈。结尾忽说“此物何足贵”，看似降低花的价值，实际把重心推向“别经时”：真正难以承受的是漫长分别，花只是唤起并承载思念的媒介。"
+}

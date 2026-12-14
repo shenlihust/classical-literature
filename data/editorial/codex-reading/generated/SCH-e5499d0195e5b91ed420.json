@@ -1,0 +1,62 @@
+{
+  "work_id": "SCH-e5499d0195e5b91ed420",
+  "version_id": "SCH-e5499d0195e5b91ed420:v1",
+  "title": "过故人庄",
+  "canonical_body_sha256": "d093f4e10ac661851cba7d9c7330e292699f5e78a443fd0e4aac218e53b401e9",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "dcedca87a7135502a23331f110b058113725004cfbd4b05e570ceeffcde0c6af",
+    "generated_at": "2026-10-25T09:13:16.280045+00:00",
+    "raw_result_sha256": "a79e47b3a783c72796048a1fd0aad1b1c442b312ffd46fc92112043ae8179fae",
+    "batch_run": "batch-00027-dcedca87a713-duqqv_f3",
+    "original_sources": [
+      {
+        "title": "过故人庄·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "老朋友备好了鸡肉和黍米饭，邀请我到他的农家做客。",
+    "绿树在村边环绕相接，青山在村外斜斜延伸。",
+    "打开窗户，面对打谷场和菜园，端起酒杯，谈论种桑植麻的农事。",
+    "等到重阳节那天，我还要来这里赏菊饮酒。"
+  ],
+  "annotations": [
+    {
+      "term": "具",
+      "content": "准备、备办，指主人准备饭菜。"
+    },
+    {
+      "term": "鸡黍",
+      "content": "鸡肉和黍米饭，指农家待客的饭食。"
+    },
+    {
+      "term": "郭",
+      "content": "外城，这里指村庄外围。"
+    },
+    {
+      "term": "轩",
+      "content": "窗户。"
+    },
+    {
+      "term": "场圃",
+      "content": "打谷场和菜园。"
+    },
+    {
+      "term": "就菊花",
+      "content": "来亲近、观赏菊花，并有重阳饮酒的意味。"
+    }
+  ],
+  "background": "本诗写孟浩然应老朋友邀请，到农庄饮酒谈天的经过。诗中依次出现农家饭菜、村边树木、村外青山与窗前场圃，末尾相约重阳再来。五言律诗以日常交往为中心，呈现田园生活的亲切气息。朋友姓名、农庄所在及具体作时，材料没有说明。",
+  "appreciation": "首联直叙邀约，以“鸡黍”写出待客的朴实周到。颔联从绿树环村写到青山斜展，“合”与“斜”使近景有围聚之感、远景有舒展之势。颈联打开窗户，把屋内饮酒与屋外田园接通，“话桑麻”又使交谈内容贴合农家环境。末联没有正面说留恋，而以重阳再来的约定表达兴味未尽。全诗沿做客过程自然展开，情谊藏在饭食、闲谈与再访之间。"
+}

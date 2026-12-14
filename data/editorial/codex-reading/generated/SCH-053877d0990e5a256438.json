@@ -1,0 +1,55 @@
+{
+  "work_id": "SCH-053877d0990e5a256438",
+  "version_id": "SCH-053877d0990e5a256438:v1",
+  "title": "所见",
+  "canonical_body_sha256": "2399c240300c616c5efdad87300fe13e333f2ec2f3bb08b39522a93c625ae672",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "25b8e503e70e4c0bd66ab3bbd74978320cbde9f5c86bc7fc1d36518735a098ad",
+    "generated_at": "2026-10-25T08:05:15.254957+00:00",
+    "raw_result_sha256": "6f2edda88bd9241d344311ee5a95a1d07663836f04b85c6007559bcfb1a733ba",
+    "original_sources": [
+      {
+        "title": "所见·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "牧童骑在黄牛背上，歌声在树林间响亮地回荡。",
+    "他想要捕捉正在鸣叫的蝉，忽然闭住嘴，静静地站着。"
+  ],
+  "annotations": [
+    {
+      "term": "牧童",
+      "content": "放牧牛羊的孩子，这里是放牛的孩子。"
+    },
+    {
+      "term": "振",
+      "content": "震响，形容歌声响亮。"
+    },
+    {
+      "term": "林樾",
+      "content": "成荫的树林。"
+    },
+    {
+      "term": "意欲",
+      "content": "心里想要。"
+    },
+    {
+      "term": "立",
+      "content": "站着不动。"
+    }
+  ],
+  "background": "这首小诗以“所见”为题，记录牧童骑牛歌唱、忽然停声捕蝉的乡间片刻。正文只选取一个动作变化，具有即时观察的鲜活感，展现儿童生活的趣味。所给材料没有说明具体作年、地点，也不足以确定牧童的真实身份。",
+  "appreciation": "前两句以“骑黄牛”写悠闲姿态，以“歌声振林樾”写无拘无束的声势，画面和声音同时展开。后两句突然收住歌声，牧童由放声歌唱转为“闭口立”，动静之间的变化格外鲜明。“意欲捕鸣蝉”点明转变缘由，使他的专注与机灵自然显露。“忽然”抓住念头和动作衔接的一瞬，诗人没有续写捕蝉结果，让读者的注意力停留在这个充满童趣的姿态上。"
+}

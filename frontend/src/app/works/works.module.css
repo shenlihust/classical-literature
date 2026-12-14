@@ -1,0 +1,729 @@
+.catalog {
+  padding: 40px 0 24px;
+}
+.heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  margin-bottom: 40px;
+}
+.heading h1 {
+  font-family: var(--font-serif);
+  font-size: 42px;
+  line-height: 1.3;
+  margin: 0 0 10px;
+}
+.heading p {
+  margin: 0;
+  font-size: 15px;
+  color: var(--muted);
+}
+.search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 400px;
+  padding: 4px 4px 4px 14px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  color: var(--muted);
+}
+.search input[type="search"] {
+  flex: 1;
+  width: 100%;
+  padding: 8px 0;
+  border: 0;
+  font-size: 14px;
+  background: transparent;
+}
+.search input::placeholder {
+  color: var(--muted);
+}
+.search > svg,
+.search button {
+  flex-shrink: 0;
+}
+.search button,
+.filterActions button {
+  background: var(--green);
+  color: var(--on-accent);
+  border-color: var(--green);
+}
+.search button:hover,
+.filterActions button:hover {
+  background: var(--ink);
+  border-color: var(--ink);
+}
+/* 1344px canvas = 184px directory + 40px gutter + 1120px results. */
+.layout {
+  display: grid;
+  grid-template-columns: 184px minmax(0, 1fr);
+  align-items: start;
+  gap: 40px;
+}
+.sidebar {
+  position: sticky;
+  top: 24px;
+  overflow: visible;
+  padding: 0 4px 4px;
+}
+.sidebar h2 {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--muted);
+  margin: 0 0 14px 10px;
+  line-height: 28px;
+}
+.categories {
+  display: grid;
+  gap: 2px;
+}
+.categories a,
+.mobileCategories a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 10px;
+  color: var(--muted);
+  font-size: 15px;
+  border-radius: 6px;
+  transition:
+    background-color 150ms,
+    color 150ms;
+}
+.categories .subcategory {
+  padding-left: 26px;
+}
+.categories a:hover,
+.mobileCategories a:hover {
+  background: var(--surface);
+  color: var(--ink);
+}
+.categories a[aria-current],
+.mobileCategories a[aria-current] {
+  background: var(--soft);
+  color: var(--green);
+  font-weight: 600;
+}
+.sidebar .filterTitle {
+  margin-top: 12px;
+  margin-bottom: 8px;
+}
+.filterForm {
+  display: grid;
+  gap: 12px;
+  padding: 0 4px;
+  margin-top: 16px;
+}
+.filterForm > div {
+  position: relative;
+  min-width: 0;
+}
+.filterForm > div > svg {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: var(--green);
+}
+.filterForm select {
+  appearance: none;
+  width: 100%;
+  font-size: 14px;
+  min-height: 46px;
+  padding: 10px 40px 10px 16px;
+  border: 1px solid color-mix(in srgb, var(--green) 22%, var(--line));
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--soft) 55%, var(--surface));
+  color: var(--ink);
+  cursor: pointer;
+  text-overflow: ellipsis;
+  transition: border-color 150ms, background-color 150ms;
+}
+.filterForm select:hover {
+  border-color: var(--green);
+  background: var(--soft);
+}
+.filterForm select:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 3px;
+}
+.filterForm select option {
+  background: var(--surface);
+  color: var(--ink);
+}
+.filterActions {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+}
+.filterActions button {
+  flex: 1;
+  min-width: 0;
+  padding: 8px 10px;
+  font-size: 14px;
+}
+.filterActions a {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 44px;
+  color: var(--green);
+  font-size: 13px;
+  flex-shrink: 0;
+}
+.mobileCategories,
+.mobileFilters {
+  display: none;
+}
+.results {
+  min-width: 0;
+}
+.authorMatches {
+  margin-bottom: 28px;
+}
+.authorHeading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.authorHeading h2 {
+  margin: 0;
+  font: 500 16px/1.5 var(--font-sans);
+}
+.authorHeading a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  color: var(--green);
+  font-size: 13px;
+}
+.authorList {
+  display: grid;
+  gap: 8px;
+}
+.authorMatch {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 72px;
+  padding: 16px 24px;
+  background: var(--soft);
+  border: 1px solid transparent;
+  border-radius: 12px;
+  color: var(--green);
+}
+.authorMatch:hover, .authorMatch:focus-visible {
+  border-color: var(--green);
+}
+.authorMatch span {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+}
+.authorMatch strong {
+  color: var(--ink);
+  font: 600 20px/1.4 var(--font-serif);
+}
+.authorMatch small {
+  color: var(--muted);
+  font-size: 13px;
+}
+.resultHeading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  min-height: 28px;
+  margin-bottom: 18px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.resultHeading > div {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.resultHeading h2 {
+  margin: 0;
+  color: var(--ink);
+  font: 500 16px/1.5 var(--font-sans);
+}
+.conditions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: -2px 0 18px;
+}
+.conditions a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  max-width: 100%;
+  min-height: 44px;
+  padding: 8px 12px;
+  background: var(--soft);
+  color: var(--green);
+  font-size: 13px;
+  border-radius: 6px;
+}
+.conditions a span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 24ch;
+}
+.conditions svg {
+  flex-shrink: 0;
+}
+.conditions .clear {
+  background: transparent;
+}
+.list {
+  display: grid;
+  gap: 16px;
+}
+.work {
+  position: relative;
+  background: var(--surface);
+  border: 1px solid color-mix(in srgb, var(--line) 55%, var(--surface));
+  border-radius: 14px;
+  padding: 24px 60px 24px 24px;
+  transition: border-color 150ms;
+  min-width: 0;
+}
+.work:hover,
+.work:focus-within {
+  border-color: var(--green);
+}
+.workHeading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+}
+.workHeading h3 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.workHeading > span {
+  font-size: 13px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.workTitle {
+  color: var(--ink);
+}
+.workTitle::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 14px;
+}
+.workTitle:focus-visible {
+  outline: none;
+}
+.workTitle:focus-visible::after {
+  outline: 2px solid var(--green);
+  outline-offset: 4px;
+}
+.meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  margin: 6px 0 10px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.meta a {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  margin: -6px 0;
+  color: var(--green);
+}
+.excerpt {
+  font-family: var(--font-serif);
+  font-size: 17px;
+  line-height: 1.8;
+  margin: 0;
+  color: var(--ink);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+.readArrow {
+  position: absolute;
+  right: 24px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--green);
+  pointer-events: none;
+}
+.listFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 28px;
+}
+.listFooter p {
+  font-size: 13px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  margin: 0;
+}
+.pagination,
+.pageGroup {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+.pageControls { display: flex; align-items: center; justify-content: flex-end; flex-wrap: wrap; gap: 12px 20px; margin-left: auto; }
+@media (max-width: 600px) { .pageControls { width: 100%; justify-content: center; margin-left: 0; } }
+.pagination a,
+.pagination > span[aria-disabled],
+.ellipsis {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 40px;
+  min-height: 44px;
+  border-radius: 6px;
+  color: var(--muted);
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+.pagination a:hover {
+  background: var(--surface);
+  color: var(--green);
+}
+.pagination a[aria-current] {
+  background: var(--soft);
+  color: var(--green);
+  font-weight: 600;
+}
+.pagination > span[aria-disabled] {
+  opacity: 0.55;
+}
+.ellipsis {
+  min-width: 16px;
+}
+.empty {
+  padding: 48px 24px;
+  background: var(--surface);
+  border-radius: 8px;
+}
+.empty h3 {
+  font-size: 24px;
+  margin: 0 0 12px;
+}
+.empty p {
+  color: var(--muted);
+  font-size: 15px;
+  margin: 0 0 16px;
+}
+.empty a {
+  display: inline-flex;
+  gap: 12px;
+  align-items: center;
+  min-height: 44px;
+  color: var(--green);
+}
+@media (max-width: 1180px) {
+  .layout {
+    grid-template-columns: 160px minmax(0, 1fr);
+    gap: 24px;
+  }
+}
+@media (max-width: 900px) {
+  .layout {
+    display: block;
+  }
+  .sidebar {
+    display: none;
+  }
+  .heading {
+    margin-bottom: 24px;
+  }
+  .mobileCategories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin-bottom: 16px;
+  }
+  .mobileCategories a {
+    font-size: 14px;
+  }
+  .mobileCategories svg {
+    display: none;
+  }
+  .mobileFilters {
+    display: block;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    margin-bottom: 24px;
+  }
+  .mobileFilters summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 48px;
+    padding: 10px 16px;
+    cursor: pointer;
+    font-size: 14px;
+    list-style: none;
+  }
+  .mobileFilters summary::-webkit-details-marker {
+    display: none;
+  }
+  .mobileFilters summary > span {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--green);
+    font-size: 13px;
+  }
+  .mobileFilters[open] summary svg {
+    transform: rotate(180deg);
+  }
+  .mobileFilters .filterForm {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    padding: 8px 16px 16px;
+  }
+  .filterActions {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+  }
+}
+@media (max-width: 600px) {
+  .catalog {
+    padding-top: 24px;
+  }
+  .heading {
+    display: block;
+    margin-bottom: 16px;
+  }
+  .heading h1 {
+    font-size: 28px;
+  }
+  .heading p {
+    font-size: 14px;
+  }
+  .search {
+    width: 100%;
+    margin-top: 20px;
+  }
+  .mobileCategories a {
+    padding: 8px 10px;
+  }
+  .mobileCategories {
+    margin-bottom: 12px;
+  }
+  .mobileFilters {
+    margin-bottom: 12px;
+  }
+  .mobileFilters .filterForm {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .filterActions button {
+    flex: 1;
+  }
+  .resultHeading {
+    margin-bottom: 12px;
+  }
+  .work {
+    padding: 20px 44px 20px 20px;
+  }
+  .workHeading {
+    display: block;
+  }
+  .workHeading h3 {
+    font-size: 22px;
+  }
+  .workHeading > span {
+    display: inline-block;
+    margin-top: 6px;
+  }
+  .meta {
+    margin: 6px 0 12px;
+  }
+  .meta a {
+    min-height: 44px;
+    margin: -12px 0;
+  }
+  .excerpt {
+    font-size: 16px;
+  }
+  .readArrow {
+    right: 16px;
+  }
+  .listFooter {
+    justify-content: center;
+  }
+  .listFooter > p {
+    text-align: center;
+    width: 100%;
+  }
+  .pagination,
+  .pageGroup {
+    gap: 2px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .catalog a,
+  .work {
+    transition: none;
+  }
+}
+
+/* 诗词索引：先择类，再在书笺式卡片中浏览诗句。 */
+.poetryCatalog .layout {
+  display: block;
+}
+.poetryCatalog .sidebar {
+  position: static;
+  max-height: none;
+  overflow: visible;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  gap: 12px 20px;
+  padding: 22px 24px;
+  margin-bottom: 36px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+.poetryCatalog .sidebar h2,
+.poetryCatalog .sidebar .filterTitle {
+  margin: 0;
+  line-height: 1.5;
+}
+.poetryCatalog .categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.poetryCatalog .categories a,
+.poetryCatalog .categories .subcategory {
+  padding: 8px 14px;
+}
+.poetryCatalog .categories svg {
+  display: none;
+}
+.poetryCatalog .filterForm {
+  grid-template-columns: minmax(0, 1fr);
+  align-items: end;
+  gap: 12px;
+  padding: 0;
+  margin-top: 0;
+}
+.poetryCatalog .filterActions {
+  align-items: center;
+}
+.poetryCatalog .filterActions button {
+  flex: none;
+  white-space: nowrap;
+  padding-inline: 18px;
+}
+.poetryCatalog .list {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+.poetryCatalog .work {
+  display: flex;
+  flex-direction: column;
+  min-height: 220px;
+  padding: 24px 26px 28px;
+  box-shadow: var(--shadow);
+}
+.poetryCatalog .workHeading h3 {
+  font-family: var(--font-serif);
+  font-size: 23px;
+}
+.poetryCatalog .workHeading > span {
+  color: var(--green);
+  background: var(--soft);
+  padding: 3px 9px;
+  border-radius: 5px;
+}
+.poetryCatalog .meta {
+  margin: 8px 0 20px;
+}
+.poetryCatalog .excerpt {
+  padding-top: 17px;
+  border-top: 1px solid var(--line);
+  font-size: 18px;
+  line-height: 1.9;
+  padding-right: 20px;
+}
+.poetryCatalog .readArrow {
+  top: auto;
+  right: 24px;
+  bottom: 24px;
+  transform: none;
+}
+@media (max-width: 900px) {
+  .poetryCatalog .sidebar { display: grid; }
+  .poetryCatalog .list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.filterRow { display: flex; align-items: flex-start; gap: 12px; }
+.filterLabel { flex: 0 0 36px; padding-top: 12px; color: var(--muted); font-size: 13px; }
+.filterChoices { display: flex; flex-wrap: wrap; gap: 4px; }
+.filterChoices > a > svg { display: none; }
+.filterChoices a { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 12px; border-radius: 6px; color: var(--muted); font-size: 14px; }
+.filterChoices a:hover, .filterChoices a[aria-current] { background: var(--soft); color: var(--green); }
+.filterChoices a[aria-current] { font-weight: 600; }
+.authorControl { width: 180px; max-width: calc(100% - 100px); }
+@media (max-width: 600px) {
+  .poetryCatalog .sidebar { padding: 12px; margin-bottom: 20px; gap: 12px; }
+  .filterRow { flex-wrap: wrap; gap: 4px 8px; }
+  .filterChoices { flex: 1; min-width: 0; gap: 2px; }
+  .filterChoices a { padding: 8px; font-size: 13px; }
+  .poetryCatalog .filterActions { grid-column: auto; }
+}
+@media (max-width: 600px) {
+  .poetryCatalog .mobileFilters .filterForm {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 8px 16px 16px;
+  }
+  .poetryCatalog .list { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .poetryCatalog .work { min-height: 0; padding: 20px 22px 24px; }
+  .poetryCatalog .workHeading { display: flex; }
+  .poetryCatalog .workHeading h3 { font-size: 21px; }
+  .poetryCatalog .workHeading > span { margin-top: 0; }
+  .poetryCatalog .meta { margin: 8px 0 16px; }
+  .poetryCatalog .excerpt { font-size: 17px; padding-top: 14px; }
+}

@@ -1,0 +1,56 @@
+{
+  "work_id": "SCH-8890dd206669482b7d6c",
+  "version_id": "SCH-8890dd206669482b7d6c:v1",
+  "title": "春夜洛城闻笛 / 春夜洛阳城闻笛",
+  "canonical_body_sha256": "a3c67b71d65907b446de637064d5edcd07e3e28d1a46cb20f2963b2a93c9544d",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "bf37062e191084073b03cd64064ecb2eb8c18aab1cbaf92e52dc4b454915d778",
+    "generated_at": "2026-10-25T08:50:35.123184+00:00",
+    "raw_result_sha256": "286f1167408a4aac06da97bfb94eae9faba24b9633d3fc268315ce61deaf4b0a",
+    "batch_run": "batch-00011-bf37062e1910-whyd9y4i",
+    "original_sources": [
+      {
+        "title": "春夜洛城闻笛 / 春夜洛阳城闻笛·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "不知是谁家的笛子，在暗处传出悠扬的声音，随着春风飘散，仿佛传遍了整个洛阳城。",
+    "今夜听到笛声吹奏《折杨柳》的曲调，谁能不生出思念故乡的情意呢？"
+  ],
+  "annotations": [
+    {
+      "term": "玉笛",
+      "content": "对笛子的美称。"
+    },
+    {
+      "term": "暗飞声",
+      "content": "笛声从看不见的地方传来。“暗”写声音来源不明。"
+    },
+    {
+      "term": "洛城",
+      "content": "洛阳城。"
+    },
+    {
+      "term": "折柳",
+      "content": "指《折杨柳》曲调，与古代折柳送别的习俗相联系，容易引发离情。"
+    },
+    {
+      "term": "故园",
+      "content": "故乡、家园。"
+    }
+  ],
+  "background": "这首诗写春夜在洛阳听笛而触发乡思。题目交代季节、时间与城市，正文由不知来处的笛声写到《折杨柳》曲调，再落到故园之情。所给材料没有具体作年和旅居缘由，宜围绕闻声生情的过程理解。",
+  "appreciation": "首句“谁家”以疑问起笔，写出笛声突然入耳而不知来处的感觉；“暗飞声”又让声音具有轻盈流动的姿态。第二句借春风扩大声响的范围，“满洛城”既写传播，也表现听者被笛声笼罩的感受。后两句从声音转入曲意，《折柳》所含的送别意味成为乡思的触媒。结句以“何人不起”把个人感触推及同夜闻笛者，情感由幽微走向普遍，余韵悠长。"
+}

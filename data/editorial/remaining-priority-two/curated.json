@@ -1,0 +1,1497 @@
+{
+  "checked_on": "2026-10-28",
+  "scope": "第二优先级其余候选：首批单篇作品",
+  "people": [
+    {
+      "name": "侯方域",
+      "dynasty": "明末清初",
+      "aliases": [],
+      "biography": "明末清初散文家，字朝宗，河南商丘人。",
+      "style": "其作品题材和表达可由关联作品查阅，整体风格待进一步核订。",
+      "is_author": true,
+      "birth": null,
+      "death": null,
+      "source": {
+        "page": "Author:侯方域",
+        "revision": 2630841,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2630841",
+        "locator": "作者资料",
+        "html_sha256": "194c23045dabadfea1c199317ab01a6ce4ba8add87a2df4b89d0d1d171b6403d"
+      },
+      "source_note": "生卒年份暂不录入；人物资料草稿。"
+    },
+    {
+      "name": "卢照邻",
+      "dynasty": "唐",
+      "aliases": [],
+      "biography": "初唐诗人，与王勃、杨炯、骆宾王并称初唐四杰。",
+      "style": "其作品题材和表达可由关联作品查阅，整体风格待进一步核订。",
+      "is_author": true,
+      "birth": null,
+      "death": null,
+      "source": {
+        "page": "Author:盧照鄰",
+        "revision": 1309543,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1309543",
+        "locator": "作者资料",
+        "html_sha256": "c063f8c3d166a17ba10d76d9e3d05c74b5d9b451ea92f179fdc4023857889493"
+      },
+      "source_note": "生卒年份暂不录入；人物资料草稿。"
+    },
+    {
+      "name": "吴伟业",
+      "dynasty": "清",
+      "aliases": [],
+      "biography": "明末清初诗人，字骏公，号梅村，以七言歌行见长。",
+      "style": "其作品题材和表达可由关联作品查阅，整体风格待进一步核订。",
+      "is_author": true,
+      "birth": null,
+      "death": null,
+      "source": {
+        "page": "Author:吳偉業",
+        "revision": 2256363,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2256363",
+        "locator": "作者资料",
+        "html_sha256": "ef1cf2bca8e87bcb050718a9266c926d202e7339e38f15be31df46b6fef68f70"
+      },
+      "source_note": "生卒年份暂不录入；人物资料草稿。"
+    },
+    {
+      "name": "嵇康",
+      "dynasty": "三国魏",
+      "aliases": [],
+      "biography": "三国魏文学家、思想家、音乐家，字叔夜，为竹林七贤之一。",
+      "style": "其作品题材和表达可由关联作品查阅，整体风格待进一步核订。",
+      "is_author": true,
+      "birth": null,
+      "death": null,
+      "source": {
+        "page": "Author:嵇康",
+        "revision": 2079982,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2079982",
+        "locator": "作者资料",
+        "html_sha256": "4082a72862ee914a540ffacbc10e167aeaf81f410114ba7cf642d5ffa219427d"
+      },
+      "source_note": "生卒年份暂不录入；人物资料草稿。"
+    },
+    {
+      "name": "左思",
+      "dynasty": "西晋",
+      "aliases": [],
+      "biography": "西晋文学家，字太冲，齐国临淄人。",
+      "style": "其作品题材和表达可由关联作品查阅，整体风格待进一步核订。",
+      "is_author": true,
+      "birth": null,
+      "death": null,
+      "source": {
+        "page": "Author:左思",
+        "revision": 1562310,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1562310",
+        "locator": "作者资料",
+        "html_sha256": "aac37c4a995b6a386d3a2f929ea80815dac80e414e4c088793160e4015133a6c"
+      },
+      "source_note": "生卒年份暂不录入；人物资料草稿。"
+    },
+    {
+      "name": "张可久",
+      "dynasty": "元",
+      "aliases": [],
+      "biography": "元代散曲作家，号小山，善作小令。",
+      "style": "其作品题材和表达可由关联作品查阅，整体风格待进一步核订。",
+      "is_author": true,
+      "birth": null,
+      "death": null,
+      "source": {
+        "page": "Author:張可久",
+        "revision": 363323,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=363323",
+        "locator": "作者资料",
+        "html_sha256": "5e4cdfea5498302cf15b518b0116d50171741d68b6b6bddcd219db52568b7faf"
+      },
+      "source_note": "生卒年份暂不录入；人物资料草稿。"
+    },
+    {
+      "name": "方苞",
+      "dynasty": "清",
+      "aliases": [],
+      "biography": "清代散文家，桐城派的重要创始者。",
+      "style": "其作品题材和表达可由关联作品查阅，整体风格待进一步核订。",
+      "is_author": true,
+      "birth": null,
+      "death": null,
+      "source": {
+        "page": "Author:方苞",
+        "revision": 1326125,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1326125",
+        "locator": "作者资料",
+        "html_sha256": "20c24287376cdc1ed092bb27cb269cb7cc39c09f20440fe306589606cc7b5078"
+      },
+      "source_note": "生卒年份暂不录入；人物资料草稿。"
+    },
+    {
+      "name": "李璟",
+      "dynasty": "南唐",
+      "aliases": [],
+      "biography": "南唐中主，字伯玉，亦有词作传世。",
+      "style": "其作品题材和表达可由关联作品查阅，整体风格待进一步核订。",
+      "is_author": true,
+      "birth": null,
+      "death": null,
+      "source": {
+        "page": "Author:李璟",
+        "revision": 1523484,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1523484",
+        "locator": "作者资料",
+        "html_sha256": "72843c94e751a3fc1a5fb72e70d005fa2b78f2e79355522718866b5a2ee819ef"
+      },
+      "source_note": "生卒年份暂不录入；人物资料草稿。"
+    },
+    {
+      "name": "杨炯",
+      "dynasty": "唐",
+      "aliases": [],
+      "biography": "初唐诗人，初唐四杰之一。",
+      "style": "其作品题材和表达可由关联作品查阅，整体风格待进一步核订。",
+      "is_author": true,
+      "birth": null,
+      "death": null,
+      "source": {
+        "page": "Author:楊炯",
+        "revision": 2642944,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2642944",
+        "locator": "作者资料",
+        "html_sha256": "0cb3c633a27486dfd48286c0fb42496ce1bfc1f20846cb7a887350b691d9c4b0"
+      },
+      "source_note": "生卒年份暂不录入；人物资料草稿。"
+    },
+    {
+      "name": "王令",
+      "dynasty": "北宋",
+      "aliases": [],
+      "biography": "北宋诗人，字逢原。",
+      "style": "其作品题材和表达可由关联作品查阅，整体风格待进一步核订。",
+      "is_author": true,
+      "birth": null,
+      "death": null,
+      "source": {
+        "page": "Author:王令",
+        "revision": 1228499,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1228499",
+        "locator": "作者资料",
+        "html_sha256": "15908356e41d1404d2e6ff50e98603220f8f9acbdb7357956b3bd3f73e9e633d"
+      },
+      "source_note": "生卒年份暂不录入；人物资料草稿。"
+    },
+    {
+      "name": "薛涛",
+      "dynasty": "唐",
+      "aliases": [],
+      "biography": "唐代诗人，字洪度。",
+      "style": "其作品题材和表达可由关联作品查阅，整体风格待进一步核订。",
+      "is_author": true,
+      "birth": null,
+      "death": null,
+      "source": {
+        "page": "Author:薛濤",
+        "revision": 1541967,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1541967",
+        "locator": "作者资料",
+        "html_sha256": "92e5000d96fdbcb4233aeeb02b51909d2794a924ab2052a9706411cd63fe9f51"
+      },
+      "source_note": "生卒年份暂不录入；人物资料草稿。"
+    },
+    {
+      "name": "谢朓",
+      "dynasty": "南朝齐",
+      "aliases": [],
+      "biography": "南朝齐诗人，字玄晖，世称谢宣城。",
+      "style": "其作品题材和表达可由关联作品查阅，整体风格待进一步核订。",
+      "is_author": true,
+      "birth": null,
+      "death": null,
+      "source": {
+        "page": "Author:謝朓",
+        "revision": 2640012,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2640012",
+        "locator": "作者资料",
+        "html_sha256": "52c4b10dbac466637778e6e399db45e86f3875f2235e25647f5f8a4a50b4aa2e"
+      },
+      "source_note": "生卒年份暂不录入；人物资料草稿。"
+    },
+    {
+      "name": "谢灵运",
+      "dynasty": "南朝宋",
+      "aliases": [],
+      "biography": "南朝宋诗人，以山水诗著称，世称谢康乐。",
+      "style": "其作品题材和表达可由关联作品查阅，整体风格待进一步核订。",
+      "is_author": true,
+      "birth": null,
+      "death": null,
+      "source": {
+        "page": "Author:謝靈運",
+        "revision": 2259474,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2259474",
+        "locator": "作者资料",
+        "html_sha256": "2977e201826e94d339b1bf040d3eba007cdb7f4070b985783f891f8bd71be5e7"
+      },
+      "source_note": "生卒年份暂不录入；人物资料草稿。"
+    },
+    {
+      "name": "阮籍",
+      "dynasty": "三国魏",
+      "aliases": [],
+      "biography": "三国魏诗人，字嗣宗，竹林七贤之一。",
+      "style": "其作品题材和表达可由关联作品查阅，整体风格待进一步核订。",
+      "is_author": true,
+      "birth": null,
+      "death": null,
+      "source": {
+        "page": "Author:阮籍",
+        "revision": 2630629,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2630629",
+        "locator": "作者资料",
+        "html_sha256": "c18b5cc823c06bae03d6da8a4008fac9c9a364d80acbe2096929f3cd4d60e6c8"
+      },
+      "source_note": "生卒年份暂不录入；人物资料草稿。"
+    },
+    {
+      "name": "陈子龙",
+      "dynasty": "明",
+      "aliases": [],
+      "biography": "明末文学家、政治人物。",
+      "style": "其作品题材和表达可由关联作品查阅，整体风格待进一步核订。",
+      "is_author": true,
+      "birth": null,
+      "death": null,
+      "source": {
+        "page": "Author:陳子龍",
+        "revision": 2277367,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2277367",
+        "locator": "作者资料",
+        "html_sha256": "f5e26770108d699a7c4c75ba6c7731f08675e80f5176d49289aea16752e15324"
+      },
+      "source_note": "生卒年份暂不录入；人物资料草稿。"
+    },
+    {
+      "name": "鱼玄机",
+      "dynasty": "唐",
+      "aliases": [],
+      "biography": "晚唐女诗人，字幼薇。",
+      "style": "其作品题材和表达可由关联作品查阅，整体风格待进一步核订。",
+      "is_author": true,
+      "birth": null,
+      "death": null,
+      "source": {
+        "page": "Author:魚玄機",
+        "revision": 2353135,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2353135",
+        "locator": "作者资料",
+        "html_sha256": "bbf66280b120a03de7ba6c1d6c65f8aeb2de7373e1f3eb91d39be25d88e64d1a"
+      },
+      "source_note": "生卒年份暂不录入；人物资料草稿。"
+    },
+    {
+      "name": "鲁迅",
+      "dynasty": "近现代",
+      "aliases": [
+        "周树人"
+      ],
+      "biography": "中国现代作家，曾名周樟寿、周树人，鲁迅为其笔名。",
+      "style": "其作品题材和表达可由关联作品查阅，整体风格待进一步核订。",
+      "is_author": true,
+      "birth": null,
+      "death": null,
+      "source": {
+        "page": "Author:魯迅",
+        "revision": 2677979,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2677979",
+        "locator": "作者资料",
+        "html_sha256": "d62f28f5a7b844b4377d30a5f57e8f4029aa10489847573215a3135ac4abd191"
+      },
+      "source_note": "生卒年份暂不录入；人物资料草稿。"
+    },
+    {
+      "name": "黄景仁",
+      "dynasty": "清",
+      "aliases": [
+        "黄仲则"
+      ],
+      "biography": "清代诗人，字仲则，作品常署黄仲则。",
+      "style": "其作品题材和表达可由关联作品查阅，整体风格待进一步核订。",
+      "is_author": true,
+      "birth": null,
+      "death": null,
+      "source": {
+        "page": "Author:黃景仁",
+        "revision": 1531593,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1531593",
+        "locator": "作者资料",
+        "html_sha256": "a1b5d45399857b1dbbc528bfebbf8b43cb5fc3fb5faf55016b0387911a0f8fd8"
+      },
+      "source_note": "生卒年份暂不录入；人物资料草稿。"
+    },
+    {
+      "name": "张衡",
+      "dynasty": "东汉",
+      "aliases": [],
+      "biography": "东汉文学家、科学家，著有《归田赋》。",
+      "style": "其作品题材和表达可由关联作品查阅，整体风格待进一步核订。",
+      "is_author": true,
+      "birth": null,
+      "death": null,
+      "source": {
+        "page": "Author:張衡",
+        "revision": 2154703,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2154703",
+        "locator": "作者资料",
+        "html_sha256": "ef3a8150d2d3ebe668b447f8aff7745547691162bfcaf98a7ea8f0b824240685"
+      },
+      "source_note": "生卒年份暂不录入；人物资料草稿。"
+    },
+    {
+      "name": "庾信",
+      "dynasty": "北周",
+      "aliases": [],
+      "biography": "南北朝文学家，字子山，后仕北周。",
+      "style": "其作品题材和表达可由关联作品查阅，整体风格待进一步核订。",
+      "is_author": true,
+      "birth": null,
+      "death": null,
+      "source": {
+        "page": "Author:庾信",
+        "revision": 1958991,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1958991",
+        "locator": "作者资料",
+        "html_sha256": "ed920f36a03551d247a3074686ea3f781d5f8e12add9d9e41e659112e487b03d"
+      },
+      "source_note": "生卒年份暂不录入；人物资料草稿。"
+    },
+    {
+      "name": "皮日休",
+      "dynasty": "唐",
+      "aliases": [],
+      "biography": "晚唐诗人，作品见《全唐诗》。",
+      "style": "其作品题材和表达可由关联作品查阅，整体风格待进一步核订。",
+      "is_author": true,
+      "birth": null,
+      "death": null,
+      "source": {
+        "page": "Author:皮日休",
+        "revision": 2521151,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2521151",
+        "locator": "作者资料",
+        "html_sha256": "175d3797029f7e41aa0392e3a8847e78e758e0e5744489bb48861f8e62ae9f64"
+      },
+      "source_note": "生卒年份暂不录入；人物资料草稿。"
+    },
+    {
+      "name": "陆龟蒙",
+      "dynasty": "唐",
+      "aliases": [],
+      "biography": "晚唐诗人，字鲁望，号甫里先生。",
+      "style": "其作品题材和表达可由关联作品查阅，整体风格待进一步核订。",
+      "is_author": true,
+      "birth": null,
+      "death": null,
+      "source": {
+        "page": "Author:陸龜蒙",
+        "revision": 1999089,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1999089",
+        "locator": "作者资料",
+        "html_sha256": "b345465808fda3b88628962fe369c96a8d5d86a827ff38ee0ea6a58d6e8bda4f"
+      },
+      "source_note": "生卒年份暂不录入；人物资料草稿。"
+    },
+    {
+      "name": "林逋",
+      "dynasty": "北宋",
+      "aliases": [],
+      "biography": "北宋诗人，字君复，长期隐居。",
+      "style": "其作品题材和表达可由关联作品查阅，整体风格待进一步核订。",
+      "is_author": true,
+      "birth": null,
+      "death": null,
+      "source": {
+        "page": "Author:林逋",
+        "revision": 1542175,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1542175",
+        "locator": "作者资料",
+        "html_sha256": "a10cf079ddf7518b7c3b5540288d73f4bcc0f3951578dfefbf93c38f5d090fbe"
+      },
+      "source_note": "生卒年份暂不录入；人物资料草稿。"
+    },
+    {
+      "name": "赵翼",
+      "dynasty": "清",
+      "aliases": [],
+      "biography": "清代诗人、史学家，号瓯北。",
+      "style": "其作品题材和表达可由关联作品查阅，整体风格待进一步核订。",
+      "is_author": true,
+      "birth": null,
+      "death": null,
+      "source": {
+        "page": "Author:趙翼",
+        "revision": 2031374,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2031374",
+        "locator": "作者资料",
+        "html_sha256": "7aa0a38a9a60760074a33d3e2d5fdd1e690e9f8d279632500afa233b78e68881"
+      },
+      "source_note": "生卒年份暂不录入；人物资料草稿。"
+    },
+    {
+      "name": "蒋士铨",
+      "dynasty": "清",
+      "aliases": [],
+      "biography": "清代诗人，江西铅山人。",
+      "style": "其作品题材和表达可由关联作品查阅，整体风格待进一步核订。",
+      "is_author": true,
+      "birth": null,
+      "death": null,
+      "source": {
+        "page": "Author:蔣士銓",
+        "revision": 1320867,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1320867",
+        "locator": "作者资料",
+        "html_sha256": "5cdeaec6adf6787d7e341a2738346d768ced354cfb6a2b2606b6f46d1145cb89"
+      },
+      "source_note": "生卒年份暂不录入；人物资料草稿。"
+    },
+    {
+      "name": "黄遵宪",
+      "dynasty": "晚清",
+      "aliases": [],
+      "biography": "晚清诗人、外交家，著有《人境庐诗草》。",
+      "style": "其作品题材和表达可由关联作品查阅，整体风格待进一步核订。",
+      "is_author": true,
+      "birth": null,
+      "death": null,
+      "source": {
+        "page": "Author:黃遵憲",
+        "revision": 2560920,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2560920",
+        "locator": "作者资料",
+        "html_sha256": "b4ffad7a40946827f296fd012feebce61183ea861c14216da9c2d6fa5c661da9"
+      },
+      "source_note": "生卒年份暂不录入；人物资料草稿。"
+    },
+    {
+      "name": "黄宗羲",
+      "dynasty": "明末清初",
+      "aliases": [],
+      "biography": "明末清初思想家、学者，著有《明夷待访录》。",
+      "style": "其作品题材和表达可由关联作品查阅，整体风格待进一步核订。",
+      "is_author": true,
+      "birth": null,
+      "death": null,
+      "source": {
+        "page": "Author:黃宗羲",
+        "revision": 2568931,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2568931",
+        "locator": "作者资料",
+        "html_sha256": "6499f483652eb8fe9ea9f80c67c7ea2003330597b2420372018cca24d4ef794c"
+      },
+      "source_note": "生卒年份暂不录入；人物资料草稿。"
+    },
+    {
+      "name": "刘熙载",
+      "dynasty": "清",
+      "aliases": [],
+      "biography": "清代文学理论家，著有《艺概》。",
+      "style": "其作品题材和表达可由关联作品查阅，整体风格待进一步核订。",
+      "is_author": true,
+      "birth": null,
+      "death": null,
+      "source": {
+        "page": "詞概",
+        "revision": 1560518,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1560518",
+        "locator": "艺概·词概（节选）",
+        "html_sha256": "065f546cbcdaec9da357dfb1963a1c108c4e1ea117d5a3fe8dd5b56981675b5c",
+        "body_sha256": "58d5d1a3f486999b30c786587e495bd1feecd3107a721ea76d3877962d5e6b54",
+        "source_header": "词概\n作者：刘熙载　清\n\n\n\n\n\n\n\n姊妹计划: 数据项\n\n\n\n■乐歌，古以诗，近代以词。如〈关雎〉、〈鹿鸣〉，皆声出于言也。词则言出于声\n矣，故词，声学也。\n■《说文解字》词曰：〔意内而言外也。〕徐锴〈通论〉曰：〔音内而言外，在音之\n内，在言之外也。〕故知词也者，言有尽而音意无穷也。\n■词有创调、倚声，本诸倡和。倡和莫先于虞廷，观乃歌曰以下三句调，即乃赓载歌\n及又歌之调所出也。风雅篇必数章，后章亦多用前调，其或前后小异者，殆犹词同调\n之又一体耳。\n■词导源于古诗，故亦兼具六义。六义之取，各有所当，不得以一时一境尽之。\n■乐中正为雅，多哇为郑。词乐章也，雅郑不辨，更何论焉。\n■梁武帝〈江南弄〉、陶宏景〈寒夜怨〉、陆琼〈饮酒乐〉、徐孝穆〈长相思〉，皆\n具词体，而堂庑未大。至太白〈菩萨蛮〉之繁情促节，〈忆秦娥〉之长吟远慕，遂使\n前此诸家，悉归环内。\n■太白〈菩萨蛮〉、〈忆秦娥〉两阕，足抵少陵〈",
+        "variants": []
+      },
+      "source_note": "生卒年份暂不录入；人物资料草稿。"
+    },
+    {
+      "name": "汪元量",
+      "dynasty": "宋末元初",
+      "aliases": [],
+      "biography": "宋末元初诗人，著有《水云集》。",
+      "style": "其作品题材和表达可由关联作品查阅，整体风格待进一步核订。",
+      "is_author": true,
+      "birth": null,
+      "death": null,
+      "source": {
+        "page": "水雲集_(四庫全書本)",
+        "revision": 742317,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=742317",
+        "locator": "湖州歌·北望燕云不尽头",
+        "html_sha256": "6a4751f771766d7ac6c28f9a41c7db032c9bbc63a2087438a3c605f68b72a3ac",
+        "body_sha256": "53bb58c4f32be597be6f80811ece7289a563fc00a44eb20c90bb3abd55975a52",
+        "source_header": "水云集\n\n\n\n\n\n　　钦定四库全书\n\n　　水云集\n\n　　宋　汪元量　撰\n\n　　湖州歌九十八首\n\n　　丙子正月十有三挝鞞伐鼓下江南皋亭山上〈吴本下〉青烟起宰执相看似醉酣\n\n　　万马如云在外间玉阶仙仗罢趋班三宫北面议方定遣使皋亭慰伯颜\n\n　　殿上群臣嘿不言巴延丞相趣降笺三宫共在珠帘下万骑虬须绕殿前\n\n　　谢了天恩出内门驾前喝道上将军白旄黄钺分行立一点猩红似㓜君\n\n　　一匊吴山在眼中楼台累累〈吴本叠叠〉间青红锦颿后夜烟江上手抱琵琶忆故宫\n\n　　北望燕云不尽头大江东去水悠悠夕阳一片寒鸦外目断东西四百州\n\n　　十数年来国事乖大臣无计逐时挨三宫今日燕山去春草萋萋上玉阶\n\n　　锦颿高揭绣帘开鼍鼓声悲凤管哀月子纎纎云里见吴江不尽暮潮来\n\n　　一出宫门上画船红红白白艳神仙山长水远愁无那又见江南月上\n\n　　太湖风起〈吴本卷〉浪头高锦舵揺揺坐不牢靠著篷𥦗垂两目船头船尾烂弓刀\n\n　　昨夜三更泪湿腮伍胥何事梦中来三",
+        "variants": []
+      },
+      "source_note": "生卒年份暂不录入；人物资料草稿。"
+    },
+    {
+      "name": "高启",
+      "dynasty": "明",
+      "aliases": [],
+      "biography": "元末明初诗人，字季迪，号青丘。",
+      "style": "其作品题材和表达可由关联作品查阅，整体风格待进一步核订。",
+      "is_author": true,
+      "birth": null,
+      "death": null,
+      "source": {
+        "page": "Author:高啓",
+        "revision": 1337601,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1337601",
+        "locator": "作者资料",
+        "html_sha256": "5fd30f2d6c3bc58861013648b704e0b7fd006b8ca0d970f959528ba5f8d676e4"
+      },
+      "source_note": "生卒年份暂不录入；人物资料草稿。"
+    }
+  ],
+  "works": [
+    {
+      "author": "阮籍",
+      "dynasty": "三国魏",
+      "title": "咏怀诗·夜中不能寐",
+      "kind": "poem",
+      "form": null,
+      "body": [
+        "夜中不能寐，起坐弹鸣琴。",
+        "薄帷鉴明月，清风吹我衿。",
+        "孤鸿号外野，朔鸟鸣北林。",
+        "徘徊将何见？忧思独伤心。"
+      ],
+      "source": {
+        "page": "詠懷詩_(夜中不能寐)",
+        "revision": 2665946,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2665946",
+        "locator": "原文",
+        "html_sha256": "aa025108c301f4ca096cbb0c139d1b80ebc98088ff26b23a86145be49236bf3f",
+        "body_sha256": "ef9fb2ae61567cf8c4a6bdb0cd014d27c2babdf5042455345e765340873c5afb",
+        "source_header": "咏怀诗\n作者：阮籍\n\n\n\n\n\n\n\n↑ 《昭明文选·卷二十三》姊妹计划: 数据项",
+        "variants": []
+      },
+      "aliases": [
+        "咏怀诗·夜中不能寐"
+      ],
+      "collective": false,
+      "note": "依标注的固定版本整理原文，简体转换；草稿，未经人工终审。"
+    },
+    {
+      "author": "嵇康",
+      "dynasty": "三国魏",
+      "title": "与山巨源绝交书",
+      "kind": "prose",
+      "form": null,
+      "body": [
+        "康白：足下昔称吾于颍川，吾常谓之知言。然经怪此意，尚未熟悉于足下，何从便得之也？前年从河东还，显宗阿都说足下议以吾自代，事虽不行，知足下故不知之。足下傍通，多可而少怪，吾直性狭中，多所不堪，偶与足下相知耳。间闻足下迁，惕然不喜，恐足下羞庖人之独割，引尸祝以自助，手荐鸾刀，漫之膻腥，故具为足下陈其可否。",
+        "吾昔读书，得并介之人，或谓无之，今乃信其真有耳。性有所不堪，真不可强。今空语同知有达人，无所不堪，外不殊俗，而内不失正，与一世同其波流，而悔吝不生耳。老子庄周，吾之师也，亲居贱职；柳下惠东方朔，达人也，安乎卑位。吾岂敢短之哉！又仲尼兼爱，不羞执鞭，子文无欲卿相，而三登令尹，是乃君子思济物之意也。所谓达能兼善而不渝，穷则自得而无闷。以此观之，故尧舜之君世，许由之岩栖，子房之佐汉，接舆之行歌，其揆一也。仰瞻数君，可谓能遂其志者也。故君子百行，殊涂而同致，循性而动，各附所安。故有处朝廷而不出，入山林而不反之论。且延陵高子臧之风，长卿慕相如之节，志气所托，不可夺也。吾每读尚子平、台孝威传，慨然慕之，想其为人。少加孤露，母兄见骄，不涉经学。性复疏懒，筋驽肉缓，头面常一月十五日不洗，不大闷痒，不能沐也。每常小便，而忍不起，令胞中略转乃起耳。又纵逸来久，情意傲散。简与礼相背，懒与慢相成，而为侪类见宽，不攻其过。又读庄老，重增其放。故使荣进之心日颓，任实之情转笃。此由禽鹿少见驯育，则服从教制，长而见羁，则狂顾顿缨，赴蹈汤火，虽饰以金镳，飨以嘉肴，逾思长林，而志在丰草也。",
+        "阮嗣宗口不论人过，吾每师之，而未能及。至性过人，与物无伤，唯饮酒过差耳。至为礼法之士所绳，疾之如仇，幸赖大将军保持之耳。吾不如嗣宗之贤，而有慢弛之阙；又不识人情，暗于机宜；无万石之慎，而有好尽之累。久与事接，疵衅日兴，虽欲无患，其可得乎？",
+        "又人伦有礼，朝廷有法，自惟至熟，有必不堪者七，甚不可者二：卧喜晚起，而当关呼之不置，一不堪也。抱琴行吟，弋钓草野，而吏卒守之，不得妄动，二不堪也。危坐一时，痹不得摇，性复多虱把搔无已，而当裹以章服，揖拜上官，三不堪也。素不便书，又不喜作书，而人间多事，堆案盈机，不相酬答，则犯教伤义，欲自勉强，则不能久，四不堪也。不喜吊丧，而人道以此为重，己为未见恕者所怨，至欲见中伤者，虽瞿然自责，然性不可化，欲降心顺俗，则诡故不情，亦终不能获无咎无誉如此，五不堪也。不喜俗人，而当与之共事，或宾客盈坐，鸣声聒耳，嚣尘臭处，千变百伎，在人目前，六不堪也。心不耐烦，而官事鞅掌，机务缠其心，世故繁其虑，七不堪也。又每非汤武而薄周孔，在人间不止，此事会显世教所不容，此甚不可一也。刚肠疾恶，轻肆直言，遇事便发，此甚不可二也。以促中小心之性，统此九患，不有外难，当有内病，宁可久处人间邪！又闻道士遗言，饵术黄精，令人久寿，意甚信之；游山泽，观鸟鱼，心甚乐之。一行作吏，此事便废，安能舍其所乐，而从其所惧哉！",
+        "夫人之相知，贵识其天性，因而济之。禹不偪伯成子高，全其节也；仲尼不假盖于子夏，护其短也；近诸葛孔明不偪元直以入蜀；华子鱼不强幼安以卿相。此可谓能相终始，真相知者也。足下见直木必不可以为轮，曲者不可以为桷，盖不欲以枉其天才，令得其所也。故四民有业，各以得志为乐，唯达者为能通之，此足下度内耳。不可自见好章甫，强越人以文冕也；己嗜臭腐，养鸳雏以死鼠也。吾顷学养生之术，方外荣华，去滋味，游心于寂寞，以无为为贵。纵无九患，尚不顾足下所好者，又有心闷疾，顷转增笃，私意自试，不能堪其所不乐。自卜已审，若道尽涂穷则已耳。足下无事冤之，令转于沟壑也。",
+        "吾新失母兄之欢，意常凄切，女年十三，男年八岁，未及成人，况复多病，顾此悢悢，如何可言！今但愿守陋巷，教养子孙，时与亲旧叙阔，陈说平生，浊酒一杯，弹琴一曲，志愿毕矣。足下若嬲之不置，不过欲为官得人，以益时用耳。足下旧知吾潦倒麤疏，不切事情，自惟亦皆不如今日之贤能也。若以俗人皆喜荣华，独能离之，以此为快，此最近之，可得言耳。然使长才广度，无所不淹，而能不营，乃可贵耳。若吾多病困，欲离事自全，以保馀年，此真所乏耳，岂可见黄门而称贞哉！若趣欲共登王涂，期于相致，时为懽益，一旦迫之，必发其狂疾，自非重怨，不至于此也。",
+        "野人有快炙背而美芹子者，欲献之至尊，虽有区区之意，亦已疏矣，愿足下勿似之。其意如此，既以解足下，并以为别。嵇康白。"
+      ],
+      "source": {
+        "page": "與山巨源絕交書",
+        "revision": 1329863,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1329863",
+        "locator": "原文",
+        "html_sha256": "a9c5c764c7bdfa3081148a4d9f895f46e4b1af9459417b26bbc793dcb5f5af3f",
+        "body_sha256": "a574ff050cceed72c50c85c256695b0f23508a2adb5e8ee55572db802044b682",
+        "source_header": "与山巨源绝交书\n作者：嵇康　西晋\n\n\n\n\n\n\n\n↑《文选》卷43姊妹计划: 数据项",
+        "variants": []
+      },
+      "aliases": [
+        "与山巨源绝交书"
+      ],
+      "collective": false,
+      "note": "依标注的固定版本整理原文，简体转换；草稿，未经人工终审。"
+    },
+    {
+      "author": "左思",
+      "dynasty": "西晋",
+      "title": "咏史·郁郁涧底松",
+      "kind": "poem",
+      "form": null,
+      "body": [
+        "郁郁涧底松　离离山上苗",
+        "以彼径寸茎　荫此百尺条",
+        "世胄蹑高位　英俊沈下僚",
+        "地势使之然　由来非一朝",
+        "金张籍旧业　七叶珥汉貂",
+        "冯公岂不伟　白首不见招"
+      ],
+      "source": {
+        "page": "詠史八首",
+        "revision": 1517244,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1517244",
+        "locator": "原文；组诗按篇首选取",
+        "html_sha256": "e9c9ca63c46f95592438e7daf2e5144bb6e13475271e04a82042fa7e81ca82a3",
+        "body_sha256": "8ce91e44e881af6ed989b3a302d481683024dda9bd7dfb204f4a9e113a723433",
+        "source_header": "咏史八首\n作者：左思　西晋\n\n\n\n\n\n\n\n↑ 《昭明文选·卷二十一》姊妹计划: 数据项",
+        "variants": []
+      },
+      "aliases": [
+        "咏史·郁郁涧底松"
+      ],
+      "collective": false,
+      "note": "依标注的固定版本整理原文，简体转换；草稿，未经人工终审。"
+    },
+    {
+      "author": "谢灵运",
+      "dynasty": "南朝宋",
+      "title": "登池上楼",
+      "kind": "poem",
+      "form": null,
+      "body": [
+        "潜虬媚幽姿，飞鸿响远音。",
+        "薄霄愧云浮，栖川怍渊沈。",
+        "进德智所拙，退耕力不任。",
+        "徇禄反穷海，卧疴对空林。",
+        "衾枕昧节候，褰开暂窥临。",
+        "倾耳聆波澜，举目眺岖嵚。",
+        "初景革绪风，新阳改故阴。",
+        "池塘生春草，园柳变鸣禽。",
+        "祁祁伤豳歌，萋萋感楚吟。",
+        "索居易永久，离群难处心。",
+        "持操岂独古，无闷征在今。"
+      ],
+      "source": {
+        "page": "登池上樓",
+        "revision": 1412192,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1412192",
+        "locator": "原文",
+        "html_sha256": "0ebc0c115783e03562a1b7ba2421694738f4f0c290feb9bf5e5d8ae62f510d33",
+        "body_sha256": "8bd3de30bdf691508e966b52b427682a5586e3e2ce38881cb8b47483d7441d9f",
+        "source_header": "登池上楼\n作者：谢灵运\n\n\n\n\n\n\n\n↑ 《昭明文选·卷二十二》姊妹计划: 数据项",
+        "variants": []
+      },
+      "aliases": [
+        "登池上楼"
+      ],
+      "collective": false,
+      "note": "依标注的固定版本整理原文，简体转换；草稿，未经人工终审。"
+    },
+    {
+      "author": "谢朓",
+      "dynasty": "南朝齐",
+      "title": "晚登三山还望京邑",
+      "kind": "poem",
+      "form": null,
+      "body": [
+        "灞涘望长安",
+        "河阳视京县",
+        "白日丽飞甍",
+        "参差皆可见",
+        "馀霞散成绮",
+        "澄江静如练",
+        "喧鸟覆春洲",
+        "杂英满芳甸",
+        "去矣方滞淫",
+        "怀哉罢欢宴",
+        "佳期怅何许",
+        "泪下如流霰",
+        "有情知望乡",
+        "谁能鬒不变"
+      ],
+      "source": {
+        "page": "晚登三山還望京邑",
+        "revision": 2407509,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2407509",
+        "locator": "原文",
+        "html_sha256": "0a676772e62a0d8807b4fbc8ff288c4f0f4a83c221a1477749e4968d58bc9e8f",
+        "body_sha256": "a3d770fd66de504a25f532fe3e55c7163bcf547abfcf66f3b585e35d4fdfcb8e",
+        "source_header": "晚登三山还望京邑\n作者：谢朓\n\n\n\n\n\n\n\n姊妹计划: 数据项",
+        "variants": []
+      },
+      "aliases": [
+        "晚登三山还望京邑"
+      ],
+      "collective": false,
+      "note": "依标注的固定版本整理原文，简体转换；草稿，未经人工终审。"
+    },
+    {
+      "author": "卢照邻",
+      "dynasty": "唐",
+      "title": "长安古意",
+      "kind": "poem",
+      "form": null,
+      "body": [
+        "长安大道连狭斜，青牛白马七香车。玉辇纵横过主第，金鞭络绎向侯家。",
+        "龙衔宝盖承朝日，凤吐流苏带晚霞。百尺游丝争绕树，一群娇鸟共啼花。",
+        "啼花戏蝶千门侧，碧树银台万种色。复道交窗作合欢，双阙连甍垂凤翼。",
+        "梁家画阁天中起，汉帝金茎云外直。楼前相望不相知，陌上相逢讵相识。",
+        "借问吹箫向紫烟，曾经学舞度芳年。得成比目何辞死，愿作鸳鸯不羡仙。",
+        "比目鸳鸯真可羡，双去双来君不见。生憎帐额绣孤鸾，好取门帘帖双燕。",
+        "双燕双飞绕画梁，罗帏翠被郁金香。片片行云著蝉鬓，纤纤初月上鸦黄。",
+        "鸦黄粉白车中出，含娇含态情非一。妖童宝马铁连钱，娼妇盘龙金屈膝。",
+        "御史府中乌夜啼，廷尉门前雀欲栖。隐隐朱城临玉道，遥遥翠幰没金堤。",
+        "挟弹飞鹰杜陵北，探丸借客渭桥西。俱邀侠客芙蓉剑，共宿娼家桃李蹊。",
+        "娼家日暮紫罗裙，清歌一啭口氛氲。北堂夜夜人如月，南陌朝朝骑似云。",
+        "南陌北堂连北里，五剧三条控三市。弱柳青槐拂地垂，佳气红尘暗天起。",
+        "汉代金吾千骑来，翡翠屠苏鹦鹉杯。罗襦宝带为君解，燕歌赵舞为君开。",
+        "别有豪华称将相，转日回天不相让。意气由来排灌夫，专权判不容萧相。",
+        "专权意气本豪雄，青虬紫燕坐春风。自言歌舞长千载，自谓骄奢凌五公。",
+        "节物风光不相待，桑田碧海须臾改。昔时金阶白玉堂，即今唯见青松在。",
+        "寂寂寥寥扬子居，年年岁岁一床书。独有南山桂花发，飞来飞去袭人裾。"
+      ],
+      "source": {
+        "page": "長安古意",
+        "revision": 1988738,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1988738",
+        "locator": "原文",
+        "html_sha256": "52b4ca185d75deb6b202dfd64ef296538788ee78c37a0662217f76d6636661ae",
+        "body_sha256": "1ae3de4a637b9fd08242f8dff4f2b37a9aa2c869e97500a01e6786fd840a6a91",
+        "source_header": "长安古意\n作者：卢照邻\n\n\n\n\n\n\n\n↑ 全唐诗·卷041姊妹计划: 数据项",
+        "variants": []
+      },
+      "aliases": [
+        "长安古意"
+      ],
+      "collective": false,
+      "note": "依标注的固定版本整理原文，简体转换；草稿，未经人工终审。"
+    },
+    {
+      "author": "杨炯",
+      "dynasty": "唐",
+      "title": "从军行·烽火照西京",
+      "kind": "poem",
+      "form": null,
+      "body": [
+        "烽火照西京",
+        "心中自不平",
+        "牙璋辞凤阙",
+        "铁骑绕龙城",
+        "雪暗凋旗画",
+        "风多杂鼓声",
+        "宁为百夫长",
+        "胜作一书生"
+      ],
+      "source": {
+        "page": "從軍行_(楊炯)",
+        "revision": 1981901,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1981901",
+        "locator": "原文",
+        "html_sha256": "6897c8529f909ea2f81818bd4fae748e74fb9c91233928642775b54bd9897ca6",
+        "body_sha256": "a13dde2593047515574e7116dc0bb1f58ea9bff7265a34e4017e5c9f11f5245b",
+        "source_header": "从军行\n作者：杨炯\n\n\n\n\n\n\n\n↑ 全唐诗·卷050姊妹计划: 数据项",
+        "variants": []
+      },
+      "aliases": [
+        "从军行·烽火照西京"
+      ],
+      "collective": false,
+      "note": "依标注的固定版本整理原文，简体转换；草稿，未经人工终审。"
+    },
+    {
+      "author": "鱼玄机",
+      "dynasty": "唐",
+      "title": "赠邻女",
+      "kind": "poem",
+      "form": null,
+      "body": [
+        "羞日遮罗袖，愁春懒起妆。",
+        "易求无价宝，难得有心郎。",
+        "枕上潜垂泪，花间暗断肠。",
+        "自能窥宋玉，何必恨王昌。"
+      ],
+      "source": {
+        "page": "贈鄰女",
+        "revision": 1981966,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1981966",
+        "locator": "原文",
+        "html_sha256": "d7c3d685bbfab08061ed2e841293717f9a0db782709d23f0cd870a02140918b8",
+        "body_sha256": "72fceaa00671b2a827f3b34aeba424397689870d78d4ecf2045bb02468256798",
+        "source_header": "赠邻女\n作者：鱼玄机 　\n\n\n\n\n\n\n\n姊妹计划: 数据项",
+        "variants": []
+      },
+      "aliases": [
+        "赠邻女"
+      ],
+      "collective": false,
+      "note": "依标注的固定版本整理原文，简体转换；草稿，未经人工终审。"
+    },
+    {
+      "author": "薛涛",
+      "dynasty": "唐",
+      "title": "送友人·水国蒹葭夜有霜",
+      "kind": "poem",
+      "form": null,
+      "body": [
+        "水国蒹葭夜有霜，月寒山色共苍苍。",
+        "谁言千里自今夕，离梦杳如关塞长。"
+      ],
+      "source": {
+        "page": "送友人_(薛涛)",
+        "revision": 1984314,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1984314",
+        "locator": "原文",
+        "html_sha256": "47c7268550a084dbaa73c91252237cb54188f48d4fa0bb004c90c7d9322abd1b",
+        "body_sha256": "c4f5225e9e7828dabf282b0f1d2297ea38931c6fac6f1b99cf21be523cb8b1dc",
+        "source_header": "送友人\n作者：薛涛\n\n\n\n\n\n\n\n姊妹计划: 数据项",
+        "variants": []
+      },
+      "aliases": [
+        "送友人·水国蒹葭夜有霜"
+      ],
+      "collective": false,
+      "note": "依标注的固定版本整理原文，简体转换；草稿，未经人工终审。"
+    },
+    {
+      "author": "李璟",
+      "dynasty": "南唐",
+      "title": "摊破浣溪沙·菡萏香销翠叶残",
+      "kind": "ci",
+      "form": null,
+      "body": [
+        "菡萏香销翠叶残，",
+        "西风愁起绿波间。",
+        "还与韶光共憔悴，",
+        "不堪看。",
+        "细雨梦回鸡塞远，",
+        "小楼吹彻玉笙寒。",
+        "多少泪珠何限恨，",
+        "倚栏干。"
+      ],
+      "source": {
+        "page": "浣溪沙_(李璟)",
+        "revision": 2006742,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2006742",
+        "locator": "原文；组诗按篇首选取",
+        "html_sha256": "37f9b7b2ced4e4302bfab0de7b66d3c21eef9d73fcdf9eea42c466ea0e0bd7cc",
+        "body_sha256": "84c23e86d2061b274c38a8e67bc6f378decd26c98ce85ec27282f05367c909ed",
+        "source_header": "浣溪沙\n作者：李璟\n\n\n\n\n\n\n\n姊妹计划: 数据项",
+        "variants": []
+      },
+      "aliases": [
+        "摊破浣溪沙·菡萏香销翠叶残"
+      ],
+      "collective": false,
+      "note": "依标注的固定版本整理原文，简体转换；草稿，未经人工终审。"
+    },
+    {
+      "author": "王令",
+      "dynasty": "北宋",
+      "title": "送春·三月残花落更开",
+      "kind": "poem",
+      "form": null,
+      "body": [
+        "三月残花落更开    小檐日日燕飞来",
+        "子规夜半犹啼血    不信东风唤不回"
+      ],
+      "source": {
+        "page": "送春_(王令)",
+        "revision": 1995639,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1995639",
+        "locator": "原文",
+        "html_sha256": "ec02335e083bb7acbdb1954d42ec2acd9a557e99a58a2f6044110311e4f909b4",
+        "body_sha256": "e697d5bcf6dd6f41321a70af0e83c7f8a478e97704a7401218d7c6d9d06b8f99",
+        "source_header": "送春\n作者：王令\n\n\n\n\n\n\n\n\n\n\n本作品收录于《千家诗/卷三》\n\n姊妹计划: 数据项",
+        "variants": []
+      },
+      "aliases": [
+        "送春·三月残花落更开"
+      ],
+      "collective": false,
+      "note": "依标注的固定版本整理原文，简体转换；草稿，未经人工终审。"
+    },
+    {
+      "author": "张可久",
+      "dynasty": "元",
+      "title": "人月圆·山中书事",
+      "kind": "poem",
+      "form": "散曲",
+      "body": [
+        "兴亡千古繁华梦，诗眼倦天涯。",
+        "孔林乔木，吴宫蔓草，楚庙寒鸦。",
+        "数间茅舍，藏书万卷，投老村家。",
+        "山中何事？松花酿酒，春水煎茶。"
+      ],
+      "source": {
+        "page": "人月圓·山中書事",
+        "revision": 1794239,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1794239",
+        "locator": "原文",
+        "html_sha256": "4686d103191d8afa1f9addeffc9e7e689465bb8083a033e9289cdc9450d6c4f0",
+        "body_sha256": "1be86476f4a3b47bc40f108b0ced3a8c7cd27c394655e92e5a5567f3858c04a1",
+        "source_header": "人月圆·山中书事\n作者：张可久　元\n\n\n\n\n\n\n\n姊妹计划: 数据项",
+        "variants": []
+      },
+      "aliases": [
+        "人月圆·山中书事"
+      ],
+      "collective": false,
+      "note": "依标注的固定版本整理原文，简体转换；草稿，未经人工终审。"
+    },
+    {
+      "author": "陈子龙",
+      "dynasty": "明",
+      "title": "点绛唇·春日风雨有感",
+      "kind": "ci",
+      "form": null,
+      "body": [
+        "满眼韶华，东风惯是吹红去。几番烟雾，只有花难护。",
+        "梦里相思，故国王孙路。春无主！杜鹃啼处，泪洒胭脂雨。"
+      ],
+      "source": {
+        "page": "點絳脣·春日風雨有感",
+        "revision": 2058675,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2058675",
+        "locator": "原文",
+        "html_sha256": "205f9c53e7ef9572ccd46891d57dcc2f48abb93313ce3340993181b4d267e0be",
+        "body_sha256": "b60c8a07cb0385ad9490416ca2ca7bbc4678428df2faa0fde35de3e9d724635e",
+        "source_header": "点绛唇·春日风雨有感\n作者：陈子龙　明朝",
+        "variants": []
+      },
+      "aliases": [
+        "点绛唇·春日风雨有感"
+      ],
+      "collective": false,
+      "note": "依标注的固定版本整理原文，简体转换；草稿，未经人工终审。"
+    },
+    {
+      "author": "侯方域",
+      "dynasty": "明末清初",
+      "title": "马伶传",
+      "kind": "prose",
+      "form": null,
+      "body": [
+        "马伶者，金陵梨园部也。金陵为明之留都，社稷百官皆在，而又当太平盛时，人易为乐。其士女之问桃叶渡、游雨花台者，趾相错也。梨园以技鸣者，无虑数十辈，而其最著者二：曰兴化部，曰华林部。",
+        "一日，新安贾合两部为大会，遍征金陵之贵客文人，与夫妖姬静女，莫不毕集。列兴化于东肆，华林于西肆，两肆皆奏鸣凤，所谓椒山先生者。迨半奏，引商刻羽，抗坠疾徐，并称善也。当两相国论河套，而西肆之为严嵩相国者曰李伶，东肆则马伶。坐客乃西顾而叹，或大呼命酒，或移座更近之，首不复东。未几更进，则东肆不复能终曲。询其故，盖马伶耻出李伶下，已易衣遁矣。马伶者，金陵之善歌者也。既去，而兴化部又不肯辄以易之，乃竟辍其技不奏，而华林部独著。",
+        "去后且三年而马伶归，遍告其故侣，请于新安贾曰：“今日幸为开䜩，招前日宾客，愿与华林部更奏鸣凤，奉一日欢。”既奏，已而论河套，马伶复为严嵩相国以出，李伶忽失声，匍匐前，称弟子。兴化部是日遂凌出华林部远甚。",
+        "其夜，华林部过马伶：“子，天下之善技也，然无以易李伶。李伶之为严相国，至矣。子又安从授之而掩其上哉？”马伶曰：“固然，天下无以易李伶；李伶即又不肯授我。我闻今相国昆山顾秉谦者，严相国俦也。我走京师，求为其门卒三年，日侍昆山相国于朝房，察其举止，聆其语言，久乃得之。此吾之所为师也。”华林部相与罗拜而去。",
+        "马伶，名锦，字云将，其先西域人，当时犹称马𤞑𤞑云。"
+      ],
+      "source": {
+        "page": "馬伶傳",
+        "revision": 1305392,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1305392",
+        "locator": "原文",
+        "html_sha256": "233ce828812ce43b3bee3df80918efa376b9159fa8adcd03e3b822a1045c4f98",
+        "body_sha256": "ae5395b655a88fc643e1f62587e79b371d5c141046da6ad23f2c5bb42df71338",
+        "source_header": "马伶传\n作者：侯方域　清\n\n\n\n\n\n\n\n姊妹计划: 数据项",
+        "variants": []
+      },
+      "aliases": [
+        "马伶传"
+      ],
+      "collective": false,
+      "note": "依标注的固定版本整理原文，简体转换；草稿，未经人工终审。"
+    },
+    {
+      "author": "吴伟业",
+      "dynasty": "清",
+      "title": "圆圆曲",
+      "kind": "poem",
+      "form": null,
+      "body": [
+        "鼎湖当日弃人间，破敌收京下玉关；",
+        "恸哭六军俱缟素，冲冠一怒为红颜。",
+        "红颜流落非吾恋，逆贼天亡自荒宴；",
+        "电扫黄巾定黑山，哭罢君亲再相见。",
+        "相见初经田窦家，侯门歌舞出如花；",
+        "许将戚里箜篌伎，等取将军油壁车。",
+        "家本姑苏浣花里，圆圆小字娇罗绮；",
+        "梦向夫差苑里游，宫娥拥入君王起。",
+        "前身合是采莲人，门前一片横塘水。",
+        "横塘双桨去如飞，何处豪家强载归；",
+        "此际岂知非薄命，此时只有泪沾衣。",
+        "薰天意气连宫掖，明眸皓齿无人惜；",
+        "夺归永巷闭良家，教就新声倾坐客。",
+        "坐客飞觞红日暮，一曲哀弦向谁诉；",
+        "白皙通侯最少年，拣取花枝屡回顾。",
+        "早携娇鸟出樊笼，待得银河几时渡；",
+        "恨杀军书抵死催，苦留后约将人误。",
+        "相约恩深相见难，一朝蚁贼满长安；",
+        "可怜思妇楼头柳，认作天边粉絮看。",
+        "遍索绿珠围内第，强呼绛树出雕栏；",
+        "若非壮士全师胜，争得蛾眉匹马还。",
+        "蛾眉马上传呼进，云鬟不整惊魂定；",
+        "蜡炬迎来在战场，啼妆满面残红印。",
+        "专征箫鼓向秦川，金牛道上车千乘；",
+        "斜谷云深起画楼，散关日落开妆镜。",
+        "传来消息满江乡，乌桕红经十度霜；",
+        "教曲伎师怜尚在，浣纱女伴忆同行。",
+        "旧巢共是衔泥燕，飞上枝头变凤皇；",
+        "长向尊前悲老大，有人夫婿擅侯王。",
+        "当时只受声名累，贵戚名豪竞延致；",
+        "一斛明珠万斛愁，关山漂泊腰肢细。",
+        "错怨狂风飏落花，无边春色来天地；",
+        "尝闻倾国与倾城，翻使周郎受重名。",
+        "妻子岂应关大计，英雄无奈是多情；",
+        "全家白骨成灰土，一代红妆照汗青。",
+        "君不见，",
+        "馆娃初起鸳鸯宿，越女如花看不足；",
+        "香径尘生鸟自啼，屧廊人去苔空绿。",
+        "换羽移宫万里愁，珠歌翠舞古梁州；",
+        "为君别唱吴宫曲，汉水东南日夜流。"
+      ],
+      "source": {
+        "page": "圓圓曲",
+        "revision": 2295978,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2295978",
+        "locator": "原文",
+        "html_sha256": "487787c11e008996f69b62e38d30367d5f1d8218bece48a466b768cca0afa2fc",
+        "body_sha256": "f432a407a23c81bf24a0edaef5d84e348490fa1a586f5575dc2ecb7ed046f6ec",
+        "source_header": "圆圆曲\n作者：吴伟业\n\n\n\n\n\n\n\n\n\n\n本作品收录于《梅村家藏槁 (四部丛刊本)/卷3》\n\n姊妹计划: 数据项",
+        "variants": []
+      },
+      "aliases": [
+        "圆圆曲"
+      ],
+      "collective": false,
+      "note": "依标注的固定版本整理原文，简体转换；草稿，未经人工终审。"
+    },
+    {
+      "author": "黄景仁",
+      "dynasty": "清",
+      "title": "绮怀·几回花下坐吹箫",
+      "kind": "poem",
+      "form": null,
+      "body": [
+        "几回花下坐吹箫，银汉红墙入望遥。",
+        "似此星辰非昨夜，为谁风露立中宵？",
+        "缠绵思尽抽残茧，宛转心伤剥后蕉。",
+        "三五年时三五月，可怜杯酒不曾消。"
+      ],
+      "source": {
+        "page": "綺懷",
+        "revision": 2524337,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2524337",
+        "locator": "原文；组诗按篇首选取",
+        "html_sha256": "7d433b562d2a59073030db27892c14f678f720dd8333fbc9f7811a683b9e27b8",
+        "body_sha256": "569be56c93ae00fef970b7a692c20022d1befefad7743f4762d7b11ede9e7f18",
+        "source_header": "绮怀十六首\n作者：黄景仁　清\n\n\n\n\n\n\n\n\n\n\n本作品收录于《两当轩集》",
+        "variants": []
+      },
+      "aliases": [
+        "绮怀·几回花下坐吹箫"
+      ],
+      "collective": false,
+      "note": "依标注的固定版本整理原文，简体转换；草稿，未经人工终审。"
+    },
+    {
+      "author": "方苞",
+      "dynasty": "清",
+      "title": "狱中杂记",
+      "kind": "prose",
+      "form": null,
+      "body": [
+        "康熙五十一年三月，余在刑部狱，见死而由窦出者，日四三人。有洪洞令杜君者，作而言曰：“此疫作也。今天时顺正，死者尚稀，往岁多至日十数人。”余叩所以。杜君曰：“是疾易传染，遘者虽戚属，不敢同卧起。而狱中为老监者四，监五室，禁卒居中央，牖其前以通明，屋极有窗以达气。旁四室则无之，而系囚常二百馀。每薄暮下管键，矢溺皆闭其中，与饮食之气相薄。又隆冬，贫者席地而卧，春气动，鲜不疫矣。狱中成法，质明启钥，方夜中，生人与死者并踵顶而卧，无可旋避，此所以染者众也。又可怪者，大盗、积贼、杀人重囚，气杰旺，染此者十不一二，或随有瘳。其骈死，皆轻系及牵连佐证法所不及者。”",
+        "余曰；“京师有京兆狱，有五城御史司坊，何故刑部系囚之多至此？”杜君曰：“迩年狱讼，情稍重，京兆、五城即不敢专决；又九门提督所访缉纠诘，皆归刑部；而十四司正副郎好事者，及书吏、狱官、禁卒，皆利系者之多，少有连，必多方钩致。茍入狱，不问罪之有无，必械手足，置老监，俾困苦不可忍，然后导以取保，出居于外，量其家之所有以为剂，而官与吏剖分焉。中家以上，皆竭资取保。其次，求脱械居监外板屋，费亦数十金。惟极贫无依，则械系不稍宽，为标准以警其馀。或同系，情罪重者反出在外，而轻者、无罪者罹其毒。积忧愤、寝食违节，及病，又无药医，故往往至死。”余同系朱翁，余生，及在狱同官僧某，遘疫死，皆不应重罚。又某氏以不孝讼其子，左右邻械系入老监，号呼达旦。余感焉，以杜君言泛讯之，众言同，于是乎书。",
+        "凡死刑狱上，行刑者先俟于门外，使其党入索财物，名曰“斯罗”。富者就其戚属，贫则面语之。其极刑，曰：“顺我，即先刺心。否则四肢解尽，心犹不死。”其绞缢，曰：“顺我，始缢即气绝。否则三缢加别械，然后得死。”惟大辟无可要，然犹质其首。用此，富者贿赂数十百金，贫亦罄衣装；绝无有者，则治之如所言。主缚者亦然，不如所欲，缚时即先折筋骨。每岁大决，勾者十三四，留者十六七，皆缚至西市待命。其伤于缚者，即幸留，病数月乃瘳，或竟成痼疾。",
+        "余尝就老胥而问焉：“彼于刑者、缚者，非相仇也，期有得耳；果无有，终亦稍宽之，非仁术乎？”曰：“是立法以警其馀，且惩后也。不如此，则人有幸心。”主梏扑者亦然。余同逮以木讯者三人，一人予二十金，骨微伤，病间月；一人倍之，伤肌，兼旬愈；一人六倍，即夕行步如平常。或叩之曰：“罪人有无不均，既各有得，何必更以多寡为差？”曰：“无差，谁为多与者？”孟子曰：“术不可不慎。”信夫！",
+        "部中老胥，家藏伪章，文书下行直省，多潜易之，增减要语，奉行者莫辨也；其上闻及移关诸部，犹未敢然。功令：大盗未杀，及他犯同谋者多人者，止主谋一二人立决，馀经秋审，皆减等发配。狱辞上，中有立决者，行刑人先俟于门外。令下，遂缚以出，不羁晷刻。有某姓兄弟，以把持公仓，法应立决。狱具矣，胥某谓曰：“予我千金，吾生若。”叩其术，曰：“是无难，别具本章，狱辞无易，但取案末独身无亲戚者二人易汝名，俟封奏时潜易之而已。”其同事者曰：“是可欺死者，而不能欺主谳者，倘复请之，吾辈无生理矣。”胥某笑曰：“复请之，吾辈无生理，而主谳者亦各罢去。彼不能以二人之命易其官，则吾辈终无死道也。”竟行之，案末二人立决。主者口呿舌挢，终不敢诘。余在狱，犹见某姓，狱中人群指曰：“是以某某易其首者。”",
+        "凡杀人，狱辞无谋、故者，经秋审入矜疑，即免死，吏因以巧法。有郭四者，凡杀四人，复以矜疑减等，随遇赦。将出，日与其徒置酒酣歌达曙。或叩以往事，一一详述之，意色扬扬，若自矜诩。噫！渫恶吏忍于鬻狱，无责也；而道之不明，良吏亦多以脱人不死为功，而不求其情，其枉民也，亦甚矣哉！",
+        "奸民久于狱，与胥卒表里，颇有奇羡。山阴李姓，以杀人系狱，每岁致数百金。康熙四十八年，以赦出，居数月，漠然无所事。其乡人有杀人者，因代承之，盖以律非故杀，必久系，终无死法也。五十一年，复援赦减等谪戍，叹曰：“吾不得复入此矣！”故例，谪戍者移顺天府羁候。时方冬停遣，李具状求在狱候春发遣，至再三，不得所请，怅然而出。"
+      ],
+      "source": {
+        "page": "獄中雜記",
+        "revision": 1491487,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1491487",
+        "locator": "原文",
+        "html_sha256": "69b87914b6d3ae5f64df8532f353abe48329debf2f57fd64af2f36f604c34289",
+        "body_sha256": "48039fb51fb4345a7569545c50926ee2c979322db9057cbb027587c2b04f58c3",
+        "source_header": "狱中杂记\n作者：方苞　清朝\n1712年于古代中国\n\n\n\n\n\n\n\n姊妹计划: 数据项",
+        "variants": []
+      },
+      "aliases": [
+        "狱中杂记"
+      ],
+      "collective": false,
+      "note": "依标注的固定版本整理原文，简体转换；草稿，未经人工终审。"
+    },
+    {
+      "author": "方苞",
+      "dynasty": "清",
+      "title": "左忠毅公逸事",
+      "kind": "prose",
+      "form": null,
+      "body": [
+        "先君子尝言，乡先辈左忠毅公视学京畿。一日，风雪严寒，从数骑出，微行，入古寺。庑下一生伏案卧，文方成草。公阅毕，即解貂覆生，为掩户，叩之寺僧，则史公可法也。及试，吏呼名，至史公，公瞿然注视。呈卷，即面署第一；召入，使拜夫人，曰：“吾诸儿碌碌，他日继吾志事，惟此生耳。”",
+        "及左公下厂狱，史朝夕窥狱门外。逆阉防伺甚严，虽家仆不得近。久之，闻左公被炮烙，旦夕且死，持五十金，涕泣谋于禁卒，卒感焉。一日，使史公更敝衣草屦，背筐，手长镵，为除不洁者，引入，微指左公处，则席地倚墙而坐，面额焦烂不可辨，左膝以下，筋骨尽脱矣。史前跪，抱公膝而呜咽。公辨其声，而目不可开，乃奋臂以指拨眦，目光如炬。怒曰：“庸奴！此何地也，而汝前来！国家之事，糜烂至此。老夫已矣，汝复轻身而昧大义，天下事谁可支拄者！不速去，无俟奸人构陷，吾今即扑杀汝。”因摸地上刑械，作投击势。史噤不敢发声，趋而出。后常流涕述其事以语人曰：“吾师肺肝，皆铁石所铸造也！”",
+        "崇祯末，流贼张献忠出没蕲、黄、潜、桐间，史公以凤庐道奉檄守御，每有警，辄数月不就寝，使将士更休，而自坐幄幕外，择健卒十人，令二人蹲踞，而背倚之，漏鼓移，则番代。每寒夜起立，振衣裳，甲上冰霜迸落，铿然有声。或劝以少休，公曰：“吾上恐负朝廷，下恐愧吾师也。”史公治兵，往来桐城，必躬造左公弟，候太公、太母起居，拜夫人于堂上。",
+        "余宗老涂山，左公甥也，与先君子善，谓狱中语乃亲得之于史公云。"
+      ],
+      "source": {
+        "page": "左忠毅公軼事",
+        "revision": 9741358,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=9741358",
+        "locator": "原文",
+        "html_sha256": "23a114f66a5dba67c1aef6d8eb2b0e13ed4bcbb1451a4add3fb827704f3531a6",
+        "body_sha256": "93efceae2f14a6a966f53d96666e0fdeab71f19cb1bedbdbf5d52364ead775a0",
+        "source_header": "左忠毅公轶事\n作者：方苞\n\n\n\n\n\n\n\n\n\n\n本作品收录于《方苞集/09》\n\n姊妹计划: 数据项",
+        "variants": []
+      },
+      "aliases": [
+        "左忠毅公逸事"
+      ],
+      "collective": false,
+      "note": "依标注的固定版本整理原文，简体转换；草稿，未经人工终审。"
+    },
+    {
+      "author": "鲁迅",
+      "dynasty": "近现代",
+      "title": "自嘲·运交华盖欲何求",
+      "kind": "poem",
+      "form": null,
+      "body": [
+        "运交华盖欲何求，未敢翻身已碰头。",
+        "破帽遮颜过闹市，漏船载酒泛中流。",
+        "横眉冷对千夫指，俯首甘为孺子牛。",
+        "躲进小楼成一统，管他冬夏与春秋。",
+        "十月十二日"
+      ],
+      "source": {
+        "page": "自嘲_(鲁迅)",
+        "revision": 2200460,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2200460",
+        "locator": "原文；组诗按篇首选取",
+        "html_sha256": "93c646160a854c41ed82bde7e824c8aa8e957fad0865e31e5e5069707a15380a",
+        "body_sha256": "59457ca537bbf6e97725addc96cad2bb3a9a10cbf9051774910f8af99d6236dc",
+        "source_header": "自嘲\n作者：鲁迅　1932年\n\n\n\n\n\n\n\n\n\n\n本作品收录于《集外集》\n\n姊妹计划: 数据项",
+        "variants": []
+      },
+      "aliases": [
+        "自嘲·运交华盖欲何求"
+      ],
+      "collective": false,
+      "note": "依标注的固定版本整理原文，简体转换；草稿，未经人工终审。"
+    },
+    {
+      "author": "鲁迅",
+      "dynasty": "近现代",
+      "title": "自题小像",
+      "kind": "poem",
+      "form": null,
+      "body": [
+        "灵台无计逃神矢，风雨如磐暗故园。",
+        "寄意寒星荃不察，我以我血荐轩辕。"
+      ],
+      "source": {
+        "page": "自題小像_(魯迅)",
+        "revision": 1739969,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1739969",
+        "locator": "原文；组诗按篇首选取",
+        "html_sha256": "aac12b7ad5a4feb8f97e3a8a40ca5a60827cfaa36ca3480fb6991fdc7d577e6a",
+        "body_sha256": "131f52565c448a44e92578e42d059f11dd0ab60f67ae5e1a8f4de51905120de0",
+        "source_header": "←\n\n《城与年》插图小引\n\n自题小像\n作者：鲁迅\n1903年\n\n哀范君三章\n\n→\n\n\n\n\n\n\n本作品收录于《集外集拾遗》\n\n本篇据作者一九三一年重写手迹收入。原无题目，下注“二十一岁时作，五十一岁时写之，时辛未二月十六日也。”许寿裳在《新苗》第十三期（一九三七年一月）发表的《怀旧》一文中说：“一九○三年他二十三岁，在东京有一首《自题小像》赠我。”姊妹计划: 数据项",
+        "variants": []
+      },
+      "aliases": [
+        "自题小像"
+      ],
+      "collective": false,
+      "note": "依标注的固定版本整理原文，简体转换；草稿，未经人工终审。"
+    },
+    {
+      "author": "张衡",
+      "dynasty": "东汉",
+      "title": "归田赋",
+      "kind": "prose",
+      "body": [
+        "游都邑以永久，无明略以佐时；徒临川以羡鱼，俟河清乎未期。感蔡子之慷慨，从唐生以决疑。谅天道之微昧，追渔父以同嬉。超埃尘以遐逝，与世事乎长辞。",
+        "于是仲春令月，时和气清。原隰郁茂，百草滋荣。王雎鼓翼，仓庚哀鸣；交颈颉颃，关关嘤嘤。于焉逍遥，聊以娱情。",
+        "尔乃龙吟方泽，虎啸山丘。仰飞纤缴，俯钓长流。触矢而毙，贪饵吞钩。落云间之逸禽，悬渊沉之𫚌鰡。",
+        "于时曜灵俄景，系以望舒。极般游之至乐，虽日夕而忘劬。感老氏之遗诫，将回驾乎蓬庐。弹五弦之妙指，咏周孔之图书。挥翰墨以奋藻，陈三皇之轨模。苟纵心于物外，安知荣辱之所如？"
+      ],
+      "source": {
+        "page": "歸田賦",
+        "revision": 347377,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=347377",
+        "locator": "原文；按所录篇首或段落选取",
+        "html_sha256": "9cb35cf97c8a81c07f7d15ebbfaf7e38a39ff297b465ca8626b9e291dabd4c68",
+        "body_sha256": "b8438941153ac72c97de03b9503e74bbba34af2943b7c2bdff555cc067dbf976",
+        "source_header": "归田赋\n作者：张衡\n\n\n\n\n\n\n\n 《昭明文选》卷15姊妹计划: 百科·数据项",
+        "variants": []
+      },
+      "aliases": [
+        "归田赋"
+      ],
+      "collective": false,
+      "note": "依固定版本整理原文，简体转换；组诗或节选按注明范围选取。草稿，未经人工终审。"
+    },
+    {
+      "author": "庾信",
+      "dynasty": "北周",
+      "title": "哀江南赋·节选",
+      "kind": "prose",
+      "body": [
+        "我之掌庾承周，以世功而为族；经邦佐汉，用论道而当官。禀嵩华之玉石，润河洛之波澜。居负洛而重世，邑临河而晏安。逮永嘉之艰虞，始中原之乏主。民枕倚于墙壁，路交横于豺虎。值五马之南奔，逢三星之东聚。彼凌江而建国，始播迁于吾祖。分南阳而赐田，裂东岳而胙土。诛茅宋玉之宅，穿径临江之府。水木交运，山川崩竭。家有直道，人多全节。训子见于纯深，事君彰于义烈。新野有生祠之庙，河南有胡书之碣。况乃少微真人，天山逸民。阶庭空谷，门巷蒲轮。移谈讲树，就简书筠。降生世德，载诞贞臣。文词高于甲观，模楷盛于漳滨。嗟有道而无凤，叹非时而有麟。既奸回之奰逆，终不悦于仁人。",
+        "王子滨洛之岁，兰成射策之年，始含香于建礼，仍矫翼于崇贤。游洊雷之讲肆，齿明离之胄筵。既倾蠡而酌海，遂测管以窥天。方塘水白，钓渚池圆。侍戎韬于武帐，听雅曲于文弦。乃解悬而通籍，遂崇文而会武。居笠毂而掌兵，出兰池而典午。论兵于江汉之君，拭玉于西河之主。",
+        "于时朝野欢娱，池台钟鼓。里为冠盖，门成邹鲁。连茂苑于海陵，跨横塘于江浦。东门则鞭石成桥，南极则铸铜为柱。树则园植万株，竹则家封千户。西賮浮玉，南琛没羽。吴歈越吟，荆艳楚舞。草木之遇阳春，鱼龙之逢风雨。五十年中，江表无事。王歙为和亲之侯，班超为定远之使。马武无预于甲兵，冯唐不论于将帅。岂知山岳暗然，江湖潜沸。渔阳有闾左戍卒，离石有将兵都尉。"
+      ],
+      "source": {
+        "page": "哀江南賦",
+        "revision": 3656893,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=3656893",
+        "locator": "原文；按所录篇首或段落选取",
+        "html_sha256": "5e8971b02903ef86bc902c4d255252a3eb5a12a8462132dce5885e9a5da73887",
+        "body_sha256": "19f826ebef26b52107a359c66b0e6d1f7e06eed5caef7845664ea32019a4a456",
+        "source_header": "哀江南赋并序\n作者：庾信\n\n\n\n\n\n\n\n姊妹计划: 百科·数据项",
+        "variants": []
+      },
+      "aliases": [
+        "哀江南赋·节选"
+      ],
+      "collective": false,
+      "note": "依固定版本整理原文，简体转换；组诗或节选按注明范围选取。草稿，未经人工终审。"
+    },
+    {
+      "author": "皮日休",
+      "dynasty": "唐",
+      "title": "天竺寺八月十五日夜桂子",
+      "kind": "poem",
+      "body": [
+        "玉颗珊珊下月轮，殿前拾得露华新。",
+        "至今不会天中事，应是嫦娥掷与人。"
+      ],
+      "source": {
+        "page": "全唐詩/卷615",
+        "revision": 2316941,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2316941",
+        "locator": "天竺寺八月十五日夜桂子；按所录篇首或段落选取",
+        "html_sha256": "c0e7925878056ee50e6af8300a5b07c4ee1091d6059402d32d2f13c5cf1e32e2",
+        "body_sha256": "494260ac24815c414f1bf953cf2ccf95a4d8bcfe36bb5bccc5936b03d0049f6a",
+        "source_header": "←\n\n卷六百十四\n\n全唐诗\n卷六百十五\n皮日休\n\n卷六百十六\n\n→\n\n\n\n钦定四库全书荟要卷一万八千二百六〈集部〉",
+        "variants": []
+      },
+      "aliases": [
+        "天竺寺八月十五日夜桂子"
+      ],
+      "collective": false,
+      "note": "依固定版本整理原文，简体转换；组诗或节选按注明范围选取。草稿，未经人工终审。"
+    },
+    {
+      "author": "陆龟蒙",
+      "dynasty": "唐",
+      "title": "和袭美春夕酒醒",
+      "kind": "poem",
+      "body": [
+        "几年无事傍江湖，醉倒黄公旧酒垆。",
+        "觉后不知明月上，满身花影倩人扶。"
+      ],
+      "source": {
+        "page": "全唐詩/卷628",
+        "revision": 2634059,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2634059",
+        "locator": "和襲美春夕酒醒；按所录篇首或段落选取",
+        "html_sha256": "9c89fa34f1def066f3a6923496a63ba08d9b210a12d8be8c3c165b9071f7d3bc",
+        "body_sha256": "a2e3df7b5116458257b6d21393baeedd3838682096514164843e427956eee799",
+        "source_header": "←\n\n卷六百二十七\n\n全唐诗\n卷六百二十八\n陆龟蒙\n\n卷六百二十九\n\n→\n\n\n\n钦定四库全书荟要卷一万八千三十三〈集部〉版本信息姊妹计划: 数据项",
+        "variants": []
+      },
+      "aliases": [
+        "和袭美春夕酒醒"
+      ],
+      "collective": false,
+      "note": "依固定版本整理原文，简体转换；组诗或节选按注明范围选取。草稿，未经人工终审。"
+    },
+    {
+      "author": "林逋",
+      "dynasty": "北宋",
+      "title": "山园小梅·众芳摇落独暄妍",
+      "kind": "poem",
+      "body": [
+        "众芳摇落独暄妍，占尽风情向小园。",
+        "疏影横斜水清浅，暗香浮动月黄昏。",
+        "霜禽欲下先偷眼，粉蝶如知合断魂。",
+        "幸有微吟可相狎，不须檀板共金尊。"
+      ],
+      "source": {
+        "page": "山園小梅_(林逋)",
+        "revision": 2562612,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2562612",
+        "locator": "原文；按所录篇首或段落选取",
+        "html_sha256": "f74e323c7228bbb0b060405ec8f3313cbe16cef9051355bc04b0298dc414c962",
+        "body_sha256": "e9456131af085ec54ce8e00d553094866e0fe6dd6919a2da5c18f841ef3b9286",
+        "source_header": "山园小梅·二首\n作者：林逋\n\n\n\n\n\n\n\n\n\n\n本作品收录于《广群芳谱/卷023》和《千家诗/卷四》以及《䂬溪诗话/卷06》\n\n姊妹计划: 数据项",
+        "variants": []
+      },
+      "aliases": [
+        "山园小梅·众芳摇落独暄妍"
+      ],
+      "collective": false,
+      "note": "依固定版本整理原文，简体转换；组诗或节选按注明范围选取。草稿，未经人工终审。"
+    },
+    {
+      "author": "赵翼",
+      "dynasty": "清",
+      "title": "论诗·李杜诗篇万口传",
+      "kind": "poem",
+      "body": [
+        "李杜诗篇万口传，至今已觉不新鲜。江山代有才人出，各领风骚数百年。"
+      ],
+      "source": {
+        "page": "論詩_(趙翼)",
+        "revision": 2609909,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2609909",
+        "locator": "原文；按所录篇首或段落选取",
+        "html_sha256": "3171c4aa56bfd54fd948aa3a0fa4a3461f200c1d4612fa3ab9612a6ad09e4dd0",
+        "body_sha256": "7460f931b923a6155b9c6a48c4e544c4ee63a58b031bb73ee23894b2c1c77ec5",
+        "source_header": "论诗\n作者：赵翼　清\n\n\n\n\n\n\n\n《论诗》有多首，此为其中五首姊妹计划: 数据项",
+        "variants": []
+      },
+      "aliases": [
+        "论诗·李杜诗篇万口传"
+      ],
+      "collective": false,
+      "note": "依固定版本整理原文，简体转换；组诗或节选按注明范围选取。草稿，未经人工终审。"
+    },
+    {
+      "author": "蒋士铨",
+      "dynasty": "清",
+      "title": "岁暮到家",
+      "kind": "poem",
+      "body": [
+        "爱子心无尽，归家喜及辰。寒衣针线密，家信墨痕新。见面怜清瘦，呼儿问苦辛。低回愧人子，不敢叹风尘。"
+      ],
+      "source": {
+        "page": "晚晴簃詩匯/卷八十八",
+        "revision": 2586091,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2586091",
+        "locator": "岁暮到家；按所录篇首或段落选取",
+        "html_sha256": "4ddb888d0d6e1eadaf42fc1a62b9dc771f9c210296333bd18c46d40caa9d11d5",
+        "body_sha256": "e3eac1fd72e09cf44ba9d4ba64553a5687f6254ac565cc25aeaf7df607f4e700",
+        "source_header": "←卷八十七\n\n晚晴簃诗汇　卷八十八\n\n卷八十九→；卷中作者小传：蒋士铨",
+        "variants": []
+      },
+      "aliases": [
+        "岁暮到家"
+      ],
+      "collective": false,
+      "note": "依固定版本整理原文，简体转换；组诗或节选按注明范围选取。草稿，未经人工终审。"
+    },
+    {
+      "author": "黄遵宪",
+      "dynasty": "晚清",
+      "title": "今别离·别肠转如轮",
+      "kind": "poem",
+      "body": [
+        "别肠转如轮，一刻既万周。眼见双轮驰，益增中心忧。古亦有山川，古亦有车舟，车舟载离别，行止犹自由。今日舟与车，并力生离愁。明知须臾景，不许稍绸缪，锺声一及时，顷刻不少留。虽有万钧舵，动如绕指柔；岂无打头风，亦不畏石尤。送者未及返，君在天尽头，望影倏不见，烟波杳悠悠。去矣一何速，归定留滞不？所愿君归时，快乘轻气球。"
+      ],
+      "source": {
+        "page": "今別離_(黃遵憲)",
+        "revision": 1750174,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1750174",
+        "locator": "原文；按所录篇首或段落选取",
+        "html_sha256": "16cce56b8428d5e013574269235448d49907707c90e1f5e5d836d5a68895cc9c",
+        "body_sha256": "cd47904b4f8f6819ada99430be17a2f8794e63dd0aa571835759e767bcc430a5",
+        "source_header": "今别离\n作者：黄遵宪\n1890年\n\n\n\n\n\n\n\n\n\n\n本作品收录于《人境庐诗草/卷06》\n\n姊妹计划: 数据项",
+        "variants": []
+      },
+      "aliases": [
+        "今别离·别肠转如轮"
+      ],
+      "collective": false,
+      "note": "依固定版本整理原文，简体转换；组诗或节选按注明范围选取。草稿，未经人工终审。"
+    },
+    {
+      "author": "黄宗羲",
+      "dynasty": "明末清初",
+      "title": "明夷待访录·原君",
+      "kind": "prose",
+      "body": [
+        "有生之初，人各自私也，人各自利也，天下有公利而莫或兴之，有公害而莫或除之。有人者出，不以一己之利为利，而使天下受其利，不以一己之害为害，而使天下释其害。此其人之勤劳必千万于天下之人，夫以千万倍之勤劳而己又不享其利，必非天下之人情所欲居也。故古之人君，量而不欲入者，许由、务光是也；入而又去之者，尧、舜是也；初不欲入而不得去者，禹是也。岂古之人有所异哉！好逸恶劳，亦犹夫人之情也。",
+        "后之为人君者不然，以为天下利害之权皆出于我，我以天下之利尽归于己，以天下之害尽归于人，亦无不可。使天下之人不敢自私，不敢自利，以我之大私为天下之大公。始而惭焉，久而安焉，视天下为莫大之产业，传之子孙，受享无穷，汉高帝所谓“某业所就，孰与仲多”者，其逐利之情不觉溢之于辞矣。此无他，古者以天下为主，君为客，凡君之所毕世而经营者，为天下也。今也以君为主，天下为客，凡天下之无地而得安宁者，为君也。是以其未得之也，屠毒天下之肝脑，离散天下之子女，以博我一人之产业，曾不惨然，曰“我固为子孙创业也”。其既得之也，敲剥天下之骨髓，离散天下之子女，以奉我一人之淫乐，视为当然，曰“此我产业之花息也”。然则为天下之大害者，君而已矣。向使无君，人各得自私也，人各得自利也。鸣呼，岂设君之道固如是乎！",
+        "古者天下之人爱戴其君，比之如父，拟之如天，诚不为过也。今也天下之人怨恶其君，视之如寇仇，名之为独夫，固其所也。而小儒规规焉以君臣之义无所逃于天地之间，至桀、纣之暴，犹谓汤、武不当诛之，而妄传伯夷、叔齐无稽之事，使兆人万姓崩溃之血肉，曾不异夫腐鼠。岂天地之大，于兆人万姓之中，独私其一人一姓乎！是故武王圣人也；孟子之言，圣人之言也。后世之君，欲以如父如天之空名禁人之窥伺者，皆不便于其言，至废孟子而不立，非导源于小儒乎！",
+        "虽然，使后之为君者，果能保此产业，传之无穷，亦无怪乎其私之也。既以产业视之，人之欲得产业，谁不如我？摄缄縢，固扃𫔎，一人之智力不能胜天下欲得之者之众，远者数世，近者及身，其血肉之崩溃在其子孙矣。昔人愿世世无生帝王家，而毅宗之语公主，亦曰：“若何为生我家！”痛哉斯言！回思创业时，其欲得天下之心，有不废然摧沮者乎！是故明乎为君之职分，则唐、虞之世，人人能让，许由、务光非绝尘也；不明乎为君之职分，则市井之间，人人可欲，许由、务光所以旷后世而不闻也。然君之职分难明，以俄顷淫乐不易无穷之悲，虽愚者亦明之矣。"
+      ],
+      "source": {
+        "page": "明夷待訪錄",
+        "revision": 2583858,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2583858",
+        "locator": "明夷待访录·原君",
+        "html_sha256": "3bc1bda780563b02221144522781a64c4c3bc2ea5cb151bf69ba7be9858b4023",
+        "body_sha256": "782c5174588507fcd01a2180e373f2459e49d07069b38a3b214e153e75d32113",
+        "source_header": "明夷待访录\n作者：黄宗羲　清\n\n\n\n\n\n\n\n“明夷”出自《周易》卦名：“箕子之明夷”，据《周易正义》云：“日入地中，明夷之象施之于人事，暗主在上，明臣在下，不敢显其明志，亦明夷之义也”。本书始作于顺治十八年（1661），完稿于康熙元年（1662），因批判昏君专制，阐扬民主启蒙思想，在乾隆年间，曾被列为禁书。姊妹计划: 百科·图册分类·数据项\n\n\n题辞\n　　余尝疑孟子一治一乱之言，何三代而下之有乱无治也？乃观胡翰所谓十二运者，起周敬王甲子以至于今，皆在一乱之运，向后二十年交入“大壮”，始得一治，则三代之盛犹未绝望也。前年壬寅夏，条具为治大法，未卒数章，遇火而止。今年自蓝水返于故居，整理残帙，此卷犹未失落于担头舱底，儿子某某请完之。冬十月，雨窗削笔，喟然而叹曰：昔王冕仿《周礼》，著书一卷，自谓“吾未即死，持此以遇明主，伊、吕事业不难致也”，终不得少试以死。冕之书未得见，其可致治与否，固未可知。",
+        "variants": []
+      },
+      "aliases": [
+        "明夷待访录·原君"
+      ],
+      "collective": false,
+      "note": "依固定版本整理，简体转换；选段范围以篇首及段落为准。草稿，未经人工终审。"
+    },
+    {
+      "author": "刘熙载",
+      "dynasty": "清",
+      "title": "艺概·词概（节选）",
+      "kind": "prose",
+      "body": [
+        "乐歌，古以诗，近代以词。如〈关雎〉、〈鹿鸣〉，皆声出于言也。词则言出于声矣，故词，声学也。",
+        "《说文解字》词曰：〔意内而言外也。〕徐锴〈通论〉曰：〔音内而言外，在音之内，在言之外也。〕故知词也者，言有尽而音意无穷也。",
+        "词有创调、倚声，本诸倡和。倡和莫先于虞廷，观乃歌曰以下三句调，即乃赓载歌及又歌之调所出也。风雅篇必数章，后章亦多用前调，其或前后小异者，殆犹词同调之又一体耳。"
+      ],
+      "source": {
+        "page": "詞概",
+        "revision": 1560518,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1560518",
+        "locator": "艺概·词概（节选）",
+        "html_sha256": "065f546cbcdaec9da357dfb1963a1c108c4e1ea117d5a3fe8dd5b56981675b5c",
+        "body_sha256": "58d5d1a3f486999b30c786587e495bd1feecd3107a721ea76d3877962d5e6b54",
+        "source_header": "词概\n作者：刘熙载　清\n\n\n\n\n\n\n\n姊妹计划: 数据项\n\n\n\n■乐歌，古以诗，近代以词。如〈关雎〉、〈鹿鸣〉，皆声出于言也。词则言出于声\n矣，故词，声学也。\n■《说文解字》词曰：〔意内而言外也。〕徐锴〈通论〉曰：〔音内而言外，在音之\n内，在言之外也。〕故知词也者，言有尽而音意无穷也。\n■词有创调、倚声，本诸倡和。倡和莫先于虞廷，观乃歌曰以下三句调，即乃赓载歌\n及又歌之调所出也。风雅篇必数章，后章亦多用前调，其或前后小异者，殆犹词同调\n之又一体耳。\n■词导源于古诗，故亦兼具六义。六义之取，各有所当，不得以一时一境尽之。\n■乐中正为雅，多哇为郑。词乐章也，雅郑不辨，更何论焉。\n■梁武帝〈江南弄〉、陶宏景〈寒夜怨〉、陆琼〈饮酒乐〉、徐孝穆〈长相思〉，皆\n具词体，而堂庑未大。至太白〈菩萨蛮〉之繁情促节，〈忆秦娥〉之长吟远慕，遂使\n前此诸家，悉归环内。\n■太白〈菩萨蛮〉、〈忆秦娥〉两阕，足抵少陵〈",
+        "variants": []
+      },
+      "aliases": [
+        "艺概·词概（节选）"
+      ],
+      "collective": false,
+      "note": "依固定版本整理，简体转换；选段范围以篇首及段落为准。草稿，未经人工终审。"
+    },
+    {
+      "author": "汪元量",
+      "dynasty": "宋末元初",
+      "title": "湖州歌·北望燕云不尽头",
+      "kind": "poem",
+      "body": [
+        "北望燕云不尽头大江东去水悠悠夕阳一片寒鸦外目断东西四百州"
+      ],
+      "source": {
+        "page": "水雲集_(四庫全書本)",
+        "revision": 742317,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=742317",
+        "locator": "湖州歌·北望燕云不尽头",
+        "html_sha256": "6a4751f771766d7ac6c28f9a41c7db032c9bbc63a2087438a3c605f68b72a3ac",
+        "body_sha256": "53bb58c4f32be597be6f80811ece7289a563fc00a44eb20c90bb3abd55975a52",
+        "source_header": "水云集\n\n\n\n\n\n　　钦定四库全书\n\n　　水云集\n\n　　宋　汪元量　撰\n\n　　湖州歌九十八首\n\n　　丙子正月十有三挝鞞伐鼓下江南皋亭山上〈吴本下〉青烟起宰执相看似醉酣\n\n　　万马如云在外间玉阶仙仗罢趋班三宫北面议方定遣使皋亭慰伯颜\n\n　　殿上群臣嘿不言巴延丞相趣降笺三宫共在珠帘下万骑虬须绕殿前\n\n　　谢了天恩出内门驾前喝道上将军白旄黄钺分行立一点猩红似㓜君\n\n　　一匊吴山在眼中楼台累累〈吴本叠叠〉间青红锦颿后夜烟江上手抱琵琶忆故宫\n\n　　北望燕云不尽头大江东去水悠悠夕阳一片寒鸦外目断东西四百州\n\n　　十数年来国事乖大臣无计逐时挨三宫今日燕山去春草萋萋上玉阶\n\n　　锦颿高揭绣帘开鼍鼓声悲凤管哀月子纎纎云里见吴江不尽暮潮来\n\n　　一出宫门上画船红红白白艳神仙山长水远愁无那又见江南月上\n\n　　太湖风起〈吴本卷〉浪头高锦舵揺揺坐不牢靠著篷𥦗垂两目船头船尾烂弓刀\n\n　　昨夜三更泪湿腮伍胥何事梦中来三",
+        "variants": []
+      },
+      "aliases": [
+        "湖州歌·北望燕云不尽头"
+      ],
+      "collective": false,
+      "note": "依固定版本整理，简体转换；选段范围以篇首及段落为准。草稿，未经人工终审。"
+    },
+    {
+      "author": "高启",
+      "dynasty": "明",
+      "title": "梅花·琼姿只合在瑶台",
+      "kind": "poem",
+      "body": [
+        "琼姿只合在瑶台谁向江南处处栽雪满山中高士卧月明林下美人来寒依疏影萧萧竹春掩残香漠漠苔自去何郎无好咏东风愁寂几回开"
+      ],
+      "source": {
+        "page": "大全集_(髙啓,_四庫全書本)/全覽",
+        "revision": 699262,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=699262",
+        "locator": "梅花·琼姿只合在瑶台",
+        "html_sha256": "e44c62aaf9bd4813874f95b38a8d400351487478e19549f2b39277e7c8628258",
+        "body_sha256": "b0d86dc925f4093449d29258836e11ddeb870660af635d2489ebe199ec26081a",
+        "source_header": "大全集 (高启)　全览\n\n\n\n\n\n横排·直排\n﻿\n　　钦定四库全书　　　　　集部六\n\n　　大全集　　　　　　　　别集类五〈明〉\n\n　　提要\n\n　　〈臣〉等谨案大全集十八卷明高启撰启字季迪长洲人元末避张士诚之乱隐居松江之青丘自号青丘子洪武初召修元史授翰林院国史编修官至户部侍郎后坐撰魏观上梁文被诛年仅三十九所著有吹台集江馆集凤台集娄江吟稿姑苏杂咏凡二千馀首自选定为缶鸣集十二卷凡九百馀首启没无子其侄立于永乐元年镂板行之至景泰初徐庸掇拾遗佚合为一编题曰大全集刘昌为之序即此本也启天才高逸实据明一代诗人之上其于诗拟汉魏似汉魏拟六朝似六朝拟唐似唐拟宋似宋凡古人之所长无不兼之振元末纎秾缛丽之习而返之于古启实为有力然行世太早殒折太速未能镕铸变化自为一家故备有古人之格而反不能名启为何格此则天实限之非启过也特其摹仿古调之中自有精神意象存乎其间譬之褚临稧帖究非硬黄双钩者比故终不与北地信阳太仓历下同为后人诟病焉乾隆",
+        "variants": []
+      },
+      "aliases": [
+        "梅花·琼姿只合在瑶台"
+      ],
+      "collective": false,
+      "note": "依固定版本整理，简体转换；选段范围以篇首及段落为准。草稿，未经人工终审。"
+    }
+  ]
+}

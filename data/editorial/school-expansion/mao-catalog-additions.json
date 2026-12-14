@@ -1,0 +1,20 @@
+{
+  "title": "毛泽东诗词全编鉴赏（增订本）",
+  "edition": "人民文学出版社，2017年，ISBN 9787020129737",
+  "source_url": "https://www.dedao.cn/ebook/detail?id=DLnMGAEG7gKLyYmkAbPaEXxD8BM4J0LP4K0ROrpdZn19VNzv2o5e6lqjQQ1poxqy",
+  "corroborating_url": "https://theory.people.com.cn/n1/2025/1215/c415239-40624246.html",
+  "scope_note": "按出版方提供的电子书目录，补入相对1996年版增加的附录11首；与原67首合计78首。四首同题《读报》按附录原始顺序分别保留，不因题名相同而合并；括号内附录序号为本库定位标识，不是原作题名。这里只存目录，不存原文、译注或赏析。联语、题词、残句以及存疑署名不冒充此版收录范围。",
+  "entries": [
+    {"ordinal": 68, "title": "四言诗·祭母文", "source_title": "四言诗 祭母文"},
+    {"ordinal": 69, "title": "归国谣·今宵月", "source_title": "归国谣 今宵月"},
+    {"ordinal": 70, "title": "四言诗·祭黄陵文", "source_title": "四言诗 祭黄陵文"},
+    {"ordinal": 71, "title": "七律·重庆谈判", "source_title": "七律 重庆谈判"},
+    {"ordinal": 72, "title": "七绝·仿陆游诗", "source_title": "七绝 仿陆游诗"},
+    {"ordinal": 73, "title": "七律·读报（附录第6首）", "source_title": "七律 读报"},
+    {"ordinal": 74, "title": "七律·读报（附录第7首）", "source_title": "七律 读报"},
+    {"ordinal": 75, "title": "七律·读报（附录第8首）", "source_title": "七律 读报"},
+    {"ordinal": 76, "title": "七律·改鲁迅诗", "source_title": "七律 改鲁迅诗"},
+    {"ordinal": 77, "title": "七律·读报（附录第10首）", "source_title": "七律 读报"},
+    {"ordinal": 78, "title": "七律·读《封建论》呈郭老", "source_title": "七律 读《封建论》呈郭老"}
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "work_id": "SCH-25e991d58c00f81b12a7",
+  "version_id": "SCH-25e991d58c00f81b12a7:v1",
+  "title": "清明夜",
+  "canonical_body_sha256": "e0f8b818203b1826935c0eb6d4a1747b639415802c359efeb652455a4ce02449",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "285c780dc524dfd6b2243389714d87e8c4d502615cc988d16ba06258b3691cba",
+    "generated_at": "2026-10-25T08:33:18.142845+00:00",
+    "raw_result_sha256": "ce89cc5f9222a5a227784ca7b1cb7909e6e0e9728a16c3bd61bbac928b259ce4",
+    "original_sources": [
+      {
+        "title": "清明夜·原文底本",
+        "url": "https://haitang.app/works/11239",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "清明的夜晚，微风宜人，月色朦胧，刺史宅院里是青碧的台阶、朱红的轩廊。",
+    "我独自沿着曲折的走廊徘徊，走走又停停，远远听着弦乐和管乐的声音，在夜色中静静赏花。"
+  ],
+  "annotations": [
+    {
+      "term": "胧月",
+      "content": "朦胧的月色。"
+    },
+    {
+      "term": "碧砌",
+      "content": "青碧色的台阶；砌，台阶。"
+    },
+    {
+      "term": "刺史",
+      "content": "古代地方长官的官名。"
+    },
+    {
+      "term": "行复歇",
+      "content": "走了一阵又停下来。"
+    },
+    {
+      "term": "弦管",
+      "content": "弦乐器和管乐器，这里指演奏的音乐。"
+    },
+    {
+      "term": "暗看花",
+      "content": "在夜色中赏花。"
+    }
+  ],
+  "background": "这首七言绝句写清明夜晚在刺史宅院中的活动。正文呈现微风、朦胧月色、彩饰廊阶与远处乐声，关注的是夜游时的个人感受。作品没有交代具体作年、所在州郡及夜游缘由，不宜据此补定。",
+  "appreciation": "首句以“好风”“胧月”点出清明夜的柔和气息，次句用“碧”“红”勾勒宅院的色彩。后两句却把视线收向“独”行的人：“行复歇”让步履舒缓，也留下若有所思的余味。“遥听”拉开乐声与人的距离，“暗看”又使花色隐入夜幕。诗中有音乐而不喧闹，有春花而不浓艳，明丽环境与独处姿态相映，形成清静中略含孤意的情境。"
+}

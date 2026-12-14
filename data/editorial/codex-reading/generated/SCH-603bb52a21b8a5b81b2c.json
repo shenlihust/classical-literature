@@ -1,0 +1,52 @@
+{
+  "work_id": "SCH-603bb52a21b8a5b81b2c",
+  "version_id": "SCH-603bb52a21b8a5b81b2c:v1",
+  "title": "江南逢李龟年",
+  "canonical_body_sha256": "d0305b3cb295fdd53a347e2e349b5c1035fddc0e5d75e77eb2990203a2d05865",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "aa8983cc41a66e8bab390e3b5239c707f357aac95a9ec493a5b855425bd4b503",
+    "generated_at": "2026-10-25T08:45:20.181688+00:00",
+    "raw_result_sha256": "1158b3a2c28642e46e4801f50c73833f9e56351418837d83e0c1de762de2bdc4",
+    "batch_run": "batch-00007-aa8983cc41a6-j7llc_ay",
+    "original_sources": [
+      {
+        "title": "江南逢李龟年·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "从前在岐王宅里常常见到你，在崔九的厅堂前也多次听过你的演唱。",
+    "如今正是江南风景美好的时候，在这落花的时节，我又与你相逢。"
+  ],
+  "annotations": [
+    {
+      "term": "岐王",
+      "content": "唐代宗室李范，诗中提到其宅第作为旧日听歌相见之处。"
+    },
+    {
+      "term": "寻常",
+      "content": "经常，平常。"
+    },
+    {
+      "term": "崔九",
+      "content": "指崔涤，“九”是排行，诗中以其堂前点出昔日听歌的场所。"
+    },
+    {
+      "term": "君",
+      "content": "对李龟年的尊称。"
+    }
+  ],
+  "background": "这首七言绝句写杜甫在江南重遇李龟年。前两句回忆昔日在贵族宅第听歌相见，后两句转入眼前的江南春景。题目和正文能够确定重逢的对象与场景，但未交代具体作年、城市及此次相逢的经过。",
+  "appreciation": "诗用“寻常见”“几度闻”写旧交往的频繁，又借岐王宅、崔九堂唤起昔日的生活气象。后两句突然转到江南，“又逢君”将漫长间隔压在一个“又”字中。“好风景”本应令人欣喜，“落花时节”却带来春光将尽的意味，使重逢同时染上迟暮与盛衰之感。全诗没有直说彼此遭际，只把旧日场所与今日景物并置，让未说出的感慨留在相逢之间。"
+}

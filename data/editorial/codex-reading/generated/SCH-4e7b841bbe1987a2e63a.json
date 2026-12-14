@@ -1,0 +1,56 @@
+{
+  "work_id": "SCH-4e7b841bbe1987a2e63a",
+  "version_id": "SCH-4e7b841bbe1987a2e63a:v1",
+  "title": "邯郸冬至夜思家",
+  "canonical_body_sha256": "010993ef42e6a75615597bbfe3c2a9363b482a4a8c299dc87f0be24c582d4dcb",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "b34452bc7723bfeb504d0246b42128d5d0202718921b4f59e6442a36c4476e8e",
+    "generated_at": "2026-10-25T08:37:37.888351+00:00",
+    "raw_result_sha256": "ace99826b4bcb964a09aa941b56a860b447156bc72aae073fb873c63e4d75914",
+    "batch_run": "batch-00004-b34452bc7723-i43u3x1r",
+    "original_sources": [
+      {
+        "title": "邯郸冬至夜思家·原文底本",
+        "url": "https://haitang.app/works/11508",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "我住在邯郸的驿馆里，恰逢冬至；在灯前抱着双膝坐着，只有自己的影子陪伴着我。",
+    "我想，家里的人一定也坐到深夜，想必还在谈论我这个远行在外的人。"
+  ],
+  "annotations": [
+    {
+      "term": "驿",
+      "content": "驿站，古代供传递公文及往来人员途中住宿的地方。"
+    },
+    {
+      "term": "冬至",
+      "content": "二十四节气之一，古人重视的节日，此时的团聚期待更易触动乡思。"
+    },
+    {
+      "term": "抱膝",
+      "content": "用双臂抱着膝盖坐着，写独坐时的姿态。"
+    },
+    {
+      "term": "想得",
+      "content": "料想，想来。"
+    },
+    {
+      "term": "远行人",
+      "content": "离家远行的人，这里是诗人从家人的角度称自己。"
+    }
+  ],
+  "background": "白居易此诗以邯郸驿馆为明确场景，写旅人在冬至夜的思家之情。七言绝句先呈现灯前独坐，再转入对家人夜谈的想象，节日与旅宿共同构成情绪背景。正文没有交代此次远行的目的和路线，也不足以确定具体写作年份。",
+  "appreciation": "“逢冬至”把普通旅夜变成更易思亲的节日之夜。“抱膝”收紧身体姿态，“影伴身”又把陪伴缩减到自身投影，寂寞无需直说便已显现。后两句不继续诉说自己想家，而设想家人坐到夜深，谈起远行的自己。这一转折将单向思念写成两地相牵，使独坐者在想象中进入家庭夜话。全诗语言平易，情感却因视角的转移而更含蓄深长。"
+}

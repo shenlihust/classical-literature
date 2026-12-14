@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-170967ed51262b1e412e",
+  "version_id": "REF-170967ed51262b1e412e:v1",
+  "title": "醉落魄·雪晴风作",
+  "canonical_body_sha256": "585cbbe86a06fee87872fcd5426a2c81f976bec54834275a1c6712259f965a51",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "f3c7caa0f779ec055ee9743cb9512de55f5ae67cb619ee5dd5b0afdffa1d826b",
+    "generated_at": "2026-10-25T09:43:43.048941+00:00",
+    "raw_result_sha256": "2bf03a5edd552ec040944fee8a4838958211b68c6c662e3732f4a5e8b85c53a2",
+    "batch_run": "batch-00051-f3c7caa0f779-kf4g_tfm",
+    "original_sources": [
+      {
+        "title": "醉落魄·雪晴风作·原文底本",
+        "url": "https://haitang.app/works/481451",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "雪后天晴，风又刮了起来。松树梢上的积雪片片飘落，像轻盈的白鸥。高楼仿佛耸在半空，珠帘被卷了起来。一支笛子吹奏着《梅花落》，声音像要把冻结的云幕都吹裂。",
+    "去年在漓山脚下小规模出猎，弓刀都被打湿了，我还横执长矛，兴致不减。今年却反而害怕貂皮衣裳太单薄。寒冷和去年相似，人却比去年更能感到它的逼迫了。"
+  ],
+  "annotations": [
+    {
+      "term": "轻鸥",
+      "content": "轻盈的白鸥，这里比喻被风吹落的片片松雪。"
+    },
+    {
+      "term": "褰珠箔",
+      "content": "卷起珠帘。“褰”是揭起、撩起。"
+    },
+    {
+      "term": "梅花",
+      "content": "这里指笛曲《梅花落》。"
+    },
+    {
+      "term": "横槊",
+      "content": "横执长矛，表现出猎时的豪健姿态。"
+    },
+    {
+      "term": "翻",
+      "content": "反而，与去年不畏风寒的表现相对。"
+    },
+    {
+      "term": "觉",
+      "content": "感到、觉察；这里指对寒冷的感受更深。"
+    }
+  ],
+  "background": "这首词写雪晴起风时的高楼所见所闻，并回忆去年漓山脚下出猎的情景。上下片以同样的寒冷天气作对照，呈现词人身体感受与心境的变化。漓山是回忆中的出猎地点，具体作年、眼前所在及变化缘由，材料未作交代。",
+  "appreciation": "上片的雪景并不静止：“轻鸥落”把松雪写得轻灵，“吹裂”又把笛声写得锐利有力，柔美与严寒相互映衬。下片忽然追忆去年出猎，以“湿遍犹横槊”写不避风寒的豪气；接着“今年翻怕”急转，将同一个人的两种状态直接对照。结尾不说寒冷更甚，只说“寒似去年”，把变化落在人自身。这样，眼前风雪便成为感受年华与精力消退的尺度，情绪也由清峭转为低回。"
+}

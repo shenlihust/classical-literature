@@ -1,0 +1,64 @@
+{
+  "work_id": "REF-11230074691c8d2ccc55",
+  "version_id": "REF-11230074691c8d2ccc55:v1",
+  "title": "舟过安仁五首",
+  "canonical_body_sha256": "a333d415cb923dce92badc7a6a7ff8b49d380d94a0349f667d6dda26315179dd",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "2313359f18ee99e1ce5a3d9120ca5daa6da555854d85cdf27fc0d34dc75a6da3",
+    "generated_at": "2026-10-25T09:41:10.296787+00:00",
+    "raw_result_sha256": "2230944e37f40ed6f084565e3ccb5cb06570fd65b70a779332fa4a2dc15c9056",
+    "batch_run": "batch-00047-2313359f18ee-de8vbbqb",
+    "original_sources": [
+      {
+        "title": "舟过安仁五首·原文底本",
+        "url": "https://haitang.app/works/572825",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "刚才还听见雨点敲打油纸窗的声音，转眼间，长满花草的小洲上已经阳光明亮。",
+    "还用不着把手覆下再翻过来的那一点工夫，春云的变化实在厉害，竟没有一刻能够十足作准。"
+  ],
+  "annotations": [
+    {
+      "term": "恰则",
+      "content": "刚刚、方才。"
+    },
+    {
+      "term": "油窗",
+      "content": "用涂油纸蒙成的窗，这里指船上的窗。"
+    },
+    {
+      "term": "花屿",
+      "content": "开着花的小洲。"
+    },
+    {
+      "term": "日华",
+      "content": "太阳的光辉。"
+    },
+    {
+      "term": "覆手仍翻手",
+      "content": "把手掌覆下再翻过来，形容极短的时间。"
+    },
+    {
+      "term": "可杀",
+      "content": "宋人常用的口语，表示程度很深，这里有“实在厉害”的感叹意味。"
+    },
+    {
+      "term": "没十成",
+      "content": "没有十足的准头，指春云阴晴变化无定。"
+    }
+  ],
+  "background": "题目标示这是舟行经过安仁时的组诗，所给正文只有其中一首四句诗。诗从船窗所闻的雨声写到洲渚骤明，记录行舟中察觉的春日天气变化。具体作年、安仁的确切地望及本首在五首中的次序，不能仅凭所给材料确定。",
+  "appreciation": "前两句把听觉与视觉接续起来：“油窗雨点声”使人先处在船舱内听雨，“花屿日华明”则把视线骤然推向明亮的洲渚。“恰则”与“霎时”紧紧相扣，让阴晴转换快得几乎来不及反应。后两句不再铺写景色，而以翻覆手掌作时间尺度，偏说连这点工夫也不需要。结尾“没十成”带着随口埋怨的诙谐，把春云写得像个没有准信的人，表现出舟行观景时敏锐而轻快的兴味。"
+}

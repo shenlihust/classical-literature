@@ -1,0 +1,57 @@
+{
+  "work_id": "SCH-ef6f6f3517df474e2ec3",
+  "version_id": "SCH-ef6f6f3517df474e2ec3:v1",
+  "title": "金陵酒肆留别",
+  "canonical_body_sha256": "070b444d6f2008c788b09325ed39cf25176bf73043cc7966df59b1aefba228ca",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "4b39dd93dce38686307d37cf962391530d34c71d7ad210717880f7b77baa3525",
+    "generated_at": "2026-10-25T09:14:14.483361+00:00",
+    "raw_result_sha256": "78ab2c6e78d1cbbffbf9982fa569274b687263c72aec61b9e3c658386752a780",
+    "batch_run": "batch-00029-4b39dd93dce3-926p2ejz",
+    "original_sources": [
+      {
+        "title": "金陵酒肆留别·原文底本",
+        "url": "https://haitang.app/works/10501",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "春风吹动柳絮，酒店里弥漫着酒香；吴地的女子滤出新酒，招呼客人来品尝。",
+    "金陵的年轻朋友们前来送行，要走的我和留下的人都尽情举杯，把杯中的酒喝干。",
+    "请你们试着问一问那向东流去的江水：这离别的情意同它相比，究竟谁短谁长？"
+  ],
+  "annotations": [
+    {
+      "term": "柳花",
+      "content": "柳絮，点明春日景象。"
+    },
+    {
+      "term": "吴姬",
+      "content": "吴地的女子，这里指酒店中招呼客人的女子。"
+    },
+    {
+      "term": "压酒",
+      "content": "压滤酒糟，取出酒液。"
+    },
+    {
+      "term": "子弟",
+      "content": "这里指金陵当地前来送别的年轻朋友。"
+    },
+    {
+      "term": "觞",
+      "content": "酒杯；“尽觞”指喝干杯中酒。"
+    }
+  ],
+  "background": "题目表明这是李白在金陵酒肆与友人告别时所作的留别诗。正文把送行安排在柳絮飘飞、酒香满店的春日场景中，写当地年轻朋友相送共饮，最后以东流水寄托离情。具体离开金陵的年月、目的地及送行者姓名，材料没有说明。",
+  "appreciation": "首句把柳絮的轻盈与酒香的弥漫写在一起，送别先有明快温暖的底色。“吴姬压酒”增添人物动作，使酒肆充满生活气息。中间由店中景转向朋友相送，“各尽觞”将临别难舍落实为共同举杯。结尾忽然向东流水发问，不直说愁深，却让无形的“别意”同绵延的江流比较长短。全诗从热闹的共饮转入悠远的想象，感伤含在豪爽之中。"
+}

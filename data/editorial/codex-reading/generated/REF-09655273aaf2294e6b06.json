@@ -1,0 +1,62 @@
+{
+  "work_id": "REF-09655273aaf2294e6b06",
+  "version_id": "REF-09655273aaf2294e6b06:v1",
+  "title": "清明即事",
+  "canonical_body_sha256": "1c9112129c6085ca4f541488d69670287f50442c041cd5e7664a9154021d7d29",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "5890b318a006251af2818273173f952fcdcc357333244beaae70ec120037697c",
+    "generated_at": "2026-10-25T09:26:39.083530+00:00",
+    "raw_result_sha256": "e0ade314a08cf48fa045a9c3a6c729f3f27ebdc52902c0a836e798c6405fb108",
+    "batch_run": "batch-00039-5890b318a006-6h0uzwz7",
+    "original_sources": [
+      {
+        "title": "清明即事·原文底本",
+        "url": "https://haitang.app/works/92251",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "京城十分看重清明节，人心却自然生出忧愁与思念。",
+    "大路上车声汇聚，东城的柳树一片青翠。",
+    "花朵飘落，春草一齐生长，黄莺飞翔，蝴蝶成双嬉戏。",
+    "我独坐空堂，思念着远方的人，斟一杯茶，姑且代替饮酒求醉。"
+  ],
+  "annotations": [
+    {
+      "term": "帝里",
+      "content": "帝王所在的都城。"
+    },
+    {
+      "term": "重",
+      "content": "看重、重视。"
+    },
+    {
+      "term": "上路",
+      "content": "大路、主要道路。"
+    },
+    {
+      "term": "合",
+      "content": "汇合、聚集，写车辆往来时声音交织。"
+    },
+    {
+      "term": "相忆",
+      "content": "怀念、思念，此处未明说所思之人。"
+    },
+    {
+      "term": "酌茗",
+      "content": "斟茶饮用。"
+    }
+  ],
+  "background": "诗以清明节京城见闻为题材，写道路车声、东城柳色和花草莺蝶，末尾转到空堂独坐饮茶。节日出游的热闹与个人思念并置，是正文可见的基本情境。诗未说明怀念对象，也未交代确切作年，不能补定为某次具体离别而作。",
+  "appreciation": "首联把“帝里重清明”与“人心自愁思”并置，开篇便让节日气氛与内心感受形成距离。中间两联连续写车声、柳色、落花、春草及莺蝶，声音与色彩俱足，“双戏”尤其突出春日生命的相伴之乐。直到结尾“空堂”出现，外界的繁盛才映出独坐者的寂寞。“酌茗聊代醉”中的“聊”字显得克制，饮茶只能暂且安顿思绪，未能消除怀念，因此全诗热闹的景物最终都汇向清淡而绵长的愁情。"
+}

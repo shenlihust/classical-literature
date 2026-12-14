@@ -1,0 +1,60 @@
+{
+  "work_id": "SCH-71bf4bce8df7676d4df1",
+  "version_id": "SCH-71bf4bce8df7676d4df1:v1",
+  "title": "渔歌子·西塞山前白鹭飞",
+  "canonical_body_sha256": "6f911d4c3b0606dada09856f270a303e5440c245700248756e90d5f51deb851c",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "7961b007ce938f6ca0e45f317d80241873c5cfedc516d859a62a9fbdde9fdc62",
+    "generated_at": "2026-10-25T08:47:14.701525+00:00",
+    "raw_result_sha256": "8d17bba8fd0471f138dec329bac406cdfa1f4cf13be4f41cfcd503414ba055ed",
+    "batch_run": "batch-00009-7961b007ce93-_49mx_ns",
+    "original_sources": [
+      {
+        "title": "渔歌子·西塞山前白鹭飞·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "西塞山前，白鹭展翅飞翔；桃花盛开，江水流淌，水中的鳜鱼正肥。",
+    "戴着青色的竹叶斗笠，披着绿色的蓑衣，在斜斜的风、细细的雨中垂钓，用不着回去。"
+  ],
+  "annotations": [
+    {
+      "term": "白鹭",
+      "content": "一种羽毛洁白、常在水边活动的鸟。"
+    },
+    {
+      "term": "桃花流水",
+      "content": "桃花盛开时节的流水，点明春日水乡景象。"
+    },
+    {
+      "term": "鳜鱼",
+      "content": "一种淡水鱼，身体侧扁，肉质鲜美。"
+    },
+    {
+      "term": "箬笠",
+      "content": "用箬竹叶编成的斗笠，用于遮雨。"
+    },
+    {
+      "term": "蓑衣",
+      "content": "用草或棕等材料制成的防雨衣具。"
+    },
+    {
+      "term": "不须",
+      "content": "不必，用不着。"
+    }
+  ],
+  "background": "张志和这首《渔歌子》以春日水乡的渔人生活为内容，描绘白鹭、桃花流水与风雨中垂钓的身影。词中没有繁重劳作的叙述，而着重表现亲近自然的自在心境。仅凭所给题目和正文，不能确定具体作年与写作缘起。",
+  "appreciation": "词从“白鹭飞”起笔，以飞翔的动势打开水乡空间；“桃花流水鳜鱼肥”又把花色、水流和鱼情汇在一处，使春意既可观赏，又贴近渔家生活。后半转写渔人，青笠、绿衣与前面的白鹭、桃花构成鲜明而协调的色彩。“斜风细雨”本可催人归去，结尾却说“不须归”，把天气写成可以安然相处的环境，流露出留连自然、悠然自得的情趣。"
+}

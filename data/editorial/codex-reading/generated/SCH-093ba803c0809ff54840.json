@@ -1,0 +1,65 @@
+{
+  "work_id": "SCH-093ba803c0809ff54840",
+  "version_id": "SCH-093ba803c0809ff54840:v1",
+  "title": "钗头凤·红酥手",
+  "canonical_body_sha256": "ef6a140279a7cb99722918b0cafea35360acf36f508a972a93e546b63dc0f3af",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "d2090ac3eabe0fd37feb9f4af9a54e382da7919ed46e229233d1bbe298b486de",
+    "generated_at": "2026-10-25T08:11:28.074520+00:00",
+    "raw_result_sha256": "6aaf252ced2550a826cfae2b861d0ed53192022ecfca0fd6e752104762325071",
+    "original_sources": [
+      {
+        "title": "钗头凤·红酥手·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "红润柔嫩的双手捧着黄封美酒，满城都是春色，宫墙边的柳树也绿了。",
+    "东风如此无情，美好的欢情这样短暂。",
+    "满怀都是愁绪，几年来一直过着离散孤独的日子。",
+    "错了，错了，错了！",
+    "春天仍和从前一样，人却徒然消瘦，带着胭脂的泪水浸透了薄绢手帕。",
+    "桃花飘落，池塘楼阁显得空寂冷清。",
+    "从前坚定的誓言虽然还在，传情的书信却难以寄送。",
+    "罢了，罢了，罢了！"
+  ],
+  "annotations": [
+    {
+      "term": "红酥手",
+      "content": "形容女子红润、柔嫩的手。"
+    },
+    {
+      "term": "黄縢酒",
+      "content": "用黄色封缄封口的酒，这里指美酒。"
+    },
+    {
+      "term": "离索",
+      "content": "离散而孤独的生活状态。"
+    },
+    {
+      "term": "红浥",
+      "content": "泪水带着胭脂的红色，将手帕浸湿；浥，沾湿。"
+    },
+    {
+      "term": "鲛绡",
+      "content": "传说鲛人所织的薄绢，这里指精细的绢帕。"
+    },
+    {
+      "term": "锦书",
+      "content": "传递情意的书信。"
+    }
+  ],
+  "background": "这首词以春日相见的场景为中心，将持酒、柳色与离别后的愁苦并置，写旧情仍在而团聚难成的痛楚。上下片都用三个相同的字收束，适合表现欲言又止的情绪。仅据所给正文，不能确定相见的具体时间、地点及人物身份。",
+  "appreciation": "开篇以“红酥手”“黄縢酒”写鲜明温润的近景，再推向满城春色，暂时呈现相逢的美好。“东风恶”陡然转折，把外界阻力凝成带有敌意的春风，继而落到数年的离索。“春如旧，人空瘦”以景物依旧反衬人事变化，泪帕、落花与闲阁使悲伤逐层加深。末尾山盟与锦书形成情意和现实的冲突；“错”是痛切追悔，“莫”则是无可奈何的自我压抑。"
+}

@@ -1,0 +1,59 @@
+{
+  "work_id": "SCH-25b972692707c0fac7f2",
+  "version_id": "SCH-25b972692707c0fac7f2:v1",
+  "title": "凉州词二首·其一",
+  "canonical_body_sha256": "7789a8396409be62da2002369cca28ae227d667785b0e9e2beadf44a7b1e8ee4",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "c4fd026e646e6b89ccd8f8e263ba145f4a300a2db58a4ca215c1f43874ee6033",
+    "generated_at": "2026-10-25T08:27:13.147154+00:00",
+    "raw_result_sha256": "65f89ca2797c69649835bb933efbee1ed53aa4e2de55336dc7f04b8c461b4467",
+    "original_sources": [
+      {
+        "title": "凉州词二首·其一·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "远望黄河，仿佛一路延伸到白云之间；万丈高山之中，孤零零地坐落着一座城。",
+    "羌笛何必吹奏哀怨的《折杨柳》曲呢？春风本来就吹不过玉门关。"
+  ],
+  "annotations": [
+    {
+      "term": "远上",
+      "content": "向远处上溯、延伸，写望中黄河仿佛接近云天。"
+    },
+    {
+      "term": "一片",
+      "content": "一座，兼写城池在辽阔山川中显得孤小。"
+    },
+    {
+      "term": "万仞",
+      "content": "极言山高；仞是古代长度单位，这里不宜作精确高度理解。"
+    },
+    {
+      "term": "羌笛",
+      "content": "古代羌族的一种管乐器，也常用于边塞音乐。"
+    },
+    {
+      "term": "杨柳",
+      "content": "指《折杨柳》曲，古诗中常与离别、思乡相联系。"
+    },
+    {
+      "term": "度",
+      "content": "越过、通过。"
+    }
+  ],
+  "background": "这首《凉州词》借曲题写边塞景象与戍守者的离愁。正文先写黄河、高山和孤城，再由羌笛转入春风不至的感受，突出边地与内地春景的隔绝。材料没有交代具体作年、所写城池或现场经历，不宜补定为某次出塞的纪实。",
+  "appreciation": "首句让黄河远接白云，建立高远开阔的视野；次句却以“一片孤城”置于“万仞山”中，辽阔与孤小形成强烈对照。后两句由景入声，“怨杨柳”既写曲调，也带出折柳送别的联想。“何须”表面是在劝解，接着却说春风不能越关，使劝慰反而显出无可排遣的寂寞。全诗没有直接写家乡或归期，而以云间黄河、山中孤城和关外春寒，含蓄呈现戍守者的乡愁。"
+}

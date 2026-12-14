@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-092f69e0f4b6a56e1509",
+  "version_id": "REF-092f69e0f4b6a56e1509:v1",
+  "title": "霜天晓角·重来对酒",
+  "canonical_body_sha256": "a29bfe092f53d5d6ba1d8dac7c37f2497e22ba834e4180b09d6e558b10219501",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "5890b318a006251af2818273173f952fcdcc357333244beaae70ec120037697c",
+    "generated_at": "2026-10-25T09:26:39.082424+00:00",
+    "raw_result_sha256": "d03f484ef5ad4a9d37e75dc7dad63fe21fea503b68a0f8e715e4d22dcb0d9cf6",
+    "batch_run": "batch-00039-5890b318a006-6h0uzwz7",
+    "original_sources": [
+      {
+        "title": "霜天晓角·重来对酒·原文底本",
+        "url": "https://haitang.app/works/634092",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "再次来到这里，对着美酒，几乎折尽了风中的柳枝。如果问我赏花的心情，怎么还能像当年一样呢？",
+    "不要再因西风带来的愁绪而消瘦了，且尽情喝酒，却仍不时搔头烦恼。自古以来，洁白的玉璧总免不了遭到青蝇的玷污，这样的遭际，上天早已安排好了。"
+  ],
+  "annotations": [
+    {
+      "term": "重来",
+      "content": "再次来到旧地。"
+    },
+    {
+      "term": "折尽风前柳",
+      "content": "写反复折取风中柳枝，含有惜别、烦闷的意味。"
+    },
+    {
+      "term": "彀",
+      "content": "同“够”，这里用于反问，表示不能达到从前那样的心境。"
+    },
+    {
+      "term": "搔首",
+      "content": "搔头，表现内心烦闷、难以排遣。"
+    },
+    {
+      "term": "青蝇白璧",
+      "content": "以青蝇玷污白玉比喻谗言损害清白美好的人或事物。"
+    }
+  ],
+  "background": "这首词写重到旧地饮酒的感受，上片以折柳、看花追怀旧日，下片由西风与痛饮转入对谗毁的感叹。词中没有指明所怀念的人或所受毁谤的具体事件，不能据此补定交游对象、政治遭遇与写作年月。",
+  "appreciation": "开篇“重来”立即建立今昔对照，“折尽”把难言的烦闷化为反复动作；接着以反问承认，眼前花景已无法唤回当年的心情。下片“休为”似要自劝振作，“痛饮”却与“频搔首”并列，显出排遣并未奏效。结尾突然引入“青蝇白璧”，使前面的伤感多了一层清白遭污的愤懑。“天已早安排就”表面认命，实际仍透着无可奈何的不平，因此全词在自劝与难以释怀之间形成张力。"
+}

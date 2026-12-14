@@ -1,0 +1,67 @@
+{
+  "work_id": "SCH-e7878e4e909de1cb7844",
+  "version_id": "SCH-e7878e4e909de1cb7844:v1",
+  "title": "虽有嘉肴",
+  "canonical_body_sha256": "c82fa0a1200aaaf59bc7363d8d4abdecec810cc33d3e8996ef8216dfd72cc18c",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "3994682937ca084350e9b13e8155716a9cdd268512fced619f564a7b4b96cd49",
+    "generated_at": "2026-10-25T09:12:14.584490+00:00",
+    "raw_result_sha256": "8173b06f092570b84058f15ba0f9a53c1b2480ba5c01bfa385cd42e2d645f0b2",
+    "batch_run": "batch-00028-3994682937ca-veyg0xyz",
+    "original_sources": [
+      {
+        "title": "虽有嘉肴·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "即使有美味的菜肴，不去品尝，也不知道它的味道鲜美；即使有最好的道理，不去学习，也不知道它的好处。",
+    "所以，学习之后才知道自己的不足，教人之后才知道自己有哪些地方理解不通。",
+    "知道自己的不足，然后才能反省自己；知道自己有理解不通的地方，然后才能勉励自己、努力进修。",
+    "所以说，教与学能够互相促进。",
+    "《兑命》说：“教人是学习的一半。”大概说的就是这个道理吧！"
+  ],
+  "annotations": [
+    {
+      "term": "嘉肴",
+      "content": "美味的菜肴。"
+    },
+    {
+      "term": "旨",
+      "content": "味道鲜美。"
+    },
+    {
+      "term": "至道",
+      "content": "最好的道理。"
+    },
+    {
+      "term": "困",
+      "content": "困惑，指有不理解、不通达之处。"
+    },
+    {
+      "term": "自强",
+      "content": "自己勉励自己，努力求进。"
+    },
+    {
+      "term": "教学相长",
+      "content": "教与学互相促进，使人增长学识。"
+    },
+    {
+      "term": "学学半",
+      "content": "教人是学习的一半；前一个“学”读xiào，意为教导。"
+    }
+  ],
+  "background": "这是一段讨论教与学关系的说理文字，以品尝美食比拟学习道理，再说明学习、教人如何促使人发现问题并继续进步，最后引用《兑命》作证。所给材料没有署明作者，也未提供具体写作时间和现实对象，不宜另作推定。",
+  "appreciation": "开头把“嘉肴”与“至道”并置，用人人熟悉的饮食经验说明亲自实践的必要，为后文议论建立基础。“学然后”“教然后”两句对举，继而以“知不足”“知困”承接，形成发现问题、反省勉励、获得进步的严密链条。“教学相长”因此是逐层推导出的结论。末尾引文再次突出教人的学习价值，并以问句收束，使简短论说保留了启发读者思考的语气。"
+}

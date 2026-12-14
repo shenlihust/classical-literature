@@ -1,0 +1,285 @@
+{
+  "sites": [
+    {
+      "id": "眉山",
+      "name": "眉山",
+      "modern_label": "四川眉山",
+      "longitude": 103.83,
+      "latitude": 30.05,
+      "location_note": "按今地绘制的城市或区域近似点，不代表古代城界、住所或遗址精确位置。",
+      "source_url": "https://zh.wikipedia.org/wiki/眉山"
+    },
+    {
+      "id": "汴京",
+      "name": "汴京",
+      "modern_label": "河南开封",
+      "longitude": 114.31,
+      "latitude": 34.8,
+      "location_note": "按今地绘制的城市或区域近似点，不代表古代城界、住所或遗址精确位置。",
+      "source_url": "https://zh.wikipedia.org/wiki/开封市"
+    },
+    {
+      "id": "凤翔",
+      "name": "凤翔",
+      "modern_label": "陕西宝鸡凤翔",
+      "longitude": 107.4,
+      "latitude": 34.52,
+      "location_note": "按今地绘制的城市或区域近似点，不代表古代城界、住所或遗址精确位置。",
+      "source_url": "https://zh.wikipedia.org/wiki/凤翔"
+    },
+    {
+      "id": "杭州",
+      "name": "杭州",
+      "modern_label": "浙江杭州",
+      "longitude": 120.15,
+      "latitude": 30.25,
+      "location_note": "按今地绘制的城市或区域近似点，不代表古代城界、住所或遗址精确位置。",
+      "source_url": "https://zh.wikipedia.org/wiki/杭州"
+    },
+    {
+      "id": "密州",
+      "name": "密州",
+      "modern_label": "山东诸城",
+      "longitude": 119.41,
+      "latitude": 36.0,
+      "location_note": "按今地绘制的城市或区域近似点，不代表古代城界、住所或遗址精确位置。",
+      "source_url": "https://zh.wikipedia.org/wiki/诸城市"
+    },
+    {
+      "id": "徐州",
+      "name": "徐州",
+      "modern_label": "江苏徐州",
+      "longitude": 117.19,
+      "latitude": 34.26,
+      "location_note": "按今地绘制的城市或区域近似点，不代表古代城界、住所或遗址精确位置。",
+      "source_url": "https://zh.wikipedia.org/wiki/徐州"
+    },
+    {
+      "id": "湖州",
+      "name": "湖州",
+      "modern_label": "浙江湖州",
+      "longitude": 120.1,
+      "latitude": 30.87,
+      "location_note": "按今地绘制的城市或区域近似点，不代表古代城界、住所或遗址精确位置。",
+      "source_url": "https://zh.wikipedia.org/wiki/湖州"
+    },
+    {
+      "id": "黄州",
+      "name": "黄州",
+      "modern_label": "湖北黄冈黄州",
+      "longitude": 114.88,
+      "latitude": 30.45,
+      "location_note": "按今地绘制的城市或区域近似点，不代表古代城界、住所或遗址精确位置。",
+      "source_url": "https://zh.wikipedia.org/wiki/黄州"
+    },
+    {
+      "id": "庐山",
+      "name": "庐山",
+      "modern_label": "江西庐山山地",
+      "longitude": 115.97,
+      "latitude": 29.55,
+      "location_note": "按今地绘制的城市或区域近似点，不代表古代城界、住所或遗址精确位置。",
+      "source_url": "https://zh.wikipedia.org/wiki/庐山"
+    },
+    {
+      "id": "登州",
+      "name": "登州",
+      "modern_label": "山东烟台蓬莱",
+      "longitude": 120.75,
+      "latitude": 37.82,
+      "location_note": "按今地绘制的城市或区域近似点，不代表古代城界、住所或遗址精确位置。",
+      "source_url": "https://zh.wikipedia.org/wiki/蓬莱区"
+    },
+    {
+      "id": "颍州",
+      "name": "颍州",
+      "modern_label": "安徽阜阳",
+      "longitude": 115.81,
+      "latitude": 32.89,
+      "location_note": "按今地绘制的城市或区域近似点，不代表古代城界、住所或遗址精确位置。",
+      "source_url": "https://zh.wikipedia.org/wiki/阜阳市"
+    },
+    {
+      "id": "扬州",
+      "name": "扬州",
+      "modern_label": "江苏扬州",
+      "longitude": 119.42,
+      "latitude": 32.39,
+      "location_note": "按今地绘制的城市或区域近似点，不代表古代城界、住所或遗址精确位置。",
+      "source_url": "https://zh.wikipedia.org/wiki/扬州"
+    },
+    {
+      "id": "定州",
+      "name": "定州",
+      "modern_label": "河北定州",
+      "longitude": 114.99,
+      "latitude": 38.52,
+      "location_note": "按今地绘制的城市或区域近似点，不代表古代城界、住所或遗址精确位置。",
+      "source_url": "https://zh.wikipedia.org/wiki/定州"
+    },
+    {
+      "id": "惠州",
+      "name": "惠州",
+      "modern_label": "广东惠州",
+      "longitude": 114.4,
+      "latitude": 23.09,
+      "location_note": "按今地绘制的城市或区域近似点，不代表古代城界、住所或遗址精确位置。",
+      "source_url": "https://zh.wikipedia.org/wiki/惠州"
+    },
+    {
+      "id": "儋州",
+      "name": "儋州",
+      "modern_label": "海南儋州中和镇",
+      "longitude": 109.36,
+      "latitude": 19.74,
+      "location_note": "按今地绘制的城市或区域近似点，不代表古代城界、住所或遗址精确位置。",
+      "source_url": "https://zh.wikipedia.org/wiki/儋州故城"
+    },
+    {
+      "id": "常州",
+      "name": "常州",
+      "modern_label": "江苏常州",
+      "longitude": 119.95,
+      "latitude": 31.78,
+      "location_note": "按今地绘制的城市或区域近似点，不代表古代城界、住所或遗址精确位置。",
+      "source_url": "https://zh.wikipedia.org/wiki/常州"
+    }
+  ],
+  "stops": [
+    {
+      "site_id": "眉山",
+      "event_id": "TL001",
+      "work_id": null
+    },
+    {
+      "site_id": "眉山",
+      "event_id": "TL002",
+      "work_id": null
+    },
+    {
+      "site_id": "凤翔",
+      "event_id": "TL003",
+      "work_id": null
+    },
+    {
+      "site_id": "汴京",
+      "event_id": "TL004",
+      "work_id": null
+    },
+    {
+      "site_id": "杭州",
+      "event_id": "TL005",
+      "work_id": null
+    },
+    {
+      "site_id": "密州",
+      "event_id": "TL006",
+      "work_id": null
+    },
+    {
+      "site_id": "密州",
+      "event_id": "E04",
+      "work_id": null
+    },
+    {
+      "site_id": "徐州",
+      "event_id": "TL007",
+      "work_id": null
+    },
+    {
+      "site_id": "湖州",
+      "event_id": "TL008",
+      "work_id": null
+    },
+    {
+      "site_id": "汴京",
+      "event_id": "TL008",
+      "work_id": null
+    },
+    {
+      "site_id": "黄州",
+      "event_id": "TL009",
+      "work_id": null
+    },
+    {
+      "site_id": "黄州",
+      "event_id": "TL010",
+      "work_id": null
+    },
+    {
+      "site_id": "黄州",
+      "event_id": "TL170",
+      "work_id": null
+    },
+    {
+      "site_id": "黄州",
+      "event_id": "TL171",
+      "work_id": null
+    },
+    {
+      "site_id": "黄州",
+      "event_id": "TL011",
+      "work_id": null
+    },
+    {
+      "site_id": "庐山",
+      "event_id": null,
+      "work_id": "W08"
+    },
+    {
+      "site_id": "登州",
+      "event_id": "TL012",
+      "work_id": null
+    },
+    {
+      "site_id": "汴京",
+      "event_id": "TL012",
+      "work_id": null
+    },
+    {
+      "site_id": "杭州",
+      "event_id": "TL013",
+      "work_id": null
+    },
+    {
+      "site_id": "杭州",
+      "event_id": "TL014",
+      "work_id": null
+    },
+    {
+      "site_id": "颍州",
+      "event_id": "TL015",
+      "work_id": null
+    },
+    {
+      "site_id": "扬州",
+      "event_id": "TL016",
+      "work_id": null
+    },
+    {
+      "site_id": "汴京",
+      "event_id": "TL016",
+      "work_id": null
+    },
+    {
+      "site_id": "定州",
+      "event_id": "TL017",
+      "work_id": null
+    },
+    {
+      "site_id": "惠州",
+      "event_id": "TL018",
+      "work_id": null
+    },
+    {
+      "site_id": "儋州",
+      "event_id": "TL019",
+      "work_id": null
+    },
+    {
+      "site_id": "常州",
+      "event_id": "TL021",
+      "work_id": null
+    }
+  ]
+}

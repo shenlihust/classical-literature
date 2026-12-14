@@ -1,0 +1,362 @@
+[
+  {
+    "stem": "bai-juyi-avatar",
+    "filename": "bai-juyi-avatar-hd-ae21a362844d.webp",
+    "width": 1254,
+    "height": 1254,
+    "byte_size": 1960204,
+    "sha256": "ae21a362844d00b7b11e0bba9ecccc3b7071a760baeb8ff6436288f994ad94ce",
+    "pixel_verified": true
+  },
+  {
+    "stem": "bai-juyi-hero",
+    "filename": "bai-juyi-hero-hd-a144b54c97f0.webp",
+    "width": 1672,
+    "height": 941,
+    "byte_size": 2217286,
+    "sha256": "a144b54c97f090ce2e63c894c1ed9287f4342dd9db189869c2b49e5a8cbd6095",
+    "pixel_verified": true
+  },
+  {
+    "stem": "du-fu-avatar",
+    "filename": "du-fu-avatar-hd-10fb6fc0a003.webp",
+    "width": 1254,
+    "height": 1254,
+    "byte_size": 1971546,
+    "sha256": "10fb6fc0a0031853b1e6a93e6885223de6e8078836ab95589104af8e620dceba",
+    "pixel_verified": true
+  },
+  {
+    "stem": "du-fu-hero",
+    "filename": "du-fu-hero-hd-611647119968.webp",
+    "width": 2043,
+    "height": 770,
+    "byte_size": 2181944,
+    "sha256": "611647119968fec359fe445eb518a15d2787a94896a3cfbccb82d9800b08a00c",
+    "pixel_verified": true
+  },
+  {
+    "stem": "du-mu-avatar",
+    "filename": "du-mu-avatar-hd-b43c27d43a0b.webp",
+    "width": 1254,
+    "height": 1254,
+    "byte_size": 2233626,
+    "sha256": "b43c27d43a0b1d98165af98ccb2568c7dee1f41d61993ec1a918f634e616938d",
+    "pixel_verified": true
+  },
+  {
+    "stem": "du-mu-hero",
+    "filename": "du-mu-hero-hd-8590273eefb5.webp",
+    "width": 1774,
+    "height": 887,
+    "byte_size": 2315178,
+    "sha256": "8590273eefb5482887b9fcb2687fb1794cd3d2ce1f6c61212c2e8c4300835cf8",
+    "pixel_verified": true
+  },
+  {
+    "stem": "fan-zhongyan-avatar",
+    "filename": "fan-zhongyan-avatar-hd-1290c2f1b231.webp",
+    "width": 1254,
+    "height": 1254,
+    "byte_size": 2051240,
+    "sha256": "1290c2f1b231179404ae38e7418b4774aef9b3a61c7503b8e8d6fd8b7b7aa988",
+    "pixel_verified": true
+  },
+  {
+    "stem": "fan-zhongyan-hero",
+    "filename": "fan-zhongyan-hero-hd-ddfba0ebc9d0.webp",
+    "width": 1942,
+    "height": 809,
+    "byte_size": 1931702,
+    "sha256": "ddfba0ebc9d0a7e5c5a58481e9698d3f3f46f0008c8889d7ac9c3d3b43bed240",
+    "pixel_verified": true
+  },
+  {
+    "stem": "han-yu-avatar",
+    "filename": "han-yu-avatar-hd-8747a8a2b34b.webp",
+    "width": 1254,
+    "height": 1254,
+    "byte_size": 2048358,
+    "sha256": "8747a8a2b34b6a9b5f641b882a21741be6faf13175b2e3e130be84f09e218abe",
+    "pixel_verified": true
+  },
+  {
+    "stem": "han-yu-hero",
+    "filename": "han-yu-hero-hd-2ea2f9149630.webp",
+    "width": 1916,
+    "height": 821,
+    "byte_size": 2062946,
+    "sha256": "2ea2f91496303882a588fe8896e52ee97ac51f6db5a412f9f9e8a7adc2f975a4",
+    "pixel_verified": true
+  },
+  {
+    "stem": "li-bai-avatar",
+    "filename": "li-bai-avatar-hd-e525c50cb823.webp",
+    "width": 1254,
+    "height": 1254,
+    "byte_size": 2002244,
+    "sha256": "e525c50cb823567735dbdaf8728e4b703c019c7b34ae1623b2f7278b92aae904",
+    "pixel_verified": true
+  },
+  {
+    "stem": "li-bai-hero",
+    "filename": "li-bai-hero-hd-f05b8b60bced.webp",
+    "width": 1916,
+    "height": 821,
+    "byte_size": 2188356,
+    "sha256": "f05b8b60bceddfd37ee005be878f033eca5bdfc497fe7c0627dd62a3d75619d4",
+    "pixel_verified": true
+  },
+  {
+    "stem": "li-qingzhao-avatar",
+    "filename": "li-qingzhao-avatar-hd-17166db37fc7.webp",
+    "width": 1254,
+    "height": 1254,
+    "byte_size": 1960566,
+    "sha256": "17166db37fc7d16a7d412eae82798497d0743d492b54b833801445e1d8e62274",
+    "pixel_verified": true
+  },
+  {
+    "stem": "li-qingzhao-hero",
+    "filename": "li-qingzhao-hero-hd-f17b83be131b.webp",
+    "width": 1672,
+    "height": 941,
+    "byte_size": 2184184,
+    "sha256": "f17b83be131b613e89d0d203d7678532b899d8cbc22b9c4b1d2fe27cc4256cec",
+    "pixel_verified": true
+  },
+  {
+    "stem": "li-shangyin-avatar",
+    "filename": "li-shangyin-avatar-hd-8a6720e1a45c.webp",
+    "width": 1254,
+    "height": 1254,
+    "byte_size": 2238078,
+    "sha256": "8a6720e1a45cb994e7a6c6079075fdd1b6cf7b08adcd2427bc59ce6ba51b9db6",
+    "pixel_verified": true
+  },
+  {
+    "stem": "li-shangyin-hero",
+    "filename": "li-shangyin-hero-hd-5603d1342041.webp",
+    "width": 1774,
+    "height": 887,
+    "byte_size": 2047372,
+    "sha256": "5603d1342041e2e78fd1a611905bd865197df72dfc794b4302ca119d8cf9287f",
+    "pixel_verified": true
+  },
+  {
+    "stem": "li-yu-avatar",
+    "filename": "li-yu-avatar-hd-b31396ff78df.webp",
+    "width": 1254,
+    "height": 1254,
+    "byte_size": 2038712,
+    "sha256": "b31396ff78df320bcd16b677272713102691a96edd472ab2c438c9dac26334fd",
+    "pixel_verified": true
+  },
+  {
+    "stem": "li-yu-hero",
+    "filename": "li-yu-hero-hd-07a60b301145.webp",
+    "width": 1672,
+    "height": 941,
+    "byte_size": 2035810,
+    "sha256": "07a60b301145d669ab65265282ea40bdab52403526c2dc9f7f273e4a5e2d114e",
+    "pixel_verified": true
+  },
+  {
+    "stem": "liu-yuxi-avatar",
+    "filename": "liu-yuxi-avatar-hd-22e1498c7dd2.webp",
+    "width": 1254,
+    "height": 1254,
+    "byte_size": 2158728,
+    "sha256": "22e1498c7dd2f40d87151912be7c1da6bc396259431d95b5d670ed7f46ac9333",
+    "pixel_verified": true
+  },
+  {
+    "stem": "liu-yuxi-hero",
+    "filename": "liu-yuxi-hero-hd-65dc5295f381.webp",
+    "width": 1774,
+    "height": 887,
+    "byte_size": 2164932,
+    "sha256": "65dc5295f3814a6803c773e55d85158505f59ce16fd4637507c4be2964cb2798",
+    "pixel_verified": true
+  },
+  {
+    "stem": "lu-you-avatar",
+    "filename": "lu-you-avatar-hd-eb834abfc34a.webp",
+    "width": 1254,
+    "height": 1254,
+    "byte_size": 2170856,
+    "sha256": "eb834abfc34a5e7ba88b6365e328e6d586f97aaa1d9c5922b0424033aa25b1de",
+    "pixel_verified": true
+  },
+  {
+    "stem": "lu-you-hero",
+    "filename": "lu-you-hero-hd-eeb4857b870c.webp",
+    "width": 1774,
+    "height": 887,
+    "byte_size": 2283234,
+    "sha256": "eeb4857b870cb62403ee932de430d80a8f41e2b2e00d4b41dd055da54a4da678",
+    "pixel_verified": true
+  },
+  {
+    "stem": "meng-haoran-avatar",
+    "filename": "meng-haoran-avatar-hd-a38c00832ca6.webp",
+    "width": 1254,
+    "height": 1254,
+    "byte_size": 2031092,
+    "sha256": "a38c00832ca636271e875b8249a513df4d1a0b4bcc6f9a51006e1c9579bee2ae",
+    "pixel_verified": true
+  },
+  {
+    "stem": "meng-haoran-hero",
+    "filename": "meng-haoran-hero-hd-ae205b057c1d.webp",
+    "width": 1916,
+    "height": 821,
+    "byte_size": 2209150,
+    "sha256": "ae205b057c1d6d5493b6ce25e5241977400f65e8b7593c2c32d1ef201eb90f8f",
+    "pixel_verified": true
+  },
+  {
+    "stem": "nalan-xingde-avatar",
+    "filename": "nalan-xingde-avatar-hd-eb71fc0caefb.webp",
+    "width": 1254,
+    "height": 1254,
+    "byte_size": 2043296,
+    "sha256": "eb71fc0caefb30dac317bd5a86c615cb84481ec17f355c40cf1e21478a72a8a0",
+    "pixel_verified": true
+  },
+  {
+    "stem": "nalan-xingde-hero",
+    "filename": "nalan-xingde-hero-hd-0f39046cabc1.webp",
+    "width": 1916,
+    "height": 821,
+    "byte_size": 2038958,
+    "sha256": "0f39046cabc1814b004a0caf9b668bfcc25e4dd33dfcac79b19e2ff6dab3c798",
+    "pixel_verified": true
+  },
+  {
+    "stem": "ouyang-xiu-avatar",
+    "filename": "ouyang-xiu-avatar-hd-e3157101af39.webp",
+    "width": 1254,
+    "height": 1254,
+    "byte_size": 2152298,
+    "sha256": "e3157101af3944350286d203fb3e477dd584ebb58b7024a07083387e02855089",
+    "pixel_verified": true
+  },
+  {
+    "stem": "ouyang-xiu-hero",
+    "filename": "ouyang-xiu-hero-hd-243e18ec7369.webp",
+    "width": 1774,
+    "height": 887,
+    "byte_size": 2278056,
+    "sha256": "243e18ec73698014ace7c6a2ec9325f614caca0dd36616c0e47b4b230743cf86",
+    "pixel_verified": true
+  },
+  {
+    "stem": "qu-yuan-avatar",
+    "filename": "qu-yuan-avatar-hd-edf6a1fdb1f4.webp",
+    "width": 1254,
+    "height": 1254,
+    "byte_size": 2012756,
+    "sha256": "edf6a1fdb1f415027651c3318ed5cd208951d6c16603621611831351d536c369",
+    "pixel_verified": true
+  },
+  {
+    "stem": "qu-yuan-hero",
+    "filename": "qu-yuan-hero-hd-bc86f8581203.webp",
+    "width": 1774,
+    "height": 887,
+    "byte_size": 1988110,
+    "sha256": "bc86f85812031fd7fbe8c77714b7e83e1385e3264672b99f94d1b7b21a316b7e",
+    "pixel_verified": true
+  },
+  {
+    "stem": "su-shi-avatar",
+    "filename": "su-shi-avatar-hd-cb95bc72ffbf.webp",
+    "width": 1254,
+    "height": 1254,
+    "byte_size": 2174938,
+    "sha256": "cb95bc72ffbfe21649be2fd2fa46254db3a8ac6c70e47f4a37a55be078fcc08e",
+    "pixel_verified": true
+  },
+  {
+    "stem": "su-shi-hero",
+    "filename": "su-shi-hero-hd-cd3898296e6b.webp",
+    "width": 1983,
+    "height": 793,
+    "byte_size": 2236062,
+    "sha256": "cd3898296e6b5a3dd0f470ba6b738bdf0aac3f80d85a7b9a61af067e9fc4a322",
+    "pixel_verified": true
+  },
+  {
+    "stem": "tao-yuanming-avatar",
+    "filename": "tao-yuanming-avatar-hd-b42dc8f5b425.webp",
+    "width": 1254,
+    "height": 1254,
+    "byte_size": 2084392,
+    "sha256": "b42dc8f5b4254d0ca0c37d0f931aaf7a8ff8ff543eb775620b9862ebcce91828",
+    "pixel_verified": true
+  },
+  {
+    "stem": "tao-yuanming-hero",
+    "filename": "tao-yuanming-hero-hd-e246550f5d56.webp",
+    "width": 1916,
+    "height": 821,
+    "byte_size": 2160242,
+    "sha256": "e246550f5d56e7684da8446e73cbde1c8762a057e2a910c71d1d615aa5d04831",
+    "pixel_verified": true
+  },
+  {
+    "stem": "wang-anshi-avatar",
+    "filename": "wang-anshi-avatar-hd-b1549fbf7b9f.webp",
+    "width": 1254,
+    "height": 1254,
+    "byte_size": 2008308,
+    "sha256": "b1549fbf7b9fd203a0290a6ff11b5c383f9d660f707010caa425ce6303102e72",
+    "pixel_verified": true
+  },
+  {
+    "stem": "wang-anshi-hero",
+    "filename": "wang-anshi-hero-hd-5b0e18b4f69e.webp",
+    "width": 1916,
+    "height": 821,
+    "byte_size": 2046934,
+    "sha256": "5b0e18b4f69e50c2c5d26b73dd92f935b13028843e428eeb54e547f219d10e43",
+    "pixel_verified": true
+  },
+  {
+    "stem": "wang-wei-avatar",
+    "filename": "wang-wei-avatar-hd-2496a101b035.webp",
+    "width": 1254,
+    "height": 1254,
+    "byte_size": 2158576,
+    "sha256": "2496a101b035069e5982996ed55ffd4d90044ade238087c66c710dcb79d196df",
+    "pixel_verified": true
+  },
+  {
+    "stem": "wang-wei-hero",
+    "filename": "wang-wei-hero-hd-b407125e2f6e.webp",
+    "width": 1916,
+    "height": 821,
+    "byte_size": 2378460,
+    "sha256": "b407125e2f6e39e90ed41a40c9d71a09b42c000d1d8447144d23926e8ee1d928",
+    "pixel_verified": true
+  },
+  {
+    "stem": "xin-qiji-avatar",
+    "filename": "xin-qiji-avatar-hd-0cf60b9ef895.webp",
+    "width": 1254,
+    "height": 1254,
+    "byte_size": 2168638,
+    "sha256": "0cf60b9ef8952b29c57ab04405ddccd04a592f95d5445012e1e9e10d5351e8f5",
+    "pixel_verified": true
+  },
+  {
+    "stem": "xin-qiji-hero",
+    "filename": "xin-qiji-hero-hd-b3aaf8fe158d.webp",
+    "width": 1774,
+    "height": 887,
+    "byte_size": 2077464,
+    "sha256": "b3aaf8fe158d9515819b0703785dc8527a95bf459881aeaba1a8d8b5369d1c22",
+    "pixel_verified": true
+  }
+]

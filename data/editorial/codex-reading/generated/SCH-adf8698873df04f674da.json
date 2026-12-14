@@ -1,0 +1,56 @@
+{
+  "work_id": "SCH-adf8698873df04f674da",
+  "version_id": "SCH-adf8698873df04f674da:v1",
+  "title": "墨梅",
+  "canonical_body_sha256": "cbe4ebacb6a10c92d91733bcf7d5b06c17c34431bc2df4e995da6ace7d49edbd",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "93ce12b691b9f1ccd187e7b4c1278c53f51fd065350ac74f87b93e651f437c20",
+    "generated_at": "2026-10-25T09:00:47.718503+00:00",
+    "raw_result_sha256": "0ad710525b33382207ec586ee34bb6f7e8ad049f2017f15718a0306c4f81ff32",
+    "batch_run": "batch-00018-93ce12b691b9-1lqsij_e",
+    "original_sources": [
+      {
+        "title": "墨梅·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "我家洗砚池边的那株梅树，一朵朵开放的花，都呈现淡淡的墨色。",
+    "不求别人夸赞它的颜色美好，只愿把清雅的香气留得充满天地。"
+  ],
+  "annotations": [
+    {
+      "term": "洗砚池",
+      "content": "洗涤砚台的水池，连同“淡墨痕”点出书画生活的环境。"
+    },
+    {
+      "term": "池头",
+      "content": "池边。"
+    },
+    {
+      "term": "淡墨痕",
+      "content": "淡墨留下的笔迹，写画中梅花素淡的形貌。"
+    },
+    {
+      "term": "清气",
+      "content": "梅花清雅的香气，同时寄寓人的清正品格。"
+    },
+    {
+      "term": "乾坤",
+      "content": "天地，诗中指广阔的人世空间。"
+    }
+  ],
+  "background": "此诗围绕水墨梅花立意，兼有题画与托物言志的意味。“洗砚池”“淡墨痕”使梅花与笔墨生活相连，后两句则由花的颜色转向清香及人格追求。仅凭题目和正文，无法确定具体作年、作地，也不能落实所题画作的流传情况。",
+  "appreciation": "前两句从“池头树”落笔，以“朵朵”细写花开，又用“淡墨痕”点明水墨梅花的素雅，使真花与画中形象交叠。后两句由描写转为表白，“不要”与“只留”构成鲜明取舍：不以悦目颜色换取赞美，而愿让清气充满天地。“清气”既承接梅香，又引出清正自守的品格。全诗由淡墨的小小花朵扩展到“乾坤”，志意随空间一同展开。"
+}

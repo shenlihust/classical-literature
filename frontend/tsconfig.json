@@ -1,0 +1,75 @@
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
+    "allowJs": false,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "react-jsx",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": [
+        "./src/*"
+      ]
+    }
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts",
+    ".next-preview/types/**/*.ts",
+    ".next-preview/dev/types/**/*.ts",
+    ".next-timeline/types/**/*.ts",
+    ".next-timeline/dev/types/**/*.ts",
+    ".next-life/types/**/*.ts",
+    ".next-life/dev/types/**/*.ts",
+    ".next-journey/types/**/*.ts",
+    ".next-journey/dev/types/**/*.ts",
+    ".next-quotes/types/**/*.ts",
+    ".next-quotes/dev/types/**/*.ts",
+    ".next-school/types/**/*.ts",
+    ".next-school/dev/types/**/*.ts",
+    ".next-school-final/types/**/*.ts",
+    ".next-school-final/dev/types/**/*.ts",
+    ".next-school-live/types/**/*.ts",
+    ".next-school-live/dev/types/**/*.ts",
+    ".next-school-author/types/**/*.ts",
+    ".next-school-author/dev/types/**/*.ts",
+    ".next-reading-review/types/**/*.ts",
+    ".next-reading-review/dev/types/**/*.ts",
+    ".next-reading-final/types/**/*.ts",
+    ".next-reading-final/dev/types/**/*.ts",
+    ".next-reading-license/types/**/*.ts",
+    ".next-reading-license/dev/types/**/*.ts",
+    ".next-reading-codex/types/**/*.ts",
+    ".next-reading-codex/dev/types/**/*.ts",
+    ".next-account-preview/types/**/*.ts",
+    ".next-account-preview/dev/types/**/*.ts",
+    ".next-account-live/types/**/*.ts",
+    ".next-account-live/dev/types/**/*.ts",
+    ".next-author-art/types/**/*.ts",
+    ".next-author-art/dev/types/**/*.ts",
+    ".next-author-art-final/types/**/*.ts",
+    ".next-author-art-final/dev/types/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}

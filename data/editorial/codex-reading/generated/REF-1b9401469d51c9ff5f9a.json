@@ -1,0 +1,62 @@
+{
+  "work_id": "REF-1b9401469d51c9ff5f9a",
+  "version_id": "REF-1b9401469d51c9ff5f9a:v1",
+  "title": "立冬夜舟中作",
+  "canonical_body_sha256": "a95ea42363906685f8c0a488cb3fdefdbc722cbe6a3c76c03190f245e132c6fc",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "c9c9135bfd8b6a9b085c94ad215b7f4406a9a051a0600972510e91acd1060bd1",
+    "generated_at": "2026-10-25T09:51:48.637041+00:00",
+    "raw_result_sha256": "b0f12edd24fe62126fbb7e815ae80fd3a65b191af6785b6afaec50ab0cfde4d1",
+    "batch_run": "batch-00056-c9c9135bfd8b-igmcndjf",
+    "original_sources": [
+      {
+        "title": "立冬夜舟中作·原文底本",
+        "url": "https://haitang.app/works/479796",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "人随着岁月流逝渐渐衰老，寒意伴着将雨的天气不断加重。",
+    "向山头望去，看见樵夫燃起的火光；向水底看去，看见渔灯的倒影。",
+    "波浪的影子层层生起，水中的沙痕已有几道棱脊被淹没。",
+    "还想再看看峨眉山，只能等到明天清晨起身的时候了。"
+  ],
+  "annotations": [
+    {
+      "term": "年华",
+      "content": "岁月、时光。"
+    },
+    {
+      "term": "雨意",
+      "content": "将要下雨的天气迹象与气息。"
+    },
+    {
+      "term": "樵火",
+      "content": "樵夫在山间燃起的火。"
+    },
+    {
+      "term": "渔灯",
+      "content": "渔船上的灯火，这里写其映入水中的影像。"
+    },
+    {
+      "term": "还观",
+      "content": "再看、重新观看。"
+    },
+    {
+      "term": "晨兴",
+      "content": "早晨起身。"
+    }
+  ],
+  "background": "诗题交代立冬之夜、舟中写作的情境，正文写寒意渐增、远山樵火与水中渔灯，并提到希望晨起再望峨眉。节令、夜航和山水观察构成全诗背景。具体作年、泊舟位置及行旅目的，所给材料均未明确。",
+  "appreciation": "首联把“人老”与“寒增”并写，岁月之感和立冬的身体感受相互牵动。颔联通过山头、水底两处目光落点，将远处樵火与近处灯影分置高低，夜色因微光而可见。颈联不直写风雨水涨，而让浪影层叠、沙痕渐没呈现水面的变化。尾联转为等待清晨再看峨眉，既承接夜中视线受阻的情境，也在清寒旅况中保留了观赏山水的兴致。"
+}

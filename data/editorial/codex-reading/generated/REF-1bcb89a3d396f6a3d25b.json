@@ -1,0 +1,64 @@
+{
+  "work_id": "REF-1bcb89a3d396f6a3d25b",
+  "version_id": "REF-1bcb89a3d396f6a3d25b:v1",
+  "title": "蝶恋花",
+  "canonical_body_sha256": "2791c0d8ad0a60e3bbb77c128ff25095e2df45845dc224806a64ef25e92df1c2",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "c9c9135bfd8b6a9b085c94ad215b7f4406a9a051a0600972510e91acd1060bd1",
+    "generated_at": "2026-10-25T09:51:48.637799+00:00",
+    "raw_result_sha256": "e3db60616f1e66b0eb5022f54ec45c52a8d9a97a0f5a97909f08aa6cedd724d6",
+    "batch_run": "batch-00056-c9c9135bfd8b-igmcndjf",
+    "original_sources": [
+      {
+        "title": "蝶恋花·原文底本",
+        "url": "https://haitang.app/works/375636",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "眼前的美好春光留不住，连同它的温暖与芳香，也都难以挽留，我又要跨上雕饰的马鞍离去了。想请烟雾般的柳丝遮住离别的道路，可垂杨哪里真是懂得相思、能够留人的树呢？",
+    "惆怅的是，与那美丽的人已经隔绝难通；东风为什么不能替这繁华春景作主，把它留住？那截断的衣带仍然留下求题诗句的情意，而当年拴过斑骓马、与她相会的地方，如今已无从寻觅。"
+  ],
+  "annotations": [
+    {
+      "term": "雕鞍",
+      "content": "有雕饰的马鞍，借指骑马出行。"
+    },
+    {
+      "term": "倩",
+      "content": "请、央求。"
+    },
+    {
+      "term": "烟丝",
+      "content": "如烟般轻柔迷蒙的柳条。"
+    },
+    {
+      "term": "间阻",
+      "content": "阻隔，不能相通或相见。"
+    },
+    {
+      "term": "断带",
+      "content": "截断的衣带，在词中作为旧日情事的信物。"
+    },
+    {
+      "term": "乞句",
+      "content": "请求题写诗句。"
+    },
+    {
+      "term": "斑骓",
+      "content": "毛色青白相杂的马，词中承载骑马寻访旧人的情境。"
+    }
+  ],
+  "background": "这首词以春日策马离去为起点，写对春光与所思之人的眷恋。柳丝、衣带、斑骓等意象把眼前别离与旧日情事连接起来，后半转入音容阻隔、旧地难寻。正文未说明所思者身份，具体作年和本事均不宜补定。",
+  "appreciation": "上片以“留不住”领起，春光的温香与上马离去形成牵扯；“欲倩烟丝”把留人的愿望寄给柳条，随后的反问又让这愿望落空。下片由惜景转为怀人，“何事东风”延续向外物求助的口吻，却仍无力挽回繁华。结尾用断带与斑骓唤起旧日相会，信物尚存而旧踪难觅，使抽象的相思落到具体物象上，离愁也由当下延伸成无法追回的追忆。"
+}

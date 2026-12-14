@@ -1,0 +1,56 @@
+{
+  "work_id": "SCH-be17bdecec9efedcd0d4",
+  "version_id": "SCH-be17bdecec9efedcd0d4:v1",
+  "title": "风",
+  "canonical_body_sha256": "9b38f30bd460a459e34ac5332ce41769ecda84f36806096a0ae7a964f5795200",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "d04d5e51ef8a5e0fd6ee3cf3e30c2a3ddc3faf498f1806a835fc6a55ffa9215c",
+    "generated_at": "2026-10-25T09:02:20.454259+00:00",
+    "raw_result_sha256": "c7480bbbca3de0524062500b2adc5137817bb04e6ec0a225e7667ab65b67d42c",
+    "batch_run": "batch-00020-d04d5e51ef8a-ispfumko",
+    "original_sources": [
+      {
+        "title": "风·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "风能吹落深秋的树叶，也能催开早春二月的花朵。",
+    "它吹过江面，掀起高高的波浪；吹进竹林，使成千上万根竹子倾斜。"
+  ],
+  "annotations": [
+    {
+      "term": "解",
+      "content": "能够。"
+    },
+    {
+      "term": "三秋",
+      "content": "这里指深秋。"
+    },
+    {
+      "term": "二月",
+      "content": "农历二月，指春天。"
+    },
+    {
+      "term": "千尺浪",
+      "content": "极高的波浪，“千尺”是夸张写法。"
+    },
+    {
+      "term": "万竿",
+      "content": "形容竹子很多，“竿”用来计量竹子。"
+    }
+  ],
+  "background": "这是一首以风为描写对象的咏物诗。正文不直接说出“风”字，而选取落叶、花开、江浪、竹斜等现象，让读者从事物的变化中感受风的存在。题目与正文未提供具体写作年月、地点或触发此诗的事件。",
+  "appreciation": "诗以四种变化描写无形的风。前两句一落一开，把深秋与早春并置，显出风既能使叶凋落，也能催动花开的作用；后两句从时令转向空间，江面与竹林构成不同场景。“千尺”“万竿”用夸张和数量感扩大气势，“浪”与“斜”则把风力转化为可以看见的形态。四句不见风字，却处处有风，结构整齐而画面富于变化。"
+}

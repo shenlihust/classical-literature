@@ -1,0 +1,70 @@
+{
+  "work_id": "REF-1835100d37c27acad35e",
+  "version_id": "REF-1835100d37c27acad35e:v1",
+  "title": "望岳",
+  "canonical_body_sha256": "f8e5ed9fe481d7b7d5ce61d27bdbf51cdb0d587332caa2fca2ae6ff8099dc11c",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "4f860c6909faa1a3244584a8ee5c4be8ed8d48f7b58670957121b2914ef9bf97",
+    "generated_at": "2026-10-25T09:46:05.012650+00:00",
+    "raw_result_sha256": "98aa528f1aa05d84d4f6b2791419bae2e4de3156390506f59db3cf9e439e641d",
+    "batch_run": "batch-00052-4f860c6909fa-udh39jwa",
+    "original_sources": [
+      {
+        "title": "望岳·原文底本",
+        "url": "https://haitang.app/works/84419",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "西岳华山高峻突兀，巍然处在尊贵的位置；众多山峰环绕排列，像它的儿孙。",
+    "怎样才能得到仙人的九节手杖，拄着它登到玉女洗头盆那里呢？",
+    "进入车箱谷便像没有回去的道路，箭栝峰通向天空的地方却有一道山门。",
+    "稍等西风吹来、天气凉冷以后，我要登高寻访白帝，向他探问天地造化的真正根源。"
+  ],
+  "annotations": [
+    {
+      "term": "西岳",
+      "content": "华山，五岳中的西岳。"
+    },
+    {
+      "term": "崚嶒",
+      "content": "山势高峻、重叠突兀的样子。"
+    },
+    {
+      "term": "竦",
+      "content": "高耸。"
+    },
+    {
+      "term": "九节杖",
+      "content": "传说中仙人所持的有九节的手杖。"
+    },
+    {
+      "term": "玉女洗头盆",
+      "content": "华山上的景物名称，带有仙女传说色彩。"
+    },
+    {
+      "term": "车箱",
+      "content": "指华山的车箱谷。"
+    },
+    {
+      "term": "箭栝",
+      "content": "华山峰名。"
+    },
+    {
+      "term": "白帝",
+      "content": "神话中主西方的神，在诗中与西岳相联系。"
+    }
+  ],
+  "background": "这首《望岳》所望的是西岳华山，正文既写群峰环立、山谷险深，也融入玉女、仙杖与白帝等神话因素。诗人由远望生出登临探源的愿望，构成现实山势与神奇想象交织的篇章。具体作年、望山地点及当时行程，材料未作交代。",
+  "appreciation": "首联用“处尊”确立华山的雄伟地位，再把诸峰比作儿孙，使山群形成有主有从的生动格局。次联忽以“安得”转入想象，九节杖与玉女洗头盆把登山愿望染上仙境色彩。第三联以“无归路”写谷深路险，以“通天有一门”写高处可达，阻隔与诱引同时增强。尾联将眼前未能登临的遗憾化为待秋寻访的约定，“问真源”又使攀登超出观景，显出追问造化的精神向往。"
+}

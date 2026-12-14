@@ -1,0 +1,52 @@
+{
+  "work_id": "REF-18199360d576e753010f",
+  "version_id": "REF-18199360d576e753010f:v1",
+  "title": "山中雪后",
+  "canonical_body_sha256": "c35fc21137c1e0372d21cf3a52aa3adba7c72939e08cffb50628f62273e865b3",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "4f860c6909faa1a3244584a8ee5c4be8ed8d48f7b58670957121b2914ef9bf97",
+    "generated_at": "2026-10-25T09:46:05.012176+00:00",
+    "raw_result_sha256": "5cf50a23d6f48871cb2116ee21110562c6a6920c3264d5c100268e59b34a8f65",
+    "batch_run": "batch-00052-4f860c6909fa-udh39jwa",
+    "original_sources": [
+      {
+        "title": "山中雪后·原文底本",
+        "url": "https://haitang.app/works/11982",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "清晨起身打开门，只见大雪铺满群山；雪后放晴，云色淡薄，阳光仍带着寒意。",
+    "屋檐上的积雪还没有融化滴水，梅花也冻住了；这一番清冷孤高的风姿，实在不同寻常。"
+  ],
+  "annotations": [
+    {
+      "term": "雪晴",
+      "content": "降雪之后天气放晴。"
+    },
+    {
+      "term": "檐流",
+      "content": "屋檐上积雪融化后流下的水。"
+    },
+    {
+      "term": "清孤",
+      "content": "清冷孤高，兼写雪梅的环境与风姿。"
+    },
+    {
+      "term": "等闲",
+      "content": "寻常、普通。"
+    }
+  ],
+  "background": "这首七言绝句描写山中雪后清晨，以开门见雪为起点，由满山雪色转到檐下冻梅。作品既记录严寒中的景物，也通过“清孤”赋予雪梅精神意味。正文未交代山的名称、具体作年和居住缘由，不能据此落实某一段生平经历。",
+  "appreciation": "“晨起开门”从日常动作引出满山积雪，视野骤然展开。“雪晴云淡”看似明净和暖，紧接“日光寒”，又把晴日中的冷意写实。第三句将镜头收至檐流与梅花，“未滴”“冻”以细节证明寒气之深。结句不再添景，而用“清孤不等闲”评点其风姿，使雪中梅花由可见之物转为孤高品格的寄托。全诗从开阔到细微，再由景入意，赞赏之情含蓄而坚定。"
+}

@@ -1,0 +1,64 @@
+{
+  "work_id": "REF-144de6395f9cd3c296d0",
+  "version_id": "REF-144de6395f9cd3c296d0:v1",
+  "title": "品令",
+  "canonical_body_sha256": "bc7e73bf34e443122af043d78050afb3605d7940f5f13acaeea998cb2d9f99f7",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "e92490ec6ddb1f20c27d38e1c52373323484aa7ab26ed94e879a00dcce47b2ef",
+    "generated_at": "2026-10-25T09:42:19.614385+00:00",
+    "raw_result_sha256": "05fc24527a3dd1bcee4c44f3630ad9cbcf7b404aea5cf62736b15ae95a958d3e",
+    "batch_run": "batch-00050-e92490ec6ddb-5d5e0amy",
+    "original_sources": [
+      {
+        "title": "品令·原文底本",
+        "url": "https://haitang.app/works/610392",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "秋天清冷的景象渐渐显露，秋风吹得强劲。原本已经十分凄凉孤独，哪里还禁得住听见蟋蟀的鸣声从华美的井边传来。",
+    "这声音唤起愁绪，搅得心乱难平。可恼那个人如此薄情，辜负了相会的约定。我整天盼着他来，却没有一点可靠的消息。他究竟要把我烦闷折磨到什么地步，也没有个定准。"
+  ],
+  "annotations": [
+    {
+      "term": "素景",
+      "content": "清冷素淡的秋日景象。"
+    },
+    {
+      "term": "金风",
+      "content": "秋风。古代以五行配四时，秋属金，故有此称。"
+    },
+    {
+      "term": "蛩吟",
+      "content": "蟋蟀的鸣叫。"
+    },
+    {
+      "term": "金井",
+      "content": "装饰华美的井，也可泛指庭院中的井。"
+    },
+    {
+      "term": "人人",
+      "content": "对所爱之人的亲昵称呼，此处又含怨意。"
+    },
+    {
+      "term": "云期雨信",
+      "content": "男女相会的约定与消息。"
+    },
+    {
+      "term": "闷损",
+      "content": "烦闷到了极点；“损”用来加重程度。"
+    }
+  ],
+  "background": "这首《品令》以秋日庭院为背景，借一个等待恋人来会的口吻写相思与怨情。上片着重写秋景、秋风和虫声，下片直接诉说失约带来的烦闷。正文没有交代人物真实身份，也不足以确定具体写作时间和生活本事。",
+  "appreciation": "上片以“渐”“劲”写秋意逐步加深，继而用“早是”“那堪”层层加重孤冷感。蟋蟀声并非闲笔，它穿过井边的寂静，把外在秋声引入内心，顺势带出下片“愁绪难整”。下片语言转为近乎当面埋怨的口语：“薄幸”责其负约，“终日望”又显出仍在期待。末尾“也不定”使怨语悬而未决，写出等待没有期限、情意又无法收回的苦闷。"
+}

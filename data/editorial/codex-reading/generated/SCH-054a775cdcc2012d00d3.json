@@ -1,0 +1,57 @@
+{
+  "work_id": "SCH-054a775cdcc2012d00d3",
+  "version_id": "SCH-054a775cdcc2012d00d3:v1",
+  "title": "别房太尉墓",
+  "canonical_body_sha256": "0358370d2b61d03bc89d887b2c9c7dbedfeff78b2ce841073b34beec5045394a",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "25b8e503e70e4c0bd66ab3bbd74978320cbde9f5c86bc7fc1d36518735a098ad",
+    "generated_at": "2026-10-25T08:05:15.255133+00:00",
+    "raw_result_sha256": "552b0a43eab8659b6a8fbe37e96871fb91c9928479b7b860639c95c60f4efd07",
+    "original_sources": [
+      {
+        "title": "别房太尉墓·原文底本",
+        "url": "https://haitang.app/works/10543",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "我又在异乡奔波远行，停下马来，向这座孤坟告别。",
+    "泪水落在近旁，使地上没有一处干土；低低的天空中，漂浮着断续的云。",
+    "从前陪您下棋，您如谢太傅一般儒雅；如今我像季札怀剑寻访徐君，面对的却已是故人的坟墓。",
+    "眼前只见林间花朵飘落，耳边传来黄莺的啼声，仿佛在送别我这个离去的客人。"
+  ],
+  "annotations": [
+    {
+      "term": "行役",
+      "content": "在外奔波远行。"
+    },
+    {
+      "term": "断云",
+      "content": "零散、断续的云片。"
+    },
+    {
+      "term": "谢傅",
+      "content": "谢太傅，即谢安；这里借其儒雅风度比拟故人。"
+    },
+    {
+      "term": "把剑觅徐君",
+      "content": "用季札访徐君而徐君已死、遂挂剑于墓树的典故，寄托对亡友的信义与哀思。"
+    },
+    {
+      "term": "唯",
+      "content": "只，仅仅。"
+    }
+  ],
+  "background": "这首诗写杜甫旅途中停马辞别房太尉墓的情景，属于悼亡怀友之作。正文将异乡行役、墓前落泪与昔日交往相连，并借古人故事表达友情。所给材料未交代此次行程、作年及墓地位置，不能据此补定相关细节。",
+  "appreciation": "“他乡复行役”的“复”字先写漂泊不止，“驻马别孤坟”随即把行程凝定于墓前。“近泪”与“低空”一近一远，使湿土、断云都染上沉重情绪。颈联由眼前转入回忆，以陪谢傅对棋写往日亲近，再以觅徐君写今日生死阻隔，典故中包含未能相见的遗憾。结尾不再直说悲痛，只留下落花与莺啼；自然仍有声色，故人却无法回应，送别因而更加寂寞。"
+}

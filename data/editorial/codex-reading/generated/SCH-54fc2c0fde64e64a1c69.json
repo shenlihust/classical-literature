@@ -1,0 +1,56 @@
+{
+  "work_id": "SCH-54fc2c0fde64e64a1c69",
+  "version_id": "SCH-54fc2c0fde64e64a1c69:v1",
+  "title": "和张仆射塞下曲·其三",
+  "canonical_body_sha256": "70d671cb4b2bb926f2080cffbc40d43f0d20c6968479416d0a144a1ef8d6f8d8",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "dee5987a65c0e24aba25bd9bf5648b97a291249eded8420ed17a9897a4281f92",
+    "generated_at": "2026-10-25T08:42:34.270523+00:00",
+    "raw_result_sha256": "a9044b29a85e4f22fc809c4dd4436a231e6b9104e40faefde697d193c0d8499c",
+    "batch_run": "batch-00005-dee5987a65c0-jk1opqgi",
+    "original_sources": [
+      {
+        "title": "和张仆射塞下曲·其三·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "月色昏黑，大雁高高飞起，敌军首领趁夜逃走。",
+    "将军正要率领轻装骑兵追击，大雪已经落满了弓和刀。"
+  ],
+  "annotations": [
+    {
+      "term": "月黑",
+      "content": "月光暗淡、夜色昏黑。"
+    },
+    {
+      "term": "单于",
+      "content": "原为匈奴首领的称号，诗中借指敌军首领。"
+    },
+    {
+      "term": "遁逃",
+      "content": "逃走，含有隐蔽脱逃的意思。"
+    },
+    {
+      "term": "将",
+      "content": "率领。"
+    },
+    {
+      "term": "轻骑",
+      "content": "装备轻便、行动迅速的骑兵。"
+    }
+  ],
+  "background": "这首诗题为与张仆射唱和的《塞下曲》之一，属于表现边塞军旅的五言绝句。正文截取敌军夜逃、骑兵准备追击的片刻，以黑夜、惊雁和大雪构成战场环境。材料没有交代具体战役，也不足以确定张仆射的身份及本诗的创作时间。",
+  "appreciation": "开头“月黑”遮住战场形貌，“雁飞高”却以突起的动势暗示夜间异动，随后点明敌酋逃遁。后两句转向追兵，“欲”字把动作停在即将出发的瞬间，留下蓄势待发的力量。“大雪满弓刀”既写严寒，也让武器和战士在雪中显出坚毅形象。全诗没有铺叙交锋与胜负，只以敌逃、我追的对照呈现军威，结尾的雪景更使紧张行动具有凝定的画面感。"
+}

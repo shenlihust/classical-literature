@@ -1,0 +1,24 @@
+{
+  "author": "卢梅坡",
+  "id": "10259",
+  "url": "https://haitang.app/authors/10259",
+  "complete_page": true,
+  "reference_count": 1,
+  "reference_works": [
+    {
+      "title": "雪梅（其二）",
+      "author": "卢梅坡",
+      "body": "有梅无雪不精神，有雪无诗俗了人。\n日暮诗成天又雪，与梅并作十分春。",
+      "url": "https://haitang.app/works/11192",
+      "author_page": "https://haitang.app/authors/10259?page=1"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://haitang.app/authors/10259?page=1",
+      "page": 1,
+      "declared_total": 1,
+      "html_sha256": "d37c668b43d7ca4e03cc095a0c7251ac27a63af3b3b9fc1529608f14e55dff4f"
+    }
+  ]
+}

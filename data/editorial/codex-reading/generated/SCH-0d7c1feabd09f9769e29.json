@@ -1,0 +1,55 @@
+{
+  "work_id": "SCH-0d7c1feabd09f9769e29",
+  "version_id": "SCH-0d7c1feabd09f9769e29:v1",
+  "title": "画鸡",
+  "canonical_body_sha256": "47f54db37344c476d7c210f89f986d61ef4fae8f682438acaad6dd2676b0c6d7",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "d2090ac3eabe0fd37feb9f4af9a54e382da7919ed46e229233d1bbe298b486de",
+    "generated_at": "2026-10-25T08:11:28.080256+00:00",
+    "raw_result_sha256": "f48a27dc8f661a6c2cb18af2e2c74aa30f87eda474545928228b256c9a4d3661",
+    "original_sources": [
+      {
+        "title": "画鸡·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "它头上的红冠天然长成，不用裁剪，披着满身雪白的羽毛走了过来。",
+    "它平常不肯随便发声，一旦啼叫，千家万户便开门迎接清晨。"
+  ],
+  "annotations": [
+    {
+      "term": "红冠",
+      "content": "公鸡头顶红色的鸡冠。"
+    },
+    {
+      "term": "裁",
+      "content": "裁剪，诗中借此赞美鸡冠天然成形。"
+    },
+    {
+      "term": "走将来",
+      "content": "走过来；将是用在动词后的助词。"
+    },
+    {
+      "term": "轻言语",
+      "content": "轻易发声，把鸡鸣写成人说话。"
+    },
+    {
+      "term": "千门万户",
+      "content": "众多的人家。"
+    }
+  ],
+  "background": "题目《画鸡》表明作品围绕画中的鸡展开，正文先描写红冠、白羽和行走姿态，再转写啼鸣迎晓的作用。这是一首以口语化笔调写物传神的短诗。所给材料没有交代画作来源、题写场合和创作时间，不能进一步确定。",
+  "appreciation": "前两句以“红冠”和“雪白”构成鲜明色彩对照，“不用裁”突出天然之美，“走将来”又使画中之鸡有了迎面而来的动态。后两句从形貌转向声音，以“不敢轻言语”将公鸡人格化，先蓄住声势，再用“一叫”突然放开。“千门万户开”把一只鸡的啼鸣扩展为广阔的人间晨景，也让平常沉默而发声有用的意味自然浮现，语气诙谐而形象有力。"
+}

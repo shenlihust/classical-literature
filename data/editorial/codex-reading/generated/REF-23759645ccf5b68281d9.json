@@ -1,0 +1,59 @@
+{
+  "work_id": "REF-23759645ccf5b68281d9",
+  "version_id": "REF-23759645ccf5b68281d9:v1",
+  "title": "庄子与惠子游于濠梁之上",
+  "canonical_body_sha256": "b79c0fa39824188d883f6ae016fb5a75fbff0baac3fde61bc8caacdf4f37a5a7",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "27aa35a348993ff9c966a9cd2c08cd9a2971a8f71572ea1fc5ace9bc2d15b456",
+    "generated_at": "2026-10-25T10:02:23.922660+00:00",
+    "raw_result_sha256": "0638e51cf1c0bf7b03f177c2b07d5ecf5abf745b1a8d7ba23aa6c42ebff251b0",
+    "batch_run": "batch-00065-27aa35a34899-4oc0f8fm",
+    "original_sources": [
+      {
+        "title": "庄子与惠子游于濠梁之上·原文底本",
+        "url": "https://haitang.app/works/949593",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "庄子和惠子在濠水的桥上游玩。庄子说：“鲦鱼出来游动，悠闲自在，这就是鱼的快乐啊。”惠子说：“你不是鱼，怎么知道鱼的快乐？”庄子说：“你不是我，怎么知道我不知道鱼的快乐？”惠子说：“我不是你，当然不知道你的想法；你本来就不是鱼，你不知道鱼的快乐，这就完全可以确定了！”庄子说：“请回到最初的话头。你说‘你在哪里知道鱼的快乐’这样的话，便是已经知道我知道鱼的快乐，才来问我；我是在濠水桥上知道的。”"
+  ],
+  "annotations": [
+    {
+      "term": "濠梁",
+      "content": "濠水上的桥。"
+    },
+    {
+      "term": "鲦鱼",
+      "content": "一种体形细长的小鱼。"
+    },
+    {
+      "term": "从容",
+      "content": "悠闲舒缓的样子。"
+    },
+    {
+      "term": "安知",
+      "content": "惠子用来问“怎么知道”；庄子最后将其中的“安”转解为“在哪里”。"
+    },
+    {
+      "term": "全矣",
+      "content": "完全可以确定了，指惠子认为自己的推断已经成立。"
+    },
+    {
+      "term": "循其本",
+      "content": "回到最初的话头，重新追究问题的起点。"
+    }
+  ],
+  "background": "这段文字以濠水桥上的游赏为场景，通过庄子与惠子的对话讨论能否知道他者的感受。它既保留日常谈话的机趣，又包含认识方式与论辩语言的问题。题目与正文没有说明此次游赏的确切时间，阅读重点应放在对话本身的层层转折。",
+  "appreciation": "对话从“鲦鱼出游从容”的直观感受出发，惠子随即以“子非鱼”追问知识的根据。庄子用“子非我”将同一种质疑反推回去，使论争形成对称结构。惠子再明确区分彼此身份，力求封住推论；庄子却以“请循其本”转移到问句的措辞，把“安知”的方式之问换作地点之问。结尾重新落到濠上实景，展现观物会心与逻辑辨析之间富有张力的差异。"
+}

@@ -1,0 +1,52 @@
+{
+  "work_id": "SCH-cc20fb31d03f04bedd4a",
+  "version_id": "SCH-cc20fb31d03f04bedd4a:v1",
+  "title": "玉阶怨",
+  "canonical_body_sha256": "731417b1db7abae0300c911e81be4ceb8b2606ad43d88a6fb56fd2356a9acffe",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "f17893b7edaa0f04527ab66f079c344f8e2604a9020d518446f1f96c6e500c03",
+    "generated_at": "2026-10-25T09:08:15.828005+00:00",
+    "raw_result_sha256": "50e477fa64a668af1955b1d30e0e711a3a55809b87306288f7ff6cdaf428e102",
+    "batch_run": "batch-00025-f17893b7edaa-xv_yeo_8",
+    "original_sources": [
+      {
+        "title": "玉阶怨·原文底本",
+        "url": "https://haitang.app/works/10650",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "洁白的露水凝结在玉石台阶上，站到深夜，露水渐渐浸湿了薄罗袜。",
+    "回到室内放下水晶帘，仍隔着晶莹的帘子凝望秋夜的月亮。"
+  ],
+  "annotations": [
+    {
+      "term": "玉阶",
+      "content": "玉石砌成或洁美如玉的台阶，点出华美的居处。"
+    },
+    {
+      "term": "罗袜",
+      "content": "用轻薄丝织物制成的袜子。"
+    },
+    {
+      "term": "却下",
+      "content": "退回室内，放下。"
+    },
+    {
+      "term": "玲珑",
+      "content": "晶莹通透的样子，这里写隔帘望月时的清澈光景。"
+    }
+  ],
+  "background": "《玉阶怨》以深夜台阶、罗袜、水晶帘和秋月构成幽居女子的生活场景，属于借景写情的短篇乐府。诗中没有交代女子等待谁，也没有说明怨情的具体缘由。仅据所给材料，不能确定写作年月或将人物对应到某位真实宫人。",
+  "appreciation": "全诗没有直接说“怨”，却让怨意从动作和时间中显露。“生白露”点出夜凉，“夜久”说明伫立已久，“侵罗袜”把等待的漫长化为切身寒意。后两句由阶前转入帘内，“下帘”似乎结束等待，“望秋月”却表明心事仍未放下。玉阶、水晶帘的华美与人物的孤独相映衬，月光既照亮清冷环境，也延续了无言的思念。"
+}

@@ -1,0 +1,61 @@
+{
+  "work_id": "SCH-cbb2b9a2ffc1850b4454",
+  "version_id": "SCH-cbb2b9a2ffc1850b4454:v1",
+  "title": "子夜吴歌 · 春歌",
+  "canonical_body_sha256": "8d2b83b91a26dd42d7b5d2bdf8f3e97e5c872f390c38c3c08462254da9ff0acc",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "f17893b7edaa0f04527ab66f079c344f8e2604a9020d518446f1f96c6e500c03",
+    "generated_at": "2026-10-25T09:08:15.827562+00:00",
+    "raw_result_sha256": "3ed7e686da882c0365d9069a90ff43680f7fa58e5cebb4e56a23fe0864674c89",
+    "batch_run": "batch-00025-f17893b7edaa-xv_yeo_8",
+    "original_sources": [
+      {
+        "title": "子夜吴歌 · 春歌·原文底本",
+        "url": "https://haitang.app/works/11183",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "秦地有位名叫罗敷的女子，在碧绿的水边采摘桑叶。",
+    "她洁白的手伸上青翠的桑枝，艳丽的妆容衣饰在明亮的日光下格外鲜明。",
+    "蚕儿饿了，我要回去喂蚕，请乘坐五马车的官长不要在这里留连纠缠。"
+  ],
+  "annotations": [
+    {
+      "term": "罗敷",
+      "content": "古代乐府中采桑女子的名字，这里沿用这一文学人物。"
+    },
+    {
+      "term": "素手",
+      "content": "洁白的手。"
+    },
+    {
+      "term": "青条",
+      "content": "青翠的桑树枝条。"
+    },
+    {
+      "term": "红妆",
+      "content": "女子艳丽的妆饰，也包括鲜艳的衣着。"
+    },
+    {
+      "term": "妾",
+      "content": "女子自称。"
+    },
+    {
+      "term": "五马",
+      "content": "用五匹马驾车的官长，这里以车马代指乘车的人。"
+    }
+  ],
+  "background": "这首诗采用乐府歌辞的写法，以春日采桑为场景，沿用罗敷这一传统文学人物。前四句描绘女子劳动时的姿态与容貌，末两句转为女子对官长说话。正文呈现的是文学化的采桑故事，不能据此确定具体作年或现实人物。",
+  "appreciation": "诗先用“绿水边”安置采桑场景，再以“素手”“青条”“红妆”“白日”组成明丽的色彩对照。女子之美始终与采桑动作相连，画面因而鲜活而有生气。末句前忽然转入罗敷口吻，“蚕饥”承接劳动情境，“妾欲去”表达明确意愿，“莫留连”则干脆拒绝纠缠。全诗由外貌描写推进到性格显现，写出女子勤劳、自重而不畏权势的神态。"
+}

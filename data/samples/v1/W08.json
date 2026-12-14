@@ -1,0 +1,430 @@
+{
+  "id": "W08",
+  "title": "题西林壁",
+  "author_ids": [
+    "P01"
+  ],
+  "kind": "poem",
+  "form": "七言绝句",
+  "tune": null,
+  "status": "draft",
+  "revision": 2,
+  "script": "Hans",
+  "composition_date": null,
+  "version": {
+    "id": "W08-v1",
+    "primary_source_id": "S01",
+    "supporting_source_ids": [],
+    "display_text": "横看成岭侧成峰，远近高低各不同。\n不识庐山真面目，只缘身在此山中。",
+    "transform_note": "底本“祇缘”采用通行写法“只缘”；其余为简体转写，标点按阅读分句。",
+    "review_status": "needs_editor_review"
+  },
+  "segments": [
+    {
+      "id": "W08-v1-title",
+      "version_id": "W08-v1",
+      "parent_id": null,
+      "kind": "title",
+      "ordinal": 0,
+      "text": "题西林壁"
+    },
+    {
+      "id": "W08-v1-p1",
+      "version_id": "W08-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 1,
+      "text": "横看成岭侧成峰，远近高低各不同。"
+    },
+    {
+      "id": "W08-v1-p1-s1",
+      "version_id": "W08-v1",
+      "parent_id": "W08-v1-p1",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "横看成岭侧成峰，远近高低各不同。"
+    },
+    {
+      "id": "W08-v1-p2",
+      "version_id": "W08-v1",
+      "parent_id": null,
+      "kind": "body",
+      "ordinal": 2,
+      "text": "不识庐山真面目，只缘身在此山中。"
+    },
+    {
+      "id": "W08-v1-p2-s1",
+      "version_id": "W08-v1",
+      "parent_id": "W08-v1-p2",
+      "kind": "sentence",
+      "ordinal": 1,
+      "text": "不识庐山真面目，只缘身在此山中。"
+    }
+  ],
+  "pronunciations": [
+    {
+      "segment_id": "W08-v1-title",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "ai_authored",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "题",
+          "reading": "tí"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "西",
+          "reading": "xī"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "林",
+          "reading": "lín"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "壁",
+          "reading": "bì"
+        }
+      ]
+    },
+    {
+      "segment_id": "W08-v1-p1-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "ai_authored",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "横",
+          "reading": "héng"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "看",
+          "reading": "kàn"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "成",
+          "reading": "chéng"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "岭",
+          "reading": "lǐng"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "侧",
+          "reading": "cè"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "成",
+          "reading": "chéng"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "峰",
+          "reading": "fēng"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "远",
+          "reading": "yuǎn"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "近",
+          "reading": "jìn"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "高",
+          "reading": "gāo"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "低",
+          "reading": "dī"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "各",
+          "reading": "gè"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "不",
+          "reading": "bù"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "同",
+          "reading": "tóng"
+        }
+      ]
+    },
+    {
+      "segment_id": "W08-v1-p2-s1",
+      "scheme": "hanyu_pinyin_tone_marks",
+      "method": "ai_authored",
+      "status": "draft",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "char": "不",
+          "reading": "bù"
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "char": "识",
+          "reading": "shí"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "char": "庐",
+          "reading": "lú"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "char": "山",
+          "reading": "shān"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "char": "真",
+          "reading": "zhēn"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "char": "面",
+          "reading": "miàn"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "char": "目",
+          "reading": "mù"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "char": "只",
+          "reading": "zhǐ"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "char": "缘",
+          "reading": "yuán"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "char": "身",
+          "reading": "shēn"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "char": "在",
+          "reading": "zài"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "char": "此",
+          "reading": "cǐ"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "char": "山",
+          "reading": "shān"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "char": "中",
+          "reading": "zhōng"
+        }
+      ]
+    }
+  ],
+  "teaching": [
+    {
+      "id": "W08-v1-tr1",
+      "kind": "translation",
+      "content": "从正面看是连绵的山岭，从侧面看是高耸的山峰；距离远近、位置高低不同，看到的景象也不同。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W08-v1-p1-s1",
+          "start": 0,
+          "end": 16
+        }
+      ]
+    },
+    {
+      "id": "W08-v1-tr2",
+      "kind": "translation",
+      "content": "不能认清庐山的完整面貌，只因为自己就在山中。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W08-v1-p2-s1",
+          "start": 0,
+          "end": 16
+        }
+      ]
+    },
+    {
+      "id": "W08-v1-note1",
+      "kind": "annotation",
+      "term": "侧",
+      "content": "从侧面看。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W08-v1-p1-s1",
+          "start": 4,
+          "end": 5
+        }
+      ]
+    },
+    {
+      "id": "W08-v1-note2",
+      "kind": "annotation",
+      "term": "缘",
+      "content": "因为。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W08-v1-p2-s1",
+          "start": 9,
+          "end": 10
+        }
+      ]
+    },
+    {
+      "id": "W08-v1-note3",
+      "kind": "annotation",
+      "term": "真面目",
+      "content": "山的真实、完整面貌，也引出观察角度对认识的限制。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W08-v1-p2-s1",
+          "start": 4,
+          "end": 7
+        }
+      ]
+    },
+    {
+      "id": "W08-v1-guide",
+      "kind": "guide",
+      "content": "先比较正面与侧面、远近与高低，再读最后两句。诗从游山所见转向认识事物的方法：身处其中时，眼前所见未必就是全貌。",
+      "method": "ai_authored",
+      "status": "draft",
+      "anchors": [
+        {
+          "segment_id": "W08-v1-p1",
+          "start": 0,
+          "end": 16
+        },
+        {
+          "segment_id": "W08-v1-p2",
+          "start": 0,
+          "end": 16
+        }
+      ]
+    },
+    {
+      "id": "W08-v1-background",
+      "kind": "background",
+      "content": "《题西林壁》写于苏轼1084年游庐山期间，题目指在西林寺墙壁题诗。此时他离开黄州，人生处境正处于转换之中；但作品直接呈现的是游山经验，不需要把每个词都对应成政治寓意。\n\n庐山山形复杂，从不同位置望去，会有山岭连绵或峰峦突出等不同面貌。诗人把连续观察中产生的差异压缩为四句，由自然景观引出对认识方式的思考。了解这一观看过程，比先背诵当局者迷的结论更有助于理解作品。",
+      "method": "ai_synthesized_from_chinese_references",
+      "status": "draft",
+      "source_ids": [
+        "EW08",
+        "EW08B"
+      ],
+      "anchors": [
+        {
+          "segment_id": "W08-v1-title",
+          "start": 0,
+          "end": 4
+        }
+      ]
+    },
+    {
+      "id": "W08-v1-appreciation",
+      "kind": "appreciation",
+      "content": "前两句并不是重复说山好看，而是在有次序地列出观看条件。横看与侧看改变方向，远近高低改变距离与位置；景物本身未必改变，呈现给人的形象却不同。岭与峰的对照，让抽象的视角差异变成可以想象的山形。\n\n后两句把观察者也放进了问题之中。诗人并未声称自己已经掌握庐山真面目，而是承认身在其中会限制认识。这种自我反省，比单纯教别人换角度更有力量：观察者不是站在世界之外的人，他所处的位置本身也需要被理解。\n\n诗的哲理与景物紧密相连。若没有前两句的具体观看，后面的判断容易变成空泛格言；若没有后两句，山形变化又只是游览记录。四句的结构让经验和思考互相支持，体现了苏轼从日常感受中生发议论的能力。\n\n今天可以由此联想到认识问题需要多种视角，但也不应扩大为任何判断都没有是非。诗提醒的是警惕局部经验被误认为全部，而不是否认通过比较、交流和更多观察接近事物的可能。",
+      "method": "ai_synthesized_from_chinese_references",
+      "status": "draft",
+      "source_ids": [
+        "EW08",
+        "EW08B"
+      ],
+      "anchors": [
+        {
+          "segment_id": "W08-v1-title",
+          "start": 0,
+          "end": 4
+        }
+      ]
+    }
+  ],
+  "proofreading": {
+    "status": "completed",
+    "reviewer_kind": "ai",
+    "reviewed_on": "2026-10-24",
+    "scope": [
+      "简体正文逐句核对",
+      "全文拼音逐字复核",
+      "逐段译文对照原文",
+      "重点注释与导读复核"
+    ],
+    "source_ids": [
+      "S01"
+    ],
+    "notes": [
+      "主底本异文支持只缘；28字读音与译义复核无须改正文。"
+    ],
+    "publication_status": "unpublished"
+  }
+}

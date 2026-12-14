@@ -1,0 +1,73 @@
+{
+  "work_id": "REF-10b4bc98df5680046987",
+  "version_id": "REF-10b4bc98df5680046987:v1",
+  "title": "赠裴十迪",
+  "canonical_body_sha256": "e0cef86a6cd2000d578a7dbf8ac4b0ad2ce2b6a056ee632a5c402b60b2835bb5",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "a058c9965a4351cf05642ed96f9c186ea4eb86f769d2be710bb5f53b2a2321f9",
+    "generated_at": "2026-10-25T09:37:12.668837+00:00",
+    "raw_result_sha256": "480eb3dcc0944534de3aa0ea73f3690ee3e7dab27da10272314fea140b3b662b",
+    "batch_run": "batch-00046-a058c9965a43-jkd0jpj1",
+    "original_sources": [
+      {
+        "title": "赠裴十迪·原文底本",
+        "url": "https://haitang.app/works/11398",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "傍晚时分景色格外美好，我和你一同吟写新诗。",
+    "我心境恬淡地望着远处天空，正拿着如意支撑下巴，悠然出神。",
+    "春风吹动了各种草木，兰草和蕙草生长在我的篱笆边。",
+    "和煦的阳光暖暖地照进屋内，农人前来向我说话。",
+    "春天回到水边的田野，处处生机蓬勃；池塘里的水渐渐涨起，水波轻轻荡漾。",
+    "桃花李花虽然还没有开放，芳香的枝条上却已长满嫩芽和花苞。",
+    "请你准备好归程的手杖，容我告诉你，农忙的时节就要到了。"
+  ],
+  "annotations": [
+    {
+      "term": "日夕",
+      "content": "傍晚时分。"
+    },
+    {
+      "term": "如意",
+      "content": "一种有柄、可供持握赏玩的器物，此处用来支颐。"
+    },
+    {
+      "term": "支颐",
+      "content": "托住下巴。"
+    },
+    {
+      "term": "致词",
+      "content": "前来说话、传达消息。"
+    },
+    {
+      "term": "皋",
+      "content": "水边的高地或田野。"
+    },
+    {
+      "term": "陂",
+      "content": "池塘、蓄水之处。"
+    },
+    {
+      "term": "荑萼",
+      "content": "新生的嫩芽和花萼，泛指萌发的芽苞。"
+    },
+    {
+      "term": "理还策",
+      "content": "整理归去所用的手杖，指准备回程。"
+    }
+  ],
+  "background": "这是一首赠给裴迪的诗，题中的“十”是排行称呼。正文写两人赏景赋诗，又写春风、草木、塘水与农人来告农时，将文人交游放在乡居生活中展开。材料不足以确定写作年月、具体居处，也未明说归程的实际安排。",
+  "appreciation": "开篇“与君赋新诗”点明友人相聚的乐趣，“如意方支颐”则用一个闲适姿态写出人物神情。春风吹草、兰蕙依篱，景物由远空落到身边；“田家来致词”又把纯粹观景引向日常生产。随后春回水岸、塘水渐生、桃李含苞，既是景色，也是农时将至的征候。末句请友人理策，将前面的闲赏轻轻收住，让乡居的诗意与生活节律自然衔接。"
+}

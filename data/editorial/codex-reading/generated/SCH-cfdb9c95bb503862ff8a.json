@@ -1,0 +1,68 @@
+{
+  "work_id": "SCH-cfdb9c95bb503862ff8a",
+  "version_id": "SCH-cfdb9c95bb503862ff8a:v1",
+  "title": "临江仙·夜登小阁忆洛中旧游",
+  "canonical_body_sha256": "8493a4317227bb119034974f31a45a6d046514f1708480d7692602ef6237e2dd",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "f17893b7edaa0f04527ab66f079c344f8e2604a9020d518446f1f96c6e500c03",
+    "generated_at": "2026-10-25T09:08:15.829258+00:00",
+    "raw_result_sha256": "90b3711f8424249db0b87d31160b16c4dcc1f8b58f70a3360eaeb25c2993c1c4",
+    "batch_run": "batch-00025-f17893b7edaa-xv_yeo_8",
+    "original_sources": [
+      {
+        "title": "临江仙·夜登小阁忆洛中旧游·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "回想从前在午桥桥上饮酒，在座的大多是豪迈杰出的人物。",
+    "长长的水渠带着月亮的倒影，无声地流去。",
+    "在杏花稀疏的花影里，我们吹着笛子，直到天亮。",
+    "二十多年的岁月像一场梦，我虽然还活着，回想经历仍令人心惊。",
+    "闲来登上小阁，观赏雨后初晴的景色。",
+    "古往今来有多少兴亡变故，思绪间，三更时分响起了渔人的歌声。"
+  ],
+  "annotations": [
+    {
+      "term": "午桥",
+      "content": "洛阳一带的桥名，词中追忆旧日聚饮的地方。"
+    },
+    {
+      "term": "坐中",
+      "content": "在座的人中；“坐”同“座”。"
+    },
+    {
+      "term": "豪英",
+      "content": "豪迈而杰出的人物。"
+    },
+    {
+      "term": "长沟流月",
+      "content": "长渠流水载着月亮倒影移动的景象。"
+    },
+    {
+      "term": "堪惊",
+      "content": "令人惊心、感慨。"
+    },
+    {
+      "term": "新晴",
+      "content": "雨后刚刚放晴。"
+    },
+    {
+      "term": "三更",
+      "content": "夜间第三更，约当半夜。"
+    }
+  ],
+  "background": "题目点明夜登小阁、追忆洛阳旧游的写作情境。词中以“二十余年”为今昔分界，回想与豪英饮酒吹笛的往事，再写当下登阁听渔唱的心境。正文没有明确列出旧友姓名和具体经历，也不足以确定作词的年月与登阁地点。",
+  "appreciation": "上片由“忆昔”领起，先写豪英聚饮，再将视线移向流月、杏花与疏影。“流月去无声”使时间悄然流动，“吹笛到天明”则展开往日兴会的悠长。下片“二十余年如一梦”突然收拢岁月，“虽在堪惊”使回忆蒙上劫后般的震动。“闲登”表面平静，内里承载深重感慨。末尾不直说古今兴亡的结论，只让三更渔唱传来，借夜声留下难以言尽的余情。"
+}

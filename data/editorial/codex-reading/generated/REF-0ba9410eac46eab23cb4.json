@@ -1,0 +1,62 @@
+{
+  "work_id": "REF-0ba9410eac46eab23cb4",
+  "version_id": "REF-0ba9410eac46eab23cb4:v1",
+  "title": "客游",
+  "canonical_body_sha256": "4d4f02c93dd181e28315393a5dc3179cdb3a5d29cfe5a182a645896001bd45c5",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "e358cb9c92b43170f604036d5c7e2939752ed6799f5ba9be3442fed7e16c2778",
+    "generated_at": "2026-10-25T09:34:27.019035+00:00",
+    "raw_result_sha256": "ceb3331eaa9861d6248114a79c5c7b36a993ee3bb1d4914ad4622e286ad1e2cc",
+    "batch_run": "batch-00042-e358cb9c92b4-ojs1bic6",
+    "original_sources": [
+      {
+        "title": "客游·原文底本",
+        "url": "https://haitang.app/works/89876",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "漂泊千里，悲愁充满心头；阳光却暖暖地照着南山的石头。",
+    "不能进入宫廷任职，难道就要一直做权贵门下的食客，直到老去？",
+    "一年四季都远离家中的宗庙，离开故乡已经三年。",
+    "旅居中屡次像冯谖那样弹剑作歌，抒发不得意的心情；想问候家乡、传达归意，又不时裁取丝帛来写信。"
+  ],
+  "annotations": [
+    {
+      "term": "承明庐",
+      "content": "宫廷中供文学侍从值宿的处所，这里借指入朝任职。"
+    },
+    {
+      "term": "平原客",
+      "content": "本指战国平原君的门客，此处泛指依附权贵的食客。"
+    },
+    {
+      "term": "家庙",
+      "content": "家族祭祀祖先的庙堂，写远游者不能参与家中祭祀。"
+    },
+    {
+      "term": "乡国",
+      "content": "故乡、乡里。"
+    },
+    {
+      "term": "弹铗",
+      "content": "用冯谖弹剑作歌的典故，表达客居不得志的感慨。铗指剑。"
+    },
+    {
+      "term": "裂帛",
+      "content": "裁取丝帛作书写之用，此处指写寄家书。"
+    }
+  ],
+  "background": "《客游》围绕远离故乡、寄身他人门下的处境展开，兼写求仕不遂与思归之情。诗中以承明庐、平原客和弹铗等典故说明客居者的身份焦虑，并明言离乡三年。所给材料不能进一步确定其游踪、所依附的人物及具体作年。",
+  "appreciation": "开篇将“悲满”之心与“日暖”之石并置，外界有温暖，游子却无法从中获得慰藉。第二联以“承明庐”对“平原客”，把入朝的愿望与久为门客的现实拉开，显出自伤身份的苦闷。“四时”“三年”又使漂泊从空间之远转为时间之久。末联的弹铗与裂帛，一面向外表达不平，一面向故乡传达心事；求进与思归两股情绪交缠，使短诗的悲意层层加深。"
+}

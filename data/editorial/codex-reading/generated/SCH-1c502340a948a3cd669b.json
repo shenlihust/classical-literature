@@ -1,0 +1,51 @@
+{
+  "work_id": "SCH-1c502340a948a3cd669b",
+  "version_id": "SCH-1c502340a948a3cd669b:v1",
+  "title": "约客 / 有约",
+  "canonical_body_sha256": "45327e2f7c8ef53f6bc538c59f10c946ab294f2abeb38e3dae3b70f1877f7175",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "8e9b849bd975e2ce05f3b54b7cf7afd9099befb785499d6d7499951edc272e58",
+    "generated_at": "2026-10-25T08:22:36.569944+00:00",
+    "raw_result_sha256": "cb48bf24248eb6a0165e2688de95d0a54aed84b7907089b41e31f35201338361",
+    "original_sources": [
+      {
+        "title": "约客 / 有约·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "梅子黄熟的时节，绵绵雨水落遍家家户户；长满青草的池塘边，到处响着蛙鸣。",
+    "约好的客人迟迟没有到来，时间已经过了半夜；我无聊地轻敲棋子，震落了灯芯上结出的灯花。"
+  ],
+  "annotations": [
+    {
+      "term": "黄梅时节",
+      "content": "梅子黄熟、多有连绵阴雨的时节。"
+    },
+    {
+      "term": "有约",
+      "content": "事先与人约定相会。"
+    },
+    {
+      "term": "闲敲棋子",
+      "content": "等候时无事可做，随手敲击棋子。"
+    },
+    {
+      "term": "灯花",
+      "content": "灯芯燃烧后结成的花状物。"
+    }
+  ],
+  "background": "这首绝句写梅雨时节的夜间候客。前半以连雨和蛙声交代环境，后半落在约客不至、夜深独坐的生活细节上。题目有《约客》《有约》两种写法，均与正文的等待相合；客人的身份、未至的原因及作年均未交代。",
+  "appreciation": "“家家雨”“处处蛙”以叠词铺开湿润而有声的夏夜，环境显得充满动静，却衬出室内等候者的孤单。“过夜半”才点明等待已久，使前面的雨声蛙声也带上迟迟不散的意味。末句不直接说焦躁，只写“闲敲棋子”的小动作；看似闲适，实则泄露无聊和不安。灯花被敲落，既使时间的流逝有了细小痕迹，也把全诗收在安静可见的瞬间。"
+}

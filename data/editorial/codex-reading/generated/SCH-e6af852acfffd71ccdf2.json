@@ -1,0 +1,55 @@
+{
+  "work_id": "SCH-e6af852acfffd71ccdf2",
+  "version_id": "SCH-e6af852acfffd71ccdf2:v1",
+  "title": "朝天子·咏喇叭",
+  "canonical_body_sha256": "eabe8c88b7f84ca9943eba8df1fb07ee94d64036b4b2b9730c55b48412eced64",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "3994682937ca084350e9b13e8155716a9cdd268512fced619f564a7b4b96cd49",
+    "generated_at": "2026-10-25T09:12:14.583165+00:00",
+    "raw_result_sha256": "cc3feabe25f81817d28b896ed6436f2421c81c55b39ee4b48992ee86d60100ff",
+    "batch_run": "batch-00028-3994682937ca-veyg0xyz",
+    "original_sources": [
+      {
+        "title": "朝天子·咏喇叭·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "喇叭啊，唢呐啊，吹的曲子不怎么样，声势倒大得很。",
+    "官船来来往往，纷乱得像一团麻，全靠你来抬高身价、壮大威风。",
+    "军士听了发愁，百姓听了害怕。",
+    "到哪里去分辨这声势背后，哪些是真，哪些是假呢？",
+    "眼看着你吹得这家倾覆，那家受损，直吹到水干鹅飞、百姓家业耗尽才罢休！"
+  ],
+  "annotations": [
+    {
+      "term": "曲儿小腔儿大",
+      "content": "曲调简单，声响却大；兼讽实际本领小而摆出的架势大。"
+    },
+    {
+      "term": "声价",
+      "content": "声望和身价，这里侧重官船所显示的威势。"
+    },
+    {
+      "term": "真共假",
+      "content": "真和假；“共”意为“和”。"
+    },
+    {
+      "term": "水尽鹅飞",
+      "content": "水干了，鹅也飞走了，比喻财物耗尽、家业败落。"
+    }
+  ],
+  "background": "这首散曲以“咏喇叭”为题，把喇叭、唢呐与往来官船联系起来，借乐器的巨大声响揭示官威给军民造成的忧惧。作品采用口语和夸张，具有鲜明讽刺意味。所给正文未点明具体官员，也不足以确定写作时间及所指事件。",
+  "appreciation": "“曲儿小腔儿大”先从声音落笔，又暗含对虚张声势者的嘲讽。“全仗你抬声价”揭开乐器与权势的关系，使咏物转为讽世。随后“军愁”“民怕”并列，把听觉感受变成社会后果。结尾连用三个“吹”，从一家倾覆、另一家受伤，推进到“水尽鹅飞”的惨状。短促口语和层层加重的夸张，使诙谐外表下的愤懑与悲悯同时显现。"
+}

@@ -1,0 +1,70 @@
+{
+  "work_id": "SCH-d9a17375bb2b20d686c9",
+  "version_id": "SCH-d9a17375bb2b20d686c9:v1",
+  "title": "蝶恋花·伫倚危楼风细细",
+  "canonical_body_sha256": "ce7ab4c148bc7e7681cba73fc7f09aa15741288290564f3d88523b67e4c941e7",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "cc8245230530e09b81f54efa58f164f556b518ecd93b59872ed8ef23fa8ea0eb",
+    "generated_at": "2026-10-25T09:10:04.587636+00:00",
+    "raw_result_sha256": "f0b111e1c5f0fedbb87642c5c5922da0468e24716b29f90d949b28839651e489",
+    "batch_run": "batch-00026-cc8245230530-lnm0fwel",
+    "original_sources": [
+      {
+        "title": "蝶恋花·伫倚危楼风细细·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "我久久倚靠着高楼，微风轻轻吹拂；极目远望，黯然的春愁仿佛从天边生起。",
+    "夕阳余晖中，草色与烟霭交映。我默默无言，谁能理解我倚着栏杆的心意？",
+    "（“阑”同“栏”。）我打算放纵一下自己，求得一场大醉，面对美酒放声歌唱，可是勉强寻欢，仍然觉得毫无滋味。",
+    "衣带因身体日渐消瘦而越来越宽松，我始终不后悔；为了心爱的那个人，即使憔悴下去也心甘情愿。"
+  ],
+  "annotations": [
+    {
+      "term": "伫",
+      "content": "长久站立。"
+    },
+    {
+      "term": "危楼",
+      "content": "高楼。"
+    },
+    {
+      "term": "黯黯",
+      "content": "心情低沉、忧伤的样子。"
+    },
+    {
+      "term": "拟把",
+      "content": "打算拿出、准备以某种方式行事。"
+    },
+    {
+      "term": "疏狂",
+      "content": "疏放不拘，这里指借纵酒放歌排遣愁绪。"
+    },
+    {
+      "term": "强乐",
+      "content": "勉强寻求欢乐；“强”读qiǎng。"
+    },
+    {
+      "term": "伊",
+      "content": "所思念、爱恋的那个人。"
+    },
+    {
+      "term": "消得",
+      "content": "值得、甘愿承受。"
+    }
+  ],
+  "background": "这首《蝶恋花》以登楼远望写春日相思，词中人物面对草色、烟光与残照，试图借酒歌排愁，最终表明对所爱之人的执着。所给材料未说明具体作年、楼阁位置及思念对象，不能将词中情境直接认定为某一生平事件。",
+  "appreciation": "上片先写久久倚楼，以细风和极目远望拉长等待的时间。“春愁”似从天际生起，使内心情绪融入辽远景色；草色、烟光、残照又把愁绪收拢到无言的倚栏人身上。下片转写排遣，纵酒放歌却“还无味”，显出外在欢娱无法消解相思。直到末两句才点明所思之人，并以“终不悔”作答，情感从惆怅、挣扎推进到自觉承担。"
+}

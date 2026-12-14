@@ -1,0 +1,48 @@
+{
+  "work_id": "REF-245c8c472e9509207407",
+  "version_id": "REF-245c8c472e9509207407:v1",
+  "title": "山中",
+  "canonical_body_sha256": "53e8abc6b541c4309deaeba535b3c6a42e2c9466c9b017d127f448f6e8d2b1f8",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "2d8c907c873e7ecb340f34f5e26299ba379621f51dd90d8811e5905b6e2e215d",
+    "generated_at": "2026-10-25T10:05:53.965757+00:00",
+    "raw_result_sha256": "42bbd40d3f765ed60272ce0b9c46e62795675c2a8907af92d4880f5a6a8da63e",
+    "batch_run": "batch-00066-2d8c907c873e-ldy6rxlw",
+    "original_sources": [
+      {
+        "title": "山中·原文底本",
+        "url": "https://haitang.app/works/11181",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "荆溪的水浅了，白色的石头露出水面；天气寒冷，树上的红叶已经稀少。",
+    "山路上本来没有下雨，山间空濛的青翠之气，却仿佛沾湿了行人的衣裳。"
+  ],
+  "annotations": [
+    {
+      "term": "白石出",
+      "content": "白色溪石露出水面，写溪水变浅后的景象。"
+    },
+    {
+      "term": "元",
+      "content": "本来。"
+    },
+    {
+      "term": "空翠",
+      "content": "山间弥漫的青翠山色，兼有空濛、湿润的感受。"
+    }
+  ],
+  "background": "这首五言绝句写山中行路所见，以溪石、红叶和青翠山色呈现寒冷时节的景象。题目只标明山中，正文虽提荆溪，却不足以确定此次游历的具体时间与行程。作品着重记录山色带给行人的细微感受。",
+  "appreciation": "前两句以“白石出”“红叶稀”点出水落、叶疏的寒意，白与红相映，画面清瘦而鲜明。后两句忽从眼中景转向身上感受：“元无雨”先排除真实雨水，“湿人衣”又将青翠山色写得浓润可触。这里的“湿”既可令人联想到山气，也表现山色包围行人的感觉。全诗从局部景物推进到整个山林的氛围，寒凉之中仍有充盈的生意。"
+}

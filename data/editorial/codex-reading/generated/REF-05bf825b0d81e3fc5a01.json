@@ -1,0 +1,52 @@
+{
+  "work_id": "REF-05bf825b0d81e3fc5a01",
+  "version_id": "REF-05bf825b0d81e3fc5a01:v1",
+  "title": "襄邑道中",
+  "canonical_body_sha256": "4be1583103ebc0494ad2606276c79e54e088fa7f487eada8513a2b3cbb2db065",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "261a2dfcea3d78338cd842412a7cbe2a5029b2c75177590dfe0eb72c35cd33d0",
+    "generated_at": "2026-10-25T09:24:43.468633+00:00",
+    "raw_result_sha256": "a583faf7e99d8df695d8ef10c30d9785adfbc7bad1f418dcbe8e98c8a338c062",
+    "batch_run": "batch-00036-261a2dfcea3d-dtjvat68",
+    "original_sources": [
+      {
+        "title": "襄邑道中·原文底本",
+        "url": "https://haitang.app/works/519271",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "两岸飘飞的花朵映得船身通红，顺风行船，半天就经过了百里长的榆树堤岸。",
+    "我躺在船上，看着满天白云，觉得它们静止不动，却没有察觉，白云正和我一道向东行去。"
+  ],
+  "annotations": [
+    {
+      "term": "飞花",
+      "content": "飘飞的花朵。"
+    },
+    {
+      "term": "照船红",
+      "content": "花色鲜艳，将船映照得仿佛也红了。"
+    },
+    {
+      "term": "榆堤",
+      "content": "种有榆树的河堤。"
+    },
+    {
+      "term": "俱东",
+      "content": "一同向东移动。"
+    }
+  ],
+  "background": "题目点明作品写襄邑途中所见，正文显示作者正在乘船旅行。两岸花色、长堤顺风以及仰卧观云，都是水路行程中的具体感受。诗中没有交代出行目的和同行者，具体作年也无法由所给材料确定。",
+  "appreciation": "首句以“飞花”和“红”写出明亮流动的春日景色，次句将百里路程压入半日，显出风顺舟轻。后两句视线从两岸移到天空，身体也由行旅转为“卧看”的安闲。“云不动”是当下感觉，“云与我俱东”则揭示感觉背后的共同运动。这个细微发现将舟行的平稳与人的悠然融在一起，收尾轻巧而富有观察的趣味。"
+}

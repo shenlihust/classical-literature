@@ -1,0 +1,55 @@
+{
+  "work_id": "SCH-c0cd838c6eefb3d11fc2",
+  "version_id": "SCH-c0cd838c6eefb3d11fc2:v1",
+  "title": "观书有感二首·其二",
+  "canonical_body_sha256": "d01ded5d565f4048c68453f69fde30250a2abf44bca115be3e25ea88627bc015",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "6eb7be3ea2bd7cd07a71bcdbc8db42c20e95e16e9ce075b2dd8e0350f81a6cc5",
+    "generated_at": "2026-10-25T09:05:08.904209+00:00",
+    "raw_result_sha256": "164c5e3f7e4780a8056ab3060b26769ec2cf3c90240d7d5e5b318d756b8b9424",
+    "batch_run": "batch-00022-6eb7be3ea2bd-h3cdxfwo",
+    "original_sources": [
+      {
+        "title": "观书有感二首·其二·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "昨夜江边春水上涨，披着防护的巨大战船浮在水上，轻得像一根羽毛。从前白白花费许多力气推它移动，如今它却能在江心自在航行。"
+  ],
+  "annotations": [
+    {
+      "term": "蒙冲",
+      "content": "古代一种有防护覆盖的战船，这里与“巨舰”连用，突出船体的庞大沉重。"
+    },
+    {
+      "term": "一毛轻",
+      "content": "像一根羽毛那样轻，形容大船得到水的浮力后运行轻快。"
+    },
+    {
+      "term": "向来",
+      "content": "先前，从前。"
+    },
+    {
+      "term": "推移力",
+      "content": "推动船只移动所花的力气。"
+    },
+    {
+      "term": "中流",
+      "content": "江河水流的中央。"
+    }
+  ],
+  "background": "这首诗题为“观书有感”，却借春水上涨、巨舰行进的场景表达读书心得，属于以形象说明道理的哲理诗。它是同题二首中的第二首，重在表现条件充足之后由艰涩转为通畅的体验。仅据题目和正文，无法确定具体写作时间与地点。",
+  "appreciation": "诗先写“春水生”，再写巨舰如羽毛般轻，把船的沉重与浮行的轻快并置，使水涨带来的变化格外鲜明。后两句以“向来”对“此日”，将从前费力推移与如今自在航行直接相照，形成由困顿到畅达的转折。联系题目，春水可以理解为学习中逐渐充足的积累与领会，巨舰顺行则对应理解贯通后的自如。全诗没有抽象说教，而让读者从具体的浮力与行船经验中体会读书之理。"
+}

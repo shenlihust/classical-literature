@@ -1,0 +1,791 @@
+{
+  "checked_on": "2026-10-28",
+  "scope": "宋词三百首已有作者25首缺作",
+  "people": [],
+  "works": [
+    {
+      "entry_no": 20,
+      "author": "晏殊",
+      "dynasty": "北宋",
+      "title": "蝶恋花·六曲阑干偎碧树",
+      "kind": "ci",
+      "body": [
+        "六曲阑干偎碧树，杨柳风轻，展尽黄金缕。",
+        "谁把钿筝移玉柱，穿帘海燕双飞去。",
+        "满眼游丝兼落絮，红杏开时，一霎清明雨。",
+        "浓睡觉来莺乱语，惊残好梦无寻处。"
+      ],
+      "source": {
+        "page": "宋词三百首",
+        "revision": 11128508,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11128508",
+        "locator": "第20条；蝶恋花 （ 晏殊 ）",
+        "html_sha256": "944db3bd4dd6991e396ebc38f6d9824ce0262ffaa63f9d58b073fb95666bd85e",
+        "body_sha256": "2773e09fe194879dff39822cd939d1756cedfe1254f55abd0fd18445b6a9b6f3",
+        "source_header": "蝶恋花 （ 晏殊 ）",
+        "variants": [
+          "《御选历代诗余》卷三十九另署冯延巳；词牌亦作鹊踏枝。"
+        ]
+      },
+      "incipit": "六曲阑干偎碧树",
+      "aliases": [
+        "蝶恋花·六曲阑干偎碧树",
+        "鹊踏枝·六曲阑干偎碧树"
+      ],
+      "collective": false,
+      "note": "采用《宋词三百首》固定版本所录原文，简体转换；保留所载题序，不拼接其他版本。草稿，未经人工终审。本选本署晏殊，另有冯延巳之说，作者归属存疑。",
+      "authorship_certainty": "disputed",
+      "alternate_source": {
+        "page": "御选历代诗余卷三十九",
+        "url": "https://www.shidianguji.com/zh/book/HY0965/chapter/1kobd4e0mz66i",
+        "revision": "snapshot-2026-10-28",
+        "locator": "蝶恋花·六曲阑干偎碧树；署冯延巳",
+        "html_sha256": "5636efe584cbcb74eb160752aa08144a8c8f46d113af4c6afdeeba8757c26562",
+        "excerpt": "前调 冯延巳 六曲阑干偎碧树"
+      }
+    },
+    {
+      "entry_no": 28,
+      "author": "欧阳修",
+      "dynasty": "北宋",
+      "title": "蝶恋花·几日行云何处去",
+      "kind": "ci",
+      "body": [
+        "几日行云何处去？",
+        "忘了归来，不道春将暮。",
+        "百草千花寒食路，香车系在谁家树？",
+        "泪眼倚楼频独语，双燕来时，陌上相逢否？",
+        "撩乱春愁如柳絮，依依梦里无寻处。"
+      ],
+      "source": {
+        "page": "宋词三百首",
+        "revision": 11128508,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11128508",
+        "locator": "第28条；蝶恋花 （ 欧阳修 ）",
+        "html_sha256": "944db3bd4dd6991e396ebc38f6d9824ce0262ffaa63f9d58b073fb95666bd85e",
+        "body_sha256": "c53daf974f82011f20a84c4a81fedb1354ce7939a90ee41fe90ac537d20df08c",
+        "source_header": "蝶恋花 （ 欧阳修 ）",
+        "variants": [
+          "《御选历代诗余》卷三十九另署冯延巳；词牌亦作鹊踏枝。",
+          "《御选历代诗余》末句作“悠悠梦里无寻处”，本底本作“依依梦里无寻处”。"
+        ]
+      },
+      "incipit": "几日行云何处去",
+      "aliases": [
+        "蝶恋花·几日行云何处去",
+        "鹊踏枝·几日行云何处去"
+      ],
+      "collective": false,
+      "note": "采用《宋词三百首》固定版本所录原文，简体转换；保留所载题序，不拼接其他版本。草稿，未经人工终审。本选本署欧阳修，另有冯延巳之说，作者归属存疑。",
+      "authorship_certainty": "disputed",
+      "alternate_source": {
+        "page": "御选历代诗余卷三十九",
+        "url": "https://www.shidianguji.com/zh/book/HY0965/chapter/1kobd4e0mz66i",
+        "revision": "snapshot-2026-10-28",
+        "locator": "蝶恋花·几日行云何处去；署冯延巳",
+        "html_sha256": "5636efe584cbcb74eb160752aa08144a8c8f46d113af4c6afdeeba8757c26562",
+        "excerpt": "前调 冯延巳 几日行云何处去"
+      }
+    },
+    {
+      "entry_no": 49,
+      "author": "晏几道",
+      "dynasty": "北宋",
+      "title": "蝶恋花·梦入江南烟水路",
+      "kind": "ci",
+      "body": [
+        "梦入江南烟水路，行尽江南，不与离人遇。",
+        "睡里消魂无说处，觉来惆怅消魂误。",
+        "欲尽此情书尺素，浮雁沉鱼，终了无凭据。",
+        "却倚缓弦歌别绪，断肠移破秦筝柱。"
+      ],
+      "source": {
+        "page": "宋词三百首",
+        "revision": 11128508,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11128508",
+        "locator": "第49条；蝶恋花 （ 晏几道 ）",
+        "html_sha256": "944db3bd4dd6991e396ebc38f6d9824ce0262ffaa63f9d58b073fb95666bd85e",
+        "body_sha256": "8375226cbd6ed9deef317bae0a442b71fcb187274e4d17a027dad4979a244d2d",
+        "source_header": "蝶恋花 （ 晏几道 ）",
+        "variants": []
+      },
+      "incipit": "梦入江南烟水路",
+      "aliases": [
+        "蝶恋花·梦入江南烟水路"
+      ],
+      "collective": false,
+      "note": "采用《宋词三百首》固定版本所录原文，简体转换；保留所载题序，不拼接其他版本。草稿，未经人工终审。"
+    },
+    {
+      "entry_no": 50,
+      "author": "晏几道",
+      "dynasty": "北宋",
+      "title": "蝶恋花·醉别西楼醒不记",
+      "kind": "ci",
+      "body": [
+        "醉别西楼醒不记，春梦秋云，聚散真容易。",
+        "斜月半窗还少睡，画屏闲展吴山翠。",
+        "衣上酒痕诗里字，点点行行，总是凄凉意。",
+        "红烛自怜无好计，夜寒空替人垂泪。"
+      ],
+      "source": {
+        "page": "宋词三百首",
+        "revision": 11128508,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11128508",
+        "locator": "第50条；蝶恋花 （ 晏几道 ）",
+        "html_sha256": "944db3bd4dd6991e396ebc38f6d9824ce0262ffaa63f9d58b073fb95666bd85e",
+        "body_sha256": "0beded4d50d2b8a4813c99d20a9711415131f2318bac156bba2ee6bc93cdf76b",
+        "source_header": "蝶恋花 （ 晏几道 ）",
+        "variants": []
+      },
+      "incipit": "醉别西楼醒不记",
+      "aliases": [
+        "蝶恋花·醉别西楼醒不记"
+      ],
+      "collective": false,
+      "note": "采用《宋词三百首》固定版本所录原文，简体转换；保留所载题序，不拼接其他版本。草稿，未经人工终审。"
+    },
+    {
+      "entry_no": 52,
+      "author": "晏几道",
+      "dynasty": "北宋",
+      "title": "生查子·关山魂梦长",
+      "kind": "ci",
+      "body": [
+        "关山魂梦长，塞雁音书少。",
+        "两鬓可怜青，只为相思老。",
+        "归傍碧纱窗，说与人人道：真个别离难，不似相逢好。"
+      ],
+      "source": {
+        "page": "宋词三百首",
+        "revision": 11128508,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11128508",
+        "locator": "第52条；生查子 （ 晏几道 ）",
+        "html_sha256": "944db3bd4dd6991e396ebc38f6d9824ce0262ffaa63f9d58b073fb95666bd85e",
+        "body_sha256": "8e69e8c99879a59a946771de01ab692066264fc983cf309043b106effcf4a187",
+        "source_header": "生查子 （ 晏几道 ）",
+        "variants": []
+      },
+      "incipit": "关山魂梦长",
+      "aliases": [
+        "生查子·关山魂梦长"
+      ],
+      "collective": false,
+      "note": "采用《宋词三百首》固定版本所录原文，简体转换；保留所载题序，不拼接其他版本。草稿，未经人工终审。"
+    },
+    {
+      "entry_no": 53,
+      "author": "晏几道",
+      "dynasty": "北宋",
+      "title": "木兰花·东风又作无情计",
+      "kind": "ci",
+      "body": [
+        "东风又作无情计，艳粉娇红吹满地。",
+        "碧楼帘影不遮愁，还似去年今日意。",
+        "谁知错管春残事，到处登临曾费泪。",
+        "此时金盏直须深，看尽落花能几醉。"
+      ],
+      "source": {
+        "page": "宋词三百首",
+        "revision": 11128508,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11128508",
+        "locator": "第53条；木兰花 （ 晏几道 ）",
+        "html_sha256": "944db3bd4dd6991e396ebc38f6d9824ce0262ffaa63f9d58b073fb95666bd85e",
+        "body_sha256": "6ab1eb487e0461fde046ec7d35b83b9ef6dee0dfd7a4a39f60b36747c32d5a2a",
+        "source_header": "木兰花 （ 晏几道 ）",
+        "variants": []
+      },
+      "incipit": "东风又作无情计",
+      "aliases": [
+        "木兰花·东风又作无情计"
+      ],
+      "collective": false,
+      "note": "采用《宋词三百首》固定版本所录原文，简体转换；保留所载题序，不拼接其他版本。草稿，未经人工终审。"
+    },
+    {
+      "entry_no": 54,
+      "author": "晏几道",
+      "dynasty": "北宋",
+      "title": "木兰花·秋千院落重帘暮",
+      "kind": "ci",
+      "body": [
+        "秋千院落重帘暮，彩笔闲来题绣户。",
+        "墙头丹杏雨余花，门外绿杨风后絮。",
+        "朝云信断知何处？",
+        "应作襄王春梦去。",
+        "紫骝认得旧游踪，嘶过画桥东畔路。"
+      ],
+      "source": {
+        "page": "宋词三百首",
+        "revision": 11128508,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11128508",
+        "locator": "第54条；木兰花 （ 晏几道 ）",
+        "html_sha256": "944db3bd4dd6991e396ebc38f6d9824ce0262ffaa63f9d58b073fb95666bd85e",
+        "body_sha256": "b4d00ee3a6f8c178f46cd629f69cd429a12d8ca593db1f4e6566b908f6642146",
+        "source_header": "木兰花 （ 晏几道 ）",
+        "variants": []
+      },
+      "incipit": "秋千院落重帘暮",
+      "aliases": [
+        "木兰花·秋千院落重帘暮"
+      ],
+      "collective": false,
+      "note": "采用《宋词三百首》固定版本所录原文，简体转换；保留所载题序，不拼接其他版本。草稿，未经人工终审。"
+    },
+    {
+      "entry_no": 56,
+      "author": "晏几道",
+      "dynasty": "北宋",
+      "title": "阮郎归·旧香残粉似当初",
+      "kind": "ci",
+      "body": [
+        "旧香残粉似当初，人情恨不如。",
+        "一春犹有数行书，秋来书更疏。",
+        "衾凤冷，枕鸳孤，愁肠待酒舒。",
+        "梦魂纵有也成虚，那堪和梦无。"
+      ],
+      "source": {
+        "page": "宋词三百首",
+        "revision": 11128508,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11128508",
+        "locator": "第56条；阮郎归 （ 晏几道 ）",
+        "html_sha256": "944db3bd4dd6991e396ebc38f6d9824ce0262ffaa63f9d58b073fb95666bd85e",
+        "body_sha256": "35494aa59a7521c3dbb470a9c5e4a870130c27a82a004d0e43a2ee77b1d0e2f7",
+        "source_header": "阮郎归 （ 晏几道 ）",
+        "variants": []
+      },
+      "incipit": "旧香残粉似当初",
+      "aliases": [
+        "阮郎归·旧香残粉似当初"
+      ],
+      "collective": false,
+      "note": "采用《宋词三百首》固定版本所录原文，简体转换；保留所载题序，不拼接其他版本。草稿，未经人工终审。"
+    },
+    {
+      "entry_no": 57,
+      "author": "晏几道",
+      "dynasty": "北宋",
+      "title": "阮郎归·天边金掌露成霜",
+      "kind": "ci",
+      "body": [
+        "天边金掌露成霜，云随雁字长。",
+        "绿杯红袖趁重阳，人情似故乡。",
+        "兰佩紫，菊簪黄，殷勤理旧狂。",
+        "欲将沉醉换悲凉，清歌莫断肠。"
+      ],
+      "source": {
+        "page": "宋词三百首",
+        "revision": 11128508,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11128508",
+        "locator": "第57条；阮郎归 （ 晏几道 ）",
+        "html_sha256": "944db3bd4dd6991e396ebc38f6d9824ce0262ffaa63f9d58b073fb95666bd85e",
+        "body_sha256": "833d88d62eb0395645d8455ef2b4387d5ba3c9e0456833260875e78536f47a48",
+        "source_header": "阮郎归 （ 晏几道 ）",
+        "variants": []
+      },
+      "incipit": "天边金掌露成霜",
+      "aliases": [
+        "阮郎归·天边金掌露成霜"
+      ],
+      "collective": false,
+      "note": "采用《宋词三百首》固定版本所录原文，简体转换；保留所载题序，不拼接其他版本。草稿，未经人工终审。"
+    },
+    {
+      "entry_no": 58,
+      "author": "晏几道",
+      "dynasty": "北宋",
+      "title": "六么令·绿阴春尽",
+      "kind": "ci",
+      "body": [
+        "绿阴春尽，飞絮绕香阁。",
+        "晚来翠眉宫样，巧把远山学。",
+        "一寸狂心未说，已向横波觉。",
+        "画帘遮匝，新翻曲妙，暗许闲人带偷掐。",
+        "前度书多隐语，意浅愁难答。",
+        "昨夜诗有回文，韵险还慵押。",
+        "都待笙歌散了，记取来时霎。",
+        "不消红蜡，闲云归后，月在庭花旧阑角。"
+      ],
+      "source": {
+        "page": "宋词三百首",
+        "revision": 11128508,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11128508",
+        "locator": "第58条；六么令 （ 晏几道 ）",
+        "html_sha256": "944db3bd4dd6991e396ebc38f6d9824ce0262ffaa63f9d58b073fb95666bd85e",
+        "body_sha256": "f6deb9c2d81d832f9b31bdcbfb3ed5876e1f214e1b9601fd86b2ccf1aefb04e8",
+        "source_header": "六么令 （ 晏几道 ）",
+        "variants": []
+      },
+      "incipit": "绿阴春尽",
+      "aliases": [
+        "六么令·绿阴春尽"
+      ],
+      "collective": false,
+      "note": "采用《宋词三百首》固定版本所录原文，简体转换；保留所载题序，不拼接其他版本。草稿，未经人工终审。"
+    },
+    {
+      "entry_no": 59,
+      "author": "晏几道",
+      "dynasty": "北宋",
+      "title": "御街行·街南绿树春饶絮",
+      "kind": "ci",
+      "body": [
+        "街南绿树春饶絮，雪满游春路。",
+        "树头花艳杂娇云，树底人家朱户。",
+        "北楼闲上，疏帘高卷，直见街南树。",
+        "阑干倚尽犹慵去，几度黄昏雨。",
+        "晚春盘马踏青苔，曾傍绿阴深驻。",
+        "落花犹在，香屏空掩，人面知何处？"
+      ],
+      "source": {
+        "page": "宋词三百首",
+        "revision": 11128508,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11128508",
+        "locator": "第59条；御街行 （ 晏几道 ）",
+        "html_sha256": "944db3bd4dd6991e396ebc38f6d9824ce0262ffaa63f9d58b073fb95666bd85e",
+        "body_sha256": "b8049cf0bfff28f0bfdfd1bf6b8ae8ab609f76dc276c61c4b2824b8fabea344b",
+        "source_header": "御街行 （ 晏几道 ）",
+        "variants": []
+      },
+      "incipit": "街南绿树春饶絮",
+      "aliases": [
+        "御街行·街南绿树春饶絮"
+      ],
+      "collective": false,
+      "note": "采用《宋词三百首》固定版本所录原文，简体转换；保留所载题序，不拼接其他版本。草稿，未经人工终审。"
+    },
+    {
+      "entry_no": 60,
+      "author": "晏几道",
+      "dynasty": "北宋",
+      "title": "虞美人·曲阑干外天如水",
+      "kind": "ci",
+      "body": [
+        "曲阑干外天如水，昨夜还曾倚。",
+        "初将明月比佳期，长向月圆时候、望人归。",
+        "罗衣著破前香在，旧意谁教改。",
+        "一春离恨懒调弦。",
+        "犹有两行闲泪、宝筝前。"
+      ],
+      "source": {
+        "page": "宋词三百首",
+        "revision": 11128508,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11128508",
+        "locator": "第60条；虞美人 （ 晏几道 ）",
+        "html_sha256": "944db3bd4dd6991e396ebc38f6d9824ce0262ffaa63f9d58b073fb95666bd85e",
+        "body_sha256": "e1c6df8440b094dad51c14f2b2b768c3cbd928753776a44c270c22b8218cd03c",
+        "source_header": "虞美人 （ 晏几道 ）",
+        "variants": []
+      },
+      "incipit": "曲阑干外天如水",
+      "aliases": [
+        "虞美人·曲阑干外天如水"
+      ],
+      "collective": false,
+      "note": "采用《宋词三百首》固定版本所录原文，简体转换；保留所载题序，不拼接其他版本。草稿，未经人工终审。"
+    },
+    {
+      "entry_no": 61,
+      "author": "晏几道",
+      "dynasty": "北宋",
+      "title": "留春令·画屏天畔",
+      "kind": "ci",
+      "body": [
+        "画屏天畔，梦回依约，十洲云水。",
+        "手拈红笺寄人书，写无限、伤春事。",
+        "别浦高楼曾漫倚，对江南千里。",
+        "楼下分流水声中，有当日、凭高泪。"
+      ],
+      "source": {
+        "page": "宋词三百首",
+        "revision": 11128508,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11128508",
+        "locator": "第61条；留春令 （ 晏几道 ）",
+        "html_sha256": "944db3bd4dd6991e396ebc38f6d9824ce0262ffaa63f9d58b073fb95666bd85e",
+        "body_sha256": "de4d4ae9f019585279ce7f5950d4263a7c7914f1a6d2fc738d0a94ae861920b2",
+        "source_header": "留春令 （ 晏几道 ）",
+        "variants": []
+      },
+      "incipit": "画屏天畔",
+      "aliases": [
+        "留春令·画屏天畔"
+      ],
+      "collective": false,
+      "note": "采用《宋词三百首》固定版本所录原文，简体转换；保留所载题序，不拼接其他版本。草稿，未经人工终审。"
+    },
+    {
+      "entry_no": 62,
+      "author": "晏几道",
+      "dynasty": "北宋",
+      "title": "思远人·红叶黄花秋意晚",
+      "kind": "ci",
+      "body": [
+        "红叶黄花秋意晚，千里念行客。",
+        "飞云过尽，归鸿无信，何处寄书得？",
+        "泪弹不尽临窗滴，就砚旋研墨。",
+        "渐写到别来，此情深处，红笺为无色。"
+      ],
+      "source": {
+        "page": "宋词三百首",
+        "revision": 11128508,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11128508",
+        "locator": "第62条；思远人 （ 晏几道 ）",
+        "html_sha256": "944db3bd4dd6991e396ebc38f6d9824ce0262ffaa63f9d58b073fb95666bd85e",
+        "body_sha256": "7ac3d19740ae08af07cc47fb18d18cc27adb2c834852f4bdb91af5de6acdf314",
+        "source_header": "思远人 （ 晏几道 ）",
+        "variants": []
+      },
+      "incipit": "红叶黄花秋意晚",
+      "aliases": [
+        "思远人·红叶黄花秋意晚"
+      ],
+      "collective": false,
+      "note": "采用《宋词三百首》固定版本所录原文，简体转换；保留所载题序，不拼接其他版本。草稿，未经人工终审。"
+    },
+    {
+      "entry_no": 95,
+      "author": "李之仪",
+      "dynasty": "北宋",
+      "title": "谢池春·残寒消尽",
+      "kind": "ci",
+      "body": [
+        "残寒消尽，疏雨过、清明后。",
+        "花径敛余红，风沼萦新皱。",
+        "乳燕穿庭户，飞絮沾襟袖。",
+        "正佳时仍晚昼，著人滋味，真个浓如酒。",
+        "频移带眼，空只恁厌厌瘦。",
+        "不见又思量，见了还依旧。为问频相见，何似长相守？",
+        "天不老，人未偶，且将此恨，分付庭前柳。"
+      ],
+      "source": {
+        "page": "宋词三百首",
+        "revision": 11128508,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11128508",
+        "locator": "第95条；谢池春 （ 李之仪 ）",
+        "html_sha256": "944db3bd4dd6991e396ebc38f6d9824ce0262ffaa63f9d58b073fb95666bd85e",
+        "body_sha256": "ce3fce551f69705effdd5ee6ac3810d5966d0ed91a00e5909d493ce672bf9a5f",
+        "source_header": "谢池春 （ 李之仪 ）",
+        "variants": []
+      },
+      "incipit": "残寒消尽",
+      "aliases": [
+        "谢池春·残寒消尽"
+      ],
+      "collective": false,
+      "note": "采用《宋词三百首》固定版本所录原文，简体转换；保留所载题序，不拼接其他版本。草稿，未经人工终审。"
+    },
+    {
+      "entry_no": 120,
+      "author": "贺铸",
+      "dynasty": "北宋",
+      "title": "人南渡·兰芷满汀洲",
+      "kind": "ci",
+      "body": [
+        "兰芷满汀洲，游丝横路。",
+        "罗袜尘生步，迎顾，整鬟颦黛，脉脉两情难语。",
+        "细风吹柳絮、人南渡。",
+        "回首旧游，山无重数。",
+        "花底深朱户，何处？",
+        "半黄梅子，向晚一帘疏雨。",
+        "断魂分付与、春将去。"
+      ],
+      "source": {
+        "page": "宋词三百首",
+        "revision": 11128508,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11128508",
+        "locator": "第120条；人南渡 （ 贺铸 ）",
+        "html_sha256": "944db3bd4dd6991e396ebc38f6d9824ce0262ffaa63f9d58b073fb95666bd85e",
+        "body_sha256": "fb2a6db57d6efa7c6bee5cb5c4cb18041d075b06b191544a95a88a30a83a0292",
+        "source_header": "人南渡 （ 贺铸 ）",
+        "variants": []
+      },
+      "incipit": "兰芷满汀洲",
+      "aliases": [
+        "人南渡·兰芷满汀洲"
+      ],
+      "collective": false,
+      "note": "采用《宋词三百首》固定版本所录原文，简体转换；保留所载题序，不拼接其他版本。草稿，未经人工终审。"
+    },
+    {
+      "entry_no": 121,
+      "author": "贺铸",
+      "dynasty": "北宋",
+      "title": "薄幸·淡妆多态",
+      "kind": "ci",
+      "body": [
+        "淡妆多态，更的的、频回眄睐。",
+        "便认得琴心先许，欲绾合欢双带。",
+        "记画堂、风月逢迎，轻颦浅笑娇无奈。",
+        "向睡鸭炉边，翔鸳屏里，羞把香罗暗解。",
+        "自过了，烧灯后，都不见，踏青挑菜。",
+        "几回凭双燕，丁宁深意，往来却恨重帘碍。",
+        "约何时再，正春浓酒困，人闲昼永无聊赖。",
+        "厌厌睡起，犹有花梢日在。"
+      ],
+      "source": {
+        "page": "宋词三百首",
+        "revision": 11128508,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11128508",
+        "locator": "第121条；薄幸 （ 贺铸 ）",
+        "html_sha256": "944db3bd4dd6991e396ebc38f6d9824ce0262ffaa63f9d58b073fb95666bd85e",
+        "body_sha256": "0e7cca19461709d0e5a5149cd4315d8dbba55223078be87659b409e61fdbcd0a",
+        "source_header": "薄幸 （ 贺铸 ）",
+        "variants": []
+      },
+      "incipit": "淡妆多态",
+      "aliases": [
+        "薄幸·淡妆多态"
+      ],
+      "collective": false,
+      "note": "采用《宋词三百首》固定版本所录原文，简体转换；保留所载题序，不拼接其他版本。草稿，未经人工终审。"
+    },
+    {
+      "entry_no": 122,
+      "author": "贺铸",
+      "dynasty": "北宋",
+      "title": "浣溪沙·不信芳春厌老人",
+      "kind": "ci",
+      "body": [
+        "不信芳春厌老人，老人几度送余春，惜春行乐莫辞频。",
+        "巧笑艳歌皆我意，恼花颠酒拚君瞋，物情惟有醉中真。"
+      ],
+      "source": {
+        "page": "宋词三百首",
+        "revision": 11128508,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11128508",
+        "locator": "第122条；浣溪沙 （ 贺铸 ）",
+        "html_sha256": "944db3bd4dd6991e396ebc38f6d9824ce0262ffaa63f9d58b073fb95666bd85e",
+        "body_sha256": "96467f1a4665cb936a5c8f058f91adfa4f43a57602d2b031f592f25728868ba1",
+        "source_header": "浣溪沙 （ 贺铸 ）",
+        "variants": []
+      },
+      "incipit": "不信芳春厌老人",
+      "aliases": [
+        "浣溪沙·不信芳春厌老人"
+      ],
+      "collective": false,
+      "note": "采用《宋词三百首》固定版本所录原文，简体转换；保留所载题序，不拼接其他版本。草稿，未经人工终审。"
+    },
+    {
+      "entry_no": 123,
+      "author": "贺铸",
+      "dynasty": "北宋",
+      "title": "浣溪沙·楼角初消一缕霞",
+      "kind": "ci",
+      "body": [
+        "楼角初消一缕霞，淡黄杨柳暗栖鸦，玉人和月摘梅花。",
+        "笑捻粉香归洞户，更垂帘幕护窗纱，东风寒似夜来些。"
+      ],
+      "source": {
+        "page": "宋词三百首",
+        "revision": 11128508,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11128508",
+        "locator": "第123条；浣溪沙 （ 贺铸 ）",
+        "html_sha256": "944db3bd4dd6991e396ebc38f6d9824ce0262ffaa63f9d58b073fb95666bd85e",
+        "body_sha256": "76cef0456c176ca8c8b37e9830c954c4f851e3570e6358cdd33f863da784f462",
+        "source_header": "浣溪沙 （ 贺铸 ）",
+        "variants": []
+      },
+      "incipit": "楼角初消一缕霞",
+      "aliases": [
+        "浣溪沙·楼角初消一缕霞"
+      ],
+      "collective": false,
+      "note": "采用《宋词三百首》固定版本所录原文，简体转换；保留所载题序，不拼接其他版本。草稿，未经人工终审。"
+    },
+    {
+      "entry_no": 124,
+      "author": "贺铸",
+      "dynasty": "北宋",
+      "title": "石州慢·薄雨收寒",
+      "kind": "ci",
+      "body": [
+        "薄雨收寒，斜照弄晴，春意空阔。",
+        "长亭柳色才黄，倚马何人先折？",
+        "烟横水际，映带几点归鸿，东风消尽龙荒雪。",
+        "犹记出关来，恰如今时节。",
+        "将发，画楼芳酒，红泪清歌，便成轻别。",
+        "回首经年，杳杳音尘都绝。",
+        "欲知方寸，共有几许新愁？",
+        "芭蕉不展丁香结。",
+        "憔悴一天涯，两厌厌风月。"
+      ],
+      "source": {
+        "page": "宋词三百首",
+        "revision": 11128508,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11128508",
+        "locator": "第124条；石州慢 （ 贺铸 ）",
+        "html_sha256": "944db3bd4dd6991e396ebc38f6d9824ce0262ffaa63f9d58b073fb95666bd85e",
+        "body_sha256": "7ce0e61355338966a69d0cd802a9c4fd17f7ab87d4e3dfe271e9b063a3d3b7b0",
+        "source_header": "石州慢 （ 贺铸 ）",
+        "variants": []
+      },
+      "incipit": "薄雨收寒",
+      "aliases": [
+        "石州慢·薄雨收寒"
+      ],
+      "collective": false,
+      "note": "采用《宋词三百首》固定版本所录原文，简体转换；保留所载题序，不拼接其他版本。草稿，未经人工终审。"
+    },
+    {
+      "entry_no": 125,
+      "author": "贺铸",
+      "dynasty": "北宋",
+      "title": "蝶恋花·几许伤春春复暮",
+      "kind": "ci",
+      "body": [
+        "几许伤春春复暮，杨柳清阴，偏碍游丝度。",
+        "天际小山桃叶步，白苹花满湔裙处。",
+        "竟日微吟长短句，帘影灯昏，心寄胡琴语。",
+        "数点雨声风约住，朦胧淡月云来去。"
+      ],
+      "source": {
+        "page": "宋词三百首",
+        "revision": 11128508,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11128508",
+        "locator": "第125条；蝶恋花 （ 贺铸 ）",
+        "html_sha256": "944db3bd4dd6991e396ebc38f6d9824ce0262ffaa63f9d58b073fb95666bd85e",
+        "body_sha256": "d7c2f63c51f38486ec8fc66dd7a83d1e4afba1373394eb6847c348121a0868dd",
+        "source_header": "蝶恋花 （ 贺铸 ）",
+        "variants": []
+      },
+      "incipit": "几许伤春春复暮",
+      "aliases": [
+        "蝶恋花·几许伤春春复暮"
+      ],
+      "collective": false,
+      "note": "采用《宋词三百首》固定版本所录原文，简体转换；保留所载题序，不拼接其他版本。草稿，未经人工终审。"
+    },
+    {
+      "entry_no": 126,
+      "author": "贺铸",
+      "dynasty": "北宋",
+      "title": "天门谣·牛渚天门险",
+      "kind": "ci",
+      "body": [
+        "（登采石蛾眉亭）",
+        "牛渚天门险，限南北、七雄豪占。",
+        "清雾敛，与闲人登览。",
+        "待月上潮平波滟滟，塞管轻吹新《阿滥》。",
+        "风满槛，历历数、西州更点。"
+      ],
+      "source": {
+        "page": "宋词三百首",
+        "revision": 11128508,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11128508",
+        "locator": "第126条；天门谣 （ 贺铸 ）",
+        "html_sha256": "944db3bd4dd6991e396ebc38f6d9824ce0262ffaa63f9d58b073fb95666bd85e",
+        "body_sha256": "7b593946d22f436b2e0aed68074a05e946ec8d361dc42d00bf2326faa612dfb1",
+        "source_header": "天门谣 （ 贺铸 ）",
+        "variants": []
+      },
+      "incipit": "牛渚天门险",
+      "aliases": [
+        "天门谣·牛渚天门险"
+      ],
+      "collective": false,
+      "note": "采用《宋词三百首》固定版本所录原文，简体转换；保留所载题序，不拼接其他版本。草稿，未经人工终审。"
+    },
+    {
+      "entry_no": 127,
+      "author": "贺铸",
+      "dynasty": "北宋",
+      "title": "天香·烟络横林",
+      "kind": "ci",
+      "body": [
+        "烟络横林，山沉远照，迤逦黄昏钟鼓。",
+        "烛映帘栊，蛩催机杼，共苦清秋风露。",
+        "不眠思妇，齐应和、几声砧杵。",
+        "惊动天涯倦宦，骎骎岁华行暮。",
+        "当年酒狂自负，谓东君、以春相付。",
+        "流浪征骖北道，客樯南浦，幽恨无人晤语。",
+        "赖明月，曾知旧游处，好伴云来，还将梦去。"
+      ],
+      "source": {
+        "page": "宋词三百首",
+        "revision": 11128508,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11128508",
+        "locator": "第127条；天香 （ 贺铸 ）",
+        "html_sha256": "944db3bd4dd6991e396ebc38f6d9824ce0262ffaa63f9d58b073fb95666bd85e",
+        "body_sha256": "8eb598a4a81bf027d8661bbc7229b38e737cab1f997b0f29343c7695b4fe5c77",
+        "source_header": "天香 （ 贺铸 ）",
+        "variants": []
+      },
+      "incipit": "烟络横林",
+      "aliases": [
+        "天香·烟络横林"
+      ],
+      "collective": false,
+      "note": "采用《宋词三百首》固定版本所录原文，简体转换；保留所载题序，不拼接其他版本。草稿，未经人工终审。"
+    },
+    {
+      "entry_no": 128,
+      "author": "贺铸",
+      "dynasty": "北宋",
+      "title": "望湘人·厌莺声到枕",
+      "kind": "ci",
+      "body": [
+        "厌莺声到枕，花气动帘，醉魂愁梦相半。",
+        "被惜余熏，带惊剩眼，几许伤春春晚。",
+        "泪竹痕鲜，佩兰香老，湘天浓暖。",
+        "记小江风月佳时，屡约非烟游伴。",
+        "须信鸾弦易断，奈云和再鼓，曲终人远。",
+        "认罗袜无踪，旧处弄波清浅。",
+        "青翰棹檥，白苹洲畔，尽目临皋飞观。",
+        "不解寄、一字相思，幸有归来双燕。"
+      ],
+      "source": {
+        "page": "宋词三百首",
+        "revision": 11128508,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11128508",
+        "locator": "第128条；望湘人 （ 贺铸 ）",
+        "html_sha256": "944db3bd4dd6991e396ebc38f6d9824ce0262ffaa63f9d58b073fb95666bd85e",
+        "body_sha256": "982dfb7a3607934f67912f1f514960adfc4d0bdb9e8a6826bb9cde4ddd1feb1a",
+        "source_header": "望湘人 （ 贺铸 ）",
+        "variants": []
+      },
+      "incipit": "厌莺声到枕",
+      "aliases": [
+        "望湘人·厌莺声到枕"
+      ],
+      "collective": false,
+      "note": "采用《宋词三百首》固定版本所录原文，简体转换；保留所载题序，不拼接其他版本。草稿，未经人工终审。"
+    },
+    {
+      "entry_no": 129,
+      "author": "贺铸",
+      "dynasty": "北宋",
+      "title": "绿头鸭·玉人家",
+      "kind": "ci",
+      "body": [
+        "玉人家，画楼珠箔临津。",
+        "托微风彩箫流怨，断肠马上曾闻。",
+        "宴堂开、艳妆丛里，调琴思、认歌颦。",
+        "麝蜡烟浓，玉莲漏短，更衣不待酒初醺。",
+        "绣屏掩、枕鸳相就，香气渐暾暾。",
+        "回廊影、疏钟淡月，几许消魂？",
+        "翠钗分、银笺封泪，舞鞋从此生尘。",
+        "任兰舟、载将离恨，转南浦、背西曛。",
+        "记取明年，蔷薇谢后，佳期应未误行云。",
+        "凤城远、楚梅香嫩，先寄一枝春。",
+        "青门外，只凭芳草，寻访郎君。"
+      ],
+      "source": {
+        "page": "宋词三百首",
+        "revision": 11128508,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11128508",
+        "locator": "第129条；绿头鸭 （ 贺铸 ）",
+        "html_sha256": "944db3bd4dd6991e396ebc38f6d9824ce0262ffaa63f9d58b073fb95666bd85e",
+        "body_sha256": "283e33f89bad93782e222f09d3e21e4f47dea9910cc16ef88ed2bb90104b6479",
+        "source_header": "绿头鸭 （ 贺铸 ）",
+        "variants": []
+      },
+      "incipit": "玉人家",
+      "aliases": [
+        "绿头鸭·玉人家"
+      ],
+      "collective": false,
+      "note": "采用《宋词三百首》固定版本所录原文，简体转换；保留所载题序，不拼接其他版本。草稿，未经人工终审。"
+    }
+  ]
+}

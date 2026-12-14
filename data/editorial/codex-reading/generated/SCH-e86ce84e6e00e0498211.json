@@ -1,0 +1,52 @@
+{
+  "work_id": "SCH-e86ce84e6e00e0498211",
+  "version_id": "SCH-e86ce84e6e00e0498211:v1",
+  "title": "石灰吟",
+  "canonical_body_sha256": "e1a6f3c721918fbe2cfe0cce1627494c2838c721bc1eda9f23eceb00506cd654",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "3994682937ca084350e9b13e8155716a9cdd268512fced619f564a7b4b96cd49",
+    "generated_at": "2026-10-25T09:12:14.586646+00:00",
+    "raw_result_sha256": "0fe85131bf30a44c2266c03645a752027e276c15e37c512360d5da0a085ba142",
+    "batch_run": "batch-00028-3994682937ca-veyg0xyz",
+    "original_sources": [
+      {
+        "title": "石灰吟·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "经过千锤万凿才从深山中开采出来，面对烈火焚烧，也只当作平常的事。",
+    "即使粉身碎骨也全不害怕，只要把一片清白留在人间。"
+  ],
+  "annotations": [
+    {
+      "term": "千锤万凿",
+      "content": "形容石料开采时受到反复锤击凿削。"
+    },
+    {
+      "term": "若等闲",
+      "content": "看作寻常之事，表示毫不畏惧。"
+    },
+    {
+      "term": "浑",
+      "content": "全，完全。"
+    },
+    {
+      "term": "清白",
+      "content": "既指石灰洁白的颜色，也寄托做人纯洁正直的品格。"
+    }
+  ],
+  "background": "这是一首借物言志的咏物诗，以石灰的开采、烧炼和化为粉末的过程为题材。正文赋予石灰面对磨难而无惧的意志，并以“清白”连接物性与人格。材料没有提供写作情境，不能据此补定作年或对应某一生平事件。",
+  "appreciation": "诗从“出深山”写起，用“千锤万凿”突出石料经历的重击，又以“烈火焚烧”把磨炼推向更严酷的阶段。“若等闲”忽然赋予石灰从容的态度，使咏物显出人格意味。后两句以“粉骨碎身”承接物质变化，以“浑不怕”强化决心，最终让“清白”同时指向颜色与操守。全诗沿着受难加深、意志愈坚的方向推进，结尾将承受磨难的目的明确落在人间的价值上。"
+}

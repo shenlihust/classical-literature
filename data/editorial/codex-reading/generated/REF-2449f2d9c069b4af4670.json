@@ -1,0 +1,68 @@
+{
+  "work_id": "REF-2449f2d9c069b4af4670",
+  "version_id": "REF-2449f2d9c069b4af4670:v1",
+  "title": "丑奴儿近·博山道中效李易安体",
+  "canonical_body_sha256": "3bc950870d6004c45706eacfbee99c75d8ccd600c02d3ed494de8e45080c2560",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "27aa35a348993ff9c966a9cd2c08cd9a2971a8f71572ea1fc5ace9bc2d15b456",
+    "generated_at": "2026-10-25T10:02:23.926475+00:00",
+    "raw_result_sha256": "2e9168a8eea8393ff7bceca1c32cc32eb93a27e5f59682c9bcb7c8e204c762c3",
+    "batch_run": "batch-00065-27aa35a34899-4oc0f8fm",
+    "original_sources": [
+      {
+        "title": "丑奴儿近·博山道中效李易安体·原文底本",
+        "url": "https://haitang.app/works/10052",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "千座山峰间云气升起，骤雨只下了短短一会儿。再看远处的树木映着斜阳，这样的景色怎么描画得出来？青色酒旗招徕着客人，山的那一边另有住家。只要在这山光水色里，无事安闲地度过这个夏天，就已经足够。",
+    "午间酒醉醒来，窗外是松树，门边是竹子，处处清爽自在。野鸟飞来，也同样悠闲。却奇怪那白鸥，望着我，想落下来又没有落下。我们从前亲近相伴的约定还在，莫非近来你又有了别的想法，有什么话要说？"
+  ],
+  "annotations": [
+    {
+      "term": "一霎儿价",
+      "content": "一小会儿；“价”是语气助词。"
+    },
+    {
+      "term": "怎生",
+      "content": "怎么、怎样。"
+    },
+    {
+      "term": "青旗",
+      "content": "酒店悬挂的招徕顾客的旗帜。"
+    },
+    {
+      "term": "只消",
+      "content": "只需要。"
+    },
+    {
+      "term": "潇洒",
+      "content": "清爽自在、不受拘束。"
+    },
+    {
+      "term": "觑",
+      "content": "看，注视。"
+    },
+    {
+      "term": "旧盟",
+      "content": "与白鸥亲近相伴的旧约，寄托退居山水、远离机心的愿望。"
+    },
+    {
+      "term": "说话",
+      "content": "话语、说法，此处指白鸥仿佛另有心事要表达。"
+    }
+  ],
+  "background": "词题标明博山道中所作，并说明有意效仿李易安的词风。正文以夏日阵雨、斜阳酒旗与午醉后的山居景象为线索，语言多用口语，末尾借问白鸥流露微妙心绪。材料未交代确切作年及相关经历，不能据此补出具体政治事件。",
+  "appreciation": "上片由千峰云起转到骤雨初歇，远树斜阳随之显露，景物变化迅速而明净。“怎生图画”用口语传出惊喜，酒旗人家又使山水可游可居。下片以午醉醒来换景，松竹与野鸟将闲适推深；白鸥“欲下未下”却使语意生出波折。结尾向鸥鸟追问旧盟，像闲谈又像自问，使“无事过这一夏”的愿望中透出尚未完全平息的心绪。"
+}

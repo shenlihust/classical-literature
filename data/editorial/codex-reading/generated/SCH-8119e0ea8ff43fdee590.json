@@ -1,0 +1,74 @@
+{
+  "work_id": "SCH-8119e0ea8ff43fdee590",
+  "version_id": "SCH-8119e0ea8ff43fdee590:v1",
+  "title": "秦风·无衣",
+  "canonical_body_sha256": "a3210d878703c303afd769ce12b0ec6430048bb4ece9204eba410d94598ba6c0",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "bf37062e191084073b03cd64064ecb2eb8c18aab1cbaf92e52dc4b454915d778",
+    "generated_at": "2026-10-25T08:50:35.119767+00:00",
+    "raw_result_sha256": "fc74f4d09abda4704e31c606f2fb662aa72abfc877c13131b7e784cfa4a6e0ca",
+    "batch_run": "batch-00011-bf37062e1910-whyd9y4i",
+    "original_sources": [
+      {
+        "title": "秦风·无衣·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems_highschool.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "谁说没有衣服穿？",
+    "我愿与你共穿一件战袍。",
+    "君王将要起兵，修整好我们的戈和矛。",
+    "我与你共同对敌！",
+    "谁说没有衣服穿？",
+    "我愿与你共穿一件贴身衣。",
+    "君王将要起兵，修整好我们的矛和戟。",
+    "我与你一同奋起！",
+    "谁说没有衣服穿？",
+    "我愿与你共穿一件下衣。",
+    "君王将要起兵，修整好我们的铠甲和兵器。",
+    "我与你一同出征！"
+  ],
+  "annotations": [
+    {
+      "term": "子",
+      "content": "对同伴的称呼，相当于“你”。"
+    },
+    {
+      "term": "袍",
+      "content": "长衣，在这里是战士所穿的衣袍。"
+    },
+    {
+      "term": "王于兴师",
+      "content": "君王将要发动军队。“于”是语助词；“兴师”指起兵。"
+    },
+    {
+      "term": "同仇",
+      "content": "共同对付敌人。"
+    },
+    {
+      "term": "泽",
+      "content": "通“襗”，贴身穿的衣服。"
+    },
+    {
+      "term": "裳",
+      "content": "古代穿在下身的衣服。"
+    },
+    {
+      "term": "甲兵",
+      "content": "铠甲和兵器。"
+    }
+  ],
+  "background": "《秦风·无衣》属于《诗经》中的秦地诗歌。正文以战士彼此呼告的口吻，写起兵之际共享衣物、修整兵器、相约出征的场面，具有集体歌唱的鲜明特点。具体对应哪场战争、由谁创作，所给材料不足以确定。",
+  "appreciation": "全诗三次以“岂曰无衣”发问，随即用“与子同……”回应，使衣物不足转化为相互扶持的誓言。“袍”“泽”“裳”的替换，反复强调亲密无间；“戈矛”“矛戟”“甲兵”则把情谊落实到备战行动。三章结尾由“同仇”到“偕作”，再到“偕行”，依次推进共同的敌忾、奋起和出征。整齐的复沓形成强烈节奏，既像彼此激励的对话，也像众人齐声的军歌。"
+}

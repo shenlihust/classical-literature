@@ -1,0 +1,67 @@
+{
+  "work_id": "SCH-0e1a2a5f230321a07926",
+  "version_id": "SCH-0e1a2a5f230321a07926:v1",
+  "title": "铁杵成针",
+  "canonical_body_sha256": "7b620d5a714cfd91da44a384f4e638b34fa39d7f76717bfec9f7cccb5755fd27",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "3eed71c12a30af2cbe943676efde09d885006665f1aa69991c492e052dd40d96",
+    "generated_at": "2026-10-25T08:16:34.569861+00:00",
+    "raw_result_sha256": "9ca35c2c0abf0fdea1d13ea3fcad4c156395fd10e7587a4a114f7ec4109a39f9",
+    "original_sources": [
+      {
+        "title": "铁杵成针·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "磨针溪在眉州象耳山的山脚下。",
+    "世间相传，李白曾在山中读书，学业还没有完成，就放弃学习离开了。",
+    "他经过一条小溪，遇见一位老妇人正在磨一根铁杵，便问她在做什么。老妇人说：“想把它磨成针。”",
+    "李白被她的心志打动，回去完成了学业。",
+    "老妇人自己说她姓武。",
+    "如今溪水旁边有一处武氏岩。"
+  ],
+  "annotations": [
+    {
+      "term": "世传",
+      "content": "世间流传，表明以下故事属于传说。"
+    },
+    {
+      "term": "李太白",
+      "content": "李白，字太白。"
+    },
+    {
+      "term": "老媪",
+      "content": "年老的妇人。"
+    },
+    {
+      "term": "方",
+      "content": "正在，说明老妇人当时磨铁杵的动作。"
+    },
+    {
+      "term": "铁杵",
+      "content": "铁制的棒状舂捣工具，形体粗大，与细针形成对照。"
+    },
+    {
+      "term": "感其意",
+      "content": "被老妇人磨杵成针的决心和坚持精神所打动。"
+    },
+    {
+      "term": "卒业",
+      "content": "完成学业。"
+    }
+  ],
+  "background": "这是一则以地方景物串联人物传说的短篇记述。文章先交代磨针溪的位置，再叙李白求学中辍、受老妇人磨杵之举感动而复学，最后以武氏岩收尾。“世传”明确提示故事的传闻性质，所给材料不足以把相关情节认定为可确证的生平事实。",
+  "appreciation": "文章首尾分别落在磨针溪与武氏岩上，使劝学故事带有地方掌故的形态。中间叙事极简：“未成，弃去”写求学中断，“还卒业”写行动改变，两端形成清楚对照。转折只靠老妇人的一句“欲作针”，粗大的铁杵与细小的针之间的距离，显出她目标的坚定。作者没有铺写说教，而用“感其意”点出李白领悟的关键，让坚持的意义通过人物行动自然显现。"
+}

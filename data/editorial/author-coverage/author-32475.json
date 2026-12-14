@@ -1,0 +1,24 @@
+{
+  "author": "雷震",
+  "id": "32475",
+  "url": "https://haitang.app/authors/32475",
+  "complete_page": true,
+  "reference_count": 1,
+  "reference_works": [
+    {
+      "title": "村晚",
+      "author": "雷震",
+      "body": "草满池塘水满陂，山衔落日浸寒漪。\n牧童归去横牛背，短笛无腔信口吹。",
+      "url": "https://haitang.app/works/581119",
+      "author_page": "https://haitang.app/authors/32475?page=1"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://haitang.app/authors/32475?page=1",
+      "page": 1,
+      "declared_total": 1,
+      "html_sha256": "3628d25af7aafa4c996de5224b0509a0a1b4693f6448db28220d3c3b7bafbb95"
+    }
+  ]
+}

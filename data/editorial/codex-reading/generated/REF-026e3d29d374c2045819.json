@@ -1,0 +1,51 @@
+{
+  "work_id": "REF-026e3d29d374c2045819",
+  "version_id": "REF-026e3d29d374c2045819:v1",
+  "title": "人间词话· 第三十七则",
+  "canonical_body_sha256": "83373678bf6af37240c65727259af3f2fdd3f45925fbd3d95ef717c6602d6f06",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "b38015d01a3db7bf3a870dca114104b1449378bf06235fe51851fc5994562e94",
+    "generated_at": "2026-10-25T09:21:17.817067+00:00",
+    "raw_result_sha256": "18f6e60b6cedc25992e89ee5d4a478312669c810ba7f81a16720594c40e1675e",
+    "batch_run": "batch-00033-b38015d01a3d-p0cbqzk7",
+    "original_sources": [
+      {
+        "title": "人间词话· 第三十七则·原文底本",
+        "url": "https://haitang.app/works/636637",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "苏东坡的《水龙吟·咏杨花》是依照别人原词的韵脚写成的，却像首先创作的原作。章质夫的词本是原作，却像依韵应和的作品。才力不能靠勉强求得，竟到了这样的程度。"
+  ],
+  "annotations": [
+    {
+      "term": "东坡",
+      "content": "苏轼的号，这里指苏轼。"
+    },
+    {
+      "term": "和韵",
+      "content": "依照原作的韵脚写词应和。"
+    },
+    {
+      "term": "原唱",
+      "content": "唱和中最先写出的作品。"
+    },
+    {
+      "term": "强",
+      "content": "勉强求取，读作qiǎng。"
+    }
+  ],
+  "background": "这一则属于论词短评，以苏轼和章质夫的咏杨花词作比较，讨论唱和关系与创作才力。作者关注作品呈现的独立性和自然程度，并非仅按写作先后来定高下。正文未引两词全文，也未交代具体写作经过。",
+  "appreciation": "这段评论用两组相反相成的判断构成骨架：“和韵而似原唱”赞赏苏词自成境界，“原唱而似和韵”则指出章词相形见绌。“而似”把作品的实际身份与阅读感受分开，说明依韵的约束未必妨碍创造，最先写成也未必占据艺术优势。结句由具体比较推向“才之不可强”，语气简决，将才力判断凝聚在这种次序倒转的阅读经验中。"
+}

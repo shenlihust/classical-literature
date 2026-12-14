@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-24eaf0ea5f705217c0bf",
+  "version_id": "REF-24eaf0ea5f705217c0bf:v1",
+  "title": "调笑令·恋恋",
+  "canonical_body_sha256": "1eb09151b7883dfd3b847ba9986a923c824e0bc49cbf7f5ce80e72669abf7c11",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "2d8c907c873e7ecb340f34f5e26299ba379621f51dd90d8811e5905b6e2e215d",
+    "generated_at": "2026-10-25T10:05:53.973607+00:00",
+    "raw_result_sha256": "2484d2bfad168f4b544ede98e4861ea47f8be4877d6ceb9a58bed46177306dc8",
+    "batch_run": "batch-00066-2d8c907c873e-ldy6rxlw",
+    "original_sources": [
+      {
+        "title": "调笑令·恋恋·原文底本",
+        "url": "https://haitang.app/works/504902",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "依恋不舍啊，楼里的燕子。燕子楼中空空荡荡，春色已经将尽；将军一去，他的声音容貌也都遥远难追了。",
+    "楼中徒然锁着深深的幽怨，春风又一次来到，思念的人却不见归来。所有栏杆都已经倚靠遍了。"
+  ],
+  "annotations": [
+    {
+      "term": "恋恋",
+      "content": "依恋不舍，写深长而不能排解的思念。"
+    },
+    {
+      "term": "燕子楼",
+      "content": "词中的楼名，也是全篇寄托怀人幽怨的核心场景。"
+    },
+    {
+      "term": "音容",
+      "content": "声音和容貌，代指所怀念之人的风貌。"
+    },
+    {
+      "term": "空锁",
+      "content": "徒然封锁，写幽怨被困楼中、无人排解。"
+    },
+    {
+      "term": "十二阑干",
+      "content": "以“十二”形容栏杆之多，“阑干”即栏杆。"
+    }
+  ],
+  "background": "这首《调笑令》借燕子楼与将军离去的情境写怀人之怨，楼中人独处，面对暮春与重来的春风反复追忆。正文没有交代人物姓名及离去经过，不能仅据这些词句确定事件细节；作品的重点在久候不见的心理。",
+  "appreciation": "“恋恋”开篇便定下缠绵语调，接着由“楼中燕”引到“燕子楼”，借字面回环把飞燕与空楼连在一起。“春色晚”将季节的衰歇叠加于音容渐远的失落。下片“锁”字把深怨写成困在楼中的存在，“春风重到”与“人不见”相对，突出自然有周期而人事难复。结尾不直说等待多久，只写“十二阑干倚遍”，用反复移动、凭栏的动作呈现无处安放的思念。"
+}

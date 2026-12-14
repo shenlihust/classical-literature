@@ -1,0 +1,60 @@
+{
+  "work_id": "REF-1d5044d70d4bfbb81bc1",
+  "version_id": "REF-1d5044d70d4bfbb81bc1:v1",
+  "title": "采桑子",
+  "canonical_body_sha256": "e3eb5ac7a76727f2fa9e10aadd08ac510110ea905cd87dd2e02ee86a44a5ec75",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "e37b6d38415391ff37c7a14470d585aa7df7fdd66ab6628d50befc5415be828c",
+    "generated_at": "2026-10-25T09:52:57.358624+00:00",
+    "raw_result_sha256": "8c7ae96c3c2347b68fbef3209b346c03421cebf0cf930cd608b7b7d9b3941487",
+    "batch_run": "batch-00058-e37b6d384153-1md_ag5s",
+    "original_sources": [
+      {
+        "title": "采桑子·原文底本",
+        "url": "https://haitang.app/works/11303",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "直到如今才承认，当时真是错了，心绪悲凉而迷乱。含着悲伤的泪偷偷流下，眼前虽到处是春风，种种事情却都已不复从前。",
+    "心里明明知道，从此再没有办法重新相聚，却勉强说着将来还有欢会的日子。一次分别竟落到这般境地，梨花已经落尽，月亮又向西边沉去。"
+  ],
+  "annotations": [
+    {
+      "term": "才道",
+      "content": "直到此时才承认、才说出。"
+    },
+    {
+      "term": "凄迷",
+      "content": "悲凉而迷惘，形容心绪难以排解。"
+    },
+    {
+      "term": "红泪",
+      "content": "带有女子妆饰联想的泪水，也用来形容伤心的眼泪。"
+    },
+    {
+      "term": "情知",
+      "content": "明明知道，心里确实明白。"
+    },
+    {
+      "term": "强说",
+      "content": "勉强说出，话中带有自我安慰之意。"
+    },
+    {
+      "term": "欢期",
+      "content": "重新欢聚的日期。"
+    }
+  ],
+  "background": "这首词写分别后的悔恨与相聚无望的心情。春风、梨花和西沉的月亮构成暮春夜景，映衬内心的失落。正文未说明“当时错”的具体事情，也未交代所怀之人的身份和离别缘由，因此不宜据此编定某段爱情或悼亡经历。",
+  "appreciation": "“而今”与“当时”一开篇便拉开时间距离，迟来的认错使悔恨格外沉重。“偷垂”写出悲伤的隐秘，而“满眼春风”与“百事非”相接，让明媚外景反衬内心破败。下片“情知”与“强说”形成心理冲突：理智知道无计，言语仍保留欢期。结尾不再解释心事，只留下花落尽、月又西的景象；“尽”写希望消歇，“又”写长夜反复，使离别之痛延伸到无声处。"
+}

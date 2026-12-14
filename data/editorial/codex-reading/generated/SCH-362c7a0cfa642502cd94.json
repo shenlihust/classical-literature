@@ -1,0 +1,56 @@
+{
+  "work_id": "SCH-362c7a0cfa642502cd94",
+  "version_id": "SCH-362c7a0cfa642502cd94:v1",
+  "title": "山中问答",
+  "canonical_body_sha256": "610121ea858ae4fe904912cef0b0318182643588848e846ddab134f540ef7ad8",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "46e28a357fe0c091bb9db3adce8c94ecf7fbb65529d49816ccf330a341be68c8",
+    "generated_at": "2026-10-25T08:38:02.984690+00:00",
+    "raw_result_sha256": "3da0023d5b47d52ec681dc30649ca8adad84f81ecd877872db5afbd733d4ed4d",
+    "batch_run": "batch-00001-46e28a357fe0-5hrwvc6n",
+    "original_sources": [
+      {
+        "title": "山中问答·原文底本",
+        "url": "https://haitang.app/works/10451",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "有人问我为什么住在青翠的山中，我只微笑着不回答，心里自有一份悠闲。",
+    "桃花随着流水向幽深的远处漂去，这里另有一番天地，仿佛不属于尘世人间。"
+  ],
+  "annotations": [
+    {
+      "term": "余",
+      "content": "我，诗人自称。"
+    },
+    {
+      "term": "栖",
+      "content": "居住、栖居。"
+    },
+    {
+      "term": "碧山",
+      "content": "青翠的山，此处指诗人所居的山中。"
+    },
+    {
+      "term": "窅然",
+      "content": "幽深遥远的样子。"
+    },
+    {
+      "term": "非人间",
+      "content": "仿佛超出尘俗世界，形容山中境界清幽美好。"
+    }
+  ],
+  "background": "这首七言绝句以山中问答为构思，围绕为何栖居山林展开。正文没有交代发问者身份，而用微笑、流水、桃花表现居山的心境。它既写山景，也表达对清幽生活的认同；具体作年及“碧山”的确切地理所指，仅凭材料不宜补定。",
+  "appreciation": "首句提出“何意”的问题，次句却以“笑而不答”暂时悬置答案，“心自闲”先让读者感到居山者的从容。后两句转写桃花流水，花随水远去，既有动态，也有幽深的空间。末句“别有天地”正是未曾说出口的回答：山居的意义可以由眼前景物和内心感受领会。诗以不答完成问答，使对尘世的疏离保持含蓄，也让悠闲之情具有可感的形象。"
+}

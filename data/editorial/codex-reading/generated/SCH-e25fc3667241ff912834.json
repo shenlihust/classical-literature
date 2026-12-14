@@ -1,0 +1,56 @@
+{
+  "work_id": "SCH-e25fc3667241ff912834",
+  "version_id": "SCH-e25fc3667241ff912834:v1",
+  "title": "采莲曲",
+  "canonical_body_sha256": "fc234a55c2cc45cbee9ea6932c9a2b6923a849ea293dc8209b979b08d16d71ec",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "dcedca87a7135502a23331f110b058113725004cfbd4b05e570ceeffcde0c6af",
+    "generated_at": "2026-10-25T09:13:16.278603+00:00",
+    "raw_result_sha256": "0214bc9e5021d2c8133ff5b40c9724523696f84704cf7895ffa19cc39f48bc28",
+    "batch_run": "batch-00027-dcedca87a713-duqqv_f3",
+    "original_sources": [
+      {
+        "title": "采莲曲·原文底本",
+        "url": "https://raw.githubusercontent.com/xuegushi/gushi_k12/01261207aca123d783d542b6857682e3ac860cda/src/data/poems.json",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "采莲姑娘的绿色罗裙，仿佛与荷叶用同一种颜色裁成；荷花在她们的脸庞两侧盛开，彼此映衬。",
+    "姑娘们混入荷花池中，便分辨不出身影；直到听见歌声，才觉察到有人来了。"
+  ],
+  "annotations": [
+    {
+      "term": "罗裙",
+      "content": "用轻软丝织品制成的裙子，这里指采莲姑娘的裙装。"
+    },
+    {
+      "term": "一色裁",
+      "content": "仿佛用同一种颜色的材料裁成，写罗裙与荷叶颜色相同。"
+    },
+    {
+      "term": "芙蓉",
+      "content": "荷花。"
+    },
+    {
+      "term": "乱入",
+      "content": "混入，指人物身影融入繁密的荷叶荷花之间。"
+    },
+    {
+      "term": "始觉",
+      "content": "这才察觉，强调歌声使隐藏的人物显现。"
+    }
+  ],
+  "background": "《采莲曲》借采莲这一生活场景写水乡少女。诗中没有交代人物姓名和具体地点，而以罗裙、荷叶、花脸与歌声构成短小画面。作品沿用乐府题目，以七言绝句呈现人花相映的情趣；具体创作年月与实际采莲地点，所给材料不足以确定。",
+  "appreciation": "前两句把人物融入荷塘：“一色裁”使罗裙与荷叶难分，“两边开”又让花朵与脸庞交相映照。这里既写花，也借花显出少女的鲜活。第三句以“看不见”承接前面的色彩融合，使人物暂时隐入景物。末句改用听觉，“闻歌”成为重新发现人物的契机。全诗从可见到不可见，再由歌声觉察人的存在，短短四句形成富有趣味的感知变化。"
+}

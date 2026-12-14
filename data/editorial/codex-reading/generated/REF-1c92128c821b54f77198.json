@@ -1,0 +1,62 @@
+{
+  "work_id": "REF-1c92128c821b54f77198",
+  "version_id": "REF-1c92128c821b54f77198:v1",
+  "title": "送人东游",
+  "canonical_body_sha256": "de1ae2f03542ee3227f22758e5ce3d12aaf1f2413dece1cbb1b9bd2adf5bca3e",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "b1378b0edfb6345a5542651c10b0c94da35ce0e41f936aea6764fe259043acca",
+    "generated_at": "2026-10-25T09:51:20.328431+00:00",
+    "raw_result_sha256": "e2f2b1fbdd284f3d5d8edd772f31fbfc5b9d2c5ef34f4bd3d9b9124f58c12198",
+    "batch_run": "batch-00057-b1378b0edfb6-fci8gwjn",
+    "original_sources": [
+      {
+        "title": "送人东游·原文底本",
+        "url": "https://haitang.app/works/10580",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "荒凉的戍堡旁黄叶飘落，你胸怀远意，离开了熟悉的关塞。",
+    "汉阳渡口劲风高起，郢门山上初升的太阳照耀着。",
+    "江上还有几个旧相识在呢？你将驾着孤舟，从天涯远远归去。",
+    "什么时候才能再次相见，共饮一杯酒，宽慰彼此因离别而愁苦的面容？"
+  ],
+  "annotations": [
+    {
+      "term": "荒戍",
+      "content": "荒凉的驻军堡垒或戍守之地。"
+    },
+    {
+      "term": "浩然",
+      "content": "胸怀开阔、意气舒展的样子，写远行者离去时的气概。"
+    },
+    {
+      "term": "高风",
+      "content": "强劲的风。"
+    },
+    {
+      "term": "孤棹",
+      "content": "孤独的一条船；“棹”本指船桨，这里借指舟船。"
+    },
+    {
+      "term": "何当",
+      "content": "什么时候才能。"
+    },
+    {
+      "term": "离颜",
+      "content": "因离别而显得忧伤的面容。"
+    }
+  ],
+  "background": "此诗是一首送别诗，题目只称“送人”，未点明被送者身份。正文以荒戍黄叶起兴，又写汉阳渡、郢门山一带的江行景象，在远游的开阔气象中融入孤舟离情。仅凭这些地名和景物，不能完整复原行程，也不能确定具体送别时间与地点。",
+  "appreciation": "首联把“荒戍落黄叶”的萧瑟与“浩然”的远行气概并置，使离别既有秋意，也有昂扬之情。颔联“高风”“初日”拓开视野，渡口与山峰共同组成明朗而有力量的江行画面。颈联忽问“江上几人在”，由景物转向人事；“孤棹”随之收紧空间，把浩荡旅程落实为一人的孤独。末联不直说难舍，而问何时重逢，以未来共饮的设想承接眼前离颜，使惜别之情含蓄而绵长。"
+}

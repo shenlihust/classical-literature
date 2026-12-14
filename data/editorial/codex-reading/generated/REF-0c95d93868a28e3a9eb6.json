@@ -1,0 +1,67 @@
+{
+  "work_id": "REF-0c95d93868a28e3a9eb6",
+  "version_id": "REF-0c95d93868a28e3a9eb6:v1",
+  "title": "墨萱图·其一",
+  "canonical_body_sha256": "8374f817097c7ad3aea407b778453b9d20590c8845a9ca0b7e99fa60c546bb38",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "1bcad901f3ed64cb5266b49b0ebb3fa8f3e042c8a6306aa76c53b05b216d7711",
+    "generated_at": "2026-10-25T09:32:35.430201+00:00",
+    "raw_result_sha256": "d10ee1ca1b5a5adb1ee0dcb2c3059a05cccc12f3696944c297d3315745637285",
+    "batch_run": "batch-00043-1bcad901f3ed-y1mbp2db",
+    "original_sources": [
+      {
+        "title": "墨萱图·其一·原文底本",
+        "url": "https://haitang.app/works/12466",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "鲜明灿烂的萱草花，一丛丛生长在北堂之下。",
+    "南风吹拂着花心，它摇曳着，究竟是为谁开放呢？",
+    "慈母怀着思念倚门盼望，远游的儿子却在路途上辛苦奔波。",
+    "奉给母亲的可口食物一天比一天稀少，彼此的音信一天比一天难以传通。",
+    "抬头望着云气缭绕的树林，听见聪慧鸟儿的啼鸣，我心中不禁惭愧。"
+  ],
+  "annotations": [
+    {
+      "term": "萱草",
+      "content": "一种草本植物，传统诗文常借它寄托对母亲的情意。"
+    },
+    {
+      "term": "罗生",
+      "content": "排列、丛聚着生长。"
+    },
+    {
+      "term": "北堂",
+      "content": "传统上与母亲居处相联系，这里借以引出思母之情。"
+    },
+    {
+      "term": "吐",
+      "content": "指花朵开放。"
+    },
+    {
+      "term": "甘旨",
+      "content": "甘美可口的食物，这里指奉养母亲的饮食。"
+    },
+    {
+      "term": "音问",
+      "content": "音信、问候。"
+    },
+    {
+      "term": "慧鸟",
+      "content": "聪慧的鸟；结合惭愧的语意，寄寓禽鸟尚知亲情的感触。"
+    }
+  ],
+  "background": "题目表明这是一首与水墨萱草图相关的题画诗。正文从北堂萱花写到慈母倚门、游子远行，借萱草的传统文化意味抒发思母与未能尽养的愧疚。所给材料未说明题画时间及行旅地点，也不能据诗句确定现实中每一项家庭经历。",
+  "appreciation": "开头“灿灿”写花色明丽，“罗生”写花丛繁盛，但第二联忽问“为谁吐”，使明媚花景显出无人相赏的寂寞。随后慈母与游子分写两地，一方倚门，一方行路，牵念与困苦相互照应。“日以疏”“日以阻”反复推进，写出供养和音信渐难维持的焦虑。末尾没有直接铺陈自责，而以抬头望林、愧听鸟语收束，使思母之情转成难以排遣的内疚。"
+}

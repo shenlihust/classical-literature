@@ -1,0 +1,56 @@
+{
+  "work_id": "SCH-644620888acb9bd97e94",
+  "version_id": "SCH-644620888acb9bd97e94:v1",
+  "title": "长相思 · 汴水流",
+  "canonical_body_sha256": "aa336e7d17e89835c9be3582e83418100f8373c55cdb75dff29c1816a6ae726e",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "aa8983cc41a66e8bab390e3b5239c707f357aac95a9ec493a5b855425bd4b503",
+    "generated_at": "2026-10-25T08:45:20.182982+00:00",
+    "raw_result_sha256": "87cf16b142f2a323d35e3a33cf7a6b9f94fd136d6868ed54a2e1a0b7909c68f0",
+    "batch_run": "batch-00007-aa8983cc41a6-j7llc_ay",
+    "original_sources": [
+      {
+        "title": "长相思 · 汴水流·原文底本",
+        "url": "https://haitang.app/works/11649",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "汴水不停地流，泗水不停地流，一直流到瓜洲的古渡口。远处吴地的山峰点点，仿佛也凝着愁意。",
+    "思念绵延不尽，离恨绵延不尽，直到所盼的人归来，这离恨才会止息。明亮的月光下，一个人倚着楼栏凝望。"
+  ],
+  "annotations": [
+    {
+      "term": "瓜洲",
+      "content": "长江北岸的古渡口，词中是水流与凝望所指向的地点。"
+    },
+    {
+      "term": "吴山",
+      "content": "吴地的山，词中写成远处点点的山影。"
+    },
+    {
+      "term": "悠悠",
+      "content": "绵长无尽，形容思念和离恨持续不断。"
+    },
+    {
+      "term": "恨",
+      "content": "因离别而生的遗憾与愁苦。"
+    },
+    {
+      "term": "方始",
+      "content": "才，才开始。"
+    }
+  ],
+  "background": "这首《长相思》以汴水、泗水、瓜洲古渡和吴地山影铺开远望的空间，写月夜倚楼者的怀人情绪。词中没有明确说明人物性别、所思者身份及离别缘由，能够确定的是水路遥远与盼归不止相互交织的抒情场景。",
+  "appreciation": "上片以“汴水流，泗水流”的复沓起势，让水流不断向远方延伸，“流到”又把目光带到古渡头。“吴山点点愁”将愁意附着在远山上，使景物成为离情的载体。下片“思悠悠，恨悠悠”承接水流的节奏，把空间的绵延转成情感的无尽；“归时方始休”明确点出盼归。末句才显出倚楼之人，月色中的静止身影与前面的流水形成映照，等待因此更显漫长。"
+}

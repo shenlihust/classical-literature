@@ -1,0 +1,56 @@
+{
+  "work_id": "REF-00dd285baac9dcafdf2d",
+  "version_id": "REF-00dd285baac9dcafdf2d:v1",
+  "title": "满江红·敲碎离愁",
+  "canonical_body_sha256": "716beeec653b780f2b6a30d753689e89e655cb8c0e6d5dbe6b7e24ba8b8adc4b",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "ced71f5c72b31eae5a7631d183a092c32e6d1d723bb0997f63e41bf29e14cc36",
+    "generated_at": "2026-10-25T09:17:50.186186+00:00",
+    "raw_result_sha256": "c89fd45317ad56ec795b39d91e515f87b1d1bd7d75be3d397f687ccd2b241dfc",
+    "batch_run": "batch-00032-ced71f5c72b3-r6sspf6f",
+    "original_sources": [
+      {
+        "title": "满江红·敲碎离愁·原文底本",
+        "url": "https://haitang.app/works/468190",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "纱窗外，风吹翠竹，声声仿佛把离愁敲得粉碎。那人离去以后，吹箫的声音断了，只剩我独自倚楼。满眼暮春三月的景象，实在令人难以承受；抬起头来，才觉察千山已经一片青绿。姑且拿起那人寄来的一封信，从头读起。",
+    "写相思的字句，徒然铺满整张信纸；相思的情意，又何时能够得到满足？泪水一点点滴在丝罗衣襟上，多得可以捧满双手。芳草并没有使远行的人迷失道路，垂柳却偏偏遮住了送别之人的视线。最痛苦的是，在曲折的栏杆旁一直站着，站尽月色朦胧的黄昏时光。"
+  ],
+  "annotations": [
+    {
+      "term": "三月暮",
+      "content": "农历三月将尽，即暮春时节。"
+    },
+    {
+      "term": "盈幅",
+      "content": "写满整幅信纸。"
+    },
+    {
+      "term": "盈掬",
+      "content": "满满一捧，形容泪水很多。"
+    },
+    {
+      "term": "行客",
+      "content": "出门远行的人，指所思念的离人。"
+    },
+    {
+      "term": "栏干曲",
+      "content": "栏杆曲折之处，也是词中人物久久伫立的地方。"
+    }
+  ],
+  "background": "这首词借倚楼、读信、望远等场景描写离别后的相思。暮春山绿、芳草垂杨与黄昏月色构成环境，人物始终处于独自等待之中。材料没有交代所思之人的身份，也不足以确定具体作年及所涉离别事件。",
+  "appreciation": "“敲碎离愁”将风摇翠竹的声音化为心中愁绪的震荡，开篇便使外景与内情相接。“人去后”点明孤独的缘由，暮春与千山新绿又暗示时光悄然流逝。读信原是排遣，却被下片“空盈幅”“何时足”转成更深的失落。芳草不迷行路、垂杨偏碍望眼，把远行者与留居者的处境并置。结尾不再直说相思，只写曲栏旁久久站立，让无法消解的等待凝结为一个身影。"
+}

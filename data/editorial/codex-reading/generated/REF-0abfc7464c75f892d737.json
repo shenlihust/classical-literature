@@ -1,0 +1,64 @@
+{
+  "work_id": "REF-0abfc7464c75f892d737",
+  "version_id": "REF-0abfc7464c75f892d737:v1",
+  "title": "更漏子",
+  "canonical_body_sha256": "d5a633411f620cbe31836f4d0d6376c6c4cdb6498c87012911c6a2992e093398",
+  "method": "codex_original_reading",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "古诗文项目贡献者（Codex 辅助整理）",
+  "provenance": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.1-sol",
+    "prompt_version": "classical-reading-codex-v1",
+    "prompt_sha256": "a9c0ff319091d0a859a5b496cfdec9e6dfee7fa5cf83b1beb47fe8b22665fabf",
+    "generated_at": "2026-10-25T09:30:49.713662+00:00",
+    "raw_result_sha256": "4021478f7eafcc4656add8c08d0e9ea1c072a287361e5c92413af84913fff60d",
+    "batch_run": "batch-00041-a9c0ff319091-6poxq2mb",
+    "original_sources": [
+      {
+        "title": "更漏子·原文底本",
+        "url": "https://haitang.app/works/11262",
+        "version": null,
+        "license_note": "仅采用公版原文，不复制现代翻译、注释、赏析；保留异文与校读说明。"
+      }
+    ],
+    "review_status": "draft",
+    "scope": "依据所列古代原文独立整理；不引用第三方现代译注；格式与定位检查不等于人工终审。"
+  },
+  "translation_lines": [
+    "精美的香炉里香烟袅袅，红蜡烛流下泪珠般的烛油，烛光偏偏照着画堂中怀有秋日愁思的人。眉上的翠色淡了，鬓发也散乱了，长夜难尽，被褥枕头一片清冷。",
+    "梧桐树承受着三更时分的夜雨，全不理会离别之情正苦。雨打着一片片叶子，发出一声声响，滴落在空寂的台阶上，一直持续到天明。"
+  ],
+  "annotations": [
+    {
+      "term": "玉炉",
+      "content": "精美的香炉，“玉”着重表现器物的华美。"
+    },
+    {
+      "term": "红蜡泪",
+      "content": "红蜡烛燃烧时流下的烛油，形似眼泪，也映衬人的愁苦。"
+    },
+    {
+      "term": "眉翠薄",
+      "content": "画眉的青黛颜色淡薄，写人物妆容渐褪的状态。"
+    },
+    {
+      "term": "鬓云残",
+      "content": "像云一样的鬓发已经散乱，不再整齐。"
+    },
+    {
+      "term": "衾枕",
+      "content": "被子和枕头，这里指独寝时清冷的卧具。"
+    },
+    {
+      "term": "不道",
+      "content": "不理会、不顾，赋予梧桐夜雨以人的情态。"
+    },
+    {
+      "term": "空阶",
+      "content": "空寂无人的台阶。"
+    }
+  ],
+  "background": "这首《更漏子》以秋夜画堂为场景，围绕一位独处人物的离愁展开。上片写香炉、蜡烛、妆容与衾枕，下片转写梧桐夜雨，属于借闺中情境表现相思的词作。正文没有交代离人的身份及离别缘由，也不足以确定具体作年。",
+  "appreciation": "上片从“玉炉香”“红蜡泪”写起，香气与烛光构成精致却孤寂的室内空间。“偏照”使烛光也带上扰愁的意味；继而由器物转向淡眉、残鬓，最后落在“衾枕寒”，让秋思化为切身寒意。下片移向窗外，梧桐雨仿佛不顾人的痛苦，持续敲击长夜。“一叶叶，一声声”以叠词放慢节奏，将听雨的煎熬逐次展开；“滴到明”不说愁尽，只写雨未停、人未眠，余味深长。"
+}
