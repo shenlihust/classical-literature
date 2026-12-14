@@ -1,10 +1,5 @@
 import Link from "next/link";
-import {
-  ArrowRight,
-  ChevronLeft,
-  ChevronRight,
-  Search,
-} from "lucide-react";
+import { ArrowRight, ChevronLeft, ChevronRight, Search } from "lucide-react";
 import { api } from "@/lib/api";
 import type { Author, AuthorRef, Results } from "@/lib/types";
 import styles from "./works.module.css";
@@ -23,14 +18,32 @@ type Filters = {
   forms: string[];
   dynasty_groups: string[];
   authors: AuthorRef[];
-  textbooks: { id: string; grade: number | null; volume: string; edition_note: string }[];
+  textbooks: {
+    id: string;
+    grade: number | null;
+    volume: string;
+    edition_note: string;
+  }[];
 };
-const gradeLabels = ["", "一年级", "二年级", "三年级", "四年级", "五年级", "六年级", "七年级", "八年级", "九年级"];
+const gradeLabels = [
+  "",
+  "一年级",
+  "二年级",
+  "三年级",
+  "四年级",
+  "五年级",
+  "六年级",
+  "七年级",
+  "八年级",
+  "九年级",
+];
 function textbookLabel(book: Filters["textbooks"][number]) {
   return `${book.grade ? gradeLabels[book.grade] : "高中"}${book.volume}`;
 }
 function textbookKey(book: Filters["textbooks"][number]) {
-  return book.grade ? `grade:${book.grade}:${book.volume}` : `senior:${book.volume}`;
+  return book.grade
+    ? `grade:${book.grade}:${book.volume}`
+    : `senior:${book.volume}`;
 }
 
 export async function generateMetadata({
@@ -70,11 +83,16 @@ export default async function Works({
   if (!options.dynasty_groups.includes(selected.dynasty)) selected.dynasty = "";
   if (!options.authors.some((author) => author.id === selected.author))
     selected.author = "";
-  const books = [...new Map((options.textbooks ?? []).map((book) => [textbookKey(book), book])).entries()];
-  const legacyBook = options.textbooks?.find((book) => book.id === selected.textbook);
+  const books = [
+    ...new Map(
+      (options.textbooks ?? []).map((book) => [textbookKey(book), book]),
+    ).entries(),
+  ];
+  const legacyBook = options.textbooks?.find(
+    (book) => book.id === selected.textbook,
+  );
   if (legacyBook) selected.textbook = textbookKey(legacyBook);
-  if (!books.some(([key]) => key === selected.textbook))
-    selected.textbook = "";
+  if (!books.some(([key]) => key === selected.textbook)) selected.textbook = "";
 
   const requested =
     typeof raw.page === "string" && /^\d+$/.test(raw.page)
@@ -86,12 +104,16 @@ export default async function Works({
     page: String(page),
     page_size: String(PAGE_SIZE),
   });
-  const matchingBooks = (options.textbooks ?? []).filter((book) => textbookKey(book) === selected.textbook);
+  const matchingBooks = (options.textbooks ?? []).filter(
+    (book) => textbookKey(book) === selected.textbook,
+  );
   if (matchingBooks.length === 1) query.set("textbook", matchingBooks[0].id);
   const [initialResults, authorResults] = await Promise.all([
     api<Results>(`works?${query}`),
     selected.q && selected.q.length <= 80
-      ? api<{ items: Author[] }>(`authors?${new URLSearchParams({ q: selected.q })}`)
+      ? api<{ items: Author[] }>(
+          `authors?${new URLSearchParams({ q: selected.q })}`,
+        )
       : Promise.resolve({ items: [] as Author[] }),
   ]);
   let results = initialResults;
@@ -133,30 +155,49 @@ export default async function Works({
   ]
     .filter((number) => number >= 1 && number <= results.pages)
     .sort((a, b) => a - b);
-  const categoryLinks = categories.filter(([kind]) => !["poem", "ci"].includes(kind)).map(([kind, label]) => (
-    <Link
-      key={kind}
-      href={url({ kind, form: "" })}
-      aria-current={(selected.kind === kind || (kind === "poetry" && ["poem", "ci"].includes(selected.kind))) ? "page" : undefined}
-      className={
-        kind === "poem" || kind === "ci" ? styles.subcategory : undefined
-      }
-    >
-      {label}
-      {selected.kind === kind && <ArrowRight size={15} aria-hidden="true" />}
-    </Link>
-  ));
+  const categoryLinks = categories
+    .filter(([kind]) => !["poem", "ci"].includes(kind))
+    .map(([kind, label]) => (
+      <Link
+        key={kind}
+        href={url({ kind, form: "" })}
+        aria-current={
+          selected.kind === kind ||
+          (kind === "poetry" && ["poem", "ci"].includes(selected.kind))
+            ? "page"
+            : undefined
+        }
+        className={
+          kind === "poem" || kind === "ci" ? styles.subcategory : undefined
+        }
+      >
+        {label}
+        {selected.kind === kind && <ArrowRight size={15} aria-hidden="true" />}
+      </Link>
+    ));
   function filterForm() {
     return (
       <div key={stateKey} className={styles.filterForm}>
-        {([ ["dynasty", "朝代", options.dynasty_groups], ["form", "体裁", options.forms] ] as const).map(([key, label, values]) => (
+        {(
+          [
+            ["dynasty", "朝代", options.dynasty_groups],
+            ["form", "体裁", options.forms],
+          ] as const
+        ).map(([key, label, values]) => (
           <div className={styles.filterRow} key={key}>
             <span className={styles.filterLabel}>{label}</span>
             <nav className={styles.filterChoices} aria-label={`按${label}筛选`}>
-              {["", ...values].map((value) => <Link key={value} href={url({ [key]: value })} scroll={false} prefetch={false}
-                aria-current={selected[key] === value ? "true" : undefined}>
-                {value || `全部${label}`}
-              </Link>)}
+              {["", ...values].map((value) => (
+                <Link
+                  key={value}
+                  href={url({ [key]: value })}
+                  scroll={false}
+                  prefetch={false}
+                  aria-current={selected[key] === value ? "true" : undefined}
+                >
+                  {value || `全部${label}`}
+                </Link>
+              ))}
             </nav>
           </div>
         ))}
@@ -164,11 +205,22 @@ export default async function Works({
           <div className={styles.filterRow}>
             <span className={styles.filterLabel}>教材</span>
             <nav className={styles.filterChoices} aria-label="按教材筛选">
-              <Link href={url({ textbook: "" })} scroll={false} prefetch={false}
-                aria-current={!selected.textbook ? "true" : undefined}>全部教材</Link>
+              <Link
+                href={url({ textbook: "" })}
+                scroll={false}
+                prefetch={false}
+                aria-current={!selected.textbook ? "true" : undefined}
+              >
+                全部教材
+              </Link>
               {books.map(([key, book]) => (
-                <Link key={key} href={url({ textbook: key })} scroll={false} prefetch={false}
-                  aria-current={selected.textbook === key ? "true" : undefined}>
+                <Link
+                  key={key}
+                  href={url({ textbook: key })}
+                  scroll={false}
+                  prefetch={false}
+                  aria-current={selected.textbook === key ? "true" : undefined}
+                >
                   {textbookLabel(book)}
                 </Link>
               ))}
@@ -176,16 +228,27 @@ export default async function Works({
           </div>
         )}
         <div className={styles.filterRow}>
-        <span className={styles.filterLabel}>作者</span>
-        <div className={styles.authorControl}>
-        <FilterSelect label="作者" value={selected.author} searchable options={[
-          { value: "", label: "全部作者", href: url({ author: "" }) },
-          ...options.authors.map((author) => ({ value: author.id, label: author.display_name, href: url({ author: author.id }) })),
-        ]} />
-        </div>
-        <div className={styles.filterActions}>
-          <Link href={reset} scroll={false}>重置</Link>
-        </div>
+          <span className={styles.filterLabel}>作者</span>
+          <div className={styles.authorControl}>
+            <FilterSelect
+              label="作者"
+              value={selected.author}
+              searchable
+              options={[
+                { value: "", label: "全部作者", href: url({ author: "" }) },
+                ...options.authors.map((author) => ({
+                  value: author.id,
+                  label: author.display_name,
+                  href: url({ author: author.id }),
+                })),
+              ]}
+            />
+          </div>
+          <div className={styles.filterActions}>
+            <Link href={reset} scroll={false}>
+              重置
+            </Link>
+          </div>
         </div>
       </div>
     );
@@ -237,28 +300,44 @@ export default async function Works({
       <div className={styles.layout}>
         <aside className={styles.sidebar} aria-label="作品分类与筛选">
           <div className={styles.filterRow}>
-          <span className={styles.filterLabel}>分类</span>
-          <nav className={styles.filterChoices} aria-label="作品分类">
-            {categoryLinks}
-          </nav>
+            <span className={styles.filterLabel}>分类</span>
+            <nav className={styles.filterChoices} aria-label="作品分类">
+              {categoryLinks}
+            </nav>
           </div>
           {filterForm()}
         </aside>
         <section className={styles.results} aria-label="作品检索结果">
           {!!authorResults.items.length && (
-            <section className={styles.authorMatches} aria-labelledby="matched-authors">
+            <section
+              className={styles.authorMatches}
+              aria-labelledby="matched-authors"
+            >
               <div className={styles.authorHeading}>
                 <h2 id="matched-authors">相关作者</h2>
                 {authorResults.items.length > 3 && (
-                  <Link href={`/authors?${new URLSearchParams({ q: selected.q })}`}>
-                    查看全部 {authorResults.items.length} 位作者 <ArrowRight size={15} aria-hidden="true" />
+                  <Link
+                    href={`/authors?${new URLSearchParams({ q: selected.q })}`}
+                  >
+                    查看全部 {authorResults.items.length} 位作者{" "}
+                    <ArrowRight size={15} aria-hidden="true" />
                   </Link>
                 )}
               </div>
               <div className={styles.authorList}>
                 {authorResults.items.slice(0, 3).map((author) => (
-                  <Link key={author.id} className={styles.authorMatch} href={`/authors/${encodeURIComponent(author.id)}`}>
-                    <span><strong>{author.display_name}</strong><small>{author.dynasty || "年代待考"} · 收录 {author.work_count} 篇</small></span>
+                  <Link
+                    key={author.id}
+                    className={styles.authorMatch}
+                    href={`/authors/${encodeURIComponent(author.id)}`}
+                  >
+                    <span>
+                      <strong>{author.display_name}</strong>
+                      <small>
+                        {author.dynasty || "年代待考"} · 收录{" "}
+                        {author.work_count} 篇
+                      </small>
+                    </span>
                     <ArrowRight size={18} aria-hidden="true" />
                   </Link>
                 ))}
@@ -331,43 +410,54 @@ export default async function Works({
               </p>
               {results.pages > 1 && (
                 <div className={styles.pageControls}>
-                <nav className={styles.pagination} aria-label="作品分页">
-                  {results.page > 1 ? (
-                    <Link href={url({}, results.page - 1)} aria-label="上一页">
-                      <ChevronLeft size={18} />
-                    </Link>
-                  ) : (
-                    <span aria-disabled="true" aria-label="上一页">
-                      <ChevronLeft size={18} />
-                    </span>
-                  )}
-                  {visiblePages.map((number, i) => (
-                    <span className={styles.pageGroup} key={number}>
-                      {i > 0 && number - visiblePages[i - 1] > 1 && (
-                        <span className={styles.ellipsis}>…</span>
-                      )}
+                  <nav className={styles.pagination} aria-label="作品分页">
+                    {results.page > 1 ? (
                       <Link
-                        href={url({}, number)}
-                        aria-label={`第 ${number} 页`}
-                        aria-current={
-                          results.page === number ? "page" : undefined
-                        }
+                        href={url({}, results.page - 1)}
+                        aria-label="上一页"
                       >
-                        {number}
+                        <ChevronLeft size={18} />
                       </Link>
-                    </span>
-                  ))}
-                  {results.page < results.pages ? (
-                    <Link href={url({}, results.page + 1)} aria-label="下一页">
-                      <ChevronRight size={18} />
-                    </Link>
-                  ) : (
-                    <span aria-disabled="true" aria-label="下一页">
-                      <ChevronRight size={18} />
-                    </span>
-                  )}
-                </nav>
-                <PageJump action="/works" page={results.page} pages={results.pages} filters={selected} />
+                    ) : (
+                      <span aria-disabled="true" aria-label="上一页">
+                        <ChevronLeft size={18} />
+                      </span>
+                    )}
+                    {visiblePages.map((number, i) => (
+                      <span className={styles.pageGroup} key={number}>
+                        {i > 0 && number - visiblePages[i - 1] > 1 && (
+                          <span className={styles.ellipsis}>…</span>
+                        )}
+                        <Link
+                          href={url({}, number)}
+                          aria-label={`第 ${number} 页`}
+                          aria-current={
+                            results.page === number ? "page" : undefined
+                          }
+                        >
+                          {number}
+                        </Link>
+                      </span>
+                    ))}
+                    {results.page < results.pages ? (
+                      <Link
+                        href={url({}, results.page + 1)}
+                        aria-label="下一页"
+                      >
+                        <ChevronRight size={18} />
+                      </Link>
+                    ) : (
+                      <span aria-disabled="true" aria-label="下一页">
+                        <ChevronRight size={18} />
+                      </span>
+                    )}
+                  </nav>
+                  <PageJump
+                    action="/works"
+                    page={results.page}
+                    pages={results.pages}
+                    filters={selected}
+                  />
                 </div>
               )}
             </footer>

@@ -23,12 +23,25 @@ export function PersonView({ person: p }: { person: Person }) {
   return (
     <>
       <div className="breadcrumbs">
-        {p.is_author === false ? <span>人物</span> : <Link href="/authors">作者</Link>}
+        {p.is_author === false ? (
+          <span>人物</span>
+        ) : (
+          <Link href="/authors">作者</Link>
+        )}
         <span>/</span>
         {p.display_name}
       </div>
       <header className="person-heading">
-        {portrait?.url && <Image unoptimized className="person-portrait" src={portrait.url} alt={portrait.alt_text} width={108} height={108} />}
+        {portrait?.url && (
+          <Image
+            unoptimized
+            className="person-portrait"
+            src={portrait.url}
+            alt={portrait.alt_text}
+            width={108}
+            height={108}
+          />
+        )}
         <div>
           <div className="eyebrow">{p.dynasty} · 人物档案</div>
           <h1>{p.display_name}</h1>
@@ -48,22 +61,39 @@ export function PersonView({ person: p }: { person: Person }) {
         </div>
         {p.biography && p.is_author !== false && (
           <div className="account-author-actions">
-          <FavoriteButton kind="authors" id={p.id} />
-          <Link className="outline-button" href={`/timeline?authors=${p.id}`}>
-            放入时光轴 →
-          </Link>
+            <FavoriteButton kind="authors" id={p.id} />
+            <Link className="outline-button" href={`/timeline?authors=${p.id}`}>
+              放入时光轴 →
+            </Link>
           </div>
         )}
       </header>
-      {hero?.url && <figure className="person-art">
-        <Image unoptimized src={hero.url} alt={hero.alt_text} width={1800} height={760} sizes="(max-width: 900px) 100vw, 1400px" />
-        <figcaption>{hero.caption} · AI 意境插画，人物形象为艺术想象</figcaption>
-      </figure>}
+      {hero?.url && (
+        <figure className="person-art">
+          <Image
+            unoptimized
+            src={hero.url}
+            alt={hero.alt_text}
+            width={1800}
+            height={760}
+            sizes="(max-width: 900px) 100vw, 1400px"
+          />
+          <figcaption>
+            {hero.caption} · AI 意境插画，人物形象为艺术想象
+          </figcaption>
+        </figure>
+      )}
       <nav className="section-tabs" aria-label="人物页面章节">
         <a href="#overview">概览</a>
-        {p.is_author !== false && <a href="#author-works">作品 {p.works.length}</a>}
-        {!!p.related_works?.length && <a href="#related-works">相关文献 {p.related_works.length}</a>}
-        {!!p.catalog_entries?.length && <a href="#author-catalog">诗词目录 {p.catalog_entries.length}</a>}
+        {p.is_author !== false && (
+          <a href="#author-works">作品 {p.works.length}</a>
+        )}
+        {!!p.related_works?.length && (
+          <a href="#related-works">相关文献 {p.related_works.length}</a>
+        )}
+        {!!p.catalog_entries?.length && (
+          <a href="#author-catalog">诗词目录 {p.catalog_entries.length}</a>
+        )}
         <a href="#life">生平年表 {p.events.length}</a>
         {!!p.journey?.stops.length && <a href="#journey">行迹地图</a>}
         <a href="#person-sources">资料出处</a>
@@ -95,10 +125,16 @@ export function PersonView({ person: p }: { person: Person }) {
           {!!p.related_works?.length && (
             <section className="profile-section" id="related-works">
               <h2>相关文献</h2>
-              <p className="quiet">以下说明人物与文献的关系，具体归属见各条说明。</p>
+              <p className="quiet">
+                以下说明人物与文献的关系，具体归属见各条说明。
+              </p>
               {p.related_works.map((work) => (
                 <div className="relation" key={work.id}>
-                  <h3><Link href={`/works/${encodeURIComponent(work.id)}`}>{work.display_title}</Link></h3>
+                  <h3>
+                    <Link href={`/works/${encodeURIComponent(work.id)}`}>
+                      {work.display_title}
+                    </Link>
+                  </h3>
                   <p>{work.note}</p>
                   <Sources items={[work]} />
                 </div>
@@ -111,14 +147,36 @@ export function PersonView({ person: p }: { person: Person }) {
                 <h2>诗词目录</h2>
                 <span>{p.catalog_entries.length} 首</span>
               </div>
-              <p className="quiet">按所列版本逐篇核对，组诗分首列出。标注“原文待补”的篇目暂不计入已收录正文。</p>
+              <p className="quiet">
+                按所列版本逐篇核对，组诗分首列出。标注“原文待补”的篇目暂不计入已收录正文。
+              </p>
               <ol className="author-catalog-list">
                 {p.catalog_entries.map((entry) => (
                   <li key={entry.id}>
                     <span className="tag">{entry.section}</span>{" "}
-                    {entry.work_id ? <Link href={`/works/${entry.work_id}`}>{entry.title}</Link> : <strong>{entry.title}</strong>}
-                    <span className="quiet"> · {entry.text_state === "available" ? "已收录" : "原文待补"}</span>
-                    {entry.url && <a href={entry.url} target="_blank" rel="noopener noreferrer" aria-label={`${entry.title}目录来源`}> 来源 ↗</a>}
+                    {entry.work_id ? (
+                      <Link href={`/works/${entry.work_id}`}>
+                        {entry.title}
+                      </Link>
+                    ) : (
+                      <strong>{entry.title}</strong>
+                    )}
+                    <span className="quiet">
+                      {" "}
+                      ·{" "}
+                      {entry.text_state === "available" ? "已收录" : "原文待补"}
+                    </span>
+                    {entry.url && (
+                      <a
+                        href={entry.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`${entry.title}目录来源`}
+                      >
+                        {" "}
+                        来源 ↗
+                      </a>
+                    )}
                   </li>
                 ))}
               </ol>
@@ -131,7 +189,9 @@ export function PersonView({ person: p }: { person: Person }) {
             </div>
             {p.is_author === false && !p.events.length ? (
               <p className="quiet">暂无收录年表事件。</p>
-            ) : <LifeTimeline person={p} />}
+            ) : (
+              <LifeTimeline person={p} />
+            )}
           </section>
         </div>
         <aside className="person-aside">

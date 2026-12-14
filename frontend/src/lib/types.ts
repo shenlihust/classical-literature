@@ -69,7 +69,12 @@ export type Textbook = {
 };
 export type Work = WorkSummary & {
   textbooks: Textbook[];
-  related_people?: (Source & { id: string; display_name: string; relation: string; note: string })[];
+  related_people?: (Source & {
+    id: string;
+    display_name: string;
+    relation: string;
+    note: string;
+  })[];
   quotes: WorkQuote[];
   life_context: LifeContext | null;
   version_id: string;
@@ -143,7 +148,12 @@ export type Event = {
 export type Person = AuthorRef & {
   media: PersonMedia[];
   is_author?: boolean;
-  related_works?: (Source & { id: string; display_title: string; relation: string; note: string })[];
+  related_works?: (Source & {
+    id: string;
+    display_title: string;
+    relation: string;
+    note: string;
+  })[];
   journey?: Journey;
   creations: LifeContext[];
   biography: string | null;

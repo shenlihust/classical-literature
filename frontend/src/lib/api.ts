@@ -3,7 +3,10 @@ import { notFound } from "next/navigation";
 
 export const apiBase = () =>
   process.env.API_BASE_URL || "http://127.0.0.1:3210";
-export function entityPath(resource: "authors" | "people" | "works", routeId: string) {
+export function entityPath(
+  resource: "authors" | "people" | "works",
+  routeId: string,
+) {
   // Client navigation can deliver an encoded dynamic segment; encode exactly once.
   try {
     return `${resource}/${encodeURIComponent(decodeURIComponent(routeId))}`;

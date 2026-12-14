@@ -80,7 +80,9 @@ export function SavedList() {
       {items.length ? (
         items.map((item) => (
           <article className="saved-row" key={item.id}>
-            <Link href={`/works/${encodeURIComponent(item.id)}`}>{item.title}</Link>
+            <Link href={`/works/${encodeURIComponent(item.id)}`}>
+              {item.title}
+            </Link>
             <BookmarkButton {...item} />
           </article>
         ))

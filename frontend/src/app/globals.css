@@ -444,7 +444,12 @@ details p {
   border-bottom: 1px solid var(--line);
   background: color-mix(in srgb, var(--surface) 75%, var(--bg));
 }
-.account-author-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.account-author-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
 .header-inner {
   max-width: 1440px;
   padding: 0 48px;
@@ -1337,12 +1342,40 @@ details p {
   gap: 20px;
   padding: 16px 0 24px;
 }
-.person-heading > div:first-of-type { flex: 1; }
-.person-portrait { width: 108px; height: 108px; flex: none; border-radius: 50%; object-fit: cover; }
-.person-art { margin: 0 0 24px; }
-.person-art img { width: 100%; height: auto; max-height: 380px; object-fit: cover; border-radius: 14px; }
-.person-art figcaption { color: var(--muted); font-size: 12px; margin-top: 8px; }
-@media (max-width: 600px) { .person-portrait { width: 72px; height: 72px; } .person-art img { min-height: 150px; } }
+.person-heading > div:first-of-type {
+  flex: 1;
+}
+.person-portrait {
+  width: 108px;
+  height: 108px;
+  flex: none;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.person-art {
+  margin: 0 0 24px;
+}
+.person-art img {
+  width: 100%;
+  height: auto;
+  max-height: 380px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+.person-art figcaption {
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 8px;
+}
+@media (max-width: 600px) {
+  .person-portrait {
+    width: 72px;
+    height: 72px;
+  }
+  .person-art img {
+    min-height: 150px;
+  }
+}
 .person-heading h1 {
   font-size: 36px;
   margin: 8px 0 12px;

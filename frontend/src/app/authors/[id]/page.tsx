@@ -8,8 +8,7 @@ export async function generateMetadata({
 }) {
   const { id } = await params;
   return {
-    title: (await api<Person>(entityPath("authors", id)))
-      .display_name,
+    title: (await api<Person>(entityPath("authors", id))).display_name,
   };
 }
 export default async function AuthorPage({

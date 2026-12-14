@@ -7,9 +7,5 @@ export default async function PersonPage({
   params: Promise<{ id: string }>;
 }) {
   const { id } = await params;
-  return (
-    <PersonView
-      person={await api<Person>(entityPath("people", id))}
-    />
-  );
+  return <PersonView person={await api<Person>(entityPath("people", id))} />;
 }

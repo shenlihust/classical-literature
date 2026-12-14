@@ -25,7 +25,18 @@ import styles from "./reader.module.css";
 function cx(...classes: (string | false | undefined)[]) {
   return classes.filter(Boolean).join(" ");
 }
-const gradeLabels = ["", "一年级", "二年级", "三年级", "四年级", "五年级", "六年级", "七年级", "八年级", "九年级"];
+const gradeLabels = [
+  "",
+  "一年级",
+  "二年级",
+  "三年级",
+  "四年级",
+  "五年级",
+  "六年级",
+  "七年级",
+  "八年级",
+  "九年级",
+];
 function ReadingSection({
   id,
   title,
@@ -513,9 +524,7 @@ export function Reader({ work }: { work: Work }) {
                 </p>
               )}
             {famous && (
-              <p className={styles.notice}>
-                高亮 {work.quotes.length} 处
-              </p>
+              <p className={styles.notice}>高亮 {work.quotes.length} 处</p>
             )}
             <section
               id="original"
@@ -546,9 +555,7 @@ export function Reader({ work }: { work: Work }) {
                   </div>
                   {translation && !!paragraph.translations.length && (
                     <div className={styles.translation}>
-                      <span className={styles.translationLabel}>
-                        译文
-                      </span>
+                      <span className={styles.translationLabel}>译文</span>
                       {paragraph.translations.map((item) => (
                         <div key={item.id}>
                           {item.content.split("\n\n").map((text, index) => (
@@ -587,7 +594,11 @@ export function Reader({ work }: { work: Work }) {
                   <h2>相关人物</h2>
                   {work.related_people.map((person) => (
                     <div key={person.id}>
-                      <h3><Link href={`/people/${encodeURIComponent(person.id)}`}>{person.display_name}</Link></h3>
+                      <h3>
+                        <Link href={`/people/${encodeURIComponent(person.id)}`}>
+                          {person.display_name}
+                        </Link>
+                      </h3>
                       <p>{person.note}</p>
                       <Sources items={[person]} />
                     </div>
@@ -610,9 +621,7 @@ export function Reader({ work }: { work: Work }) {
               <ReadingSection id="guide" title="阅读提示" items={work.guides} />
               <section className={styles.extra} id="sources">
                 <h2>版本与出处</h2>
-                <p className={styles.sourceNote}>
-                  原文按所列底本整理为简体。
-                </p>
+                <p className={styles.sourceNote}>原文按所列底本整理为简体。</p>
                 <details>
                   <summary>文本整理说明</summary>
                   <p>{work.transform_note}</p>
@@ -627,9 +636,7 @@ export function Reader({ work }: { work: Work }) {
             <header>
               <div>
                 <h2>字词注释</h2>
-                <span>
-                  {work.annotations.length} 则
-                </span>
+                <span>{work.annotations.length} 则</span>
               </div>
               <button
                 type="button"

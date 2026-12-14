@@ -14,7 +14,11 @@ export function WorkRow({ work }: { work: WorkSummary }) {
           <Link href={`/works/${work.id}`}>{work.display_title}</Link>
         </h2>
         <div className="meta">
-          {!work.authors.length && <span>{work.dynasty_group} · {work.attribution_label}</span>}
+          {!work.authors.length && (
+            <span>
+              {work.dynasty_group} · {work.attribution_label}
+            </span>
+          )}
           {work.authors.map((a) => (
             <span key={a.id}>
               {a.dynasty} ·{" "}
@@ -47,13 +51,23 @@ export function Sources({ items }: { items: Source[] }) {
             <span>{s.title}</span>
           )}
           <small>{s.locator}</small>
-          {s.license_note && <small>
-            {s.attribution && `${s.attribution} · `}
-            {s.license_url && /^https?:\/\//.test(s.license_url) ? (
-              <a href={s.license_url} target="_blank" rel="noopener noreferrer">{s.license_note}</a>
-            ) : s.license_note}
-            {s.version && ` · 版本 ${s.version.slice(0, 12)}`}
-          </small>}
+          {s.license_note && (
+            <small>
+              {s.attribution && `${s.attribution} · `}
+              {s.license_url && /^https?:\/\//.test(s.license_url) ? (
+                <a
+                  href={s.license_url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {s.license_note}
+                </a>
+              ) : (
+                s.license_note
+              )}
+              {s.version && ` · 版本 ${s.version.slice(0, 12)}`}
+            </small>
+          )}
         </li>
       ))}
     </ul>

@@ -1,11 +1,6 @@
 import Link from "next/link";
 import { api } from "@/lib/api";
-import {
-  ArrowRight,
-  ChevronLeft,
-  ChevronRight,
-  Search,
-} from "lucide-react";
+import { ArrowRight, ChevronLeft, ChevronRight, Search } from "lucide-react";
 import type { Author } from "@/lib/types";
 import Image from "next/image";
 import styles from "./authors.module.css";
@@ -115,9 +110,23 @@ export default async function Authors({
                   aria-label={`${author.display_name} · ${author.dynasty || "年代待考"}，收录 ${author.work_count} 篇，查看生平与作品`}
                 >
                   <article>
-                    {author.media?.filter((media) => media.role === "portrait_primary" && media.url).slice(0, 1).map((media) => (
-                      <Image unoptimized key={media.id} className={styles.portrait} src={media.url!} width={84} height={84} alt="" />
-                    ))}
+                    {author.media
+                      ?.filter(
+                        (media) =>
+                          media.role === "portrait_primary" && media.url,
+                      )
+                      .slice(0, 1)
+                      .map((media) => (
+                        <Image
+                          unoptimized
+                          key={media.id}
+                          className={styles.portrait}
+                          src={media.url!}
+                          width={84}
+                          height={84}
+                          alt=""
+                        />
+                      ))}
                     <div className={styles.identity}>
                       <h3>{author.display_name}</h3>
                       <span>{author.dynasty || "年代待考"}</span>
@@ -152,45 +161,51 @@ export default async function Authors({
               </p>
               {pages > 1 && (
                 <div className={styles.pageControls}>
-                <nav className={styles.pagination} aria-label="作者分页">
-                  {page > 1 ? (
-                    <Link href={href(dynasty, page - 1)} aria-label="上一页">
-                      <ChevronLeft size={18} />
-                    </Link>
-                  ) : (
-                    <span aria-disabled="true" aria-label="上一页">
-                      <ChevronLeft size={18} />
-                    </span>
-                  )}
-                  {Array.from({ length: pages }, (_, i) => i + 1)
-                    .filter(
-                      (n) => n === 1 || n === pages || Math.abs(n - page) <= 1,
-                    )
-                    .map((n, i, numbers) => (
-                      <span className={styles.pageGroup} key={n}>
-                        {i > 0 && n - numbers[i - 1] > 1 && (
-                          <span className={styles.ellipsis}>…</span>
-                        )}
-                        <Link
-                          href={href(dynasty, n)}
-                          aria-label={`第 ${n} 页`}
-                          aria-current={page === n ? "page" : undefined}
-                        >
-                          {n}
-                        </Link>
+                  <nav className={styles.pagination} aria-label="作者分页">
+                    {page > 1 ? (
+                      <Link href={href(dynasty, page - 1)} aria-label="上一页">
+                        <ChevronLeft size={18} />
+                      </Link>
+                    ) : (
+                      <span aria-disabled="true" aria-label="上一页">
+                        <ChevronLeft size={18} />
                       </span>
-                    ))}
-                  {page < pages ? (
-                    <Link href={href(dynasty, page + 1)} aria-label="下一页">
-                      <ChevronRight size={18} />
-                    </Link>
-                  ) : (
-                    <span aria-disabled="true" aria-label="下一页">
-                      <ChevronRight size={18} />
-                    </span>
-                  )}
-                </nav>
-                <PageJump action="/authors" page={page} pages={pages} filters={{ q, dynasty }} />
+                    )}
+                    {Array.from({ length: pages }, (_, i) => i + 1)
+                      .filter(
+                        (n) =>
+                          n === 1 || n === pages || Math.abs(n - page) <= 1,
+                      )
+                      .map((n, i, numbers) => (
+                        <span className={styles.pageGroup} key={n}>
+                          {i > 0 && n - numbers[i - 1] > 1 && (
+                            <span className={styles.ellipsis}>…</span>
+                          )}
+                          <Link
+                            href={href(dynasty, n)}
+                            aria-label={`第 ${n} 页`}
+                            aria-current={page === n ? "page" : undefined}
+                          >
+                            {n}
+                          </Link>
+                        </span>
+                      ))}
+                    {page < pages ? (
+                      <Link href={href(dynasty, page + 1)} aria-label="下一页">
+                        <ChevronRight size={18} />
+                      </Link>
+                    ) : (
+                      <span aria-disabled="true" aria-label="下一页">
+                        <ChevronRight size={18} />
+                      </span>
+                    )}
+                  </nav>
+                  <PageJump
+                    action="/authors"
+                    page={page}
+                    pages={pages}
+                    filters={{ q, dynasty }}
+                  />
                 </div>
               )}
             </footer>
